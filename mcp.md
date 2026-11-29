@@ -23,7 +23,10 @@ Ask your agent
 
 - “Check these 12 references for fake, miscited or retracted papers and tell me which to replace.”
 - “Find recent PubMed studies on intermittent fasting and build an evidence table I can open in Excel.”
-[GitHub](https://github.com/pandadad0214/panda-research-tools) [PyPI 0.2.0](https://pypi.org/project/panda-research-tools/) [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.pandadad0214/panda-research-tools) [Glama](https://glama.ai/mcp/servers/pandadad0214/panda-research-tools) [MCP Repository](https://mcprepository.com/pandadad0214/panda-research-tools)MCPPyPI 0.2.0Official Registry
+[GitHub](https://github.com/pandadad0214/panda-research-tools) [PyPI 0.2.0](https://pypi.org/project/panda-research-tools/) [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.pandadad0214/panda-research-tools) [Glama](https://glama.ai/mcp/servers/pandadad0214/panda-research-tools) [MCP Repository](https://mcprepository.com/pandadad0214/panda-research-tools)
+
+[](https://trustedmcp.io/l/5i9jxtssjsksrhl6bhv6) [](https://m8ven.ai/mcp/pandadad0214/panda-research-tools?s=readme) [](https://glama.ai/mcp/servers/pandadad0214/panda-research-tools)
+MCPPyPI 0.2.0Official Registry
 
 ### Panda Public Funding Tools
 
@@ -44,7 +47,10 @@ Ask your agent
 
 - “Find open SAM.gov bids for NAICS 541511 with a small-business set-aside.”
 - “List open Grants.gov opportunities about rural broadband and their close dates.”
-[GitHub](https://github.com/pandadad0214/panda-public-funding-tools) [PyPI 0.2.0](https://pypi.org/project/panda-public-funding-tools/) [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.pandadad0214/panda-public-funding-tools) [Glama](https://glama.ai/mcp/servers/pandadad0214/panda-public-funding-tools) [MCP Repository](https://mcprepository.com/pandadad0214/panda-public-funding-tools) [cursor.directory](https://cursor.directory/plugins/panda-public-funding-tools)MCPPyPI 0.2.0Official Registry
+[GitHub](https://github.com/pandadad0214/panda-public-funding-tools) [PyPI 0.2.0](https://pypi.org/project/panda-public-funding-tools/) [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.pandadad0214/panda-public-funding-tools) [Glama](https://glama.ai/mcp/servers/pandadad0214/panda-public-funding-tools) [MCP Repository](https://mcprepository.com/pandadad0214/panda-public-funding-tools) [cursor.directory](https://cursor.directory/plugins/panda-public-funding-tools)
+
+[](https://m8ven.ai/mcp/pandadad0214/panda-public-funding-tools?s=readme) [](https://glama.ai/mcp/servers/pandadad0214/panda-public-funding-tools)
+MCPPyPI 0.2.0Official Registry
 
 ### Panda Leads Tools
 
@@ -65,7 +71,10 @@ Ask your agent
 
 - “Find cardiologists in Phoenix, Arizona from the official NPI Registry.”
 - “Pull new Florida LLC and corporation filings from the last few days.”
-[GitHub](https://github.com/pandadad0214/panda-leads-tools) [PyPI 0.2.0](https://pypi.org/project/panda-leads-tools/) [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.pandadad0214/panda-leads-tools) [Glama](https://glama.ai/mcp/servers/pandadad0214/panda-leads-tools) [MCP Repository](https://mcprepository.com/pandadad0214/panda-leads-tools)MCPPyPI 0.2.0Official Registry
+[GitHub](https://github.com/pandadad0214/panda-leads-tools) [PyPI 0.2.0](https://pypi.org/project/panda-leads-tools/) [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.pandadad0214/panda-leads-tools) [Glama](https://glama.ai/mcp/servers/pandadad0214/panda-leads-tools) [MCP Repository](https://mcprepository.com/pandadad0214/panda-leads-tools)
+
+[](https://m8ven.ai/mcp/pandadad0214/panda-leads-tools?s=readme) [](https://glama.ai/mcp/servers/pandadad0214/panda-leads-tools)
+MCPPyPI 0.2.0Official Registry
 
 ### Panda Web Security Tools
 
@@ -86,7 +95,10 @@ Ask your agent
 
 - “Check SPF, DKIM and DMARC for these 10 domains and list the fixes.”
 - “Which of these domains expire in the next 90 days, and who is the registrar?”
-[GitHub](https://github.com/pandadad0214/panda-web-security-tools) [PyPI 0.2.0](https://pypi.org/project/panda-web-security-tools/) [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.pandadad0214/panda-web-security-tools) [Glama](https://glama.ai/mcp/servers/pandadad0214/panda-web-security-tools) [MCP Repository](https://mcprepository.com/pandadad0214/panda-web-security-tools)MCPPyPI 1.8.1
+[GitHub](https://github.com/pandadad0214/panda-web-security-tools) [PyPI 0.2.0](https://pypi.org/project/panda-web-security-tools/) [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.pandadad0214/panda-web-security-tools) [Glama](https://glama.ai/mcp/servers/pandadad0214/panda-web-security-tools) [MCP Repository](https://mcprepository.com/pandadad0214/panda-web-security-tools)
+
+[](https://glama.ai/mcp/servers/pandadad0214/panda-web-security-tools)
+MCPPyPI 1.8.1
 
 ### Panda Federation Tools (umbrella)
 
@@ -110,6 +122,8 @@ Ask your agent
 [GitHub](https://github.com/pandadad0214/panda-federation-tools) [Docs](https://pandadad0214.github.io/panda-federation-tools/) [PyPI 1.8.1](https://pypi.org/project/panda-federation-tools/) [Glama](https://glama.ai/mcp/servers/pandadad0214/panda-federation-tools) [MCP Repository](https://mcprepository.com/pandadad0214/panda-federation-tools)
 
 The four focused domain servers and Quiet File Team MCP are on the Official MCP Registry. This umbrella package is installed from PyPI or GitHub.
+
+[](https://launchmcp.co/mcp/servers/pandadad0214/panda-federation-tools?utm_source=badge&utm_medium=referral) [](https://m8ven.ai/mcp/pandadad0214-panda-federation-tools-ta5xv3?s=readme) [](https://glama.ai/mcp/servers/pandadad0214/panda-federation-tools)
 MCPPyPI 0.1.3Official Registry
 
 ### Quiet File Team MCP
@@ -132,3 +146,5 @@ Ask your agent
 - “Draft a team.conf for three bots named lead, builder and helper in America/Phoenix.”
 - “Explain how the NO WORK early exit works before I set up my routines.”
 [Product page](quiet-file-team-mcp/) [Free Bash core](quiet-file-team/) [GitHub](https://github.com/pandadad0214/quiet-file-team-mcp) [PyPI](https://pypi.org/project/quiet-file-team-mcp/) [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.pandadad0214/quiet-file-team-mcp) [Glama](https://glama.ai/mcp/servers/pandadad0214/quiet-file-team-mcp) [MCP Repository](https://mcprepository.com/pandadad0214/quiet-file-team-mcp) [DevHunt](https://devhunt.org/tool/quiet-file-team-mcp)
+
+[](https://glama.ai/mcp/servers/pandadad0214/quiet-file-team-mcp)

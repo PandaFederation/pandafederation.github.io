@@ -7,17 +7,26 @@ App
 ### Steel Panda
 
 Run every shell script in a folder, log each exit code, fail if any task fails. Local Bash, no network.
-[GitHub](https://github.com/pandadad0214/Steel_Panda) [DevHunt](https://devhunt.org/tool/steel-panda)App
+[GitHub](https://github.com/pandadad0214/Steel_Panda) [DevHunt](https://devhunt.org/tool/steel-panda)
+
+[](https://alternativeto.net/software/steel-panda/about/?utm_source=badge&utm_medium=referral) [](https://devhunt.org/tool/steel-panda)
+App
 
 ### Watchdog Panda
 
 Restart a local process when it disappears, with backoff, a restart cap and a failure hook. Bash only.
-[GitHub](https://github.com/pandadad0214/Watchdog_Panda) [DevHunt](https://devhunt.org/tool/watchdog-panda)App
+[GitHub](https://github.com/pandadad0214/Watchdog_Panda) [DevHunt](https://devhunt.org/tool/watchdog-panda)
+
+[](https://alternativeto.net/software/watchdog-panda/about/?utm_source=badge&utm_medium=referral) [](https://devhunt.org/tool/watchdog-panda)
+App
 
 ### Hidden AI Instructions Watch
 
 Free scanner and evidence log for web pages that hide text from people but address AI agents.
-[GitHub](https://github.com/pandadad0214/hidden-ai-instructions-watch) [Apify Store](https://apify.com/pandadad0214/hidden-ai-instructions-scanner) [DevHunt](https://devhunt.org/tool/hidden-ai-instructions-watch)App
+[GitHub](https://github.com/pandadad0214/hidden-ai-instructions-watch) [Apify Store](https://apify.com/pandadad0214/hidden-ai-instructions-scanner) [DevHunt](https://devhunt.org/tool/hidden-ai-instructions-watch)
+
+[](https://devhunt.org/tool/hidden-ai-instructions-watch)
+App
 
 ### Manual Remake
 
@@ -30,6 +39,8 @@ Rewrite a confusing manual (PDF or photos) into a clear, printable English PDF. 
 - **Text-only remake** — Paid Apify edition. Upload your manual, add your key, and turn off picture reuse and cleaning. List rate is on the Apify Tools card and on pricing.md; the Store page is authoritative. [Open](https://apify.com/pandadad0214/manual-remake)
 - **Standard remake** — Paid Apify edition with picture reuse and cleaning on. List rate is on the Apify Tools card and on pricing.md; the Store page is authoritative. [Open](https://apify.com/pandadad0214/manual-remake)
 - **Agensi skill** — Free skill that points at the same tool. [Open](https://agensi.io/skills/manual-remake-confusing-manual-to-clear-pdf)
+
+[](https://devhunt.org/tool/manual-remake)
 App
 
 ### Quiet File Team
@@ -48,7 +59,10 @@ App
 ### Panda Federation H.Q.
 
 Live 3D office for the 14-bot Panda Federation team, with real-time status chips. Four floors: Office (desks grouped by team, including a Credit Repair desk in Family Office), Rec Deck (café, pool with diving board, tennis, game room, TV lounge), and Residences A and B (14 themed apartments). Vite + Three.js on a Cloudflare Worker.
-[GitHub](https://github.com/pandadad0214/panda-federation-hq) [Live demo](https://panda-federation-hq.pandafederation.workers.dev) [DevHunt](https://devhunt.org/tool/panda-federation-hq) [AlternativeTo](https://alternativeto.net/software/panda-federation-h-q)App
+[GitHub](https://github.com/pandadad0214/panda-federation-hq) [Live demo](https://panda-federation-hq.pandafederation.workers.dev) [DevHunt](https://devhunt.org/tool/panda-federation-hq) [AlternativeTo](https://alternativeto.net/software/panda-federation-h-q)
+
+[](https://alternativeto.net/software/panda-federation-h-q/about/?utm_source=badge&utm_medium=referral) [](https://devhunt.org/tool/panda-federation-hq)
+App
 
 ### Spirit Panda
 

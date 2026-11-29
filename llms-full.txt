@@ -487,17 +487,26 @@ App
 ### Steel Panda
 
 Run every shell script in a folder, log each exit code, fail if any task fails. Local Bash, no network.
-[GitHub](https://github.com/pandadad0214/Steel_Panda) [DevHunt](https://devhunt.org/tool/steel-panda)App
+[GitHub](https://github.com/pandadad0214/Steel_Panda) [DevHunt](https://devhunt.org/tool/steel-panda)
+
+[](https://alternativeto.net/software/steel-panda/about/?utm_source=badge&utm_medium=referral) [](https://devhunt.org/tool/steel-panda)
+App
 
 ### Watchdog Panda
 
 Restart a local process when it disappears, with backoff, a restart cap and a failure hook. Bash only.
-[GitHub](https://github.com/pandadad0214/Watchdog_Panda) [DevHunt](https://devhunt.org/tool/watchdog-panda)App
+[GitHub](https://github.com/pandadad0214/Watchdog_Panda) [DevHunt](https://devhunt.org/tool/watchdog-panda)
+
+[](https://alternativeto.net/software/watchdog-panda/about/?utm_source=badge&utm_medium=referral) [](https://devhunt.org/tool/watchdog-panda)
+App
 
 ### Hidden AI Instructions Watch
 
 Free scanner and evidence log for web pages that hide text from people but address AI agents.
-[GitHub](https://github.com/pandadad0214/hidden-ai-instructions-watch) [Apify Store](https://apify.com/pandadad0214/hidden-ai-instructions-scanner) [DevHunt](https://devhunt.org/tool/hidden-ai-instructions-watch)App
+[GitHub](https://github.com/pandadad0214/hidden-ai-instructions-watch) [Apify Store](https://apify.com/pandadad0214/hidden-ai-instructions-scanner) [DevHunt](https://devhunt.org/tool/hidden-ai-instructions-watch)
+
+[](https://devhunt.org/tool/hidden-ai-instructions-watch)
+App
 
 ### Manual Remake
 
@@ -510,6 +519,8 @@ Rewrite a confusing manual (PDF or photos) into a clear, printable English PDF. 
 - **Text-only remake** — Paid Apify edition. Upload your manual, add your key, and turn off picture reuse and cleaning. List rate is on the Apify Tools card and on pricing.md; the Store page is authoritative. [Open](https://apify.com/pandadad0214/manual-remake)
 - **Standard remake** — Paid Apify edition with picture reuse and cleaning on. List rate is on the Apify Tools card and on pricing.md; the Store page is authoritative. [Open](https://apify.com/pandadad0214/manual-remake)
 - **Agensi skill** — Free skill that points at the same tool. [Open](https://agensi.io/skills/manual-remake-confusing-manual-to-clear-pdf)
+
+[](https://devhunt.org/tool/manual-remake)
 App
 
 ### Quiet File Team
@@ -528,7 +539,10 @@ App
 ### Panda Federation H.Q.
 
 Live 3D office for the 14-bot Panda Federation team, with real-time status chips. Four floors: Office (desks grouped by team, including a Credit Repair desk in Family Office), Rec Deck (café, pool with diving board, tennis, game room, TV lounge), and Residences A and B (14 themed apartments). Vite + Three.js on a Cloudflare Worker.
-[GitHub](https://github.com/pandadad0214/panda-federation-hq) [Live demo](https://panda-federation-hq.pandafederation.workers.dev) [DevHunt](https://devhunt.org/tool/panda-federation-hq) [AlternativeTo](https://alternativeto.net/software/panda-federation-h-q)App
+[GitHub](https://github.com/pandadad0214/panda-federation-hq) [Live demo](https://panda-federation-hq.pandafederation.workers.dev) [DevHunt](https://devhunt.org/tool/panda-federation-hq) [AlternativeTo](https://alternativeto.net/software/panda-federation-h-q)
+
+[](https://alternativeto.net/software/panda-federation-h-q/about/?utm_source=badge&utm_medium=referral) [](https://devhunt.org/tool/panda-federation-hq)
+App
 
 ### Spirit Panda
 
@@ -848,7 +862,10 @@ Ask your agent
 
 - “Check these 12 references for fake, miscited or retracted papers and tell me which to replace.”
 - “Find recent PubMed studies on intermittent fasting and build an evidence table I can open in Excel.”
-[GitHub](https://github.com/pandadad0214/panda-research-tools) [PyPI 0.2.0](https://pypi.org/project/panda-research-tools/) [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.pandadad0214/panda-research-tools) [Glama](https://glama.ai/mcp/servers/pandadad0214/panda-research-tools) [MCP Repository](https://mcprepository.com/pandadad0214/panda-research-tools)MCPPyPI 0.2.0Official Registry
+[GitHub](https://github.com/pandadad0214/panda-research-tools) [PyPI 0.2.0](https://pypi.org/project/panda-research-tools/) [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.pandadad0214/panda-research-tools) [Glama](https://glama.ai/mcp/servers/pandadad0214/panda-research-tools) [MCP Repository](https://mcprepository.com/pandadad0214/panda-research-tools)
+
+[](https://trustedmcp.io/l/5i9jxtssjsksrhl6bhv6) [](https://m8ven.ai/mcp/pandadad0214/panda-research-tools?s=readme) [](https://glama.ai/mcp/servers/pandadad0214/panda-research-tools)
+MCPPyPI 0.2.0Official Registry
 
 ### Panda Public Funding Tools
 
@@ -869,7 +886,10 @@ Ask your agent
 
 - “Find open SAM.gov bids for NAICS 541511 with a small-business set-aside.”
 - “List open Grants.gov opportunities about rural broadband and their close dates.”
-[GitHub](https://github.com/pandadad0214/panda-public-funding-tools) [PyPI 0.2.0](https://pypi.org/project/panda-public-funding-tools/) [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.pandadad0214/panda-public-funding-tools) [Glama](https://glama.ai/mcp/servers/pandadad0214/panda-public-funding-tools) [MCP Repository](https://mcprepository.com/pandadad0214/panda-public-funding-tools) [cursor.directory](https://cursor.directory/plugins/panda-public-funding-tools)MCPPyPI 0.2.0Official Registry
+[GitHub](https://github.com/pandadad0214/panda-public-funding-tools) [PyPI 0.2.0](https://pypi.org/project/panda-public-funding-tools/) [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.pandadad0214/panda-public-funding-tools) [Glama](https://glama.ai/mcp/servers/pandadad0214/panda-public-funding-tools) [MCP Repository](https://mcprepository.com/pandadad0214/panda-public-funding-tools) [cursor.directory](https://cursor.directory/plugins/panda-public-funding-tools)
+
+[](https://m8ven.ai/mcp/pandadad0214/panda-public-funding-tools?s=readme) [](https://glama.ai/mcp/servers/pandadad0214/panda-public-funding-tools)
+MCPPyPI 0.2.0Official Registry
 
 ### Panda Leads Tools
 
@@ -890,7 +910,10 @@ Ask your agent
 
 - “Find cardiologists in Phoenix, Arizona from the official NPI Registry.”
 - “Pull new Florida LLC and corporation filings from the last few days.”
-[GitHub](https://github.com/pandadad0214/panda-leads-tools) [PyPI 0.2.0](https://pypi.org/project/panda-leads-tools/) [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.pandadad0214/panda-leads-tools) [Glama](https://glama.ai/mcp/servers/pandadad0214/panda-leads-tools) [MCP Repository](https://mcprepository.com/pandadad0214/panda-leads-tools)MCPPyPI 0.2.0Official Registry
+[GitHub](https://github.com/pandadad0214/panda-leads-tools) [PyPI 0.2.0](https://pypi.org/project/panda-leads-tools/) [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.pandadad0214/panda-leads-tools) [Glama](https://glama.ai/mcp/servers/pandadad0214/panda-leads-tools) [MCP Repository](https://mcprepository.com/pandadad0214/panda-leads-tools)
+
+[](https://m8ven.ai/mcp/pandadad0214/panda-leads-tools?s=readme) [](https://glama.ai/mcp/servers/pandadad0214/panda-leads-tools)
+MCPPyPI 0.2.0Official Registry
 
 ### Panda Web Security Tools
 
@@ -911,7 +934,10 @@ Ask your agent
 
 - “Check SPF, DKIM and DMARC for these 10 domains and list the fixes.”
 - “Which of these domains expire in the next 90 days, and who is the registrar?”
-[GitHub](https://github.com/pandadad0214/panda-web-security-tools) [PyPI 0.2.0](https://pypi.org/project/panda-web-security-tools/) [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.pandadad0214/panda-web-security-tools) [Glama](https://glama.ai/mcp/servers/pandadad0214/panda-web-security-tools) [MCP Repository](https://mcprepository.com/pandadad0214/panda-web-security-tools)MCPPyPI 1.8.1
+[GitHub](https://github.com/pandadad0214/panda-web-security-tools) [PyPI 0.2.0](https://pypi.org/project/panda-web-security-tools/) [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.pandadad0214/panda-web-security-tools) [Glama](https://glama.ai/mcp/servers/pandadad0214/panda-web-security-tools) [MCP Repository](https://mcprepository.com/pandadad0214/panda-web-security-tools)
+
+[](https://glama.ai/mcp/servers/pandadad0214/panda-web-security-tools)
+MCPPyPI 1.8.1
 
 ### Panda Federation Tools (umbrella)
 
@@ -935,6 +961,8 @@ Ask your agent
 [GitHub](https://github.com/pandadad0214/panda-federation-tools) [Docs](https://pandadad0214.github.io/panda-federation-tools/) [PyPI 1.8.1](https://pypi.org/project/panda-federation-tools/) [Glama](https://glama.ai/mcp/servers/pandadad0214/panda-federation-tools) [MCP Repository](https://mcprepository.com/pandadad0214/panda-federation-tools)
 
 The four focused domain servers and Quiet File Team MCP are on the Official MCP Registry. This umbrella package is installed from PyPI or GitHub.
+
+[](https://launchmcp.co/mcp/servers/pandadad0214/panda-federation-tools?utm_source=badge&utm_medium=referral) [](https://m8ven.ai/mcp/pandadad0214-panda-federation-tools-ta5xv3?s=readme) [](https://glama.ai/mcp/servers/pandadad0214/panda-federation-tools)
 MCPPyPI 0.1.3Official Registry
 
 ### Quiet File Team MCP
@@ -957,6 +985,8 @@ Ask your agent
 - “Draft a team.conf for three bots named lead, builder and helper in America/Phoenix.”
 - “Explain how the NO WORK early exit works before I set up my routines.”
 [Product page](quiet-file-team-mcp/) [Free Bash core](quiet-file-team/) [GitHub](https://github.com/pandadad0214/quiet-file-team-mcp) [PyPI](https://pypi.org/project/quiet-file-team-mcp/) [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.pandadad0214/quiet-file-team-mcp) [Glama](https://glama.ai/mcp/servers/pandadad0214/quiet-file-team-mcp) [MCP Repository](https://mcprepository.com/pandadad0214/quiet-file-team-mcp) [DevHunt](https://devhunt.org/tool/quiet-file-team-mcp)
+
+[](https://glama.ai/mcp/servers/pandadad0214/quiet-file-team-mcp)
 
 
 ---
