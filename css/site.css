@@ -218,6 +218,38 @@ footer .oath { color: var(--sub); font-style: italic; }
   border-radius: 10px;
 }
 
+/* Directory and launch badges on product pages and cards */
+.badges {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+  margin: 12px 0 0;
+}
+.badges a { display: inline-block; line-height: 0; }
+.badges img {
+  display: block;
+  height: 40px;
+  width: auto;
+  max-width: 100%;
+  border: 0;
+}
+.card .listing-badges { margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--line); }
+.card .listing-badges img { height: 32px; }
+.badges img.b-small,
+.card .listing-badges img.b-small { height: 22px; }
+.listed-on-row img.b-small { height: 24px; }
+.product-hero .badges img {
+  width: auto;
+  height: 40px;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  flex-shrink: 1;
+}
+.product-hero .badges img.b-small { height: 22px; }
+img.b-glama { background: #f1f5f9; border-radius: 4px; padding: 3px 5px; box-sizing: content-box; }
+
 .coming {
   background:
     linear-gradient(180deg, rgba(125,211,168,.08), transparent),
