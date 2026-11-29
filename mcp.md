@@ -123,7 +123,7 @@ Ask your agent
 
 The four focused domain servers and Quiet File Team MCP are on the Official MCP Registry. This umbrella package is installed from PyPI or GitHub.
 
-[](https://launchmcp.co/mcp/servers/pandadad0214/panda-federation-tools?utm_source=badge&utm_medium=referral) [](https://m8ven.ai/mcp/pandadad0214-panda-federation-tools-ta5xv3?s=readme) [](https://glama.ai/mcp/servers/pandadad0214/panda-federation-tools)
+[](https://launchmcp.co/mcp/servers/pandadad0214/panda-federation-tools?utm_source=badge&utm_medium=referral) [](https://m8ven.ai/mcp/pandadad0214-panda-federation-tools-ta5xv3?s=readme) [](https://glama.ai/mcp/servers/pandadad0214/panda-federation-tools) [](https://www.producthunt.com/products/panda-federation-tools/launches/panda-federation-tools?embed=true&utm_source=badge-featured&utm_medium=badge&utm_campaign=badge-panda-federation-tools) [](https://tinylaunch.com)
 MCPPyPI 0.1.3Official Registry
 
 ### Quiet File Team MCP

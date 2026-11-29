@@ -40,7 +40,7 @@ Rewrite a confusing manual (PDF or photos) into a clear, printable English PDF. 
 - **Standard remake** — Paid Apify edition with picture reuse and cleaning on. List rate is on the Apify Tools card and on pricing.md; the Store page is authoritative. [Open](https://apify.com/pandadad0214/manual-remake)
 - **Agensi skill** — Free skill that points at the same tool. [Open](https://agensi.io/skills/manual-remake-confusing-manual-to-clear-pdf)
 
-[](https://devhunt.org/tool/manual-remake)
+[](https://devhunt.org/tool/manual-remake) [](https://tinylaunch.com)
 App
 
 ### Quiet File Team
