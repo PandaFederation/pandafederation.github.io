@@ -124,7 +124,7 @@ This site does not take card payments. Apify Actors and the Quiet File Team setu
 - Product Hunt: https://www.producthunt.com/products/panda-federation-tools
 - SaaSHub: https://www.saashub.com/panda-federation-tools
 - Submit AI Tools: https://submitaitools.org/pandadad0214-github-io-panda-federation-tools/
-- Pricing (same list rates as the Apify cards): https://pandafederation.com/pricing.md
+- Pricing (same list rates as the Apify cards): https://pandafederation.com/pricing.html (markdown: https://pandafederation.com/pricing.md)
 - Full page markdown: https://pandafederation.com/llms-full.txt
 - AI catalog: https://pandafederation.com/.well-known/ai-catalog.json
 - WebMCP manifest: https://pandafederation.com/.well-known/webmcp.json

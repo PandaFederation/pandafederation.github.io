@@ -34,33 +34,49 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Organization",
-  "@id": "https://pandafederation.com/#org",
-  "name": "Panda Federation",
-  "url": "https://pandafederation.com/",
-  "logo": "https://pandafederation.com/assets/logo.png",
-  "description": "Free public-data tools for AI agents: check references, find federal grants and bids, pull official lead lists and audit domains. On Apify and as MCP servers.",
-  "sameAs": [
-    "https://github.com/pandadad0214",
-    "https://x.com/PandaFedHQ",
-    "https://apify.com/pandadad0214",
-    "https://www.agensi.io/creators/panda-federation",
-    "https://dev.to/pandadad0214",
-    "https://www.producthunt.com/products/panda-federation-tools",
-    "https://www.fiverr.com/pandafederation",
-    "https://www.upwork.com/freelancers/~010efd521970a9d3e1",
-    "https://peerlist.io/pandadad0214/project/panda-federation-tools",
-    "https://www.saashub.com/panda-federation-tools",
-    "https://submitaitools.org/pandadad0214-github-io-panda-federation-tools/"
-  ],
-  "email": "support@pandafederation.com",
-  "contactPoint": {
-    "@type": "ContactPoint",
-    "contactType": "customer support",
-    "email": "support@pandafederation.com",
-    "url": "https://pandafederation.com/contact.html",
-    "availableLanguage": "English"
-  }
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://pandafederation.com/#org",
+      "name": "Panda Federation",
+      "url": "https://pandafederation.com/",
+      "logo": "https://pandafederation.com/assets/logo.png",
+      "description": "Free public-data tools for AI agents: check references, find federal grants and bids, pull official lead lists and audit domains. On Apify and as MCP servers.",
+      "sameAs": [
+        "https://github.com/pandadad0214",
+        "https://x.com/PandaFedHQ",
+        "https://apify.com/pandadad0214",
+        "https://www.agensi.io/creators/panda-federation",
+        "https://dev.to/pandadad0214",
+        "https://www.producthunt.com/products/panda-federation-tools",
+        "https://www.fiverr.com/pandafederation",
+        "https://www.upwork.com/freelancers/~010efd521970a9d3e1",
+        "https://peerlist.io/pandadad0214/project/panda-federation-tools",
+        "https://www.saashub.com/panda-federation-tools",
+        "https://submitaitools.org/pandadad0214-github-io-panda-federation-tools/"
+      ],
+      "email": "support@pandafederation.com",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "email": "support@pandafederation.com",
+        "url": "https://pandafederation.com/contact.html",
+        "availableLanguage": "English"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "url": "https://pandafederation.com/pricing.html",
+      "name": "Pricing",
+      "description": "List rates for Panda Federation Apify Actors, MCP servers, and other listings, rebuilt from the Apify Store API. The Store page is authoritative.",
+      "isPartOf": {
+        "@id": "https://pandafederation.com/#site"
+      },
+      "about": {
+        "@id": "https://pandafederation.com/#org"
+      }
+    }
+  ]
 }
 </script>
 </head>

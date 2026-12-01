@@ -260,7 +260,7 @@ def run(get, read, write, warn, values, actors):
           "- Product Hunt: https://www.producthunt.com/products/panda-federation-tools",
           "- SaaSHub: https://www.saashub.com/panda-federation-tools",
           "- Submit AI Tools: https://submitaitools.org/pandadad0214-github-io-panda-federation-tools/",
-          f"- Pricing (same list rates as the Apify cards): {SITE}/pricing.md",
+          f"- Pricing (same list rates as the Apify cards): {SITE}/pricing.html (markdown: {SITE}/pricing.md)",
           f"- Full page markdown: {SITE}/llms-full.txt",
           f"- AI catalog: {SITE}/.well-known/ai-catalog.json",
           f"- WebMCP manifest: {SITE}/.well-known/webmcp.json",
@@ -424,6 +424,7 @@ def run(get, read, write, warn, values, actors):
             "refunds.html": ("WebPage", "Refunds"),
             "privacy.html": ("WebPage", "Privacy"),
             "terms.html": ("WebPage", "Terms"),
+            "pricing.html": ("WebPage", "Pricing"),
         }
         if p in POLICY_PAGES:
             typ, name = POLICY_PAGES[p]
@@ -476,18 +477,29 @@ def run(get, read, write, warn, values, actors):
         if 'http-equiv="refresh"' in s or "</head>" not in s:
             continue
         if p in OWN_LD:
-            if p == "quiet-file-team-mcp/index.html":
-                def fix(m):
-                    d = json.loads(m.group(1))
+            # Hand-written JSON-LD stays as written; only link its author and
+            # publisher to the sitewide Organization node (same name and url).
+            def _link_org(node):
+                for key in ("author", "publisher"):
+                    v = node.get(key)
+                    if isinstance(v, dict) and v.get("@type") == "Organization" and v.get("url") == f"{SITE}/":
+                        v["@id"] = f"{SITE}/#org"
+                if node.get("@type") == "SoftwareApplication" and "publisher" not in node:
+                    node["publisher"] = {"@id": f"{SITE}/#org"}
+
+            def fix(m):
+                d = json.loads(m.group(1))
+                for node in d.get("@graph", [d]):
+                    _link_org(node)
+                if p == "quiet-file-team-mcp/index.html":
                     q = next((x for x in servers if x["id"] == "quiet-file-team-mcp"), {})
                     if q.get("pypi_version"):
                         d["softwareVersion"] = q["pypi_version"]
                         d["downloadUrl"] = q["pypi"]
                     d["sameAs"] = [u for u in (q.get("pypi"), q.get("registry")) if u]
-                    return '<script type="application/ld+json">\n' + json.dumps(d, indent=2, ensure_ascii=False) + "\n</script>"
-                s2 = re.sub(r'<script type="application/ld\+json">\s*(.*?)\s*</script>', fix, s, count=1, flags=re.S)
-            else:
-                continue
+                ind = 1 if re.match(r'\{\n "', m.group(1)) else 2  # keep the page's own indent
+                return '<script type="application/ld+json">\n' + json.dumps(d, indent=ind, ensure_ascii=False) + "\n</script>"
+            s2 = re.sub(r'<script type="application/ld\+json">\s*(.*?)\s*</script>', fix, s, count=1, flags=re.S)
         else:
             s2 = LD_RE.sub("", s)
             s2 = s2.replace("</head>", _ld(page_ld(p)) + "\n</head>", 1)
