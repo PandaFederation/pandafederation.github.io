@@ -137,7 +137,7 @@ def run(get, read, write, warn, values, actors):
         day = it["when"].astimezone(dt.timezone(dt.timedelta(hours=-7))).date().isoformat()
         note = f' — {html.escape(it["note"])}' if it["note"] else ""
         rows.append(
-            f'<li><time datetime="{day}">{day}</time> <span class="kind">{label.get(it["kind"], it["kind"])}</span>'
+            f'<li><time datetime="{day}">{day}</time> <span class="kind">{label.get(it["kind"], it["kind"])}</span> '
             f'<a href="{html.escape(it["url"])}" rel="noopener">{html.escape(it["title"])}</a>{note}</li>'
         )
     body = f"""<header class="page-head">

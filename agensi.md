@@ -33,6 +33,8 @@ Free skill
 [Agensi](https://agensi.io/skills/building-permit-leads-new-permits-contractors-job-values) [Related Actor](https://apify.com/pandadad0214/building-permit-leads)Paid skill
 
 ### Quiet File Team Setup Kit
+
+Paid guided install for the free Quiet File Team core. Free editions: the [free Bash core](/quiet-file-team/) and the [free MCP companion](/quiet-file-team-mcp/). Free to paid: keep your core and load this skill for a guided setup. Paid to free: keep your scripts and drop the optional kit rules. A paid setup-kit generator is also on the Apify Store.
 [Agensi](https://agensi.io/skills/quiet-file-team-setup-kit) [Related Actor](https://apify.com/pandadad0214/quiet-file-team-setup)Free skill
 
 ### VIN Decoder + NHTSA Recalls (Bulk)
@@ -48,6 +50,8 @@ Free skill
 [Agensi](https://agensi.io/skills/nonprofit-leads-irs-charities-by-state) [Related Actor](https://apify.com/pandadad0214/nonprofit-leads-irs)Free skill
 
 ### Manual Remake: Confusing Manual to Clear PDF
+
+Free skill. The free sample and the paid Text-only and Standard remakes run on the related Apify Actor; steps to switch are under Switch editions on the [Apps page](/apps.html).
 [Agensi](https://agensi.io/skills/manual-remake-confusing-manual-to-clear-pdf) [Related Actor](https://apify.com/pandadad0214/manual-remake)Free skill
 
 ### Hidden AI Instructions Check: Vet Pages for Agents
