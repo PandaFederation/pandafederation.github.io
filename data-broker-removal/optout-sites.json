@@ -1,6 +1,6 @@
 {
   "title": "People-search opt-out links",
-  "verified_as_of": "2026-11-10",
+  "verified_as_of": "2026-12-01",
   "publisher": "Panda Federation",
   "source_page": "https://pandafederation.com/data-broker-removal/",
   "status_key": {
@@ -42,14 +42,14 @@
     {
       "name": "Intelius / Addresses.com",
       "url": "https://www.intelius.com/privacy-center/",
-      "status": "loaded",
+      "status": "bot_check",
       "category": "opt_out",
       "notes": "Addresses.com's footer link 'Exercise My Data Privacy Rights' points here. The old addresses.com/optout path returned 404."
     },
     {
       "name": "PeopleFinders",
       "url": "https://www.peoplefinders.com/opt-out",
-      "status": "loaded",
+      "status": "bot_check",
       "category": "opt_out",
       "notes": "Form-based. It may ask for details such as a phone number and birth date to match your record."
     },
@@ -70,7 +70,7 @@
     {
       "name": "MyLife",
       "url": "https://www.mylife.com/privacyrequest",
-      "status": "loaded",
+      "status": "bot_check",
       "category": "opt_out",
       "notes": "Page titled 'MyLife Opt-Out Form'. The form is embedded; allow scripts if it looks blank."
     },
@@ -120,7 +120,7 @@
     {
       "name": "USPhonebook",
       "url": "https://www.usphonebook.com/removal",
-      "status": "loaded",
+      "status": "bot_check",
       "category": "state_limited",
       "phone": "888-747-4095",
       "notes": "Same 24-hour link and 3-day wording. Privacy rights depend on your state of residence."
@@ -159,7 +159,7 @@
       "url": "https://radaris.com/",
       "status": "court_or_domain_notice",
       "category": "skip",
-      "notes": "Domain shows 'This Domain Has Been Transferred by Court Order' (Atlas Data Privacy Corporation v. Radaris.com, N.J. Super. Ct., Middlesex County, MID-L-000847-24; default judgment dated August 27, 2026, per the notice). No search and no opt-out. Reporting says the judgment is being challenged."
+      "notes": "Domain shows 'This Domain Has Been Transferred by Court Order' (Atlas Data Privacy Corporation v. Radaris.com, N.J. Super. Ct., Middlesex County, MID-L-000847-24; default judgment dated August 27, 2026, per the notice). No search and no opt-out. Reporting says the judgment is being challenged. On December 1, 2026 our check hit a Cloudflare challenge and could not re-read the notice; unconfirmed whether the notice is still up."
     },
     {
       "name": "Rehold",
@@ -180,7 +180,7 @@
       "url": "https://clustrmaps.com/bl/opt-out",
       "status": "unreachable",
       "category": "skip",
-      "notes": "Connection failed on November 10, 2026. Retry later."
+      "notes": "Connection failed again on December 1, 2026. Retry later."
     },
     {
       "name": "California DROP (official, CA residents)",

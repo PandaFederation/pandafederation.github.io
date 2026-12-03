@@ -1,6 +1,6 @@
 # US state data-deletion rights map
 
-**Verified November 10, 2026.** Published by Panda Federation at https://pandafederation.com/data-broker-removal/#state-map
+**Verified December 1, 2026.** Published by Panda Federation at https://pandafederation.com/data-broker-removal/#state-map
 
 _Not legal advice. This page is a research guide built from official sources and the sites' own pages, checked on the date shown. It does not apply any law to your situation. For advice, talk to a licensed attorney in your state._
 
@@ -9,6 +9,7 @@ _Not legal advice. This page is a research guide built from official sources and
 - 19 states have a comprehensive privacy law in effect with a right to delete: CA, CO, CT, DE, IN, IA, KY, MD, MN, MT, NE, NH, NJ, OR, RI, TN, TX, UT, VA.
 - Florida has a deletion right too, but it only covers companies with more than $1 billion in yearly revenue that also meet another test. Most people-search sites will not qualify.
 - Enacted, not yet in effect: Oklahoma and Louisiana (January 1, 2027), Alabama (May 1, 2027), Vermont (January 1, 2028). Vermont already requires data brokers to register.
+- Delaware's 2026 amendments (lower 10,000-consumer threshold) take effect January 1, 2027; its deletion right is unchanged.
 - Data-broker registries: California, Texas, Oregon and Vermont. Only California has a one-request deletion tool (DROP), and it is for California residents.
 - Arkansas: we found no enacted comprehensive privacy law. Some sites cite Act 549 of 2023, but the official Act 549 is a firearms bill.
 
@@ -24,7 +25,7 @@ Arizona has no comprehensive consumer privacy law, so Arizona residents have no 
 
 | State | Deletion right | Effective | Scope and limits | Official source |
 |---|---|---|---|---|
-| Alabama | Enacted, starts 2027-05-01 | 2027-05-01 | statute text not yet re-read by us | https://alison.legislature.state.al.us/ |
+| Alabama | Enacted, starts 2027-05-01 | 2027-05-01 | public-records exemption | https://alison.legislature.state.al.us/ |
 | Alaska | No | — | — | — |
 | Arizona | No | — | — | https://www.azag.gov/consumer/data-breach/faq |
 | Arkansas | No | — | — | https://arkleg.state.ar.us/Acts/FTPDocument?ddBienniumSession=2023/2023R&file=549.pdf&path=%2FACTS%2F2023R%2FPublic%2F |
@@ -41,7 +42,7 @@ Arizona has no comprehensive consumer privacy law, so Arizona residents have no 
 | Iowa | Yes (in effect) | 2025-01-01 | Only data you gave the company; public-records exemption | https://www.legis.iowa.gov/docs/code/715D.pdf |
 | Kansas | No | — | — | — |
 | Kentucky | Yes (in effect) | 2026-01-01 | statute text not yet re-read by us | https://legislature.ky.gov/ |
-| Louisiana | Enacted, starts 2027-01-01 | 2027-01-01 | statute text not yet re-read by us | https://www.legis.la.gov/ |
+| Louisiana | Enacted, starts 2027-01-01 | 2027-01-01 | Data provided by or obtained about you; public-records exemption | https://www.legis.la.gov/ |
 | Maine | No | — | — | — |
 | Maryland | Yes (in effect) | 2025-10-01 | statute text not yet re-read by us | https://mgaleg.maryland.gov/ |
 | Massachusetts | No | — | — | — |
@@ -59,7 +60,7 @@ Arizona has no comprehensive consumer privacy law, so Arizona residents have no 
 | North Carolina | No | — | — | — |
 | North Dakota | No | — | — | — |
 | Ohio | No | — | — | — |
-| Oklahoma | Enacted, starts 2027-01-01 | 2027-01-01 | statute text not yet re-read by us | https://www.okhouse.gov/posts/news-20260323_2 |
+| Oklahoma | Enacted, starts 2027-01-01 | 2027-01-01 | Data provided by or obtained about you; public-records exemption | https://www.okhouse.gov/posts/news-20260323_2 |
 | Oregon | Yes (in effect) | 2024-07-01 | Data provided by or obtained about you; public-records exemption | https://olis.oregonlegislature.gov/liz/2023R1/Downloads/MeasureDocument/SB619/Enrolled |
 | Pennsylvania | No | — | — | — |
 | Rhode Island | Yes (in effect) | 2026-01-01 | statute text not yet re-read by us | https://webserver.rilegislature.gov/Statutes/TITLE6/6-48.1/INDEX.htm |

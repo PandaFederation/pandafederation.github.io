@@ -1,6 +1,6 @@
 {
   "title": "US state consumer deletion rights relevant to data brokers / people-search",
-  "verified_as_of": "2026-11-10",
+  "verified_as_of": "2026-12-01",
   "timezone_note": "Verification date is America/Phoenix local (UTC-7).",
   "disclaimer": "Not legal advice. A research map of enacted statutes and official agency pages, checked on the date shown. Publicly available information exemptions often limit people-search removal even where a deletion right is in effect. Check the official source before relying on any row.",
   "counts": {
@@ -80,12 +80,14 @@
       "effective_date": "2027-05-01",
       "law_name": "Alabama Personal Data Protection Act (H.B. 351, 2026)",
       "official_urls": [
-        "https://alison.legislature.state.al.us/"
+        "https://alison.legislature.state.al.us/",
+        "https://alison.legislature.state.al.us/files/pdf/SearchableInstruments/2026RS/HB351-enr.pdf"
       ],
-      "body_verified": false,
-      "pai_exemption": "uncertain",
-      "notes": "Signed-law effective date from IAPP Sept 8, 2026 chart; enrolled text not fetched this session.",
-      "people_search_note": null
+      "body_verified": true,
+      "pai_exemption": "yes",
+      "notes": "Enrolled H.B. 351 (Act 2026-552, enacted April 17, 2026) read Dec 1, 2026: right to direct a controller to delete the consumer's personal data (wording not limited to data the consumer provided); effective May 1, 2027; 'publicly available information' excluded from personal data.",
+      "people_search_note": null,
+      "deletion_scope": "any_personal_data"
     },
     {
       "state": "AK",
@@ -108,7 +110,7 @@
       ],
       "body_verified": true,
       "pai_exemption": "not_applicable",
-      "notes": "No enacted comprehensive consumer privacy law. AG pages cover breach notification. SB 1815 is introduced only (2026). Residents have no general statutory right to force people-search deletion; courtesy opt-out forms may still work.",
+      "notes": "No enacted comprehensive consumer privacy law. AG pages cover breach notification. SB 1815 is introduced only (2026). Residents have no general statutory right to force people-search deletion; courtesy opt-out forms may still work. Rechecked Dec 1, 2026: still no enacted law; SB 1815 shows no action after Feb 10, 2026 (secondary trackers report it died in committee; official status page needs JavaScript).",
       "people_search_note": null
     },
     {
@@ -190,12 +192,14 @@
       "law_name": "Delaware Personal Data Privacy Act",
       "citation": "6 Del. C. \u00a7 12D-104",
       "official_urls": [
-        "https://delcode.delaware.gov/title6/c012d/index.html"
+        "https://delcode.delaware.gov/title6/c012d/index.html",
+        "https://news.delaware.gov/2026/09/02/governor-meyer-signed-historic-data-privacy-legislation-protecting-delaware-residents-and-businesses/"
       ],
       "body_verified": true,
       "pai_exemption": "yes",
       "deletion_scope": "provided_by_or_obtained_about",
-      "people_search_note": null
+      "people_search_note": null,
+      "notes": " Dec 1, 2026: official code page now shows the amended coverage threshold of 10,000 consumers (was 35,000), effective January 1, 2027 per the Delaware governor's Sept 2, 2026 release; deletion right unchanged."
     },
     {
       "state": "FL",
@@ -317,10 +321,14 @@
       "effective_date": "2027-01-01",
       "law_name": "Louisiana Data Privacy Act (S.B. 386, 2026)",
       "official_urls": [
-        "https://www.legis.la.gov/"
+        "https://www.legis.la.gov/",
+        "https://legis.la.gov/LEGIS/ViewDocument.aspx?d=1480202"
       ],
-      "body_verified": false,
-      "people_search_note": null
+      "body_verified": true,
+      "people_search_note": null,
+      "notes": "Enrolled S.B. 386 (Act 502, signed May 29, 2026), R.S. 51:1780.1-1780.5, read Dec 1, 2026: right to delete personal data provided by or obtained about the consumer; effective January 1, 2027; 'publicly available information' (government records etc.) excluded from personal data.",
+      "deletion_scope": "provided_by_or_obtained_about",
+      "pai_exemption": "yes"
     },
     {
       "state": "ME",
@@ -516,10 +524,14 @@
       "law_name": "Oklahoma Consumer Data Privacy Act (S.B. 546, 2026)",
       "official_urls": [
         "https://www.okhouse.gov/posts/news-20260323_2",
-        "https://www.oklegislature.gov/"
+        "https://www.oklegislature.gov/",
+        "https://www.oklegislature.gov/cf_pdf/2025-26%20ENR/SB/SB546%20ENR.PDF"
       ],
-      "body_verified": false,
-      "people_search_note": null
+      "body_verified": true,
+      "people_search_note": null,
+      "notes": "Enrolled S.B. 546 read Dec 1, 2026: right to delete personal data provided by or obtained about the consumer; effective January 1, 2027; 'publicly available information' excluded from personal data.",
+      "deletion_scope": "provided_by_or_obtained_about",
+      "pai_exemption": "yes"
     },
     {
       "state": "OR",

@@ -1,6 +1,6 @@
 # Free people-search and data-broker removal guide
 
-**Verified November 10, 2026.** Published by Panda Federation at https://pandafederation.com/data-broker-removal/
+**Verified December 1, 2026.** Published by Panda Federation at https://pandafederation.com/data-broker-removal/
 
 _Not legal advice. This page is a research guide built from official sources and the sites' own pages, checked on the date shown. It does not apply any law to your situation. For advice, talk to a licensed attorney in your state._
 
@@ -25,7 +25,7 @@ _Not legal advice. This page is a research guide built from official sources and
 
 ## Official opt-out links
 
-Status key: **Loaded** = Page loaded in our check on the verified date.; **Bot check (open in your browser)** = Our automated check hit a bot or captcha wall. The address is the site's own opt-out path; open it in your own browser.; **Court/domain notice — skip** = The domain no longer runs a people-search site. Skip it.; **Unreachable as of November 10, 2026** = Could not connect on the verified date. Retry later.
+Status key: **Loaded** = Page loaded in our check on the verified date.; **Bot check (open in your browser)** = Our automated check hit a bot or captcha wall. The address is the site's own opt-out path; open it in your own browser.; **Court/domain notice — skip** = The domain no longer runs a people-search site. Skip it.; **Unreachable as of December 1, 2026** = Could not connect on the verified date. Retry later.
 
 ### Opt out here
 
@@ -35,11 +35,11 @@ Status key: **Loaded** = Page loaded in our check on the verified date.; **Bot c
 | Anywho | https://www.anywho.com/optout | Loaded | In our check this address redirected to Spokeo's opt-out page. |
 | BeenVerified | https://www.beenverified.com/app/optout/search | Bot check (open in your browser) | Redirects to /svc/optout/search/. Email verification finishes the request. |
 | PeopleConnect Suppression Center (Intelius family) | https://suppression.peopleconnect.us/ | Loaded | Free suppression portal for PeopleConnect-owned people-search sites. Do the email step in one sitting: a link in our testing expired in about 15 minutes. |
-| Intelius / Addresses.com | https://www.intelius.com/privacy-center/ | Loaded | Addresses.com's footer link 'Exercise My Data Privacy Rights' points here. The old addresses.com/optout path returned 404. |
-| PeopleFinders | https://www.peoplefinders.com/opt-out | Loaded | Form-based. It may ask for details such as a phone number and birth date to match your record. |
+| Intelius / Addresses.com | https://www.intelius.com/privacy-center/ | Bot check (open in your browser) | Addresses.com's footer link 'Exercise My Data Privacy Rights' points here. The old addresses.com/optout path returned 404. |
+| PeopleFinders | https://www.peoplefinders.com/opt-out | Bot check (open in your browser) | Form-based. It may ask for details such as a phone number and birth date to match your record. |
 | SearchPeopleFree | https://www.searchpeoplefree.com/opt-out | Loaded | Emails a link to the form (link valid 24 hours). After you validate, the page says you have 30 minutes to remove your record. Allow 3 days. |
 | Whitepages | https://www.whitepages.com/suppression-requests | Loaded | Five-step suppression form. Paste the URL of your listing. |
-| MyLife | https://www.mylife.com/privacyrequest | Loaded | Page titled 'MyLife Opt-Out Form'. The form is embedded; allow scripts if it looks blank. |
+| MyLife | https://www.mylife.com/privacyrequest | Bot check (open in your browser) | Page titled 'MyLife Opt-Out Form'. The form is embedded; allow scripts if it looks blank. |
 | ThatsThem | https://thatsthem.com/optout | Bot check (open in your browser) | Open in your own browser. |
 | Nuwber | https://nuwber.com/removal/link | Bot check (open in your browser) | Cloudflare blocks are common, sometimes in ordinary browsers too. Try another network, such as phone data. |
 | IDCrawl | https://idcrawl.com/remove-my-information | Bot check (open in your browser) | Asks for the URL of the IDCrawl page that lists you, then emails a link. |
@@ -56,7 +56,7 @@ SmartBackgroundChecks, USPhonebook and FastPeopleSearch publish near-identical p
 | Site | Link | Status | Notes |
 |---|---|---|---|
 | SmartBackgroundChecks | https://www.smartbackgroundchecks.com/optout | Loaded | Emailed form link expires in 24 hours. Allow 3 days. Privacy rights depend on your state of residence. Phone on its privacy notice: 800-571-0614. |
-| USPhonebook | https://www.usphonebook.com/removal | Loaded | Same 24-hour link and 3-day wording. Privacy rights depend on your state of residence. Phone on its privacy notice: 888-747-4095. |
+| USPhonebook | https://www.usphonebook.com/removal | Bot check (open in your browser) | Same 24-hour link and 3-day wording. Privacy rights depend on your state of residence. Phone on its privacy notice: 888-747-4095. |
 | FastPeopleSearch | https://www.fastpeoplesearch.com/optout | Loaded | The older /removal path redirects here. Privacy rights depend on your state of residence. Phone on its privacy notice: (866) 679-8725. |
 
 ### Official state tool
@@ -69,10 +69,10 @@ SmartBackgroundChecks, USPhonebook and FastPeopleSearch publish near-identical p
 
 | Site | Link | Status | Notes |
 |---|---|---|---|
-| Radaris | https://radaris.com/ | Court/domain notice — skip | Domain shows 'This Domain Has Been Transferred by Court Order' (Atlas Data Privacy Corporation v. Radaris.com, N.J. Super. Ct., Middlesex County, MID-L-000847-24; default judgment dated August 27, 2026, per the notice). No search and no opt-out. Reporting says the judgment is being challenged. |
+| Radaris | https://radaris.com/ | Court/domain notice — skip | Domain shows 'This Domain Has Been Transferred by Court Order' (Atlas Data Privacy Corporation v. Radaris.com, N.J. Super. Ct., Middlesex County, MID-L-000847-24; default judgment dated August 27, 2026, per the notice). No search and no opt-out. Reporting says the judgment is being challenged. On December 1, 2026 our check hit a Cloudflare challenge and could not re-read the notice; unconfirmed whether the notice is still up. |
 | Rehold | https://rehold.com/ | Court/domain notice — skip | Same court-order transfer notice as Radaris. |
 | PeekYou | https://peekyou.com/ | Court/domain notice — skip | Domain shows a 'Domain Update' notice: now controlled by Atlas Data Privacy Corporation after a settlement (N.J. Super. Ct., Essex County, ESX-L-003299-25). No search and no opt-out. |
-| ClustrMaps | https://clustrmaps.com/bl/opt-out | Unreachable as of November 10, 2026 | Connection failed on November 10, 2026. Retry later. |
+| ClustrMaps | https://clustrmaps.com/bl/opt-out | Unreachable as of December 1, 2026 | Connection failed again on December 1, 2026. Retry later. |
 
 ## Tracking checklist
 

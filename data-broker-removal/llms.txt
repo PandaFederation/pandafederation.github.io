@@ -1,13 +1,13 @@
 # Free Data Broker Removal Guide + State Law Map (Panda Federation)
 
-> Free people-search opt-out links checked November 10, 2026, the steps that work, and a US state map of who has a legal right to deletion. Official sources only. Not legal advice. This page is a research guide built from official sources and the sites' own pages, checked on the date shown. It does not apply any law to your situation. For advice, talk to a licensed attorney in your state.
+> Free people-search opt-out links checked December 1, 2026, the steps that work, and a US state map of who has a legal right to deletion. Official sources only. Not legal advice. This page is a research guide built from official sources and the sites' own pages, checked on the date shown. It does not apply any law to your situation. For advice, talk to a licensed attorney in your state.
 
 Page: https://pandafederation.com/data-broker-removal/
 State law map (JSON): https://pandafederation.com/data-broker-removal/state-law-map.json
 Opt-out links (JSON): https://pandafederation.com/data-broker-removal/optout-sites.json
 Markdown copies: https://pandafederation.com/data-broker-removal/guide.md and https://pandafederation.com/data-broker-removal/state-law-map.md
 
-Summary: 19 states have a comprehensive privacy law in effect with a deletion right (CA, CO, CT, DE, IN, IA, KY, MD, MN, MT, NE, NH, NJ, OR, RI, TN, TX, UT, VA). Florida's law has a deletion right limited to very large companies. Oklahoma and Louisiana start 2027-01-01, Alabama 2027-05-01, Vermont 2028-01-01. Arizona has no comprehensive law. Most laws exclude publicly available information, which limits people-search takedowns. California's DROP is the one-request broker deletion tool, for CA residents.
+Summary: 19 states have a comprehensive privacy law in effect with a deletion right (CA, CO, CT, DE, IN, IA, KY, MD, MN, MT, NE, NH, NJ, OR, RI, TN, TX, UT, VA). Florida's law has a deletion right limited to very large companies. Oklahoma and Louisiana start 2027-01-01, Alabama 2027-05-01, Vermont 2028-01-01. Delaware's 2026 amendments (lower 10,000-consumer threshold) take effect January 1, 2027; its deletion right is unchanged. Arizona has no comprehensive law. Most laws exclude publicly available information, which limits people-search takedowns. California's DROP is the one-request broker deletion tool, for CA residents.
 
 The official opt-out links are on this page. You fill and submit every form yourself. Never pay a people-search site to remove you — their opt-outs are free. This map is the source for whether a state has a deletion right; it is not legal advice.
 
