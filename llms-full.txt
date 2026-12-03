@@ -689,6 +689,8 @@ SiteLink usedDate sentVerify email clickedReceipt savedResultRecheck dateStill l
 This page includes read-only WebMCP tools: get_state_rights, list_optout_sites, list_states_with_rights, get_removal_steps, get_links. They only read the data on this page.
 
 Panda Federation · Free guide · Verified December 1, 2026 · Not legal advice. This page is a research guide built from official sources and the sites' own pages, checked on the date shown. It does not apply any law to your situation. For advice, talk to a licensed attorney in your state.
+
+
 ---
 
 # Digest #1: MCP calendar and SEC deadline · Panda Federation
@@ -999,7 +1001,7 @@ Source: https://pandafederation.com/pricing.html
 
 # Pricing — Panda Federation tools
 
-Apify list rates rebuilt from the Apify Store API when this site builds (2026-12-02). The same sentences appear on the Apify tool cards at [https://pandafederation.com/apify.html](https://pandafederation.com/apify.html). The Store page is authoritative. For tiered events, the list rate is the Apify free-plan tier; paid Apify plans pay less. Every run also has Apify's small Actor-start event.
+Apify list rates rebuilt from the Apify Store API when this site builds (2026-12-03). The same sentences appear on the Apify tool cards at [https://pandafederation.com/apify.html](https://pandafederation.com/apify.html). The Store page is authoritative. For tiered events, the list rate is the Apify free-plan tier; paid Apify plans pay less. Every run also has Apify's small Actor-start event.
 
 ## Apify Actors
 
