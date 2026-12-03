@@ -22,11 +22,11 @@
   },
   "counts": {
     "focused_mcp_servers": 4,
-    "focused_tools": 40,
+    "focused_tools": 41,
     "research": 8,
     "public_funding": 10,
     "leads": 15,
-    "web_security": 7,
+    "web_security": 8,
     "quiet_file_team_mcp": 6,
     "apify_actors_public": 43,
     "apps_and_repos": 7
@@ -351,7 +351,7 @@
     {
       "id": "panda-web-security-tools",
       "name": "Panda Web Security Tools",
-      "tool_count": 7,
+      "tool_count": 8,
       "description": "7 site and email safety tools: SPF/DKIM/DMARC, AI/SEO audit, hidden-AI scanner, domain WHOIS/expiry, broken links, website change monitor and RSS feed monitor.",
       "repo": "https://github.com/pandadad0214/panda-web-security-tools",
       "homepage": "https://pandadad0214.github.io/panda-federation-tools/",

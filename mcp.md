@@ -78,7 +78,7 @@ MCPPyPI 0.2.0Official Registry
 
 ### Panda Web Security Tools
 
-MCP server: 7 site and email safety tools — SPF/DKIM/DMARC, AI/SEO audit, prompt-injection scan.
+MCP server: 8 site and email safety tools — SPF/DKIM/DMARC, AI/SEO audit, prompt-injection scan.
 
 Install
 
@@ -102,7 +102,7 @@ MCPPyPI 1.8.1
 
 ### Panda Federation Tools (umbrella)
 
-Give Claude, Cursor or any MCP client 40 public-data tools on Apify: research, federal funding, leads, web security.
+Give Claude, Cursor or any MCP client 41 public-data tools on Apify: research, federal funding, leads, web security.
 
 Install
 
