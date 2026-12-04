@@ -37,6 +37,8 @@ def fetch(url):
 def main():
     problems, ext = [], {}
     for f in glob.glob("**/*.html", recursive=True):
+        if re.fullmatch(r"naver[0-9a-f]+\.html", os.path.basename(f)):
+            continue
         s = open(f, encoding="utf-8", errors="ignore").read()
         for m in re.finditer(r'(?:href|src)="([^"#]+)', s):
             u = m.group(1)

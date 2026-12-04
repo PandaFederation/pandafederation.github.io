@@ -101,7 +101,11 @@ GEN_RE = re.compile(r'(<span data-gen="([^"]+)">)(.*?)(</span>)', re.S)
 
 
 def html_files() -> list[str]:
-    return sorted(f for f in glob.glob("**/*.html", recursive=True) if not f.startswith((".git", "node_modules")))
+    return sorted(
+        f for f in glob.glob("**/*.html", recursive=True)
+        if not f.startswith((".git", "node_modules"))
+        and not re.fullmatch(r"naver[0-9a-f]+\.html", os.path.basename(f))
+    )
 
 
 def count_cards(path: str, needle: str = '<article class="card"') -> int:

@@ -65,6 +65,9 @@ def run(get, read, write, warn, values, actors):
     changed = []
     pages = sorted(p for p in glob.glob("**/*.html", recursive=True) if not p.startswith(SKIP))
     for p in pages:
+        # Naver ownership-proof files are not pages; do not wrap or rewrite them.
+        if re.fullmatch(r"naver[0-9a-f]+\.html", os.path.basename(p)):
+            continue
         s = read(p)
         pre = _prefix(p)
         cur = _section(p)

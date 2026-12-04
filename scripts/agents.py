@@ -471,7 +471,10 @@ def run(get, read, write, warn, values, actors):
                 }]}
         return {"@context": ctx, **org}
 
-    pages = sorted(p for p in glob.glob("**/*.html", recursive=True) if not p.startswith(SKIP))
+    pages = sorted(
+        p for p in glob.glob("**/*.html", recursive=True)
+        if not p.startswith(SKIP) and not re.fullmatch(r"naver[0-9a-f]+\.html", os.path.basename(p))
+    )
     for p in pages:
         s = read(p)
         if 'http-equiv="refresh"' in s or "</head>" not in s:

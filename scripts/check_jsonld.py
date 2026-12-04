@@ -127,6 +127,7 @@ def check(root: str) -> list[str]:
     pages = sorted(
         p for p in glob.glob("**/*.html", recursive=True)
         if not p.startswith(SKIP_PREFIX)
+        and not re.fullmatch(r"naver[0-9a-f]+\.html", os.path.basename(p))
     )
     for path in pages:
         with open(path, encoding="utf-8") as f:
