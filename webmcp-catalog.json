@@ -28,7 +28,7 @@
     "leads": 15,
     "web_security": 8,
     "quiet_file_team_mcp": 6,
-    "apify_actors_public": 43,
+    "apify_actors_public": 44,
     "apps_and_repos": 7
   },
   "servers": [
@@ -433,7 +433,7 @@
       "repo": "https://github.com/pandadad0214/panda-federation-tools",
       "homepage": "https://pandadad0214.github.io/panda-federation-tools/",
       "pypi": "https://pypi.org/project/panda-federation-tools/",
-      "pypi_version": "1.8.1",
+      "pypi_version": "1.9.0",
       "registry": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.pandadad0214/panda-federation-tools",
       "listings": {
         "glama": "https://glama.ai/mcp/servers/pandadad0214/panda-federation-tools",

@@ -98,7 +98,7 @@ Ask your agent
 [GitHub](https://github.com/pandadad0214/panda-web-security-tools) [PyPI 0.2.0](https://pypi.org/project/panda-web-security-tools/) [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.pandadad0214/panda-web-security-tools) [Glama](https://glama.ai/mcp/servers/pandadad0214/panda-web-security-tools) [MCP Repository](https://mcprepository.com/pandadad0214/panda-web-security-tools)
 
 [](https://glama.ai/mcp/servers/pandadad0214/panda-web-security-tools)
-MCPPyPI 1.8.1
+MCPPyPI 1.9.0
 
 ### Panda Federation Tools (umbrella)
 
@@ -119,7 +119,7 @@ Ask your agent
 
 - “Which Panda tool should I use to find federal contract recompetes?”
 - “Search the full tool list for anything about product recalls.”
-[GitHub](https://github.com/pandadad0214/panda-federation-tools) [Docs](https://pandadad0214.github.io/panda-federation-tools/) [PyPI 1.8.1](https://pypi.org/project/panda-federation-tools/) [Glama](https://glama.ai/mcp/servers/pandadad0214/panda-federation-tools) [MCP Repository](https://mcprepository.com/pandadad0214/panda-federation-tools)
+[GitHub](https://github.com/pandadad0214/panda-federation-tools) [Docs](https://pandadad0214.github.io/panda-federation-tools/) [PyPI 1.9.0](https://pypi.org/project/panda-federation-tools/) [Glama](https://glama.ai/mcp/servers/pandadad0214/panda-federation-tools) [MCP Repository](https://mcprepository.com/pandadad0214/panda-federation-tools)
 
 The four focused domain servers and Quiet File Team MCP are on the Official MCP Registry. This umbrella package is installed from PyPI or GitHub.
 

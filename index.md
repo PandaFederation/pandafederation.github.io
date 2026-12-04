@@ -9,7 +9,7 @@ Free public-data tools for AI agents
 Catch fake or retracted references, find federal grants and bids, pull official lead lists, and audit domains. Every tool reads official sources and runs in the browser on Apify or inside Claude, Cursor and other MCP clients.
 [Find a tool](apify.html)[or add the MCP servers →](mcp.html)
 
-6 MCP servers · 43 public Apify Actors · 7 apps & repos · 36 live Agensi skills. Counts update automatically from the Apify Store, PyPI and GitHub. Apify list rates are on each tool card and on [pricing.md](pricing.md); the Store page is authoritative.
+6 MCP servers · 44 public Apify Actors · 7 apps & repos · 36 live Agensi skills. Counts update automatically from the Apify Store, PyPI and GitHub. Apify list rates are on each tool card and on [pricing.md](pricing.md); the Store page is authoritative.
 
 ## Start free
 

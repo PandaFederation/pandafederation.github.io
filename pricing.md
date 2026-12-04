@@ -4,7 +4,7 @@ Source: https://pandafederation.com/pricing.html
 
 # Pricing — Panda Federation tools
 
-Apify list rates rebuilt from the Apify Store API when this site builds (2026-12-03). The same sentences appear on the Apify tool cards at [https://pandafederation.com/apify.html](https://pandafederation.com/apify.html). The Store page is authoritative. For tiered events, the list rate is the Apify free-plan tier; paid Apify plans pay less. Every run also has Apify's small Actor-start event.
+Apify list rates rebuilt from the Apify Store API when this site builds (2026-12-04). The same sentences appear on the Apify tool cards at [https://pandafederation.com/apify.html](https://pandafederation.com/apify.html). The Store page is authoritative. For tiered events, the list rate is the Apify free-plan tier; paid Apify plans pay less. Every run also has Apify's small Actor-start event.
 
 ## Apify Actors
 
@@ -65,6 +65,10 @@ Apify list rates rebuilt from the Apify Store API when this site builds (2026-12
 
 - [Manual Remake: Confusing Manual to Clear Printable PDF](https://apify.com/pandadad0214/manual-remake): List rate: 39 USD per standard remake; 9 USD per text-only remake. The Apify Store page is authoritative.
 - [Quiet File Team Setup Kit Generator](https://apify.com/pandadad0214/quiet-file-team-setup): List rate: 29 USD per complete setup kit. The Apify Store page is authoritative.
+
+### Other
+
+- [Hacker News Mention Monitor: Brand & Keyword Alerts](https://apify.com/pandadad0214/hacker-news-mention-monitor): List rate: 0.0015 USD per mention returned (down to 0.00105 on paid Apify plans). The Apify Store page is authoritative.
 
 ## MCP servers
 

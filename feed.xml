@@ -5,8 +5,29 @@
   <link href="https://pandafederation.com/feed.xml" rel="self"/>
   <link href="https://pandafederation.com/whats-new/"/>
   <id>https://pandafederation.com/whats-new/</id>
-  <updated>2026-11-19T03:33:02Z</updated>
+  <updated>2026-12-03T17:04:30Z</updated>
   <author><name>Panda Federation</name><uri>https://pandafederation.com/</uri></author>
+  <entry>
+    <title>panda-federation-tools v1.9.0</title>
+    <link href="https://github.com/pandadad0214/panda-federation-tools/releases/tag/v1.9.0"/>
+    <id>tag:pandafederation.com,2026:8c3bf5b8c9eab2612a16f1d532c96331a6f06d53</id>
+    <updated>2026-12-03T17:04:30Z</updated>
+    <summary>Give Claude, Cursor or any MCP client 40 public-data tools on Apify: research, public funding, leads, web security.</summary>
+  </entry>
+  <entry>
+    <title>Panda Research MCP (hosted subset) 1.9.0 on the Official MCP Registry</title>
+    <link href="https://registry.modelcontextprotocol.io/v0/servers?search=io.github.pandadad0214/panda-research-mcp"/>
+    <id>tag:pandafederation.com,2026:d49fb5f8c20d9e49dd316fc4d200b74f761625a3</id>
+    <updated>2026-12-03T17:04:05Z</updated>
+    <summary>Hosted research subset: check citations, catch fake/retracted papers, search OpenAlex &amp; PubMed.</summary>
+  </entry>
+  <entry>
+    <title>New Apify Actor: Hacker News Mention Monitor: Brand &amp; Keyword Alerts</title>
+    <link href="https://apify.com/pandadad0214/hacker-news-mention-monitor"/>
+    <id>tag:pandafederation.com,2026:d839c33976a69857fce05b27757726c135d6f1b5</id>
+    <updated>2026-12-03T15:37:36Z</updated>
+    <summary>Use this to get only the new Hacker News stories and comments that mention your brand, product, competitors or website domain, each match verified in the…</summary>
+  </entry>
   <entry>
     <title>panda-federation-tools v1.8.1</title>
     <link href="https://github.com/pandadad0214/panda-federation-tools/releases/tag/v1.8.1"/>
@@ -335,26 +356,5 @@
     <id>tag:pandafederation.com,2026:b197c50eb819736b4bf0f6c76fbae0a79f1bc5dd</id>
     <updated>2026-11-06T00:33:39Z</updated>
     <summary>Give Claude, Cursor or any MCP client 40 public-data tools on Apify: research, public funding, leads, web security.</summary>
-  </entry>
-  <entry>
-    <title>New Apify Actor: Building Permit Leads: New Permits, Contractors &amp; Job Values</title>
-    <link href="https://apify.com/pandadad0214/building-permit-leads"/>
-    <id>tag:pandafederation.com,2026:61c5793d9cbb85f93ba44028933b4f8f04e01099</id>
-    <updated>2026-11-05T15:37:24Z</updated>
-    <summary>Get newly issued building permits from 8 US city open-data portals (NYC, LA, Chicago, SF, Seattle, Austin, New Orleans, Cambridge). Address, work, trade…</summary>
-  </entry>
-  <entry>
-    <title>New Apify Actor: Bulk Domain WHOIS &amp; Expiry Checker (RDAP): Registrar &amp; Dates</title>
-    <link href="https://apify.com/pandadad0214/bulk-domain-whois-expiry"/>
-    <id>tag:pandafederation.com,2026:06333206ecd7180995bea7152c4472dcb5ebeeca</id>
-    <updated>2026-11-05T15:37:24Z</updated>
-    <summary>Check many domains at once with official RDAP (WHOIS fallback) for availability and expiry. Registrar, created and expiry dates, days left, locks…</summary>
-  </entry>
-  <entry>
-    <title>New Apify Actor: Florida New Business Leads: New LLCs &amp; Corporations Daily</title>
-    <link href="https://apify.com/pandadad0214/florida-new-business-leads"/>
-    <id>tag:pandafederation.com,2026:732ddadeeec798e7a310126cabc3dea9add5d359</id>
-    <updated>2026-11-05T15:37:24Z</updated>
-    <summary>Get every new Florida LLC, corporation and nonprofit from official Sunbiz daily data. Address, officers and managers, registered agent, EIN when filed and an…</summary>
   </entry>
 </feed>

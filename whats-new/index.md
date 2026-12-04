@@ -2,6 +2,9 @@
 
 Source: https://pandafederation.com/whats-new/
 
+- 2026-12-03 Release [panda-federation-tools v1.9.0](https://github.com/pandadad0214/panda-federation-tools/releases/tag/v1.9.0) — Give Claude, Cursor or any MCP client 40 public-data tools on Apify: research, public funding, leads, web security.
+- 2026-12-03 MCP Registry [Panda Research MCP (hosted subset) 1.9.0 on the Official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.pandadad0214/panda-research-mcp) — Hosted research subset: check citations, catch fake/retracted papers, search OpenAlex & PubMed.
+- 2026-12-03 Apify [New Apify Actor: Hacker News Mention Monitor: Brand & Keyword Alerts](https://apify.com/pandadad0214/hacker-news-mention-monitor) — Use this to get only the new Hacker News stories and comments that mention your brand, product, competitors or website domain, each match verified in the…
 - 2026-11-18 Release [panda-federation-tools v1.8.1](https://github.com/pandadad0214/panda-federation-tools/releases/tag/v1.8.1) — Give Claude, Cursor or any MCP client 40 public-data tools on Apify: research, public funding, leads, web security.
 - 2026-11-18 MCP Registry [Panda Research MCP (hosted subset) 1.8.1 on the Official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.pandadad0214/panda-research-mcp) — Hosted research subset: check citations, catch fake/retracted papers, search OpenAlex & PubMed.
 - 2026-11-13 Release [quiet-file-team-mcp v0.1.3](https://github.com/pandadad0214/quiet-file-team-mcp/releases/tag/v0.1.3) — Six free offline MCP tools that explain, configure and check a Quiet File Team (bots sharing files).
@@ -92,4 +95,4 @@ Source: https://pandafederation.com/whats-new/
 - 2026-10-29 Apify [New Apify Actor: Citation Generator API: DOI to APA, MLA, Chicago & BibTeX](https://apify.com/pandadad0214/citation-formatter) — Turn DOIs, ISBNs, PMIDs, arXiv IDs, titles or messy references into APA 7, MLA 9, Chicago, Harvard, IEEE, Vancouver, BibTeX and RIS. Still live for…
 - 2026-10-28 Apify [New Apify Actor: Fake Citation Checker: AI-Hallucinated Refs + APA, MLA, BibTeX](https://apify.com/pandadad0214/reference-checker) — Check a bibliography, DOIs or titles from ChatGPT or any draft for fake (AI-hallucinated), miscited and retracted citations, then format the real ones.…
 
-89 entries. Rebuilt 2026-12-03 (Arizona time).
+92 entries. Rebuilt 2026-12-03 (Arizona time).
