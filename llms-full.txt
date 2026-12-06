@@ -182,7 +182,7 @@ List rate: 0.003 USD per citation formatted (down to 0.0021 on paid Apify plans)
 
 Find scholarly papers on a topic through OpenAlex, with filters and BibTeX/RIS export. A Google Scholar scraper alternative.
 
-List rate: 0.003 USD per paper found (down to 0.0021 on paid Apify plans). The Apify Store page is authoritative.
+List rate: 0.003 USD per paper found (down to 0.0021 on paid Apify plans); 0.0025 USD per expert found (down to 0.00175 on paid Apify plans). The Apify Store page is authoritative.
 [Apify Store](https://apify.com/pandadad0214/literature-search) [Agensi (free)](https://agensi.io/skills/literature-review-starter-papers-pubmed-table-citations)research
 
 ### PubMed Scraper: Articles, Abstracts & Evidence Table to Excel
@@ -1001,7 +1001,7 @@ Source: https://pandafederation.com/pricing.html
 
 # Pricing — Panda Federation tools
 
-Apify list rates rebuilt from the Apify Store API when this site builds (2026-12-05). The same sentences appear on the Apify tool cards at [https://pandafederation.com/apify.html](https://pandafederation.com/apify.html). The Store page is authoritative. For tiered events, the list rate is the Apify free-plan tier; paid Apify plans pay less. Every run also has Apify's small Actor-start event.
+Apify list rates rebuilt from the Apify Store API when this site builds (2026-12-06). The same sentences appear on the Apify tool cards at [https://pandafederation.com/apify.html](https://pandafederation.com/apify.html). The Store page is authoritative. For tiered events, the list rate is the Apify free-plan tier; paid Apify plans pay less. Every run also has Apify's small Actor-start event.
 
 ## Apify Actors
 
@@ -1011,7 +1011,7 @@ Apify list rates rebuilt from the Apify Store API when this site builds (2026-12
 - [Citation Generator API: DOI to APA, MLA, Chicago & BibTeX](https://apify.com/pandadad0214/citation-formatter): List rate: 0.003 USD per citation formatted (down to 0.0021 on paid Apify plans). The Apify Store page is authoritative.
 - [Fake Citation Checker: AI-Hallucinated Refs + APA, MLA, BibTeX](https://apify.com/pandadad0214/reference-checker): List rate: 0.01 USD per reference checked (down to 0.007 on paid Apify plans). The Apify Store page is authoritative.
 - [Google Scholar Author Alternative: Find Experts & KOLs by Topic](https://apify.com/pandadad0214/researcher-expert-finder): List rate: 0.0025 USD per expert found (down to 0.00175 on paid Apify plans). The Apify Store page is authoritative.
-- [Google Scholar Scraper Alternative: Papers, Authors & Experts](https://apify.com/pandadad0214/literature-search): List rate: 0.003 USD per paper found (down to 0.0021 on paid Apify plans). The Apify Store page is authoritative.
+- [Google Scholar Scraper Alternative: Papers, Authors & Experts](https://apify.com/pandadad0214/literature-search): List rate: 0.003 USD per paper found (down to 0.0021 on paid Apify plans); 0.0025 USD per expert found (down to 0.00175 on paid Apify plans). The Apify Store page is authoritative.
 - [PDF Table Extractor: Bank Statement PDF & Reports to Excel, CSV](https://apify.com/pandadad0214/pdf-table-extractor): List rate: 0.001 USD per page analysed (down to 0.0007 on paid Apify plans); 0.003 USD per table extracted (down to 0.0021 on paid Apify plans); 0.02 USD per scanned page ocr (down to 0.014 on paid Apify plans). The Apify Store page is authoritative.
 - [PubMed Evidence Table for Systematic Reviews & Medical Writers](https://apify.com/pandadad0214/pubmed-evidence-table): List rate: 0.004 USD per article found (down to 0.0028 on paid Apify plans). The Apify Store page is authoritative.
 - [Wayback Machine Snapshot Finder: Archive Dates & URLs](https://apify.com/pandadad0214/wayback-snapshot-finder): List rate: 0.001 USD per snapshot returned (down to 0.0007 on paid Apify plans). The Apify Store page is authoritative.
@@ -1469,7 +1469,7 @@ Source: https://pandafederation.com/whats-new/
 - 2026-10-29 Apify [New Apify Actor: Citation Generator API: DOI to APA, MLA, Chicago & BibTeX](https://apify.com/pandadad0214/citation-formatter) — Turn DOIs, ISBNs, PMIDs, arXiv IDs, titles or messy references into APA 7, MLA 9, Chicago, Harvard, IEEE, Vancouver, BibTeX and RIS. Still live for…
 - 2026-10-28 Apify [New Apify Actor: Fake Citation Checker: AI-Hallucinated Refs + APA, MLA, BibTeX](https://apify.com/pandadad0214/reference-checker) — Check a bibliography, DOIs or titles from ChatGPT or any draft for fake (AI-hallucinated), miscited and retracted citations, then format the real ones.…
 
-92 entries. Rebuilt 2026-12-05 (Arizona time).
+92 entries. Rebuilt 2026-12-06 (Arizona time).
 
 
 ---

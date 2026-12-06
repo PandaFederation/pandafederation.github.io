@@ -22,7 +22,7 @@ List rate: 0.003 USD per citation formatted (down to 0.0021 on paid Apify plans)
 
 Find scholarly papers on a topic through OpenAlex, with filters and BibTeX/RIS export. A Google Scholar scraper alternative.
 
-List rate: 0.003 USD per paper found (down to 0.0021 on paid Apify plans). The Apify Store page is authoritative.
+List rate: 0.003 USD per paper found (down to 0.0021 on paid Apify plans); 0.0025 USD per expert found (down to 0.00175 on paid Apify plans). The Apify Store page is authoritative.
 [Apify Store](https://apify.com/pandadad0214/literature-search) [Agensi (free)](https://agensi.io/skills/literature-review-starter-papers-pubmed-table-citations)research
 
 ### PubMed Scraper: Articles, Abstracts & Evidence Table to Excel

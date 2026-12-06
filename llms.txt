@@ -26,7 +26,7 @@ Install and client-config snippets for every server: https://pandafederation.com
 - Citation Generator API: DOI to APA, MLA, Chicago & BibTeX: https://apify.com/pandadad0214/citation-formatter — 0.003 USD per citation formatted (down to 0.0021 on paid Apify plans)
 - Fake Citation Checker: AI-Hallucinated Refs + APA, MLA, BibTeX: https://apify.com/pandadad0214/reference-checker — 0.01 USD per reference checked (down to 0.007 on paid Apify plans)
 - Google Scholar Author Alternative: Find Experts & KOLs by Topic: https://apify.com/pandadad0214/researcher-expert-finder — 0.0025 USD per expert found (down to 0.00175 on paid Apify plans)
-- Google Scholar Scraper Alternative: Papers, Authors & Experts: https://apify.com/pandadad0214/literature-search — 0.003 USD per paper found (down to 0.0021 on paid Apify plans)
+- Google Scholar Scraper Alternative: Papers, Authors & Experts: https://apify.com/pandadad0214/literature-search — 0.003 USD per paper found (down to 0.0021 on paid Apify plans); 0.0025 USD per expert found (down to 0.00175 on paid Apify plans)
 - PDF Table Extractor: Bank Statement PDF & Reports to Excel, CSV: https://apify.com/pandadad0214/pdf-table-extractor — 0.001 USD per page analysed (down to 0.0007 on paid Apify plans); 0.003 USD per table extracted (down to 0.0021 on paid Apify plans); 0.02 USD per scanned page ocr (down to 0.014 on paid Apify plans)
 - PubMed Evidence Table for Systematic Reviews & Medical Writers: https://apify.com/pandadad0214/pubmed-evidence-table — 0.004 USD per article found (down to 0.0028 on paid Apify plans)
 - Wayback Machine Snapshot Finder: Archive Dates & URLs: https://apify.com/pandadad0214/wayback-snapshot-finder — 0.001 USD per snapshot returned (down to 0.0007 on paid Apify plans)
