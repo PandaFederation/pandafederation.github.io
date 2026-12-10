@@ -27,8 +27,7 @@ a:hover { text-decoration: underline; }
 
 header.nav {
   position: sticky; top: 0; z-index: 40;
-  background: rgba(15,20,32,.88);
-  backdrop-filter: blur(14px);
+  background: var(--bg);
   border-bottom: 1px solid var(--line);
 }
 .nav-inner {
@@ -62,7 +61,7 @@ nav.tabs a[aria-current="page"] {
 }
 
 .hero {
-  position: relative; min-height: 520px;
+  position: relative; isolation: isolate; min-height: 520px;
   display: grid; place-items: center;
   overflow: hidden;
   background:
@@ -202,21 +201,14 @@ footer .oath { color: var(--sub); font-style: italic; }
   width: auto;
   border: 0;
 }
-.listed-on-row a[href="https://fazier.com/launches/pandafederation.com"] img {
-  height: auto;
-  width: 120px;
+.listed-on-qft { margin-top: 14px; padding-top: 14px; }
+/* Text-only listings share the badge height and a pill look */
+.badges a.b-text, .listed-on-row a.b-text {
+  display: inline-flex; align-items: center; height: 40px; box-sizing: border-box;
+  padding: 0 14px; border: 1px solid var(--line); border-radius: 8px;
+  background: var(--panel); color: var(--head); font-size: 13px; font-weight: 600; line-height: 1;
 }
-.listed-on-row a[href^="https://www.saashub.com/panda-federation-tools"] img {
-  height: auto;
-  width: 150px;
-  max-width: 150px;
-}
-.listed-on-row a[href^="https://submitaitools.org/pandadad0214-github-io-panda-federation-tools"] img {
-  height: 60px;
-  width: 200px;
-  max-width: 200px;
-  border-radius: 10px;
-}
+.listed-on-row a.b-text:hover { text-decoration: none; border-color: var(--accent); }
 
 /* Directory and launch badges on product pages and cards */
 .badges {
@@ -266,7 +258,7 @@ img.b-glama { background: #f1f5f9; border-radius: 4px; padding: 3px 5px; box-siz
   .menu-btn { display: inline-flex; }
   nav.tabs {
     display: none; position: absolute; left: 0; right: 0; top: 100%;
-    background: rgba(15,20,32,.98); border-bottom: 1px solid var(--line);
+    background: var(--bg); border-bottom: 1px solid var(--line);
     padding: 10px 16px 16px; flex-direction: column;
   }
   header.nav.open nav.tabs { display: flex; }
