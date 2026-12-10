@@ -78,7 +78,7 @@ MCPPyPI 0.2.0Official Registry
 
 ### Panda Web Security Tools
 
-MCP server: 8 site and email safety tools — SPF/DKIM/DMARC, AI/SEO audit, prompt-injection scan.
+MCP server: 9 site and email safety tools — SPF/DKIM/DMARC, AI/SEO audit, prompt-injection scan.
 
 Install
 
@@ -97,12 +97,12 @@ Ask your agent
 - “Which of these domains expire in the next 90 days, and who is the registrar?”
 [GitHub](https://github.com/pandadad0214/panda-web-security-tools) [PyPI 0.2.0](https://pypi.org/project/panda-web-security-tools/) [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.pandadad0214/panda-web-security-tools) [Glama](https://glama.ai/mcp/servers/pandadad0214/panda-web-security-tools) [MCP Repository](https://mcprepository.com/pandadad0214/panda-web-security-tools)
 
-[](https://glama.ai/mcp/servers/pandadad0214/panda-web-security-tools)
+[](https://glama.ai/mcp/servers/pandadad0214/panda-web-security-tools) [](https://m8ven.ai/mcp/pandadad0214/panda-web-security-tools?s=readme)
 MCPPyPI 1.9.0
 
 ### Panda Federation Tools (umbrella)
 
-Give Claude, Cursor or any MCP client 41 public-data tools on Apify: research, federal funding, leads, web security.
+Give Claude, Cursor or any MCP client 42 public-data tools on Apify: research, federal funding, leads, web security.
 
 Install
 

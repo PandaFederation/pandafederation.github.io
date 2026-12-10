@@ -921,7 +921,7 @@ MCPPyPI 0.2.0Official Registry
 
 ### Panda Web Security Tools
 
-MCP server: 8 site and email safety tools — SPF/DKIM/DMARC, AI/SEO audit, prompt-injection scan.
+MCP server: 9 site and email safety tools — SPF/DKIM/DMARC, AI/SEO audit, prompt-injection scan.
 
 Install
 
@@ -940,12 +940,12 @@ Ask your agent
 - “Which of these domains expire in the next 90 days, and who is the registrar?”
 [GitHub](https://github.com/pandadad0214/panda-web-security-tools) [PyPI 0.2.0](https://pypi.org/project/panda-web-security-tools/) [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.pandadad0214/panda-web-security-tools) [Glama](https://glama.ai/mcp/servers/pandadad0214/panda-web-security-tools) [MCP Repository](https://mcprepository.com/pandadad0214/panda-web-security-tools)
 
-[](https://glama.ai/mcp/servers/pandadad0214/panda-web-security-tools)
+[](https://glama.ai/mcp/servers/pandadad0214/panda-web-security-tools) [](https://m8ven.ai/mcp/pandadad0214/panda-web-security-tools?s=readme)
 MCPPyPI 1.9.0
 
 ### Panda Federation Tools (umbrella)
 
-Give Claude, Cursor or any MCP client 41 public-data tools on Apify: research, federal funding, leads, web security.
+Give Claude, Cursor or any MCP client 42 public-data tools on Apify: research, federal funding, leads, web security.
 
 Install
 
@@ -1469,7 +1469,7 @@ Source: https://pandafederation.com/whats-new/
 - 2026-10-29 Apify [New Apify Actor: Citation Generator API: DOI to APA, MLA, Chicago & BibTeX](https://apify.com/pandadad0214/citation-formatter) — Turn DOIs, ISBNs, PMIDs, arXiv IDs, titles or messy references into APA 7, MLA 9, Chicago, Harvard, IEEE, Vancouver, BibTeX and RIS. Still live for…
 - 2026-10-28 Apify [New Apify Actor: Fake Citation Checker: AI-Hallucinated Refs + APA, MLA, BibTeX](https://apify.com/pandadad0214/reference-checker) — Check a bibliography, DOIs or titles from ChatGPT or any draft for fake (AI-hallucinated), miscited and retracted citations, then format the real ones.…
 
-92 entries. Rebuilt 2026-12-09 (Arizona time).
+92 entries. Rebuilt 2026-12-10 (Arizona time).
 
 
 ---
