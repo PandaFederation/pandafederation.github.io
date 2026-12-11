@@ -1,4 +1,5 @@
-"""Site chrome: one nav, one footer link row and the analytics beacon,
+"""Site chrome: one nav, one footer link row, the analytics beacon and the
+Microsoft Clarity tag,
 applied to every HTML page so they never drift apart."""
 import glob
 import os
@@ -41,6 +42,15 @@ FOOT_LINKS = [
 BEACON_TOKEN = "4c08ba2f90764497865713996270e0e5"  # Cloudflare Web Analytics site token (public, cookie-free); empty = off
 OATH = ("Email <a href=\"mailto:support@pandafederation.com\">support@pandafederation.com</a>. We do not publish a phone number or a street address.")
 SKIP = ("node_modules/", ".git/")
+
+CLARITY_ID = "zr58ipl6uu"  # Microsoft Clarity project (anonymous usage analytics)
+CLARITY = """<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "zr58ipl6uu");
+</script>"""
 
 
 def _prefix(path):
@@ -121,6 +131,14 @@ def run(get, read, write, warn, values, actors):
                 "<!-- agent-discovery -->\n" + disc + "\n<!-- /agent-discovery -->\n</head>",
                 1,
             )
+        # Microsoft Clarity: add once, right after the viewport meta (or after
+        # charset, or right after <head>), so pages generated or added later get it.
+        if CLARITY_ID not in s2 and "</head>" in s2:
+            m = (re.search(r'<meta name="viewport"[^>]*>\n', s2)
+                 or re.search(r'<meta charset[^>]*>\n', s2)
+                 or re.search(r'<head[^>]*>\n', s2))
+            if m and m.start() < s2.index("</head>"):
+                s2 = s2[:m.end()] + CLARITY + "\n" + s2[m.end():]
         if write(p, s2):
             changed.append(p)
 
