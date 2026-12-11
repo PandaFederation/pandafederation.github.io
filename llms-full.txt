@@ -756,7 +756,7 @@ Free public-data tools for AI agents
 Catch fake or retracted references, find federal grants and bids, pull official lead lists, and audit domains. Every tool reads official sources and runs in the browser on Apify or inside Claude, Cursor and other MCP clients.
 [Find a tool](apify.html)[or add the MCP servers →](mcp.html)
 
-6 MCP servers · 44 public Apify Actors · 7 apps & repos · 36 live Agensi skills. Counts update automatically from the Apify Store, PyPI and GitHub. Apify list rates are on each tool card and on [pricing.md](pricing.md); the Store page is authoritative.
+6 MCP servers · 45 public Apify Actors · 7 apps & repos · 36 live Agensi skills. Counts update automatically from the Apify Store, PyPI and GitHub. Apify list rates are on each tool card and on [pricing.md](pricing.md); the Store page is authoritative.
 
 ## Start free
 
@@ -1001,7 +1001,7 @@ Source: https://pandafederation.com/pricing.html
 
 # Pricing — Panda Federation tools
 
-Apify list rates rebuilt from the Apify Store API when this site builds (2026-12-10). The same sentences appear on the Apify tool cards at [https://pandafederation.com/apify.html](https://pandafederation.com/apify.html). The Store page is authoritative. For tiered events, the list rate is the Apify free-plan tier; paid Apify plans pay less. Every run also has Apify's small Actor-start event.
+Apify list rates rebuilt from the Apify Store API when this site builds (2026-12-11). The same sentences appear on the Apify tool cards at [https://pandafederation.com/apify.html](https://pandafederation.com/apify.html). The Store page is authoritative. For tiered events, the list rate is the Apify free-plan tier; paid Apify plans pay less. Every run also has Apify's small Actor-start event.
 
 ## Apify Actors
 
@@ -1065,6 +1065,7 @@ Apify list rates rebuilt from the Apify Store API when this site builds (2026-12
 
 ### Other
 
+- [Google News Monitor: Only-New Brand & Keyword Alerts](https://apify.com/pandadad0214/google-news-monitor): List rate: 0.002 USD per new article returned (down to 0.0014 on paid Apify plans). The Apify Store page is authoritative.
 - [Hacker News Mention Monitor: Brand & Keyword Alerts](https://apify.com/pandadad0214/hacker-news-mention-monitor): List rate: 0.0015 USD per mention returned (down to 0.00105 on paid Apify plans). The Apify Store page is authoritative.
 
 ## MCP servers
@@ -1105,6 +1106,7 @@ Panda Federation is a small workshop. We collect only what we need to run this w
 - If you email [support@pandafederation.com](mailto:support@pandafederation.com), we receive your email address, the message, and any order or run details you include, so we can reply.
 - If you use the [contact form](contact.html#form), we receive your name, your email address, the topic you pick, the optional order or run id, and your message. The form is run by a small Cloudflare Worker: it stores the message in a Cloudflare D1 database and emails it to support@pandafederation.com through Resend, our email delivery service. We use it only to reply to you and keep it for up to 12 months. To limit abuse, the Worker also keeps a one-way hash of your IP address with the message, and short-lived rate-limit counters keyed by one-way hashes of your IP address and email address. We do not send an automatic copy of the form to you, and we do not add you to any mailing list.
 - This website is hosted on GitHub Pages and served through Cloudflare. They may keep basic technical logs (such as IP address and browser type) to operate and secure the site. The pages also load Cloudflare Web Analytics, which helps us see aggregate traffic. It is not used to sell ads.
+- We also use Microsoft Clarity for anonymous usage analytics, including heatmaps and session replay, to understand how visitors use the site.
 - We do not have accounts, a shopping cart, or checkout on pandafederation.com. There is no customer payment information on this site. When you buy on Apify, Agensi, Fiverr, Upwork, or the hardware shop, that platform's privacy policy covers the information you give them.
 
 We may also share information if the law requires it, or to prevent fraud or abuse.
@@ -1376,6 +1378,7 @@ Last updated November 16, 2026.
 
 Source: https://pandafederation.com/whats-new/
 
+- 2026-12-10 Apify [New Apify Actor: Google News Monitor: Only-New Brand & Keyword Alerts](https://apify.com/pandadad0214/google-news-monitor) — Use this to get only the new Google News articles about your brand, competitors or topics, with syndicated copies folded into one row, real publisher URLs…
 - 2026-12-03 Release [panda-federation-tools v1.9.0](https://github.com/pandadad0214/panda-federation-tools/releases/tag/v1.9.0) — Give Claude, Cursor or any MCP client 40 public-data tools on Apify: research, public funding, leads, web security.
 - 2026-12-03 MCP Registry [Panda Research MCP (hosted subset) 1.9.0 on the Official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.pandadad0214/panda-research-mcp) — Hosted research subset: check citations, catch fake/retracted papers, search OpenAlex & PubMed.
 - 2026-12-03 Apify [New Apify Actor: Hacker News Mention Monitor: Brand & Keyword Alerts](https://apify.com/pandadad0214/hacker-news-mention-monitor) — Use this to get only the new Hacker News stories and comments that mention your brand, product, competitors or website domain, each match verified in the…
@@ -1469,7 +1472,7 @@ Source: https://pandafederation.com/whats-new/
 - 2026-10-29 Apify [New Apify Actor: Citation Generator API: DOI to APA, MLA, Chicago & BibTeX](https://apify.com/pandadad0214/citation-formatter) — Turn DOIs, ISBNs, PMIDs, arXiv IDs, titles or messy references into APA 7, MLA 9, Chicago, Harvard, IEEE, Vancouver, BibTeX and RIS. Still live for…
 - 2026-10-28 Apify [New Apify Actor: Fake Citation Checker: AI-Hallucinated Refs + APA, MLA, BibTeX](https://apify.com/pandadad0214/reference-checker) — Check a bibliography, DOIs or titles from ChatGPT or any draft for fake (AI-hallucinated), miscited and retracted citations, then format the real ones.…
 
-92 entries. Rebuilt 2026-12-10 (Arizona time).
+93 entries. Rebuilt 2026-12-10 (Arizona time).
 
 
 ---

@@ -5,8 +5,15 @@
   <link href="https://pandafederation.com/feed.xml" rel="self"/>
   <link href="https://pandafederation.com/whats-new/"/>
   <id>https://pandafederation.com/whats-new/</id>
-  <updated>2026-12-03T17:04:30Z</updated>
+  <updated>2026-12-10T15:36:18Z</updated>
   <author><name>Panda Federation</name><uri>https://pandafederation.com/</uri></author>
+  <entry>
+    <title>New Apify Actor: Google News Monitor: Only-New Brand &amp; Keyword Alerts</title>
+    <link href="https://apify.com/pandadad0214/google-news-monitor"/>
+    <id>tag:pandafederation.com,2026:7b2161b251f7fdf492931d78b9b1b33360053d84</id>
+    <updated>2026-12-10T15:36:18Z</updated>
+    <summary>Use this to get only the new Google News articles about your brand, competitors or topics, with syndicated copies folded into one row, real publisher URLs…</summary>
+  </entry>
   <entry>
     <title>panda-federation-tools v1.9.0</title>
     <link href="https://github.com/pandadad0214/panda-federation-tools/releases/tag/v1.9.0"/>
@@ -349,12 +356,5 @@
     <id>tag:pandafederation.com,2026:34b22c2fb216760eb3c249371b417c6da86eda64</id>
     <updated>2026-11-06T00:35:02Z</updated>
     <summary>Hosted research subset: check citations, catch fake/retracted papers, search OpenAlex &amp; PubMed.</summary>
-  </entry>
-  <entry>
-    <title>panda-federation-tools v1.4.0</title>
-    <link href="https://github.com/pandadad0214/panda-federation-tools/releases/tag/v1.4.0"/>
-    <id>tag:pandafederation.com,2026:b197c50eb819736b4bf0f6c76fbae0a79f1bc5dd</id>
-    <updated>2026-11-06T00:33:39Z</updated>
-    <summary>Give Claude, Cursor or any MCP client 40 public-data tools on Apify: research, public funding, leads, web security.</summary>
   </entry>
 </feed>
