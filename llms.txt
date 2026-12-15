@@ -64,7 +64,7 @@ Install and client-config snippets for every server: https://pandafederation.com
 ### Web and email security
 - AI Search & SEO Audit: GEO, llms.txt & Schema Checker: https://apify.com/pandadad0214/ai-search-seo-audit — 0.004 USD per page audited (down to 0.0028 on paid Apify plans)
 - Broken Link Checker: 404s, Redirects and Dead Links: https://apify.com/pandadad0214/broken-link-checker — 0.001 USD per link checked (down to 0.0007 on paid Apify plans)
-- Bulk Domain WHOIS & Expiry Checker (RDAP): Registrar & Dates: https://apify.com/pandadad0214/bulk-domain-whois-expiry — 0.001 USD per domain checked (down to 0.0007 on paid Apify plans)
+- Domain Availability Checker & WHOIS Expiry (RDAP): Names x TLDs: https://apify.com/pandadad0214/bulk-domain-whois-expiry — 0.001 USD per domain checked (down to 0.0007 on paid Apify plans)
 - Hidden AI Instructions Scanner: Prompt Injection Detector: https://apify.com/pandadad0214/hidden-ai-instructions-scanner — free
 - RSS & Atom Feed Monitor: Only New Items: https://apify.com/pandadad0214/rss-feed-monitor — 0.0005 USD per feed item returned (down to 0.00035 on paid Apify plans)
 - SPF, DKIM & DMARC Checker: Bulk Email Domain Security Audit: https://apify.com/pandadad0214/email-domain-security-checker — 0.002 USD per domain checked (down to 0.0014 on paid Apify plans)
