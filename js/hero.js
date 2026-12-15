@@ -12,15 +12,25 @@
   }
   var gl;
   try {
-    gl = canvas.getContext("webgl") || canvas.getContext("experimental-webgl");
+    // Ask for the same context three.js wants (WebGL2 first) and hand it over;
+    // probing with plain "webgl" locked the canvas to WebGL1, so three.js could
+    // not create its renderer and the hero stayed blank.
+    var opts = { antialias: true, alpha: true, powerPreference: "low-power" };
+    gl = canvas.getContext("webgl2", opts) || canvas.getContext("webgl", opts) || canvas.getContext("experimental-webgl", opts);
   } catch (e) { gl = null; }
   if (!gl) {
     hero.classList.add("no-webgl");
     return;
   }
 
+  var renderer;
+  try {
+    renderer = new THREE.WebGLRenderer({ canvas: canvas, context: gl, antialias: true, alpha: true, powerPreference: "low-power" });
+  } catch (e) {
+    hero.classList.add("no-webgl");
+    return;
+  }
   hero.classList.add("webgl-on");
-  var renderer = new THREE.WebGLRenderer({ canvas: canvas, antialias: true, alpha: true, powerPreference: "low-power" });
   renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
   renderer.setClearColor(0x000000, 0);
 

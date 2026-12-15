@@ -63,10 +63,23 @@ def apify_actors() -> list[dict]:
 
 
 def domain_tool_counts() -> dict[str, int]:
-    src = get(
-        f"https://raw.githubusercontent.com/{OWNER}/panda-federation-tools/main/src/panda_federation_tools/domains.py",
-        raw=True,
-    )
+    # Count the tools people actually get from "uvx ...": read domains.py at the
+    # git tag of the latest PyPI release, not main (main can be ahead of PyPI).
+    ref = "main"
+    ver = pypi_version("panda-federation-tools")
+    if ver:
+        ref = f"v{ver}"
+    try:
+        src = get(
+            f"https://raw.githubusercontent.com/{OWNER}/panda-federation-tools/{ref}/src/panda_federation_tools/domains.py",
+            raw=True,
+        )
+    except Exception as e:  # noqa: BLE001
+        WARN.append(f"domains.py at {ref} unavailable ({e}); counting main instead")
+        src = get(
+            f"https://raw.githubusercontent.com/{OWNER}/panda-federation-tools/main/src/panda_federation_tools/domains.py",
+            raw=True,
+        )
     block = src.split("DOMAINS:", 1)[1].split("\n}\n", 1)[0]
     counts: dict[str, int] = {}
     for m in re.finditer(r'"([a-z-]+)":\s*frozenset\(\s*\{(.*?)\}\s*\)', block, re.S):
@@ -180,6 +193,11 @@ def main() -> int:
                "panda-leads-tools": "leads", "panda-web-security-tools": "web-security"}.get(s.get("id"))
         if key:
             s["tool_count"] = tools[key]
+        elif s.get("id") == "panda-federation-tools":
+            # The umbrella indexes every focused-server tool; keep its count and blurb in step.
+            s["tool_count"] = tools["total"]
+            s["description"] = re.sub(r"all \d+ public-data tools", f"all {tools['total']} public-data tools",
+                                      s.get("description", ""))
     if write("webmcp-catalog.json", json.dumps(catalog, indent=2, ensure_ascii=False) + "\n"):
         changed.append("webmcp-catalog.json")
     inv = json.loads(read("inventory.json"))

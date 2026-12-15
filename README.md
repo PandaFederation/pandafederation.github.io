@@ -16,7 +16,7 @@ It is a static site hosted on GitHub Pages at the root of the `PandaFederation/p
 - **Contact, Refunds, Privacy, Terms** — support email and policy pages
 - **Books** (footer link) — Spiral Saga titles that are in progress; no store links until a book is actually published
 
-Inventory used to build the pages (verified URLs only) lives in this repo as `inventory.json` and, for the team, at `/workspace/promo/site-inventory.json`.
+Inventory used to build the pages (verified URLs only) lives in this repo as `inventory.json`.
 
 ## Generated content
 

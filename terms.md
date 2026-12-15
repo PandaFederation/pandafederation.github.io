@@ -8,7 +8,7 @@ These terms cover use of [https://pandafederation.com/](https://pandafederation.
 
 This website is a public catalog. It is not a marketplace checkout. Card payments for our digital tools are taken by the platform named on the product page (usually Apify, and sometimes Agensi, Fiverr, or Upwork). For those purchases, that platform's terms apply in addition to this page. Hardware, when listed, is sold at [https://shop.pandafederation.com/](https://shop.pandafederation.com/) under that shop's terms.
 
-Descriptions are provided in good faith. List rates on this site are rebuilt from the Apify Store API and shown on each Apify tool card and on [pricing.md](pricing.md). The Apify Store page is authoritative. Fiverr, Upwork, and Agensi package prices stay on those listings and are not repeated here.
+Descriptions are provided in good faith. List rates on this site are rebuilt from the Apify Store API and shown on each Apify tool card and on [the pricing page](pricing.html). The Apify Store page is authoritative. Fiverr, Upwork, and Agensi package prices stay on those listings and are not repeated here.
 
 Public-data tools read official sources for research and reference. They do not log into private accounts, and they do not guarantee funding, sales, or any other outcome.
 

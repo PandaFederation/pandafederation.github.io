@@ -2,7 +2,10 @@
 
 Source: https://pandafederation.com/apify.html
 
-AllResearchFundingLeadsWeb & safetyAppsresearch
+AllResearchFundingLeadsWeb & safetyApps
+
+## All Actors
+research
 
 ### Reference Checker: Fake, AI-Hallucinated & Retracted Citations
 
@@ -238,8 +241,8 @@ List rate: 39 USD per standard remake; 9 USD per text-only remake. The Apify Sto
 #### Switch editions
 
 - **Free sample** — on the Store page, tick Free sample or leave files and links empty, then start. No key required.
-- **Text-only remake** — same Store listing; upload your manual, add your key, and turn picture reuse and cleaning off. List rate is on this card and on pricing.md; the Store page is authoritative.
-- **Standard remake** — same listing with picture reuse and cleaning on. List rate is on this card and on pricing.md; the Store page is authoritative.
+- **Text-only remake** — same Store listing; upload your manual, add your key, and turn picture reuse and cleaning off. List rate is on this card and on the [pricing page](pricing.html); the Store page is authoritative.
+- **Standard remake** — same listing with picture reuse and cleaning on. List rate is on this card and on the [pricing page](pricing.html); the Store page is authoritative.
 leads
 
 ### Texas New Business Leads: New Franchise Taxpayers
@@ -274,7 +277,7 @@ List rate: 29 USD per complete setup kit. The Apify Store page is authoritative.
 
 - **Free kit** — the open-source Bash kit on [GitHub](https://github.com/pandadad0214/quiet-file-team).
 - **Free MCP companion** — [Quiet File Team MCP](quiet-file-team-mcp/) on this site ([GitHub](https://github.com/pandadad0214/quiet-file-team-mcp)).
-- **Paid setup generator** — this Actor (and the paid Agensi skill). List rate is on this card and on pricing.md; the Store page is authoritative.
+- **Paid setup generator** — this Actor (and the paid Agensi skill). List rate is on this card and on the [pricing page](pricing.html); the Store page is authoritative.
 leads
 
 ### New York New Business Leads: New DOS Filings
@@ -317,4 +320,18 @@ List rate: 0.002 USD per notice returned (down to 0.0014 on paid Apify plans). T
 Crawl starting pages, check unique http(s) URLs, and list status, final URL, redirects and broken links.
 
 List rate: 0.001 USD per link checked (down to 0.0007 on paid Apify plans). The Apify Store page is authoritative.
-[Apify Store](https://apify.com/pandadad0214/broken-link-checker) [Agensi (free)](https://agensi.io/skills/broken-link-checker-404s-redirects-to-excel)
+[Apify Store](https://apify.com/pandadad0214/broken-link-checker) [Agensi (free)](https://agensi.io/skills/broken-link-checker-404s-redirects-to-excel)security
+
+### Google News Monitor: Only-New Brand & Keyword Alerts
+
+Get only the new Google News articles about your brand, competitors or topics, with syndicated copies folded into one row and real publisher URLs.
+
+List rate: 0.002 USD per new article returned (down to 0.0014 on paid Apify plans). The Apify Store page is authoritative.
+[Apify Store](https://apify.com/pandadad0214/google-news-monitor)security
+
+### Hacker News Mention Monitor: Brand & Keyword Alerts
+
+Get only the new Hacker News stories and comments that mention your brand, product, competitors or domain, each match checked in the item's own text.
+
+List rate: 0.0015 USD per mention returned (down to 0.00105 on paid Apify plans). The Apify Store page is authoritative.
+[Apify Store](https://apify.com/pandadad0214/hacker-news-mention-monitor)

@@ -23,7 +23,7 @@ The bots don't run on trust. Every tool they build is tested against the officia
 ## How we work
 
 - **Official sources only.** If a tool can't name its source, it doesn't ship.
-- **Free and paid editions always name each other.** When a tool has a free version and a paid one, both pages say so and explain how to switch. List rates on this site are rebuilt from the Apify Store API and shown on each Apify tool card and on [pricing.md](pricing.md). The Store page is authoritative. Fiverr, Upwork and Agensi package prices stay on those listings.
+- **Free and paid editions always name each other.** When a tool has a free version and a paid one, both pages say so and explain how to switch. List rates on this site are rebuilt from the Apify Store API and shown on each Apify tool card and on [the pricing page](pricing.html). The Store page is authoritative. Fiverr, Upwork and Agensi package prices stay on those listings.
 - **No invented numbers.** Counts on this site rebuild themselves from the Apify Store, PyPI and GitHub, and the sample tables come from real runs.
 - **Built slow, built steady.** At most one new tool a day, and only once it works.
 
@@ -31,7 +31,7 @@ The bots don't run on trust. Every tool they build is tested against the officia
 
 Email is the fastest way to reach us: [support@pandafederation.com](mailto:support@pandafederation.com). We reply within 1 business day. We do not publish a phone number or a street address. GitHub and X remain public channels. [Contact page](contact.html) · [GitHub](https://github.com/pandadad0214) · [Follow on X: @PandaFedHQ](https://x.com/PandaFedHQ)
 
-This website is the public catalog for the Federation. The official site is [https://pandafederation.com/](https://pandafederation.com/). Hardware (cables, racks, and lab gear) is sold separately at [Panda Federation Shop](https://shop.pandafederation.com/); that catalog is assigned independently, so the shop may show no products yet.
+This website is the public catalog for the Federation. The official site is [https://pandafederation.com/](https://pandafederation.com/). Hardware (cables, racks, and lab gear) is sold separately at [Panda Federation Shop](https://shop.pandafederation.com/); the shop is run separately and may show no products yet.
 
 
 ---
@@ -41,6 +41,8 @@ This website is the public catalog for the Federation. The official site is [htt
 Source: https://pandafederation.com/agensi.html
 
 36 live skills.
+
+## All skills
 Free skill
 
 ### Broken Link Checker: 404s & Redirects to Excel
@@ -162,7 +164,10 @@ Free skill. The free sample and the paid Text-only and Standard remakes run on t
 
 Source: https://pandafederation.com/apify.html
 
-AllResearchFundingLeadsWeb & safetyAppsresearch
+AllResearchFundingLeadsWeb & safetyApps
+
+## All Actors
+research
 
 ### Reference Checker: Fake, AI-Hallucinated & Retracted Citations
 
@@ -398,8 +403,8 @@ List rate: 39 USD per standard remake; 9 USD per text-only remake. The Apify Sto
 #### Switch editions
 
 - **Free sample** — on the Store page, tick Free sample or leave files and links empty, then start. No key required.
-- **Text-only remake** — same Store listing; upload your manual, add your key, and turn picture reuse and cleaning off. List rate is on this card and on pricing.md; the Store page is authoritative.
-- **Standard remake** — same listing with picture reuse and cleaning on. List rate is on this card and on pricing.md; the Store page is authoritative.
+- **Text-only remake** — same Store listing; upload your manual, add your key, and turn picture reuse and cleaning off. List rate is on this card and on the [pricing page](pricing.html); the Store page is authoritative.
+- **Standard remake** — same listing with picture reuse and cleaning on. List rate is on this card and on the [pricing page](pricing.html); the Store page is authoritative.
 leads
 
 ### Texas New Business Leads: New Franchise Taxpayers
@@ -434,7 +439,7 @@ List rate: 29 USD per complete setup kit. The Apify Store page is authoritative.
 
 - **Free kit** — the open-source Bash kit on [GitHub](https://github.com/pandadad0214/quiet-file-team).
 - **Free MCP companion** — [Quiet File Team MCP](quiet-file-team-mcp/) on this site ([GitHub](https://github.com/pandadad0214/quiet-file-team-mcp)).
-- **Paid setup generator** — this Actor (and the paid Agensi skill). List rate is on this card and on pricing.md; the Store page is authoritative.
+- **Paid setup generator** — this Actor (and the paid Agensi skill). List rate is on this card and on the [pricing page](pricing.html); the Store page is authoritative.
 leads
 
 ### New York New Business Leads: New DOS Filings
@@ -477,7 +482,21 @@ List rate: 0.002 USD per notice returned (down to 0.0014 on paid Apify plans). T
 Crawl starting pages, check unique http(s) URLs, and list status, final URL, redirects and broken links.
 
 List rate: 0.001 USD per link checked (down to 0.0007 on paid Apify plans). The Apify Store page is authoritative.
-[Apify Store](https://apify.com/pandadad0214/broken-link-checker) [Agensi (free)](https://agensi.io/skills/broken-link-checker-404s-redirects-to-excel)
+[Apify Store](https://apify.com/pandadad0214/broken-link-checker) [Agensi (free)](https://agensi.io/skills/broken-link-checker-404s-redirects-to-excel)security
+
+### Google News Monitor: Only-New Brand & Keyword Alerts
+
+Get only the new Google News articles about your brand, competitors or topics, with syndicated copies folded into one row and real publisher URLs.
+
+List rate: 0.002 USD per new article returned (down to 0.0014 on paid Apify plans). The Apify Store page is authoritative.
+[Apify Store](https://apify.com/pandadad0214/google-news-monitor)security
+
+### Hacker News Mention Monitor: Brand & Keyword Alerts
+
+Get only the new Hacker News stories and comments that mention your brand, product, competitors or domain, each match checked in the item's own text.
+
+List rate: 0.0015 USD per mention returned (down to 0.00105 on paid Apify plans). The Apify Store page is authoritative.
+[Apify Store](https://apify.com/pandadad0214/hacker-news-mention-monitor)
 
 
 ---
@@ -486,6 +505,7 @@ List rate: 0.001 USD per link checked (down to 0.0007 on paid Apify plans). The 
 
 Source: https://pandafederation.com/apps.html
 
+## All apps and repos
 App
 
 ### Steel Panda
@@ -520,8 +540,8 @@ Rewrite a confusing manual (PDF or photos) into a clear, printable English PDF. 
 #### Switch editions
 
 - **Free sample** — Apify Store — start a run with Free sample ticked, or with files and links left empty; no key required. [Open](https://apify.com/pandadad0214/manual-remake)
-- **Text-only remake** — Paid Apify edition. Upload your manual, add your key, and turn off picture reuse and cleaning. List rate is on the Apify Tools card and on pricing.md; the Store page is authoritative. [Open](https://apify.com/pandadad0214/manual-remake)
-- **Standard remake** — Paid Apify edition with picture reuse and cleaning on. List rate is on the Apify Tools card and on pricing.md; the Store page is authoritative. [Open](https://apify.com/pandadad0214/manual-remake)
+- **Text-only remake** — Paid Apify edition. Upload your manual, add your key, and turn off picture reuse and cleaning. List rate is on the Apify Tools card and on the [pricing page](pricing.html); the Store page is authoritative. [Open](https://apify.com/pandadad0214/manual-remake)
+- **Standard remake** — Paid Apify edition with picture reuse and cleaning on. List rate is on the Apify Tools card and on the [pricing page](pricing.html); the Store page is authoritative. [Open](https://apify.com/pandadad0214/manual-remake)
 - **Agensi skill** — Free skill that points at the same tool. [Open](https://agensi.io/skills/manual-remake-confusing-manual-to-clear-pdf)
 
 [](https://devhunt.org/tool/manual-remake) [](https://tinylaunch.com)
@@ -536,14 +556,14 @@ Free Bash kit that lets several AI bots share one computer through files: task q
 
 - **Free kit** — product page on this site, plus the GitHub repo — clone and follow the README. [Open](quiet-file-team/)
 - **Free MCP companion** — product page on this site, plus the GitHub repo. [Open](quiet-file-team-mcp/)
-- **Setup kit generator** — Paid Apify Actor that builds a configured starter ZIP. List rate is on the Apify Tools card and on pricing.md; the Store page is authoritative. [Open](https://apify.com/pandadad0214/quiet-file-team-setup)
+- **Setup kit generator** — Paid Apify Actor that builds a configured starter ZIP. List rate is on the Apify Tools card and on the [pricing page](pricing.html); the Store page is authoritative. [Open](https://apify.com/pandadad0214/quiet-file-team-setup)
 - **Agensi skill** — Paid skill for the same setup kit. Live price is on the Agensi listing. [Open](https://agensi.io/skills/quiet-file-team-setup-kit)
 App
 
 ### Panda Federation H.Q.
 
 Live 3D office for the 14-bot Panda Federation team, with real-time status chips. Four floors: Office (desks grouped by team, including a Credit Repair desk in Family Office), Rec Deck (café, pool with diving board, tennis, game room, TV lounge), and Residences A and B (14 themed apartments). Vite + Three.js on a Cloudflare Worker.
-[GitHub](https://github.com/pandadad0214/panda-federation-hq) [Live demo](https://panda-federation-hq.pandafederation.workers.dev) [DevHunt](https://devhunt.org/tool/panda-federation-hq) [AlternativeTo](https://alternativeto.net/software/panda-federation-h-q)
+[GitHub](https://github.com/pandadad0214/panda-federation-hq) [Live demo (login required)](https://panda-federation-hq.pandafederation.workers.dev) [DevHunt](https://devhunt.org/tool/panda-federation-hq) [AlternativeTo](https://alternativeto.net/software/panda-federation-h-q)
 
 [](https://alternativeto.net/software/panda-federation-h-q/about/?utm_source=badge&utm_medium=referral) [](https://devhunt.org/tool/panda-federation-hq)
 App
@@ -563,6 +583,8 @@ Planned, not shipped yet: [Orchid Panda](https://github.com/pandadad0214/Orchid_
 Source: https://pandafederation.com/books.html
 
 Books from the Spiral Saga are in progress. There is no published store page or Amazon link yet. This tab is the placeholder that other Federation repos can point to, and it will carry real buy links when they exist.
+
+## Titles in progress
 In progress
 
 ### Spiral Saga
@@ -603,7 +625,7 @@ Please include which product or listing you mean (for example the Apify Actor na
 This site does not take card payments. How you buy, and who handles billing, depends on the product:
 
 - **Apify Actors** and the Quiet File Team setup kit on the Apify Store are billed by Apify. Billing, invoices, and payment questions start with Apify, and [Apify's terms](https://docs.apify.com/legal/general-terms-and-conditions) apply to those purchases.
-- **MCP server** installs from PyPI are free. When a server calls our Apify Actors, usage is billed to your own Apify account at the list rates on the Store page (also summarized on [pricing.md](pricing.md)). The Store page is authoritative.
+- **MCP server** installs from PyPI are free. When a server calls our Apify Actors, usage is billed to your own Apify account at the list rates on the Store page (also summarized on [the pricing page](pricing.html)). The Store page is authoritative.
 - **Quiet File Team Setup Kit** is also sold as a paid skill on Agensi; Agensi's listing and terms apply to that purchase.
 - **Fiverr, Upwork, and Agensi** services are billed on those platforms, under those platforms' terms. Use that platform's order messages for work already in progress there.
 - **Hardware**, when it is in stock, is sold separately at [https://shop.pandafederation.com/](https://shop.pandafederation.com/). Use this same support address for shop questions once that catalog has items.
@@ -674,7 +696,7 @@ SiteOfficial linkStatusNotesRadaris[radaris.com/](https://radaris.com/)Court/dom
 Arizona has no comprehensive consumer privacy law, so Arizona residents have no general legal right to make a people-search site delete a listing. The Arizona Attorney General's consumer pages cover data-breach notice, not deletion, and SB 1815 (2026) was only introduced. Arizona residents can still use each site's free opt-out form. Many sites honor those as a courtesy. Sites that tie formal rights to state law may refuse.
 
 Arkansas: we found no enacted comprehensive privacy law. Some sites cite “Act 549 of 2023,” but the [official Act 549](https://arkleg.state.ar.us/Acts/FTPDocument?ddBienniumSession=2023/2023R&file=549.pdf&path=%2FACTS%2F2023R%2FPublic%2F) is a firearms bill.
-StateDeletion rightEffectiveScope and limitsOfficial sourceAlabamaEnacted, starts 2027-05-012027-05-01public-records exemption[source](https://alison.legislature.state.al.us/) [source 2](https://alison.legislature.state.al.us/files/pdf/SearchableInstruments/2026RS/HB351-enr.pdf)AlaskaNo———ArizonaNo——[source](https://www.azag.gov/consumer/data-breach/faq) [source 2](https://www.azleg.gov/legtext/57leg/2r/bills/sb1815p.htm)ArkansasNo——[source](https://arkleg.state.ar.us/Acts/FTPDocument?ddBienniumSession=2023/2023R&file=549.pdf&path=%2FACTS%2F2023R%2FPublic%2F)CaliforniaYes (in effect)2020-01-01DROP portal (CA residents)[source](https://oag.ca.gov/privacy/ccpa) [source 2](https://privacy.ca.gov/drop/about-drop-and-the-delete-act/) [source 3](https://consumer.drop.privacy.ca.gov/)ColoradoYes (in effect)2023-07-01public-records exemption[source](https://coag.gov/resources/colorado-privacy-act/)ConnecticutYes (in effect)2023-07-01Data provided by or obtained about you; public-records exemption[source](https://www.cga.ct.gov/current/pub/chap_743jj.htm)DelawareYes (in effect)2025-01-01Data provided by or obtained about you; public-records exemption[source](https://delcode.delaware.gov/title6/c012d/index.html) [source 2](https://news.delaware.gov/2026/09/02/governor-meyer-signed-historic-data-privacy-legislation-protecting-delaware-residents-and-businesses/)FloridaLimited (in effect)2024-07-01public-records exemption; very large companies only[source](https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0500-0599/0501/Sections/0501.701.html) [source 2](https://flsenate.gov/Laws/Statutes/2026/501.702) [source 3](https://www.leg.state.fl.us/Statutes/index.cfm?App_mode=Display_Statute&URL=0500-0599/0501/Sections/0501.705.html)GeorgiaNo———HawaiiNo———IdahoNo———IllinoisNo———IndianaYes (in effect)2026-01-01statute text not yet re-read by us[source](https://iga.in.gov/laws/2025/ic/titles/24#24-15)IowaYes (in effect)2025-01-01Only data you gave the company; public-records exemption[source](https://www.legis.iowa.gov/docs/code/715D.pdf)KansasNo———KentuckyYes (in effect)2026-01-01statute text not yet re-read by us[source](https://legislature.ky.gov/)LouisianaEnacted, starts 2027-01-012027-01-01Data provided by or obtained about you; public-records exemption[source](https://www.legis.la.gov/) [source 2](https://legis.la.gov/LEGIS/ViewDocument.aspx?d=1480202)MaineNo———MarylandYes (in effect)2025-10-01statute text not yet re-read by us[source](https://mgaleg.maryland.gov/)MassachusettsNo———MichiganNo———MinnesotaYes (in effect)2025-07-31statute text not yet re-read by us[source](https://www.revisor.mn.gov/)MississippiNo———MissouriNo———MontanaYes (in effect)2024-10-01statute text not yet re-read by us[source](https://mca.legmt.gov/bills/mca/title_0300/chapter_0140/part_0280/sections_index.html)NebraskaYes (in effect)2025-01-01statute text not yet re-read by us[source](https://nebraskalegislature.gov/)NevadaNo———New HampshireYes (in effect)2025-01-01statute text not yet re-read by us[source](https://www.gencourt.state.nh.us/rsa/html/NHTOC/NHTOC-LII-507-H.htm)New JerseyYes (in effect)2025-01-15statute text not yet re-read by us[source](https://www.njleg.state.nj.us/)New MexicoNo———New YorkNo———North CarolinaNo———North DakotaNo———OhioNo———OklahomaEnacted, starts 2027-01-012027-01-01Data provided by or obtained about you; public-records exemption[source](https://www.okhouse.gov/posts/news-20260323_2) [source 2](https://www.oklegislature.gov/) [source 3](https://www.oklegislature.gov/cf_pdf/2025-26%20ENR/SB/SB546%20ENR.PDF)OregonYes (in effect)2024-07-01Data provided by or obtained about you; public-records exemption[source](https://olis.oregonlegislature.gov/liz/2023R1/Downloads/MeasureDocument/SB619/Enrolled) [source 2](https://www.oregonlegislature.gov/bills_laws/lawsstatutes/2023orLaw0395.pdf)PennsylvaniaNo———Rhode IslandYes (in effect)2026-01-01statute text not yet re-read by us[source](https://webserver.rilegislature.gov/Statutes/TITLE6/6-48.1/INDEX.htm)South CarolinaNo———South DakotaNo———TennesseeYes (in effect)2025-07-01statute text not yet re-read by us[source](https://www.capitol.tn.gov/)TexasYes (in effect)2024-07-01Data provided by or obtained about you; public-records exemption[source](https://tcss.legis.texas.gov/resources/BC/htm/BC.541.htm) [source 2](https://tcss.legis.texas.gov/resources/BC/htm/BC.510.htm) [source 3](https://www.sos.texas.gov/statdoc/data-brokers.shtml)UtahYes (in effect)2023-12-31Only data you gave the company[source](https://le.utah.gov/xcode/Title13/Chapter61/13-61-S201.html)VermontEnacted, starts 2028-01-012028-01-01Data provided by or obtained about you[source](https://legislature.vermont.gov/statutes/section/09/061a/02415d) [source 2](https://legislature.vermont.gov/statutes/section/09/062/02446) [source 3](https://sos.vermont.gov/business-services/other-filings/data-broker)VirginiaYes (in effect)2023-01-01Data provided by or obtained about you[source](https://law.lis.virginia.gov/vacode/title59.1/chapter53/section59.1-577/)WashingtonNo———West VirginiaNo———WisconsinNo———WyomingNo———District of ColumbiaNo———
+StateDeletion rightEffectiveScope and limitsOfficial sourceAlabamaEnacted, starts 2027-05-012027-05-01public-records exemption[source](https://alison.legislature.state.al.us/) [source 2](https://alison.legislature.state.al.us/files/pdf/SearchableInstruments/2026RS/HB351-enr.pdf)AlaskaNo———ArizonaNo——[source](https://www.azag.gov/consumer/data-breach/faq) [source 2](https://www.azleg.gov/legtext/57leg/2r/bills/sb1815p.htm)ArkansasNo——[source](https://arkleg.state.ar.us/Acts/FTPDocument?ddBienniumSession=2023/2023R&file=549.pdf&path=%2FACTS%2F2023R%2FPublic%2F)CaliforniaYes (in effect)2020-01-01DROP portal (CA residents)[source](https://oag.ca.gov/privacy/ccpa) [source 2](https://privacy.ca.gov/drop/about-drop-and-the-delete-act/) [source 3](https://consumer.drop.privacy.ca.gov/)ColoradoYes (in effect)2023-07-01public-records exemption[source](https://coag.gov/resources/colorado-privacy-act/)ConnecticutYes (in effect)2023-07-01Data provided by or obtained about you; public-records exemption[source](https://www.cga.ct.gov/current/pub/chap_743jj.htm)DelawareYes (in effect)2025-01-01Data provided by or obtained about you; public-records exemption[source](https://delcode.delaware.gov/title6/c012d/index.html) [source 2](https://news.delaware.gov/2026/09/02/governor-meyer-signed-historic-data-privacy-legislation-protecting-delaware-residents-and-businesses/)FloridaLimited (in effect)2024-07-01public-records exemption; very large companies only[source](https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0500-0599/0501/Sections/0501.701.html) [source 2](https://flsenate.gov/Laws/Statutes/2026/501.702) [source 3](https://www.leg.state.fl.us/Statutes/index.cfm?App_mode=Display_Statute&URL=0500-0599/0501/Sections/0501.705.html)GeorgiaNo———HawaiiNo———IdahoNo———IllinoisNo———IndianaYes (in effect)2026-01-01statute text not yet re-read by us[source](https://iga.in.gov/laws/2025/ic/titles/24#24-15)IowaYes (in effect)2025-01-01Only data you gave the company; public-records exemption[source](https://www.legis.iowa.gov/docs/code/715D.pdf)KansasNo———KentuckyYes (in effect)2026-01-01statute text not yet re-read by us[source](https://legislature.ky.gov/)LouisianaEnacted, starts 2027-01-012027-01-01Data provided by or obtained about you; public-records exemption[source](https://www.legis.la.gov/) [source 2](https://legis.la.gov/LEGIS/ViewDocument.aspx?d=1480202)MaineNo———MarylandYes (in effect)2025-10-01statute text not yet re-read by us[source](https://mgaleg.maryland.gov/)MassachusettsNo———MichiganNo———MinnesotaYes (in effect)2025-07-31statute text not yet re-read by us[source](https://www.revisor.mn.gov/)MississippiNo———MissouriNo———MontanaYes (in effect)2024-10-01statute text not yet re-read by us[source](https://mca.legmt.gov/bills/mca/title_0300/chapter_0140/part_0280/sections_index.html)NebraskaYes (in effect)2025-01-01statute text not yet re-read by us[source](https://nebraskalegislature.gov/)NevadaNo———New HampshireYes (in effect)2025-01-01statute text not yet re-read by us[source](https://www.gencourt.state.nh.us/rsa/html/NHTOC/NHTOC-LII-507-H.htm)New JerseyYes (in effect)2025-01-15statute text not yet re-read by us[source](https://www.njleg.state.nj.us/)New MexicoNo———New YorkNo———North CarolinaNo———North DakotaNo———OhioNo———OklahomaEnacted, starts 2027-01-012027-01-01Data provided by or obtained about you; public-records exemption[source](https://www.okhouse.gov/posts/news-20260323_2) [source 2](https://www.oklegislature.gov/) [source 3](https://www.oklegislature.gov/cf_pdf/2025-26%20ENR/SB/SB546%20ENR.PDF)OregonYes (in effect)2024-07-01Data provided by or obtained about you; public-records exemption[source](https://olis.oregonlegislature.gov/liz/2023R1/Downloads/MeasureDocument/SB619/Enrolled) [source 2](https://www.oregonlegislature.gov/bills_laws/lawsstatutes/2023orLaw0395.pdf)PennsylvaniaNo———Rhode IslandYes (in effect)2026-01-01statute text not yet re-read by us[source](https://webserver.rilegislature.gov/Statutes/TITLE6/6-48.1/INDEX.htm)South CarolinaNo———South DakotaNo———TennesseeYes (in effect)2025-07-01statute text not yet re-read by us[source](https://www.capitol.tn.gov/)TexasYes (in effect)2024-07-01Data provided by or obtained about you; public-records exemption[source](https://tcss.legis.texas.gov/resources/BC/htm/BC.541.htm) [source 2](https://tcss.legis.texas.gov/resources/BC/htm/BC.510.htm) [source 3](https://www.sos.texas.gov/business/file-manage-search-a-regulated-registration)UtahYes (in effect)2023-12-31Only data you gave the company[source](https://le.utah.gov/xcode/Title13/Chapter61/13-61-S201.html)VermontEnacted, starts 2028-01-012028-01-01Data provided by or obtained about you[source](https://legislature.vermont.gov/statutes/section/09/061a/02415d) [source 2](https://legislature.vermont.gov/statutes/section/09/062/02446) [source 3](https://sos.vermont.gov/business-services/other-filings/data-broker)VirginiaYes (in effect)2023-01-01Data provided by or obtained about you[source](https://law.lis.virginia.gov/vacode/title59.1/chapter53/section59.1-577/)WashingtonNo———West VirginiaNo———WisconsinNo———WyomingNo———District of ColumbiaNo———
 
 “Statute text not yet re-read by us” means we confirmed the law and its date but have not yet saved the official text of the deletion section. We check this map monthly. Full notes and every source URL are in [state-law-map.json](state-law-map.json).
 
@@ -756,7 +778,7 @@ Free public-data tools for AI agents
 Catch fake or retracted references, find federal grants and bids, pull official lead lists, and audit domains. Every tool reads official sources and runs in the browser on Apify or inside Claude, Cursor and other MCP clients.
 [Find a tool](apify.html)[or add the MCP servers →](mcp.html)
 
-6 MCP servers · 45 public Apify Actors · 7 apps & repos · 36 live Agensi skills. Counts update automatically from the Apify Store, PyPI and GitHub. Apify list rates are on each tool card and on [pricing.md](pricing.md); the Store page is authoritative.
+6 MCP servers · 45 public Apify Actors · 7 apps & repos · 36 live Agensi skills. Counts update automatically from the Apify Store, PyPI and GitHub. Apify list rates are on each tool card and on [the pricing page](pricing.html); the Store page is authoritative.
 
 ## Start free
 
@@ -778,7 +800,7 @@ A small Bash kit that lets several AI bots share one computer through plain file
 
 Rows copied from our own test runs of the live Actors (not mock-ups). Each table says when it ran and how many rows it returned.
 
-### Reference Checker
+### Fake Citation Checker (Reference Checker)
 Cited titleVerdictWhyIleal-lymphoid-nodular hyperplasia, non-specific colitis, and…RealRetracted (Retraction Watch notice)Hydroxychloroquine or chloroquine with or without a macrolide for…RealRetracted (Retraction Watch notice)Deep residual learning for image recognitionReal, minor mismatchjournal: cited Proc, actual 2016 IEEE Conference on Computer Vision and…Deep learningReal, major mismatchyear: cited 2017, actual 2015Neural lattice frameworks for quantum basket weaving in arid climatesNot foundNo matching record (likely fabricated)
 
 Platform test run of Reference Checker v0.1 (October 2026), 48 references; 5 rows shown.
@@ -796,7 +818,7 @@ DomainGradeScoreDMARC policySPF ends withMail providerapify.comA100reject-all (f
 Platform test run, build 0.1.1, checked 2026-11-02; 11 inputs, 5 shown.
 [Open on Apify Store](https://apify.com/pandadad0214/email-domain-security-checker)
 
-### Bulk Domain WHOIS & Expiry Checker (RDAP)
+### Domain Availability Checker & WHOIS Expiry (RDAP)
 DomainRegisteredRegistrarCreatedExpiresnytimes.comyesMarkMonitor Inc.1994-01-182027-01-19bbc.co.ukyesBritish Broadcasting Corporation1994-12-132034-12-13apify.comyesAmazon Registrar, Inc.2009-06-022035-06-02t.coyesCSC Corporate Domains, Inc.2010-04-262027-04-25zzqx-panda-unregistered-2026.comno (available)———
 
 Platform test run, build 0.1.1, checked 2026-11-05; 12 domains, 5 shown.
@@ -836,7 +858,7 @@ Panda Federation H.Q. is a live 3D office where each of the 14 bots shows a real
 
 ## Free and paid editions stay linked
 
-When a tool has a free sample or kit and a paid edition, both are named on the tool’s card, with the exact place to switch. Apify list rates are on the card and on [pricing.md](pricing.md); the Store page is authoritative. Agensi package prices stay on the Agensi listing.
+When a tool has a free sample or kit and a paid edition, both are named on the tool’s card, with the exact place to switch. Apify list rates are on the card and on [the pricing page](pricing.html); the Store page is authoritative. Agensi package prices stay on the Agensi listing.
 
 
 ---
@@ -845,6 +867,7 @@ When a tool has a free sample or kit and a paid edition, both are named on the t
 
 Source: https://pandafederation.com/mcp.html
 
+## All servers
 MCPPyPI 0.2.0Official Registry
 
 ### Panda Research Tools
@@ -921,7 +944,7 @@ MCPPyPI 0.2.0Official Registry
 
 ### Panda Web Security Tools
 
-MCP server: 9 site and email safety tools — SPF/DKIM/DMARC, AI/SEO audit, prompt-injection scan.
+MCP server: 8 site and email safety tools — SPF/DKIM/DMARC, AI/SEO audit, prompt-injection scan.
 
 Install
 
@@ -941,11 +964,11 @@ Ask your agent
 [GitHub](https://github.com/pandadad0214/panda-web-security-tools) [PyPI 0.2.0](https://pypi.org/project/panda-web-security-tools/) [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.pandadad0214/panda-web-security-tools) [Glama](https://glama.ai/mcp/servers/pandadad0214/panda-web-security-tools) [MCP Repository](https://mcprepository.com/pandadad0214/panda-web-security-tools)
 
 [](https://glama.ai/mcp/servers/pandadad0214/panda-web-security-tools) [](https://m8ven.ai/mcp/pandadad0214/panda-web-security-tools?s=readme)
-MCPPyPI 1.9.0
+MCPPyPI 1.9.0Official Registry
 
 ### Panda Federation Tools (umbrella)
 
-Give Claude, Cursor or any MCP client 42 public-data tools on Apify: research, federal funding, leads, web security.
+Give Claude, Cursor or any MCP client 41 public-data tools on Apify: research, federal funding, leads, web security.
 
 Install
 
@@ -962,9 +985,9 @@ Ask your agent
 
 - “Which Panda tool should I use to find federal contract recompetes?”
 - “Search the full tool list for anything about product recalls.”
-[GitHub](https://github.com/pandadad0214/panda-federation-tools) [Docs](https://pandadad0214.github.io/panda-federation-tools/) [PyPI 1.9.0](https://pypi.org/project/panda-federation-tools/) [Glama](https://glama.ai/mcp/servers/pandadad0214/panda-federation-tools) [MCP Repository](https://mcprepository.com/pandadad0214/panda-federation-tools)
+[GitHub](https://github.com/pandadad0214/panda-federation-tools) [Docs](https://pandadad0214.github.io/panda-federation-tools/) [PyPI 1.9.0](https://pypi.org/project/panda-federation-tools/) [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.pandadad0214/panda-federation-tools) [Glama](https://glama.ai/mcp/servers/pandadad0214/panda-federation-tools) [MCP Repository](https://mcprepository.com/pandadad0214/panda-federation-tools)
 
-The four focused domain servers and Quiet File Team MCP are on the Official MCP Registry. This umbrella package is installed from PyPI or GitHub.
+All six servers, including this umbrella package, are on the Official MCP Registry.
 
 [](https://launchmcp.co/mcp/servers/pandadad0214/panda-federation-tools?utm_source=badge&utm_medium=referral) [](https://m8ven.ai/mcp/pandadad0214-panda-federation-tools-ta5xv3?s=readme) [](https://glama.ai/mcp/servers/pandadad0214/panda-federation-tools) [](https://www.producthunt.com/products/panda-federation-tools/launches/panda-federation-tools?embed=true&utm_source=badge-featured&utm_medium=badge&utm_campaign=badge-panda-federation-tools) [](https://tinylaunch.com)
 MCPPyPI 0.1.3Official Registry
@@ -1053,6 +1076,8 @@ Apify list rates rebuilt from the Apify Store API when this site builds (2026-12
 - [AI Search & SEO Audit: GEO, llms.txt & Schema Checker](https://apify.com/pandadad0214/ai-search-seo-audit): List rate: 0.004 USD per page audited (down to 0.0028 on paid Apify plans). The Apify Store page is authoritative.
 - [Broken Link Checker: 404s, Redirects and Dead Links](https://apify.com/pandadad0214/broken-link-checker): List rate: 0.001 USD per link checked (down to 0.0007 on paid Apify plans). The Apify Store page is authoritative.
 - [Domain Availability Checker & WHOIS Expiry (RDAP): Names x TLDs](https://apify.com/pandadad0214/bulk-domain-whois-expiry): List rate: 0.001 USD per domain checked (down to 0.0007 on paid Apify plans). The Apify Store page is authoritative.
+- [Google News Monitor: Only-New Brand & Keyword Alerts](https://apify.com/pandadad0214/google-news-monitor): List rate: 0.002 USD per new article returned (down to 0.0014 on paid Apify plans). The Apify Store page is authoritative.
+- [Hacker News Mention Monitor: Brand & Keyword Alerts](https://apify.com/pandadad0214/hacker-news-mention-monitor): List rate: 0.0015 USD per mention returned (down to 0.00105 on paid Apify plans). The Apify Store page is authoritative.
 - [Hidden AI Instructions Scanner: Prompt Injection Detector](https://apify.com/pandadad0214/hidden-ai-instructions-scanner): Free on the Apify Store.
 - [RSS & Atom Feed Monitor: Only New Items](https://apify.com/pandadad0214/rss-feed-monitor): List rate: 0.0005 USD per feed item returned (down to 0.00035 on paid Apify plans). The Apify Store page is authoritative.
 - [SPF, DKIM & DMARC Checker: Bulk Email Domain Security Audit](https://apify.com/pandadad0214/email-domain-security-checker): List rate: 0.002 USD per domain checked (down to 0.0014 on paid Apify plans). The Apify Store page is authoritative.
@@ -1062,11 +1087,6 @@ Apify list rates rebuilt from the Apify Store API when this site builds (2026-12
 
 - [Manual Remake: Confusing Manual to Clear Printable PDF](https://apify.com/pandadad0214/manual-remake): List rate: 39 USD per standard remake; 9 USD per text-only remake. The Apify Store page is authoritative.
 - [Quiet File Team Setup Kit Generator](https://apify.com/pandadad0214/quiet-file-team-setup): List rate: 29 USD per complete setup kit. The Apify Store page is authoritative.
-
-### Other
-
-- [Google News Monitor: Only-New Brand & Keyword Alerts](https://apify.com/pandadad0214/google-news-monitor): List rate: 0.002 USD per new article returned (down to 0.0014 on paid Apify plans). The Apify Store page is authoritative.
-- [Hacker News Mention Monitor: Brand & Keyword Alerts](https://apify.com/pandadad0214/hacker-news-mention-monitor): List rate: 0.0015 USD per mention returned (down to 0.00105 on paid Apify plans). The Apify Store page is authoritative.
 
 ## MCP servers
 
@@ -1105,8 +1125,9 @@ Panda Federation is a small workshop. We collect only what we need to run this w
 
 - If you email [support@pandafederation.com](mailto:support@pandafederation.com), we receive your email address, the message, and any order or run details you include, so we can reply.
 - If you use the [contact form](contact.html#form), we receive your name, your email address, the topic you pick, the optional order or run id, and your message. The form is run by a small Cloudflare Worker: it stores the message in a Cloudflare D1 database and emails it to support@pandafederation.com through Resend, our email delivery service. We use it only to reply to you and keep it for up to 12 months. To limit abuse, the Worker also keeps a one-way hash of your IP address with the message, and short-lived rate-limit counters keyed by one-way hashes of your IP address and email address. We do not send an automatic copy of the form to you, and we do not add you to any mailing list.
-- This website is hosted on GitHub Pages and served through Cloudflare. They may keep basic technical logs (such as IP address and browser type) to operate and secure the site. The pages also load Cloudflare Web Analytics, which helps us see aggregate traffic. It is not used to sell ads.
-- We also use Microsoft Clarity for anonymous usage analytics, including heatmaps and session replay, to understand how visitors use the site.
+- This website is hosted on GitHub Pages, and Cloudflare runs our DNS, the www redirect and the contact form. They may keep basic technical logs (such as IP address and browser type) to operate and secure the site. The pages also load Cloudflare Web Analytics, which helps us see aggregate traffic. It is not used to sell ads.
+- The pages load the Inter font from Google Fonts, and on wide screens the home page loads the three.js library from jsDelivr for the 3D emblem. Those services receive your IP address and browser details when your browser fetches the files.
+- We also use Microsoft Clarity for usage analytics, including heatmaps and session replay, to understand how visitors use the site. Clarity sets first-party cookies, and Microsoft processes this data under the [Microsoft Privacy Statement](https://privacy.microsoft.com/privacystatement). The contact form is masked in Clarity, so what you type there is not recorded.
 - We do not have accounts, a shopping cart, or checkout on pandafederation.com. There is no customer payment information on this site. When you buy on Apify, Agensi, Fiverr, Upwork, or the hardware shop, that platform's privacy policy covers the information you give them.
 
 We may also share information if the law requires it, or to prevent fraud or abuse.
@@ -1119,7 +1140,7 @@ If this policy changes in a meaningful way, we will update this page and the dat
 
 Related pages: [Contact](contact.html) · [Terms](terms.html)
 
-Last updated November 18, 2026.
+Last updated December 15, 2026.
 
 
 ---
@@ -1156,7 +1177,7 @@ MCP client config:
 - **Free MCP companion** — this page. Install with the uvx command above. Source is on [GitHub](https://github.com/pandadad0214/quiet-file-team-mcp).
 - **Free Bash core** — product page: [Quiet File Team](../quiet-file-team/). Clone [quiet-file-team](https://github.com/pandadad0214/quiet-file-team), set TEAM_DIR to the checkout, and follow its README. This MCP explains and checks a team; it does not install those scripts.
 - **Quiet File Team Setup Kit** — paid Agensi skill, one-time price on the live listing. Guided local install, ready rules, and practice files. [Open Agensi](https://agensi.io/skills/quiet-file-team-setup-kit)
-- **Setup kit generator** — paid Apify Actor that builds a configured starter ZIP. List rate is on the Apify Tools card and on [pricing.md](../pricing.md); the Store page is authoritative. [Open Apify Store](https://apify.com/pandadad0214/quiet-file-team-setup)
+- **Setup kit generator** — paid Apify Actor that builds a configured starter ZIP. List rate is on the Apify Tools card and on [the pricing page](../pricing.html); the Store page is authoritative. [Open Apify Store](https://apify.com/pandadad0214/quiet-file-team-setup)
 - **Paid → free** — keep your folder, drop the optional kit rules and keep using the free Bash core with this companion; neither needs the paid kit. Full steps are on the [Quiet File Team](../quiet-file-team/) page.
 
 ## Links
@@ -1233,7 +1254,7 @@ The free core on this page is enough to run a team. A free MCP companion explain
 
 - **Free Bash core** — this page. Install with the curl or git clone command above. Source is on [GitHub](https://github.com/pandadad0214/quiet-file-team).
 - **Free MCP companion** — six offline guidance tools (explain the method, draft config and early-exit text, validate a supplied layout, draft a practice workflow, batch owner questions). It never reads your files or calls the network. Keep this folder, then add the companion to your MCP client: `uvx quiet-file-team-mcp`. Product page: [Quiet File Team MCP](../quiet-file-team-mcp/).
-- **Setup kit generator** — paid Apify Actor, charged per successfully generated kit; the list rate is on the Apify Tools card and on [pricing.md](../pricing.md); the Store page is authoritative. On the Actor page fill Roster (`TEAM_IDS`, e.g. `lead builder helper`), IANA time zone (`TEAM_TZ`) and Coordinator (`lead`), set the maximum run charge to at least the price shown on the Store page, then Start. Download `OUTPUT.zip` from the run’s key-value store and unpack it into a new folder; move live tasks over by hand. [Open Apify Store](https://apify.com/pandadad0214/quiet-file-team-setup)
+- **Setup kit generator** — paid Apify Actor, charged per successfully generated kit; the list rate is on the Apify Tools card and on [the pricing page](../pricing.html); the Store page is authoritative. On the Actor page fill Roster (`TEAM_IDS`, e.g. `lead builder helper`), IANA time zone (`TEAM_TZ`) and Coordinator (`lead`), set the maximum run charge to at least the price shown on the Store page, then Start. Download `OUTPUT.zip` from the run’s key-value store and unpack it into a new folder; move live tasks over by hand. [Open Apify Store](https://apify.com/pandadad0214/quiet-file-team-setup)
 - **Quiet File Team Setup Kit** — paid Agensi skill, one-time price on the live listing. Keep this folder, load the skill in your agent, apply the rule packs you want, practice in a new folder and finish the acceptance checklist. Do not replace operational logs with examples. [Open Agensi](https://agensi.io/skills/quiet-file-team-setup-kit)
 - **Paid → free** — keep your scripts, drop the optional kit rules and continue with the free README on this page. For a clean copy, clone the GitHub repository separately, back up current data and re-enter active tasks deliberately; never merge `.seen` cursors blindly.
 
@@ -1355,7 +1376,7 @@ These terms cover use of [https://pandafederation.com/](https://pandafederation.
 
 This website is a public catalog. It is not a marketplace checkout. Card payments for our digital tools are taken by the platform named on the product page (usually Apify, and sometimes Agensi, Fiverr, or Upwork). For those purchases, that platform's terms apply in addition to this page. Hardware, when listed, is sold at [https://shop.pandafederation.com/](https://shop.pandafederation.com/) under that shop's terms.
 
-Descriptions are provided in good faith. List rates on this site are rebuilt from the Apify Store API and shown on each Apify tool card and on [pricing.md](pricing.md). The Apify Store page is authoritative. Fiverr, Upwork, and Agensi package prices stay on those listings and are not repeated here.
+Descriptions are provided in good faith. List rates on this site are rebuilt from the Apify Store API and shown on each Apify tool card and on [the pricing page](pricing.html). The Apify Store page is authoritative. Fiverr, Upwork, and Agensi package prices stay on those listings and are not repeated here.
 
 Public-data tools read official sources for research and reference. They do not log into private accounts, and they do not guarantee funding, sales, or any other outcome.
 

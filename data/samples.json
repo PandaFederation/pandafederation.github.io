@@ -1,7 +1,7 @@
 [
   {
     "id": "reference-checker",
-    "title": "Reference Checker",
+    "title": "Fake Citation Checker (Reference Checker)",
     "actor": "https://apify.com/pandadad0214/reference-checker",
     "source": "Platform test run of Reference Checker v0.1 (October 2026), 48 references; 5 rows shown.",
     "columns": [
@@ -152,7 +152,7 @@
   },
   {
     "id": "bulk-domain-whois-expiry",
-    "title": "Bulk Domain WHOIS & Expiry Checker (RDAP)",
+    "title": "Domain Availability Checker & WHOIS Expiry (RDAP)",
     "actor": "https://apify.com/pandadad0214/bulk-domain-whois-expiry",
     "source": "Platform test run, build 0.1.1, checked 2026-11-05; 12 domains, 5 shown.",
     "columns": [

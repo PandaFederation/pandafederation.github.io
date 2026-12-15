@@ -53,7 +53,7 @@
     },
     {
       "state": "TX",
-      "portal": "https://www.sos.texas.gov/statdoc/data-brokers.shtml",
+      "portal": "https://www.sos.texas.gov/business/file-manage-search-a-regulated-registration",
       "statute": "Tex. Bus. & Com. Code ch. 510",
       "official_text": "https://tcss.legis.texas.gov/resources/BC/htm/BC.510.htm",
       "central_deletion": false
@@ -617,7 +617,7 @@
       "official_urls": [
         "https://tcss.legis.texas.gov/resources/BC/htm/BC.541.htm",
         "https://tcss.legis.texas.gov/resources/BC/htm/BC.510.htm",
-        "https://www.sos.texas.gov/statdoc/data-brokers.shtml"
+        "https://www.sos.texas.gov/business/file-manage-search-a-regulated-registration"
       ],
       "body_verified": true,
       "pai_exemption": "yes",

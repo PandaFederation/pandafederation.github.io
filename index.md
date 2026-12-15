@@ -9,7 +9,7 @@ Free public-data tools for AI agents
 Catch fake or retracted references, find federal grants and bids, pull official lead lists, and audit domains. Every tool reads official sources and runs in the browser on Apify or inside Claude, Cursor and other MCP clients.
 [Find a tool](apify.html)[or add the MCP servers →](mcp.html)
 
-6 MCP servers · 45 public Apify Actors · 7 apps & repos · 36 live Agensi skills. Counts update automatically from the Apify Store, PyPI and GitHub. Apify list rates are on each tool card and on [pricing.md](pricing.md); the Store page is authoritative.
+6 MCP servers · 45 public Apify Actors · 7 apps & repos · 36 live Agensi skills. Counts update automatically from the Apify Store, PyPI and GitHub. Apify list rates are on each tool card and on [the pricing page](pricing.html); the Store page is authoritative.
 
 ## Start free
 
@@ -31,7 +31,7 @@ A small Bash kit that lets several AI bots share one computer through plain file
 
 Rows copied from our own test runs of the live Actors (not mock-ups). Each table says when it ran and how many rows it returned.
 
-### Reference Checker
+### Fake Citation Checker (Reference Checker)
 Cited titleVerdictWhyIleal-lymphoid-nodular hyperplasia, non-specific colitis, and…RealRetracted (Retraction Watch notice)Hydroxychloroquine or chloroquine with or without a macrolide for…RealRetracted (Retraction Watch notice)Deep residual learning for image recognitionReal, minor mismatchjournal: cited Proc, actual 2016 IEEE Conference on Computer Vision and…Deep learningReal, major mismatchyear: cited 2017, actual 2015Neural lattice frameworks for quantum basket weaving in arid climatesNot foundNo matching record (likely fabricated)
 
 Platform test run of Reference Checker v0.1 (October 2026), 48 references; 5 rows shown.
@@ -49,7 +49,7 @@ DomainGradeScoreDMARC policySPF ends withMail providerapify.comA100reject-all (f
 Platform test run, build 0.1.1, checked 2026-11-02; 11 inputs, 5 shown.
 [Open on Apify Store](https://apify.com/pandadad0214/email-domain-security-checker)
 
-### Bulk Domain WHOIS & Expiry Checker (RDAP)
+### Domain Availability Checker & WHOIS Expiry (RDAP)
 DomainRegisteredRegistrarCreatedExpiresnytimes.comyesMarkMonitor Inc.1994-01-182027-01-19bbc.co.ukyesBritish Broadcasting Corporation1994-12-132034-12-13apify.comyesAmazon Registrar, Inc.2009-06-022035-06-02t.coyesCSC Corporate Domains, Inc.2010-04-262027-04-25zzqx-panda-unregistered-2026.comno (available)———
 
 Platform test run, build 0.1.1, checked 2026-11-05; 12 domains, 5 shown.
@@ -89,4 +89,4 @@ Panda Federation H.Q. is a live 3D office where each of the 14 bots shows a real
 
 ## Free and paid editions stay linked
 
-When a tool has a free sample or kit and a paid edition, both are named on the tool’s card, with the exact place to switch. Apify list rates are on the card and on [pricing.md](pricing.md); the Store page is authoritative. Agensi package prices stay on the Agensi listing.
+When a tool has a free sample or kit and a paid edition, both are named on the tool’s card, with the exact place to switch. Apify list rates are on the card and on [the pricing page](pricing.html); the Store page is authoritative. Agensi package prices stay on the Agensi listing.

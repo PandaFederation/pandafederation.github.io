@@ -22,11 +22,11 @@
   },
   "counts": {
     "focused_mcp_servers": 4,
-    "focused_tools": 42,
+    "focused_tools": 41,
     "research": 8,
     "public_funding": 10,
     "leads": 15,
-    "web_security": 9,
+    "web_security": 8,
     "quiet_file_team_mcp": 6,
     "apify_actors_public": 45,
     "apps_and_repos": 7
@@ -351,7 +351,7 @@
     {
       "id": "panda-web-security-tools",
       "name": "Panda Web Security Tools",
-      "tool_count": 9,
+      "tool_count": 8,
       "description": "7 site and email safety tools: SPF/DKIM/DMARC, AI/SEO audit, hidden-AI scanner, domain WHOIS/expiry, broken links, website change monitor and RSS feed monitor.",
       "repo": "https://github.com/pandadad0214/panda-web-security-tools",
       "homepage": "https://pandadad0214.github.io/panda-federation-tools/",
@@ -428,8 +428,8 @@
     {
       "id": "panda-federation-tools",
       "name": "Panda Federation Tools (umbrella)",
-      "tool_count": 40,
-      "description": "Index package for all 40 public-data tools across the four focused servers. Prefer a focused server unless an older config still loads the umbrella.",
+      "tool_count": 41,
+      "description": "Index package for all 41 public-data tools across the four focused servers. Prefer a focused server unless an older config still loads the umbrella.",
       "repo": "https://github.com/pandadad0214/panda-federation-tools",
       "homepage": "https://pandadad0214.github.io/panda-federation-tools/",
       "pypi": "https://pypi.org/project/panda-federation-tools/",
@@ -827,6 +827,20 @@
       "description": "Watch many RSS, Atom or JSON feeds (or websites, with feed autodiscovery) and get only the items that are new since the last run.",
       "family": "security",
       "url": "https://apify.com/pandadad0214/rss-feed-monitor"
+    },
+    {
+      "id": "google-news-monitor",
+      "title": "Google News Monitor: Only-New Brand & Keyword Alerts",
+      "description": "Get only the new Google News articles about your brand, competitors or topics, with syndicated copies folded into one row and real publisher URLs.",
+      "family": "security",
+      "url": "https://apify.com/pandadad0214/google-news-monitor"
+    },
+    {
+      "id": "hacker-news-mention-monitor",
+      "title": "Hacker News Mention Monitor: Brand & Keyword Alerts",
+      "description": "Get only the new Hacker News stories and comments that mention your brand, product, competitors or domain, each match checked in the item's own text.",
+      "family": "security",
+      "url": "https://apify.com/pandadad0214/hacker-news-mention-monitor"
     }
   ],
   "apps": [

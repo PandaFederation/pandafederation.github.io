@@ -126,13 +126,13 @@
     {
       "id": "panda-federation-tools",
       "name": "Panda Federation Tools (umbrella)",
-      "blurb": "Give Claude, Cursor or any MCP client 40 public-data tools on Apify: research, federal funding, leads, web security.",
+      "blurb": "Give Claude, Cursor or any MCP client 42 public-data tools on Apify: research, federal funding, leads, web security.",
       "repo": "https://github.com/pandadad0214/panda-federation-tools",
       "homepage": "https://pandadad0214.github.io/panda-federation-tools/",
       "pypi": "https://pypi.org/project/panda-federation-tools/",
       "pypi_version": "1.8.0",
       "registry_name": null,
-      "registry_note": "The four focused domain servers are on the Official MCP Registry. A registry record for this umbrella package was not returned by a name search on 2026-11-09.",
+      "registry_note": "Listed on the Official MCP Registry as io.github.pandadad0214/panda-federation-tools (checked 2026-12-15).",
       "listings": {
         "glama": "https://glama.ai/mcp/servers/pandadad0214/panda-federation-tools",
         "mcprepository": "https://mcprepository.com/pandadad0214/panda-federation-tools"
@@ -667,7 +667,7 @@
   "books": {
     "status": "coming_soon",
     "store_urls": [],
-    "note": "No published book or Amazon/KDP product URL was found in /workspace scribe or Gatewalkers material on 2026-11-09. Titles below are from the in-progress Spiral Saga work; no store links are invented.",
+    "note": "No published book or Amazon/KDP product URL existed on 2026-11-09. Titles below are from the in-progress Spiral Saga work; no store links are invented.",
     "works": [
       {
         "title": "Spiral Saga",
@@ -1043,7 +1043,7 @@
   },
   "gaps": [
     "No published book / Amazon / KDP URLs.",
-    "Official MCP Registry has no record (by name search) for the umbrella panda-federation-tools package or for quiet-file-team-mcp. The four focused servers are listed.",
+    "All six servers (four focused, the umbrella panda-federation-tools and quiet-file-team-mcp) are on the Official MCP Registry (checked 2026-12-15).",
     "PyPI packages exist for the four focused servers and the umbrella; not for quiet-file-team-mcp.",
     "cursor.directory: only panda-public-funding-tools is included as a live plugin URL from earlier notes. The umbrella listing was unpublished / scan-failed; quiet-file-team-mcp was still pending a security scan. Other focused plugin URLs were not independently confirmed this session (directory returned 429 from the box).",
     "www.uneed.best/tool/quiet-file-team-mcp redirected to a category page (waiting-line / not yet a stable public tool URL) — omitted.",
@@ -1053,7 +1053,7 @@
     "h1b-lca-sponsor-leads had an empty Store description in the catalog API; site blurb is taken from the public title and official DOL source framing only."
   ],
   "snippet_rollout": {
-    "file": "/workspace/promo/federation-site-snippet.md",
+    "file": "federation-site-snippet.md (team notes, not published)",
     "pushed_to_repos": false,
     "candidate_repos": [
       "panda-research-tools",

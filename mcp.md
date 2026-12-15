@@ -2,6 +2,7 @@
 
 Source: https://pandafederation.com/mcp.html
 
+## All servers
 MCPPyPI 0.2.0Official Registry
 
 ### Panda Research Tools
@@ -78,7 +79,7 @@ MCPPyPI 0.2.0Official Registry
 
 ### Panda Web Security Tools
 
-MCP server: 9 site and email safety tools — SPF/DKIM/DMARC, AI/SEO audit, prompt-injection scan.
+MCP server: 8 site and email safety tools — SPF/DKIM/DMARC, AI/SEO audit, prompt-injection scan.
 
 Install
 
@@ -98,11 +99,11 @@ Ask your agent
 [GitHub](https://github.com/pandadad0214/panda-web-security-tools) [PyPI 0.2.0](https://pypi.org/project/panda-web-security-tools/) [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.pandadad0214/panda-web-security-tools) [Glama](https://glama.ai/mcp/servers/pandadad0214/panda-web-security-tools) [MCP Repository](https://mcprepository.com/pandadad0214/panda-web-security-tools)
 
 [](https://glama.ai/mcp/servers/pandadad0214/panda-web-security-tools) [](https://m8ven.ai/mcp/pandadad0214/panda-web-security-tools?s=readme)
-MCPPyPI 1.9.0
+MCPPyPI 1.9.0Official Registry
 
 ### Panda Federation Tools (umbrella)
 
-Give Claude, Cursor or any MCP client 42 public-data tools on Apify: research, federal funding, leads, web security.
+Give Claude, Cursor or any MCP client 41 public-data tools on Apify: research, federal funding, leads, web security.
 
 Install
 
@@ -119,9 +120,9 @@ Ask your agent
 
 - “Which Panda tool should I use to find federal contract recompetes?”
 - “Search the full tool list for anything about product recalls.”
-[GitHub](https://github.com/pandadad0214/panda-federation-tools) [Docs](https://pandadad0214.github.io/panda-federation-tools/) [PyPI 1.9.0](https://pypi.org/project/panda-federation-tools/) [Glama](https://glama.ai/mcp/servers/pandadad0214/panda-federation-tools) [MCP Repository](https://mcprepository.com/pandadad0214/panda-federation-tools)
+[GitHub](https://github.com/pandadad0214/panda-federation-tools) [Docs](https://pandadad0214.github.io/panda-federation-tools/) [PyPI 1.9.0](https://pypi.org/project/panda-federation-tools/) [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.pandadad0214/panda-federation-tools) [Glama](https://glama.ai/mcp/servers/pandadad0214/panda-federation-tools) [MCP Repository](https://mcprepository.com/pandadad0214/panda-federation-tools)
 
-The four focused domain servers and Quiet File Team MCP are on the Official MCP Registry. This umbrella package is installed from PyPI or GitHub.
+All six servers, including this umbrella package, are on the Official MCP Registry.
 
 [](https://launchmcp.co/mcp/servers/pandadad0214/panda-federation-tools?utm_source=badge&utm_medium=referral) [](https://m8ven.ai/mcp/pandadad0214-panda-federation-tools-ta5xv3?s=readme) [](https://glama.ai/mcp/servers/pandadad0214/panda-federation-tools) [](https://www.producthunt.com/products/panda-federation-tools/launches/panda-federation-tools?embed=true&utm_source=badge-featured&utm_medium=badge&utm_campaign=badge-panda-federation-tools) [](https://tinylaunch.com)
 MCPPyPI 0.1.3Official Registry

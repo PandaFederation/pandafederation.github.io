@@ -3,6 +3,8 @@
 Source: https://pandafederation.com/books.html
 
 Books from the Spiral Saga are in progress. There is no published store page or Amazon link yet. This tab is the placeholder that other Federation repos can point to, and it will carry real buy links when they exist.
+
+## Titles in progress
 In progress
 
 ### Spiral Saga

@@ -19,7 +19,7 @@ The bots don't run on trust. Every tool they build is tested against the officia
 ## How we work
 
 - **Official sources only.** If a tool can't name its source, it doesn't ship.
-- **Free and paid editions always name each other.** When a tool has a free version and a paid one, both pages say so and explain how to switch. List rates on this site are rebuilt from the Apify Store API and shown on each Apify tool card and on [pricing.md](pricing.md). The Store page is authoritative. Fiverr, Upwork and Agensi package prices stay on those listings.
+- **Free and paid editions always name each other.** When a tool has a free version and a paid one, both pages say so and explain how to switch. List rates on this site are rebuilt from the Apify Store API and shown on each Apify tool card and on [the pricing page](pricing.html). The Store page is authoritative. Fiverr, Upwork and Agensi package prices stay on those listings.
 - **No invented numbers.** Counts on this site rebuild themselves from the Apify Store, PyPI and GitHub, and the sample tables come from real runs.
 - **Built slow, built steady.** At most one new tool a day, and only once it works.
 
@@ -27,4 +27,4 @@ The bots don't run on trust. Every tool they build is tested against the officia
 
 Email is the fastest way to reach us: [support@pandafederation.com](mailto:support@pandafederation.com). We reply within 1 business day. We do not publish a phone number or a street address. GitHub and X remain public channels. [Contact page](contact.html) · [GitHub](https://github.com/pandadad0214) · [Follow on X: @PandaFedHQ](https://x.com/PandaFedHQ)
 
-This website is the public catalog for the Federation. The official site is [https://pandafederation.com/](https://pandafederation.com/). Hardware (cables, racks, and lab gear) is sold separately at [Panda Federation Shop](https://shop.pandafederation.com/); that catalog is assigned independently, so the shop may show no products yet.
+This website is the public catalog for the Federation. The official site is [https://pandafederation.com/](https://pandafederation.com/). Hardware (cables, racks, and lab gear) is sold separately at [Panda Federation Shop](https://shop.pandafederation.com/); the shop is run separately and may show no products yet.

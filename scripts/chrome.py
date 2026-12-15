@@ -31,7 +31,7 @@ FOOT_LINKS = [
     ("whats-new/", "What&#39;s New"),
     ("feed.xml", "Atom feed"),
     ("llms.txt", "llms.txt"),
-    ("pricing.md", "Pricing"),
+    ("pricing.html", "Pricing"),
     ("books.html", "Books"),
     ("about.html", "About"),
     ("contact.html", "Contact"),
@@ -54,6 +54,10 @@ CLARITY = """<script type="text/javascript">
 
 
 def _prefix(path):
+    # 404.html is served at any missing path (for example /a/b/c), so its links
+    # must be root-absolute or the nested 404 page loses its CSS and nav.
+    if path == "404.html":
+        return "/"
     depth = path.count("/")
     return "../" * depth
 

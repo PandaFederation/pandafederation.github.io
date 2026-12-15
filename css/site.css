@@ -364,3 +364,9 @@ pre.snippet, .card pre { background: #0b1220; border: 1px solid var(--line); bor
 .contact-form .form-status.ok { color: var(--accent); }
 .contact-form .form-status.bad { color: #fca5a5; }
 .contact-form .cf-trap { position: absolute; left: -10000px; width: 1px; height: 1px; opacity: 0; }
+
+/* Screen-reader-only text (keeps heading order h1 > h2 > h3 without changing the look). */
+.visually-hidden { position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+
+/* Grid items default to min-width:auto, so a wide sample table pushed the home page past the screen on phones. */
+.samples > *, .grid > *, .flagships > * { min-width: 0; }
