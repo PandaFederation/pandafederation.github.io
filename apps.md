@@ -59,7 +59,7 @@ App
 
 ### Panda Federation H.Q.
 
-Live 3D office for the 14-bot Panda Federation team, with real-time status chips. Four floors: Office (desks grouped by team, including a Credit Repair desk in Family Office), Rec Deck (café, pool with diving board, tennis, game room, TV lounge), and Residences A and B (14 themed apartments). Vite + Three.js on a Cloudflare Worker.
+Live 3D office for the 14-bot Panda Federation team, with real-time status chips. Four floors: Office (desks grouped by team), Rec Deck (café, pool with diving board, tennis, game room, TV lounge), and Residences A and B (14 themed apartments). Vite + Three.js on a Cloudflare Worker.
 [GitHub](https://github.com/pandadad0214/panda-federation-hq) [Live demo (login required)](https://panda-federation-hq.pandafederation.workers.dev) [DevHunt](https://devhunt.org/tool/panda-federation-hq) [AlternativeTo](https://alternativeto.net/software/panda-federation-h-q)
 
 [](https://alternativeto.net/software/panda-federation-h-q/about/?utm_source=badge&utm_medium=referral) [](https://devhunt.org/tool/panda-federation-hq)
@@ -69,5 +69,3 @@ App
 
 Sovereign local-first AI companion with identity, memory, and adaptive prosody.
 [GitHub](https://github.com/pandadad0214/Spirit_Panda)
-
-Planned, not shipped yet: [Orchid Panda](https://github.com/pandadad0214/Orchid_Panda) and [Mythical Panda](https://github.com/pandadad0214/Mythical_Panda) (placeholder repos, no code). They will get cards when they have a first release.

@@ -4,7 +4,7 @@
   "source": "Panda Federation public catalog. Tool counts come from this file, not from page copy.",
   "site": {
     "name": "Panda Federation",
-    "description": "Free public-data tools for AI agents: check references, find federal grants and bids, pull official lead lists and audit domains. On Apify and as MCP servers.",
+    "description": "Public-data tools for AI agents, free to install and pay per result on Apify: check references, find federal grants and bids, pull official lead lists and audit domains. On Apify and as MCP servers.",
     "url": "https://pandafederation.com/",
     "links": {
       "github": "https://github.com/pandadad0214",
@@ -895,7 +895,7 @@
     {
       "id": "panda-federation-hq",
       "name": "Panda Federation H.Q.",
-      "description": "Live 3D office for the 14-bot Panda Federation team, with real-time status chips. Four floors: Office (desks grouped by team, including a Credit Repair desk in Family Office), Rec Deck (café, pool with diving board, tennis, game room, TV lounge), and Residences A and B (14 themed apartments). Vite + Three.js on a Cloudflare Worker.",
+      "description": "Live 3D office for the 14-bot Panda Federation team, with real-time status chips. Four floors: Office (desks grouped by team), Rec Deck (café, pool with diving board, tennis, game room, TV lounge), and Residences A and B (14 themed apartments). Vite + Three.js on a Cloudflare Worker.",
       "repo": "https://github.com/pandadad0214/panda-federation-hq",
       "homepage": "https://panda-federation-hq.pandafederation.workers.dev",
       "listings": {
@@ -983,16 +983,5 @@
       ]
     }
   ],
-  "planned_modules": [
-    {
-      "id": "Orchid_Panda",
-      "repo": "https://github.com/pandadad0214/Orchid_Panda",
-      "status": "placeholder, no code"
-    },
-    {
-      "id": "Mythical_Panda",
-      "repo": "https://github.com/pandadad0214/Mythical_Panda",
-      "status": "placeholder, no code"
-    }
-  ]
+  "planned_modules": []
 }
