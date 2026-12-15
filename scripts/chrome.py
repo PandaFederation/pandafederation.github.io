@@ -125,7 +125,8 @@ def run(get, read, write, warn, values, actors):
             f'<link rel="alternate" type="text/plain" href="{llms_href}" title="llms.txt">\n'
             f'<link rel="describedby" href="{llms_href}">\n'
             + md_link +
-            f'<link rel="ai-catalog" href="{pre}.well-known/ai-catalog.json" type="application/ai-catalog+json">'
+            f'<link rel="ai-catalog" href="{pre}.well-known/ai-catalog.json" type="application/ai-catalog+json">\n'
+            f'<link rel="ard" href="{pre}.well-known/ard.json" type="application/json">'
         )
         s2 = re.sub(r"\n?<!-- agent-discovery -->.*?<!-- /agent-discovery -->", "", s2, flags=re.S)
         s2 = re.sub(

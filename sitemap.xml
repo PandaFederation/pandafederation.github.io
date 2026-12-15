@@ -30,7 +30,8 @@
   <url><loc>https://pandafederation.com/terms.html</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://pandafederation.com/terms.md</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://pandafederation.com/.well-known/ai-catalog.json</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://pandafederation.com/.well-known/webmcp.json</loc><lastmod>2026-11-11</lastmod></url>
+  <url><loc>https://pandafederation.com/.well-known/ard.json</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://pandafederation.com/.well-known/webmcp.json</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://pandafederation.com/data-broker-removal/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://pandafederation.com/data-broker-removal/guide.md</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://pandafederation.com/data-broker-removal/index.md</loc><lastmod>2026-12-15</lastmod></url>

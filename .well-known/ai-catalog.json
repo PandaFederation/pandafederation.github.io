@@ -1,5 +1,5 @@
 {
-  "specVersion": "1.0",
+  "specVersion": "0.9",
   "host": {
     "displayName": "Panda Federation",
     "identifier": "pandafederation.com",
@@ -83,7 +83,7 @@
       "displayName": "Panda Web Security Tools",
       "type": "application/json",
       "url": "https://registry.modelcontextprotocol.io/v0/servers/io.github.pandadad0214%2Fpanda-web-security-tools/versions/latest",
-      "description": "7 site and email safety tools: SPF/DKIM/DMARC, AI/SEO audit, hidden-AI scanner, domain WHOIS/expiry, broken links, website change monitor and RSS feed monitor.",
+      "description": "8 site and email safety tools: SPF/DKIM/DMARC, AI/SEO audit, hidden-AI scanner, domain WHOIS/expiry, broken links, website change monitor, RSS feed monitor and Hacker News mention monitor.",
       "tags": [
         "mcp",
         "local",

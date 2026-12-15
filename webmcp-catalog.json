@@ -4,7 +4,7 @@
   "source": "Panda Federation public catalog. Tool counts come from this file, not from page copy.",
   "site": {
     "name": "Panda Federation",
-    "description": "Public-data tools for AI agents, free to install and pay per result on Apify: check references, find federal grants and bids, pull official lead lists and audit domains. On Apify and as MCP servers.",
+    "description": "Public-data tools for AI agents, free to install and pay per result on Apify: check references, find grants and bids, pull lead lists and audit domains.",
     "url": "https://pandafederation.com/",
     "links": {
       "github": "https://github.com/pandadad0214",
@@ -352,7 +352,7 @@
       "id": "panda-web-security-tools",
       "name": "Panda Web Security Tools",
       "tool_count": 8,
-      "description": "7 site and email safety tools: SPF/DKIM/DMARC, AI/SEO audit, hidden-AI scanner, domain WHOIS/expiry, broken links, website change monitor and RSS feed monitor.",
+      "description": "8 site and email safety tools: SPF/DKIM/DMARC, AI/SEO audit, hidden-AI scanner, domain WHOIS/expiry, broken links, website change monitor, RSS feed monitor and Hacker News mention monitor.",
       "repo": "https://github.com/pandadad0214/panda-web-security-tools",
       "homepage": "https://pandadad0214.github.io/panda-federation-tools/",
       "pypi": "https://pypi.org/project/panda-web-security-tools/",
@@ -401,6 +401,13 @@
           "description": "Check whether domains have SPF, DKIM, DMARC, MTA-STS and BIMI set up correctly.",
           "apify": "https://apify.com/pandadad0214/email-domain-security-checker",
           "url": "https://apify.com/pandadad0214/email-domain-security-checker"
+        },
+        {
+          "name": "hacker_news_mention_monitor",
+          "title": "Hacker News Mention Monitor",
+          "description": "Get only the new Hacker News stories and comments that mention your brand, product, competitors or domain, each match checked in the item's own text.",
+          "apify": "https://apify.com/pandadad0214/hacker-news-mention-monitor",
+          "url": "https://apify.com/pandadad0214/hacker-news-mention-monitor"
         },
         {
           "name": "hidden_ai_instructions_scanner",

@@ -157,6 +157,7 @@ def write_pricing_html(read, write) -> bool:
         "<link rel=\"describedby\" href=\"llms.txt\">\n"
         "<link rel=\"alternate\" type=\"text/markdown\" href=\"pricing.md\">\n"
         "<link rel=\"ai-catalog\" href=\".well-known/ai-catalog.json\" type=\"application/ai-catalog+json\">\n"
+        "<link rel=\"ard\" href=\".well-known/ard.json\" type=\"application/json\">\n"
         "<!-- /agent-discovery -->\n"
     )
     page = shell(

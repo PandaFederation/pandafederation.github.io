@@ -1,0 +1,207 @@
+{
+  "host": {
+    "displayName": "Panda Federation",
+    "identifier": "pandafederation.com",
+    "documentationUrl": "https://pandafederation.com/llms.txt"
+  },
+  "entries": [
+    {
+      "identifier": "urn:air:pandafederation.com:mcp:panda-research-tools",
+      "displayName": "Panda Research Tools",
+      "type": "application/json",
+      "url": "https://registry.modelcontextprotocol.io/v0/servers/io.github.pandadad0214%2Fpanda-research-tools/versions/latest",
+      "description": "8 research-integrity tools: citation checks, OpenAlex and literature search, PubMed evidence tables, experts, PDF tables, Wayback snapshots and topic trends.",
+      "tags": [
+        "mcp",
+        "local",
+        "stdio"
+      ],
+      "capabilities": [
+        "citation_formatter",
+        "literature_search",
+        "pdf_table_extractor",
+        "pubmed_evidence_table",
+        "reference_checker",
+        "researcher_expert_finder",
+        "wayback_snapshot_finder",
+        "topic_trends_tracker"
+      ],
+      "representativeQueries": [
+        "check whether these references and DOIs are real and not retracted",
+        "find peer-reviewed papers on a topic with citation counts",
+        "build a PubMed evidence table for a clinical question",
+        "format these DOIs as APA citations"
+      ],
+      "version": "0.2.0",
+      "metadata": {
+        "publisher": "pandafederation.com",
+        "install": "uvx --from panda-federation-tools panda-research-tools",
+        "homepage": "https://pandadad0214.github.io/panda-federation-tools/"
+      }
+    },
+    {
+      "identifier": "urn:air:pandafederation.com:mcp:panda-public-funding-tools",
+      "displayName": "Panda Public Funding Tools",
+      "type": "application/json",
+      "url": "https://registry.modelcontextprotocol.io/v0/servers/io.github.pandadad0214%2Fpanda-public-funding-tools/versions/latest",
+      "description": "10 public-funding tools: grants, contracts, SAM.gov bids, SBIR/STTR, SEC financials, clinical trials, Federal Register, recalls, VIN decode and EU tenders.",
+      "tags": [
+        "mcp",
+        "local",
+        "stdio"
+      ],
+      "capabilities": [
+        "clinical_trial_leads",
+        "federal_contract_finder",
+        "federal_register_monitor",
+        "grants_finder",
+        "product_recall_monitor",
+        "sbir_sttr_topic_radar",
+        "sec_financials_excel",
+        "vin_decoder_recalls",
+        "sam_gov_opportunities",
+        "eu_ted_tenders"
+      ],
+      "representativeQueries": [
+        "find open federal grants for a small nonprofit",
+        "list open SAM.gov bids for my NAICS code",
+        "which federal contracts in my industry are ending soon",
+        "get annual SEC financials for a US-listed company"
+      ],
+      "version": "0.2.0",
+      "metadata": {
+        "publisher": "pandafederation.com",
+        "install": "uvx --from panda-federation-tools panda-public-funding-tools",
+        "homepage": "https://pandadad0214.github.io/panda-federation-tools/"
+      }
+    },
+    {
+      "identifier": "urn:air:pandafederation.com:mcp:panda-leads-tools",
+      "displayName": "Panda Leads Tools",
+      "type": "application/json",
+      "url": "https://registry.modelcontextprotocol.io/v0/servers/io.github.pandadad0214%2Fpanda-leads-tools/versions/latest",
+      "description": "15 public lead tools: NPI, podcasts, local businesses, hiring, enrichment, teams, trucking, IRS nonprofits, building permits, new Florida, Texas, New York and Colorado businesses, H-1B sponsors and French companies.",
+      "tags": [
+        "mcp",
+        "local",
+        "stdio"
+      ],
+      "capabilities": [
+        "building_permit_leads",
+        "company_hiring_signals",
+        "company_team_finder",
+        "company_website_enricher",
+        "colorado_new_business_leads",
+        "florida_new_business_leads",
+        "france_company_leads",
+        "h1b_lca_sponsor_leads",
+        "local_business_leads",
+        "new_york_new_business_leads",
+        "nonprofit_leads_irs",
+        "npi_provider_lists",
+        "podcast_leads_finder",
+        "texas_new_business_leads",
+        "trucking_company_leads"
+      ],
+      "representativeQueries": [
+        "list new LLCs formed in Florida this week",
+        "build a list of healthcare providers from the NPI registry",
+        "find trucking companies from FMCSA data",
+        "find local businesses of a type in a city"
+      ],
+      "version": "0.2.0",
+      "metadata": {
+        "publisher": "pandafederation.com",
+        "install": "uvx --from panda-federation-tools panda-leads-tools",
+        "homepage": "https://pandadad0214.github.io/panda-federation-tools/"
+      }
+    },
+    {
+      "identifier": "urn:air:pandafederation.com:mcp:panda-web-security-tools",
+      "displayName": "Panda Web Security Tools",
+      "type": "application/json",
+      "url": "https://registry.modelcontextprotocol.io/v0/servers/io.github.pandadad0214%2Fpanda-web-security-tools/versions/latest",
+      "description": "8 site and email safety tools: SPF/DKIM/DMARC, AI/SEO audit, hidden-AI scanner, domain WHOIS/expiry, broken links, website change monitor, RSS feed monitor and Hacker News mention monitor.",
+      "tags": [
+        "mcp",
+        "local",
+        "stdio"
+      ],
+      "capabilities": [
+        "ai_search_seo_audit",
+        "broken_link_checker",
+        "bulk_domain_whois_expiry",
+        "email_domain_security_checker",
+        "hacker_news_mention_monitor",
+        "hidden_ai_instructions_scanner",
+        "rss_feed_monitor",
+        "website_change_monitor"
+      ],
+      "representativeQueries": [
+        "check SPF, DKIM and DMARC for my domains",
+        "find broken links on my website",
+        "scan a web page for hidden instructions aimed at AI agents",
+        "alert me to new Hacker News mentions of my brand"
+      ],
+      "version": "0.2.0",
+      "metadata": {
+        "publisher": "pandafederation.com",
+        "install": "uvx --from panda-federation-tools panda-web-security-tools",
+        "homepage": "https://pandadad0214.github.io/panda-federation-tools/"
+      }
+    },
+    {
+      "identifier": "urn:air:pandafederation.com:mcp:panda-federation-tools",
+      "displayName": "Panda Federation Tools (umbrella)",
+      "type": "application/json",
+      "url": "https://registry.modelcontextprotocol.io/v0/servers/io.github.pandadad0214%2Fpanda-federation-tools/versions/latest",
+      "description": "Index package for all 41 public-data tools across the four focused servers. Prefer a focused server unless an older config still loads the umbrella.",
+      "tags": [
+        "mcp",
+        "local",
+        "stdio"
+      ],
+      "representativeQueries": [
+        "install one MCP server with public-data tools for grants, leads, research and web security",
+        "find an MCP server for official US public data"
+      ],
+      "version": "1.9.0",
+      "metadata": {
+        "publisher": "pandafederation.com",
+        "install": "uvx panda-federation-tools",
+        "homepage": "https://pandadad0214.github.io/panda-federation-tools/"
+      }
+    },
+    {
+      "identifier": "urn:air:pandafederation.com:mcp:quiet-file-team-mcp",
+      "displayName": "Quiet File Team MCP",
+      "type": "application/json",
+      "url": "https://registry.modelcontextprotocol.io/v0/servers/io.github.pandadad0214%2Fquiet-file-team-mcp/versions/latest",
+      "description": "Six free offline MCP tools that explain, configure and check a Quiet File Team. No network calls, no paid APIs, no disk reads of your machine.",
+      "tags": [
+        "mcp",
+        "local",
+        "stdio"
+      ],
+      "capabilities": [
+        "explain_method",
+        "generate_team_config",
+        "generate_early_exit",
+        "validate_layout_manifest",
+        "draft_workflow",
+        "draft_owner_batch"
+      ],
+      "representativeQueries": [
+        "explain how several local AI bots can share one computer through files",
+        "generate a safe team config for local AI bots",
+        "check a Quiet File Team folder layout against the expected layout"
+      ],
+      "version": "0.1.3",
+      "metadata": {
+        "publisher": "pandafederation.com",
+        "install": "uvx quiet-file-team-mcp",
+        "homepage": "https://pandafederation.com/quiet-file-team-mcp/"
+      }
+    }
+  ]
+}

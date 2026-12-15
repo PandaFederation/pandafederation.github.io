@@ -9,7 +9,7 @@
   },
   "brand": {
     "name": "Panda Federation",
-    "tagline": "Public-data tools for AI agents, free to install and pay per result on Apify: check references, find federal grants and bids, pull official lead lists and audit domains. On Apify and as MCP servers.",
+    "tagline": "Public-data tools for AI agents, free to install and pay per result on Apify: check references, find grants and bids, pull lead lists and audit domains.",
     "services_tagline": "Self-healing data tools, human-checked results.",
     "github": "https://github.com/pandadad0214",
     "x": "https://x.com/PandaFedHQ",
@@ -104,7 +104,7 @@
     {
       "id": "panda-web-security-tools",
       "name": "Panda Web Security Tools",
-      "blurb": "MCP server: 7 site and email safety tools — SPF/DKIM/DMARC, AI/SEO audit, prompt-injection scan, RSS.",
+      "blurb": "MCP server: 8 site and email safety tools — SPF/DKIM/DMARC, AI/SEO audit, prompt-injection scan, RSS, Hacker News mentions.",
       "repo": "https://github.com/pandadad0214/panda-web-security-tools",
       "pypi": "https://pypi.org/project/panda-web-security-tools/",
       "pypi_version": "0.2.0",

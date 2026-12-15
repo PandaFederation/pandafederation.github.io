@@ -166,7 +166,7 @@ def run(get, read, write, warn, values, actors):
           f"and GitHub on every site build.", ""]
     L += ["This site includes read-only WebMCP tools (list_servers, list_tools, "
           "search_tools, get_install_command, get_links, list_actors, list_apps, list_editions) "
-          "when a browser exposes document.modelContext. Catalog: "
+          "when a browser exposes the WebMCP API (window.toolManager or document.modelContext). Catalog: "
           f"{SITE}/webmcp-catalog.json", ""]
     L += ["## MCP servers", ""]
     for s in servers:
@@ -263,6 +263,7 @@ def run(get, read, write, warn, values, actors):
           f"- Pricing (same list rates as the Apify cards): {SITE}/pricing.html (markdown: {SITE}/pricing.md)",
           f"- Full page markdown: {SITE}/llms-full.txt",
           f"- AI catalog: {SITE}/.well-known/ai-catalog.json",
+          f"- ARD manifest (Agentic Resource Discovery): {SITE}/.well-known/ard.json",
           f"- WebMCP manifest: {SITE}/.well-known/webmcp.json",
           f"- Inventory: {SITE}/inventory.json",
           f"- Sitemap: {SITE}/sitemap.xml",
@@ -523,6 +524,9 @@ def run(get, read, write, warn, values, actors):
     catalog_json = build_ai_catalog(values, servers)
     if write(".well-known/ai-catalog.json", json.dumps(catalog_json, indent=2, ensure_ascii=False) + "\n"):
         md_changed.append(".well-known/ai-catalog.json")
+    if write(".well-known/ard.json", json.dumps(build_ard_manifest(catalog_json, servers), indent=2,
+                                                 ensure_ascii=False) + "\n"):
+        md_changed.append(".well-known/ard.json")
 
     # ---------- sitemap (last step, so it sees pages built by earlier modules)
     urls = []
@@ -536,6 +540,7 @@ def run(get, read, write, warn, values, actors):
         f"{SITE}/llms-full.txt",
         f"{SITE}/pricing.md",
         f"{SITE}/.well-known/ai-catalog.json",
+        f"{SITE}/.well-known/ard.json",
         f"{SITE}/.well-known/webmcp.json",
     ]
     skip_md = ("README.md", "LICENSE")
@@ -848,7 +853,7 @@ def _git_lastmods(urls):
 
 
 def build_ai_catalog(values, servers):
-    # AI Catalog (https://ai-catalog.io/spec/) Level 1/2 fields: specVersion, host
+    # AI Catalog (https://ai-catalog.io/spec/, v0.9 release candidate) fields: specVersion, host
     # and entries. Our MCP servers are local (stdio via uvx), so there is no
     # remote MCP Server Card; each entry points to the server's record on the
     # Official MCP Registry, and only for servers the Registry actually lists.
@@ -874,7 +879,9 @@ def build_ai_catalog(values, servers):
             }},
         })
     return {
-        "specVersion": "1.0",
+        # AI Catalog v0.9 is the current release candidate; the spec says
+        # implementations use "0.9" until the final v1.0 is published.
+        "specVersion": "0.9",
         "host": {"displayName": "Panda Federation", "identifier": "pandafederation.com",
                  "documentationUrl": f"{SITE}/llms.txt"},
         "entries": entries,
@@ -907,4 +914,74 @@ def build_ai_catalog(values, servers):
              "url": s.get("homepage") or s.get("repo")}
             for s in servers
         ],
+    }
+
+
+# Sample questions for ARD search indexes (2-5 per entry, in plain user
+# wording). Each one must be something the server's listed tools really do.
+ARD_QUERIES = {
+    "panda-research-tools": [
+        "check whether these references and DOIs are real and not retracted",
+        "find peer-reviewed papers on a topic with citation counts",
+        "build a PubMed evidence table for a clinical question",
+        "format these DOIs as APA citations",
+    ],
+    "panda-public-funding-tools": [
+        "find open federal grants for a small nonprofit",
+        "list open SAM.gov bids for my NAICS code",
+        "which federal contracts in my industry are ending soon",
+        "get annual SEC financials for a US-listed company",
+    ],
+    "panda-leads-tools": [
+        "list new LLCs formed in Florida this week",
+        "build a list of healthcare providers from the NPI registry",
+        "find trucking companies from FMCSA data",
+        "find local businesses of a type in a city",
+    ],
+    "panda-web-security-tools": [
+        "check SPF, DKIM and DMARC for my domains",
+        "find broken links on my website",
+        "scan a web page for hidden instructions aimed at AI agents",
+        "alert me to new Hacker News mentions of my brand",
+    ],
+    "panda-federation-tools": [
+        "install one MCP server with public-data tools for grants, leads, research and web security",
+        "find an MCP server for official US public data",
+    ],
+    "quiet-file-team-mcp": [
+        "explain how several local AI bots can share one computer through files",
+        "generate a safe team config for local AI bots",
+        "check a Quiet File Team folder layout against the expected layout",
+    ],
+}
+
+
+def build_ard_manifest(catalog_json, servers):
+    # Agentic Resource Discovery manifest (https://agenticresourcediscovery.org/spec/),
+    # published at /.well-known/ard.json. Same entries as the AI Catalog (only
+    # servers the Official MCP Registry lists), plus representativeQueries and
+    # capabilities (the tool names each server really exposes).
+    by_id = {s["id"]: s for s in servers}
+    entries = []
+    for e in catalog_json.get("entries", []):
+        sid = e["identifier"].split(":")[-1]
+        s = by_id.get(sid, {})
+        ard = {k: e[k] for k in ("identifier", "displayName", "type", "url", "description", "tags") if k in e}
+        caps = [t["name"] for t in s.get("tools", []) if t.get("name")]
+        if caps:
+            ard["capabilities"] = caps
+        if ARD_QUERIES.get(sid):
+            ard["representativeQueries"] = ARD_QUERIES[sid]
+        if s.get("pypi_version"):
+            ard["version"] = s["pypi_version"]
+        ard["metadata"] = {
+            "publisher": "pandafederation.com",
+            "install": (s.get("install") or {}).get("uvx"),
+            "homepage": s.get("homepage") or s.get("repo"),
+        }
+        entries.append(ard)
+    return {
+        "host": {"displayName": "Panda Federation", "identifier": "pandafederation.com",
+                 "documentationUrl": f"{SITE}/llms.txt"},
+        "entries": entries,
     }

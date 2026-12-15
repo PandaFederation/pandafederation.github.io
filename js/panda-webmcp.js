@@ -6,13 +6,21 @@
  * public page: feature-detected, no-ops in ordinary browsers, never throws
  * into the console as an unhandled rejection.
  *
- * Current API (W3C Web Machine Learning CG draft, Chrome origin trial):
- *   await document.modelContext.registerTool({
- *     name, title, description, inputSchema, outputSchema, execute, annotations
- *   }, { signal })
+ * APIs supported (W3C Web Machine Learning CG draft, Chrome origin trial):
+ *   1. Draft of 14 Dec 2026 (webmcp PR #416): registration moved to
+ *      window.toolManager.registerTool({ name, execute,
+ *        naturalLanguageProperties: { title, description, inputSchema,
+ *                                     outputSchema, annotations } }, { signal })
+ *      Used first when the browser exposes it.
+ *   2. Chrome 146-160 shape: document.modelContext.registerTool({
+ *        name, title, description, inputSchema, outputSchema, execute,
+ *        annotations }, { signal })
+ *   waitForToolsUntil(promise) (Chrome 160+) is called on whichever object
+ *   has it, so agents wait for the async catalog fetch instead of reading an
+ *   empty tool list. All calls are feature-detected.
  *
  * navigator.modelContext / provideContext / unregisterTool were removed or
- * deprecated. This script only registers on document.modelContext.
+ * deprecated and are not used.
  *
  * No declarative <form toolname> markup is injected. Chrome's Declarative API
  * expects tool forms to stay visible to the user, and hidden forms with the
@@ -33,6 +41,18 @@
   var started = false;
   var registered = false;
   var thisScript = document.currentScript;
+  var settleReady = null;
+
+  var ANY_OUTPUT = { type: "object" };
+
+  function toolManager() {
+    try {
+      if (global.toolManager && typeof global.toolManager.registerTool === "function") {
+        return global.toolManager;
+      }
+    } catch (err) {}
+    return null;
+  }
 
   function modelContext() {
     try {
@@ -41,6 +61,31 @@
       }
     } catch (err) {}
     return null;
+  }
+
+  // Object that exposes waitForToolsUntil(), if any (toolManager in the
+  // 14 Dec 2026 draft, document.modelContext in Chrome 160).
+  function readinessTarget() {
+    var cands = [];
+    try { cands.push(global.toolManager); } catch (err) {}
+    try { cands.push(document.modelContext); } catch (err) {}
+    for (var i = 0; i < cands.length; i++) {
+      if (cands[i] && typeof cands[i].waitForToolsUntil === "function") return cands[i];
+    }
+    return null;
+  }
+
+  // Draft of 14 Dec 2026: descriptive fields are grouped under
+  // naturalLanguageProperties, and inputSchema/outputSchema are required.
+  function toToolManagerTool(tool) {
+    var nl = {
+      title: tool.title || tool.name,
+      description: tool.description,
+      inputSchema: tool.inputSchema || { type: "object", properties: {}, additionalProperties: false },
+      outputSchema: tool.outputSchema || ANY_OUTPUT
+    };
+    if (tool.annotations) nl.annotations = tool.annotations;
+    return { name: tool.name, naturalLanguageProperties: nl, execute: tool.execute };
   }
 
   function text(value) {
@@ -473,13 +518,14 @@
   }
 
   function registerAll(tools) {
-    var mc = modelContext();
-    if (!mc) return Promise.resolve(false);
+    var tm = toolManager();
+    var mc = tm ? null : modelContext();
+    if (!tm && !mc) return Promise.resolve(false);
     var chain = Promise.resolve();
     tools.forEach(function (tool) {
       chain = chain.then(function () {
         try {
-          return catchRegister(mc.registerTool(tool));
+          return catchRegister(tm ? tm.registerTool(toToolManagerTool(tool)) : mc.registerTool(tool));
         } catch (err) {
           return Promise.resolve();
         }
@@ -504,7 +550,8 @@
       if (registered) return Promise.resolve(true);
       return registerAll(tools);
     }
-    attempt();
+    var first = attempt();
+    if (settleReady) first.then(settleReady, settleReady);
     if (document.readyState === "loading") {
       document.addEventListener("DOMContentLoaded", function () { attempt(); });
     }
@@ -532,6 +579,18 @@
         }
       }
     }
+    // Tell browser agents that tools are still being registered (the catalog
+    // is fetched asynchronously). Settled after the first registration pass,
+    // or on any failure; Chrome also times out after about 10 seconds.
+    var rt = readinessTarget();
+    if (rt) {
+      try {
+        rt.waitForToolsUntil(new Promise(function (resolve) { settleReady = function () { resolve(); settleReady = null; }; }));
+      } catch (err) {
+        settleReady = null;
+      }
+    }
+    function giveUp() { if (settleReady) settleReady(); }
     var catalogUrl = script && script.getAttribute("data-webmcp-catalog");
     var scope = (script && script.getAttribute("data-webmcp-scope")) || "site";
     var embedded = document.getElementById("webmcp-catalog");
@@ -545,16 +604,19 @@
     } else if (catalogUrl) {
       ready = fetchCatalog(catalogUrl);
     } else {
+      giveUp();
       return;
     }
     ready.then(function (catalog) {
       boot(catalog, scope);
     }).catch(function () {
       // Catalog failed to load. Leave the page unchanged and do not throw.
+      giveUp();
     });
   }
 
   global.PandaWebMCP = {
+    toolManager: toolManager,
     modelContext: modelContext,
     buildTools: buildTools,
     boot: boot,

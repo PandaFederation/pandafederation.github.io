@@ -16,7 +16,8 @@
     "list_apps",
     "list_editions"
   ],
-  "registration": "document.modelContext.registerTool",
+  "registration": "window.toolManager.registerTool",
+  "registration_fallback": "document.modelContext.registerTool",
   "annotations": {
     "readOnlyHint": true
   },
