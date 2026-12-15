@@ -4,6 +4,10 @@ applied to every HTML page so they never drift apart."""
 import glob
 import os
 import re
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import csp  # noqa: E402
 
 SITE = "https://pandafederation.com"
 NAV = [
@@ -143,6 +147,8 @@ def run(get, read, write, warn, values, actors):
                  or re.search(r'<head[^>]*>\n', s2))
             if m and m.start() < s2.index("</head>"):
                 s2 = s2[:m.end()] + CLARITY + "\n" + s2[m.end():]
+        # Content-Security-Policy meta (hashes of this page's inline scripts).
+        s2 = csp.apply(s2)
         if write(p, s2):
             changed.append(p)
 

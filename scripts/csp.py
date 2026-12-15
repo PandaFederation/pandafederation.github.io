@@ -1,0 +1,51 @@
+"""Content-Security-Policy meta tag for every page.
+
+GitHub Pages cannot send response headers, so the policy ships as a <meta> tag
+right after <meta charset>. Inline scripts are allowed only by their SHA-256
+hash, computed from the page itself at build time, so editing an inline script
+(for example the Clarity snippet) updates the policy on the next build instead
+of silently breaking it. frame-ancestors cannot be set from a meta tag.
+"""
+import base64
+import hashlib
+import re
+
+SOURCES = [
+    ("default-src", "'self'"),
+    ("script-src", "'self' {hashes} https://static.cloudflareinsights.com https://www.clarity.ms "
+                   "https://*.clarity.ms https://cdn.jsdelivr.net"),
+    ("style-src", "'self' 'unsafe-inline' https://fonts.googleapis.com"),
+    ("font-src", "'self' https://fonts.gstatic.com"),
+    ("img-src", "'self' data: https:"),
+    ("connect-src", "'self' https://forms.pandafederation.com https://cloudflareinsights.com "
+                    "https://*.cloudflareinsights.com https://*.clarity.ms https://c.bing.com"),
+    ("frame-src", "'none'"),
+    ("object-src", "'none'"),
+    ("base-uri", "'self'"),
+    ("form-action", "'self' https://forms.pandafederation.com"),
+    ("upgrade-insecure-requests", ""),
+]
+BLOCK_RE = re.compile(r"<!-- csp -->.*?<!-- /csp -->\n?", re.S)
+INLINE_RE = re.compile(r"<script(?![^>]*\bsrc=)(?![^>]*application/ld\+json)[^>]*>(.*?)<\/script>", re.S)
+
+
+def policy(page: str) -> str:
+    bodies = INLINE_RE.findall(BLOCK_RE.sub("", page))
+    hashes = " ".join(sorted({"'sha256-" + base64.b64encode(hashlib.sha256(b.encode("utf-8")).digest()).decode() + "'"
+                              for b in bodies if b.strip()}))
+    parts = []
+    for name, val in SOURCES:
+        val = re.sub(r"\s+", " ", val.replace("{hashes}", hashes)).strip()
+        parts.append(f"{name} {val}".strip())
+    return "; ".join(parts)
+
+
+def apply(page: str) -> str:
+    """Insert or refresh the CSP + referrer-policy block after <meta charset>."""
+    page = BLOCK_RE.sub("", page)
+    m = re.search(r'<meta charset[^>]*>\n', page)
+    if not m or "</head>" not in page or m.start() > page.index("</head>"):
+        return page
+    block = ('<!-- csp --><meta http-equiv="Content-Security-Policy" content="' + policy(page) + '">\n'
+             '<meta name="referrer" content="strict-origin-when-cross-origin"><!-- /csp -->\n')
+    return page[:m.end()] + block + page[m.end():]

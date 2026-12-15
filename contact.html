@@ -2,6 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<!-- csp --><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-rYft6buOAgxcAj3d3MBz1x0P39+DqI3/7J7obnK95Y0=' https://static.cloudflareinsights.com https://www.clarity.ms https://*.clarity.ms https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://forms.pandafederation.com https://cloudflareinsights.com https://*.cloudflareinsights.com https://*.clarity.ms https://c.bing.com; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self' https://forms.pandafederation.com; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin"><!-- /csp -->
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <script type="text/javascript">
     (function(c,l,a,r,i,t,y){
@@ -105,7 +107,7 @@
 <p>We reply by email within 1 business day (Monday–Friday, Arizona time, not US holidays).</p>
 <h2 id="form">Contact form</h2>
 <p>You can also use this form. It asks for your name, your email address, a topic, an optional order or run id, and your message. It sends your message to support@pandafederation.com, and we reply to the email address you enter. We do not send an automatic copy to you. The form needs JavaScript; if it does not work for you, email us instead.</p>
-<form class="contact-form" id="contact-form" method="post" action="https://forms.pandafederation.com/contact">
+<form class="contact-form" id="contact-form" data-clarity-mask="True" method="post" action="https://forms.pandafederation.com/contact">
   <p><label for="cf-name">Name</label><br><input id="cf-name" name="name" type="text" required minlength="2" maxlength="80" autocomplete="name"></p>
   <p><label for="cf-email">Email</label><br><input id="cf-email" name="email" type="email" required maxlength="200" autocomplete="email"></p>
   <p><label for="cf-topic">Topic</label><br><select id="cf-topic" name="topic" required>
