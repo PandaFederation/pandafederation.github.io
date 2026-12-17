@@ -21,7 +21,7 @@ import html as H
 import json
 import os
 import re
-from datetime import date
+from datetime import date, datetime, timedelta, timezone
 from html.parser import HTMLParser
 
 SITE = "https://pandafederation.com"
@@ -631,7 +631,7 @@ def inject_apify_prices(html, actors, warn):
 
 
 def build_pricing_md(actors, fam, servers, values, shop_line, price_lines):
-    today = date.today().isoformat()
+    today = _az_today()
     lines = [
         "# Pricing — Panda Federation tools",
         "",
@@ -821,9 +821,60 @@ def _url_to_file(u):
     return path
 
 
+AZ = timezone(timedelta(hours=-7))  # America/Phoenix, no daylight saving
+
+# Build stamps that change every day even when the page content did not.
+# A change that only touches these dates is not a real edit for lastmod.
+_STAMP_RES = (
+    re.compile(r"(when this site builds \()\d{4}-\d{2}-\d{2}(\))"),
+    re.compile(r"(Rebuilt )\d{4}-\d{2}-\d{2}( \(Arizona time\))"),
+)
+
+
+def _az_today() -> str:
+    return datetime.now(AZ).date().isoformat()
+
+
+def _strip_stamps(text: str) -> str:
+    for rx in _STAMP_RES:
+        text = rx.sub(r"\1DATE\2", text)
+    return text
+
+
+def _az_date(iso: str) -> str:
+    return datetime.fromisoformat(iso).astimezone(AZ).date().isoformat()
+
+
+def _real_change_date(path: str) -> str | None:
+    """Arizona date of the newest commit that changed this file beyond the
+    daily build stamps. None if it cannot be determined."""
+    import subprocess
+    log = subprocess.run(["git", "log", "--format=%H %cI", "--", path],
+                         capture_output=True, text=True).stdout.split("\n")
+    entries = [line.split(" ", 1) for line in log if line.strip()]
+    if not entries:
+        return None
+    for i, (sha, iso) in enumerate(entries):
+        new = subprocess.run(["git", "show", f"{sha}:{path}"], capture_output=True).stdout
+        if i + 1 < len(entries):
+            old_sha = entries[i + 1][0]
+            prev = subprocess.run(["git", "show", f"{old_sha}:{path}"], capture_output=True)
+            old = prev.stdout if prev.returncode == 0 else b""
+        else:
+            old = b""  # file created in this commit
+        if _strip_stamps(new.decode("utf-8", "replace")) != _strip_stamps(old.decode("utf-8", "replace")):
+            return _az_date(iso)
+    # Only stamp changes in history: fall back to the oldest commit's date.
+    return _az_date(entries[-1][1])
+
+
 def _git_lastmods(urls):
-    """lastmod for each sitemap URL from git: today if the file changed in this
-    build (uncommitted), otherwise the date of the last commit that touched it.
+    """lastmod for each sitemap URL, as an Arizona (UTC-7) date.
+
+    - Unchanged file: date of the last commit that changed its content,
+      ignoring daily "rebuilt on" build stamps.
+    - File changed in this build (uncommitted) beyond those stamps: today in Arizona.
+    - File changed in this build only by a stamp: same as unchanged.
     Returns {} when git history is unavailable, so no lastmod is guessed."""
     import subprocess
     try:
@@ -836,17 +887,23 @@ def _git_lastmods(urls):
     if shallow == "true":
         return {}
     changed = {line[3:].strip().strip('"') for line in dirty.splitlines() if len(line) > 3}
-    today = date.today().isoformat()
+    today = _az_today()
     out = {}
     for u in urls:
         f = _url_to_file(u)
         if not os.path.exists(f):
             continue
         if f in changed:
-            out[u] = today
-            continue
-        d = subprocess.run(["git", "log", "-1", "--format=%cs", "--", f],
-                           capture_output=True, text=True).stdout.strip()
+            head = subprocess.run(["git", "show", f"HEAD:{f}"], capture_output=True)
+            if head.returncode != 0:
+                out[u] = today  # new file
+                continue
+            with open(f, encoding="utf-8", errors="replace") as fh:
+                now = fh.read()
+            if _strip_stamps(now) != _strip_stamps(head.stdout.decode("utf-8", "replace")):
+                out[u] = today
+                continue
+        d = _real_change_date(f)
         if d:
             out[u] = d
     return out

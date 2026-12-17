@@ -1,0 +1,57 @@
+name: Notify IndexNow
+
+# Tells IndexNow (Bing, Yandex, Seznam, Naver and other participating engines)
+# which pandafederation.com pages changed, after GitHub Pages has deployed them.
+#
+# Why two triggers: a push to main by a person runs this workflow directly.
+# When "Rebuild generated site data" pushes its own commit, that push is made
+# with the workflow token, and GitHub does not start other workflows from
+# token pushes. workflow_run after that rebuild covers those bot commits.
+# The workflow_run job does nothing unless the rebuild actually pushed a
+# commit, so a normal push is never pinged twice.
+on:
+  push:
+    branches: [main]
+  workflow_run:
+    workflows: ["Rebuild generated site data"]
+    types: [completed]
+  workflow_dispatch:
+    inputs:
+      urls:
+        description: "Optional: URLs to submit (space, comma or newline separated). Leave empty to submit every HTML page in sitemap.xml."
+        required: false
+        default: ""
+
+permissions:
+  contents: read
+
+concurrency:
+  group: indexnow-${{ github.event_name }}-${{ github.event.workflow_run.id || github.sha }}
+  cancel-in-progress: false
+
+jobs:
+  notify:
+    # Skip the push made by the rebuild bot itself (it cannot start this
+    # workflow anyway) and skip rebuild runs that failed or were cancelled.
+    if: >-
+      (github.event_name == 'push' && github.actor != 'github-actions[bot]') ||
+      (github.event_name == 'workflow_run' && github.event.workflow_run.conclusion == 'success') ||
+      github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
+        with:
+          python-version: "3.12"
+      - name: Find changed pages and notify IndexNow
+        env:
+          INDEXNOW_EVENT: ${{ github.event_name }}
+          INDEXNOW_BEFORE: ${{ github.event.before }}
+          INDEXNOW_SHA: ${{ github.sha }}
+          INDEXNOW_TRIGGER_SHA: ${{ github.event.workflow_run.head_sha }}
+          INDEXNOW_URLS: ${{ inputs.urls }}
+        run: python3 scripts/indexnow.py
