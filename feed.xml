@@ -232,11 +232,11 @@
     <summary>Hosted research subset: check citations, catch fake/retracted papers, search OpenAlex &amp; PubMed.</summary>
   </entry>
   <entry>
-    <title>New Apify Actor: Broken Link Checker: 404s, Redirects and Dead Links</title>
+    <title>New Apify Actor: Broken Link Checker &amp; Redirect Map Validator: Bulk URL Status</title>
     <link href="https://apify.com/pandadad0214/broken-link-checker"/>
-    <id>tag:pandafederation.com,2026:2163545560b014c7e265186727769f9f8530d269</id>
+    <id>tag:pandafederation.com,2026:49239698018d4b467140cb25a2b8283d3e770823</id>
     <updated>2026-11-08T15:29:02Z</updated>
-    <summary>Find broken links on a website: crawl your start pages (optional same-host follow) and check every unique http(s) link. Status, final URL, redirect and broken…</summary>
+    <summary>Use this to check a site migration redirect map or any URL list in bulk: every redirect hop, final status and a verdict per old URL (correct, works with…</summary>
   </entry>
   <entry>
     <title>New Apify Actor: EU TED Tenders: Public Procurement Notices</title>
