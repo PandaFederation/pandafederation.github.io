@@ -1,0 +1,8 @@
+com.pandafederation/panda-federation-tools
+com.pandafederation/panda-leads-tools
+com.pandafederation/panda-public-funding-tools
+com.pandafederation/panda-research-mcp
+com.pandafederation/panda-research-tools
+com.pandafederation/panda-web-security-tools
+com.pandafederation/quiet-file-team-mcp
+com.pandafederation/*
