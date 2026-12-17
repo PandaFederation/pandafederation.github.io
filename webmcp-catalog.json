@@ -383,15 +383,15 @@
         },
         {
           "name": "broken_link_checker",
-          "title": "Broken Link Checker",
-          "description": "Crawl start pages and report 404s, redirects and dead links with an Excel report.",
+          "title": "Broken Link Checker & Redirect Map Validator",
+          "description": "Check a site migration redirect map or any URL list in bulk: every redirect hop, final status and a verdict per old URL (correct, works with issues, broken) with the reason. Sitemap check, only-changed monitoring, and crawl mode for broken links.",
           "apify": "https://apify.com/pandadad0214/broken-link-checker",
           "url": "https://apify.com/pandadad0214/broken-link-checker"
         },
         {
           "name": "bulk_domain_whois_expiry",
-          "title": "Bulk Domain WHOIS & Expiry Checker",
-          "description": "Look up registrar, created and expiry dates, locks and nameservers for many domains via official RDAP.",
+          "title": "Domain Availability Checker & WHOIS Expiry",
+          "description": "Check if domain names are available across many TLDs (names x TLDs, brandable variations) or bulk-check domains: registrar, expiry date, days left. Official RDAP. Excel/CSV.",
           "apify": "https://apify.com/pandadad0214/bulk-domain-whois-expiry",
           "url": "https://apify.com/pandadad0214/bulk-domain-whois-expiry"
         },
@@ -739,8 +739,8 @@
     },
     {
       "id": "bulk-domain-whois-expiry",
-      "title": "Bulk Domain WHOIS & Expiry Checker (RDAP): Registrar & Dates",
-      "description": "Check many domains at once with official RDAP (WHOIS fallback): registrar, dates, locks and nameservers.",
+      "title": "Domain Availability Checker & WHOIS Expiry (RDAP): Names x TLDs",
+      "description": "Check if domain names are available across many TLDs (names x TLDs, brandable variations) or bulk-check domains: registrar, expiry date, days left. Official RDAP. Excel/CSV.",
       "family": "security",
       "url": "https://apify.com/pandadad0214/bulk-domain-whois-expiry"
     },
@@ -809,8 +809,8 @@
     },
     {
       "id": "broken-link-checker",
-      "title": "Broken Link Checker: 404s, Redirects and Dead Links",
-      "description": "Crawl starting pages, check unique http(s) URLs, and list status, final URL, redirects and broken links.",
+      "title": "Broken Link Checker & Redirect Map Validator: Bulk URL Status",
+      "description": "Check a site migration redirect map or any URL list in bulk: every redirect hop, final status and a verdict per old URL (correct, works with issues, broken) with the reason. Sitemap check, only-changed monitoring, and crawl mode for broken links.",
       "family": "security",
       "url": "https://apify.com/pandadad0214/broken-link-checker"
     },

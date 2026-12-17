@@ -217,9 +217,9 @@ New Florida LLCs, corporations and nonprofits from official Sunbiz daily data.
 List rate: 0.0015 USD per business returned (down to 0.00105 on paid Apify plans). The Apify Store page is authoritative.
 [Apify Store](https://apify.com/pandadad0214/florida-new-business-leads) [Agensi (free)](https://agensi.io/skills/florida-new-business-leads-new-llcs-corps-daily)security
 
-### Bulk Domain WHOIS & Expiry Checker (RDAP): Registrar & Dates
+### Domain Availability Checker & WHOIS Expiry (RDAP): Names x TLDs
 
-Check many domains at once with official RDAP (WHOIS fallback): registrar, dates, locks and nameservers.
+Check if domain names are available across many TLDs (names x TLDs, brandable variations) or bulk-check domains: registrar, expiry date, days left. Official RDAP. Excel/CSV.
 
 List rate: 0.001 USD per domain checked (down to 0.0007 on paid Apify plans). The Apify Store page is authoritative.
 [Apify Store](https://apify.com/pandadad0214/bulk-domain-whois-expiry) [Agensi (free)](https://agensi.io/skills/bulk-domain-whois-expiry-check-rdap-to-excel)leads
@@ -315,9 +315,9 @@ Search official EU TED (Tenders Electronic Daily) public procurement notices.
 List rate: 0.002 USD per notice returned (down to 0.0014 on paid Apify plans). The Apify Store page is authoritative.
 [Apify Store](https://apify.com/pandadad0214/eu-ted-tenders) [Agensi (free)](https://agensi.io/skills/eu-ted-tenders-public-procurement-notices)security
 
-### Broken Link Checker: 404s, Redirects and Dead Links
+### Broken Link Checker & Redirect Map Validator: Bulk URL Status
 
-Crawl starting pages, check unique http(s) URLs, and list status, final URL, redirects and broken links.
+Check a site migration redirect map or any URL list in bulk: every redirect hop, final status and a verdict per old URL (correct, works with issues, broken) with the reason. Sitemap check, only-changed monitoring, and crawl mode for broken links.
 
 List rate: 0.001 USD per link checked (down to 0.0007 on paid Apify plans). The Apify Store page is authoritative.
 [Apify Store](https://apify.com/pandadad0214/broken-link-checker) [Agensi (free)](https://agensi.io/skills/broken-link-checker-404s-redirects-to-excel)security
