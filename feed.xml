@@ -5,8 +5,22 @@
   <link href="https://pandafederation.com/feed.xml" rel="self"/>
   <link href="https://pandafederation.com/whats-new/"/>
   <id>https://pandafederation.com/whats-new/</id>
-  <updated>2026-12-10T15:36:18Z</updated>
+  <updated>2026-12-17T18:48:34Z</updated>
   <author><name>Panda Federation</name><uri>https://pandafederation.com/</uri></author>
+  <entry>
+    <title>panda-federation-tools v1.9.1</title>
+    <link href="https://github.com/pandadad0214/panda-federation-tools/releases/tag/v1.9.1"/>
+    <id>tag:pandafederation.com,2026:8ca2f368d9414181fae59d536120248eb9b0235c</id>
+    <updated>2026-12-17T18:48:34Z</updated>
+    <summary>Give Claude, Cursor or any MCP client 40 public-data tools on Apify: research, public funding, leads, web security.</summary>
+  </entry>
+  <entry>
+    <title>Panda Research MCP (hosted subset) 1.9.1 on the Official MCP Registry</title>
+    <link href="https://registry.modelcontextprotocol.io/v0/servers?search=io.github.pandadad0214/panda-research-mcp"/>
+    <id>tag:pandafederation.com,2026:359122dd87b1f27511ba2fe352ab2bd507eb857d</id>
+    <updated>2026-12-17T18:48:02Z</updated>
+    <summary>Hosted research subset: check citations, catch fake/retracted papers, search OpenAlex &amp; PubMed.</summary>
+  </entry>
   <entry>
     <title>New Apify Actor: Google News Monitor: Only-New Brand &amp; Keyword Alerts</title>
     <link href="https://apify.com/pandadad0214/google-news-monitor"/>
@@ -342,19 +356,5 @@
     <id>tag:pandafederation.com,2026:5a8d5b8337bac34885524cb0e8d97a7f06fcde26</id>
     <updated>2026-11-06T07:17:41Z</updated>
     <summary>Rewrite a confusing manual (PDF or photos) into a clear, printable English PDF. Free sample on Apify.</summary>
-  </entry>
-  <entry>
-    <title>New Apify Actor: Manual Remake: Confusing Manual to Clear Printable PDF</title>
-    <link href="https://apify.com/pandadad0214/manual-remake"/>
-    <id>tag:pandafederation.com,2026:b809126176788aecce6336919bbcca208846ae29</id>
-    <updated>2026-11-06T06:40:37Z</updated>
-    <summary>Rewrite a confusing manual (PDF or photos) into a clear, printable English PDF. Free sample: tick Free sample or leave files empty, no key. Text-only $9…</summary>
-  </entry>
-  <entry>
-    <title>Panda Research MCP (hosted subset) 1.4.0 on the Official MCP Registry</title>
-    <link href="https://registry.modelcontextprotocol.io/v0/servers?search=io.github.pandadad0214/panda-research-mcp"/>
-    <id>tag:pandafederation.com,2026:34b22c2fb216760eb3c249371b417c6da86eda64</id>
-    <updated>2026-11-06T00:35:02Z</updated>
-    <summary>Hosted research subset: check citations, catch fake/retracted papers, search OpenAlex &amp; PubMed.</summary>
   </entry>
 </feed>

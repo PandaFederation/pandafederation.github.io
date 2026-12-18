@@ -155,7 +155,7 @@
       "displayName": "Panda Federation Tools (umbrella)",
       "type": "application/json",
       "url": "https://registry.modelcontextprotocol.io/v0/servers/io.github.pandadad0214%2Fpanda-federation-tools/versions/latest",
-      "description": "Index package for all 41 public-data tools across the four focused servers. Prefer a focused server unless an older config still loads the umbrella.",
+      "description": "Index package for all 42 public-data tools across the four focused servers. Prefer a focused server unless an older config still loads the umbrella.",
       "tags": [
         "mcp",
         "local",
@@ -165,7 +165,7 @@
         "install one MCP server with public-data tools for grants, leads, research and web security",
         "find an MCP server for official US public data"
       ],
-      "version": "1.9.0",
+      "version": "1.9.1",
       "metadata": {
         "publisher": "pandafederation.com",
         "install": "uvx panda-federation-tools",
