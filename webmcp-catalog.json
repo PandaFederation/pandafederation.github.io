@@ -356,7 +356,7 @@
       "repo": "https://github.com/pandadad0214/panda-web-security-tools",
       "homepage": "https://pandadad0214.github.io/panda-federation-tools/",
       "pypi": "https://pypi.org/project/panda-web-security-tools/",
-      "pypi_version": "0.2.0",
+      "pypi_version": "0.2.1",
       "registry": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.pandadad0214/panda-web-security-tools",
       "listings": {
         "glama": "https://glama.ai/mcp/servers/pandadad0214/panda-web-security-tools",

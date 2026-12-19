@@ -143,7 +143,7 @@
         "scan a web page for hidden instructions aimed at AI agents",
         "alert me to new Hacker News mentions of my brand"
       ],
-      "version": "0.2.0",
+      "version": "0.2.1",
       "metadata": {
         "publisher": "pandafederation.com",
         "install": "uvx --from panda-federation-tools panda-web-security-tools",

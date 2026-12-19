@@ -5,8 +5,15 @@
   <link href="https://pandafederation.com/feed.xml" rel="self"/>
   <link href="https://pandafederation.com/whats-new/"/>
   <id>https://pandafederation.com/whats-new/</id>
-  <updated>2026-12-17T18:48:34Z</updated>
+  <updated>2026-12-19T20:19:42Z</updated>
   <author><name>Panda Federation</name><uri>https://pandafederation.com/</uri></author>
+  <entry>
+    <title>panda-web-security-tools v0.2.1</title>
+    <link href="https://github.com/pandadad0214/panda-web-security-tools/releases/tag/v0.2.1"/>
+    <id>tag:pandafederation.com,2026:c4693fa5746c71d623b03e3bfc0b8cc1b29fecaf</id>
+    <updated>2026-12-19T20:19:42Z</updated>
+    <summary>MCP server: 7 site and email safety tools - SPF/DKIM/DMARC, AI/SEO audit, prompt-injection scan, RSS monitor.</summary>
+  </entry>
   <entry>
     <title>panda-federation-tools v1.9.1</title>
     <link href="https://github.com/pandadad0214/panda-federation-tools/releases/tag/v1.9.1"/>
@@ -349,12 +356,5 @@
     <id>tag:pandafederation.com,2026:9c0e3d57f07c83670eaf52c1c1d8f78db81d4267</id>
     <updated>2026-11-06T15:31:28Z</updated>
     <summary>Get new Texas LLCs and corporations from official Comptroller franchise taxpayer open data: name, address, county, org type, SOS file number, charter date…</summary>
-  </entry>
-  <entry>
-    <title>manual-remake v0.1.3</title>
-    <link href="https://github.com/pandadad0214/manual-remake/releases/tag/v0.1.3"/>
-    <id>tag:pandafederation.com,2026:5a8d5b8337bac34885524cb0e8d97a7f06fcde26</id>
-    <updated>2026-11-06T07:17:41Z</updated>
-    <summary>Rewrite a confusing manual (PDF or photos) into a clear, printable English PDF. Free sample on Apify.</summary>
   </entry>
 </feed>

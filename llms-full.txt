@@ -544,7 +544,7 @@ Rewrite a confusing manual (PDF or photos) into a clear, printable English PDF. 
 - **Standard remake** — Paid Apify edition with picture reuse and cleaning on. List rate is on the Apify Tools card and on the [pricing page](pricing.html); the Store page is authoritative. [Open](https://apify.com/pandadad0214/manual-remake)
 - **Agensi skill** — Free skill that points at the same tool. [Open](https://agensi.io/skills/manual-remake-confusing-manual-to-clear-pdf)
 
-[](https://devhunt.org/tool/manual-remake) [](https://tinylaunch.com)
+[](https://devhunt.org/tool/manual-remake)
 App
 
 ### Quiet File Team
@@ -938,7 +938,7 @@ Ask your agent
 [GitHub](https://github.com/pandadad0214/panda-leads-tools) [PyPI 0.2.0](https://pypi.org/project/panda-leads-tools/) [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.pandadad0214/panda-leads-tools) [Glama](https://glama.ai/mcp/servers/pandadad0214/panda-leads-tools) [MCP Repository](https://mcprepository.com/pandadad0214/panda-leads-tools)
 
 [](https://m8ven.ai/mcp/pandadad0214/panda-leads-tools?s=readme) [](https://glama.ai/mcp/servers/pandadad0214/panda-leads-tools)
-MCPPyPI 0.2.0Official Registry
+MCPPyPI 0.2.1Official Registry
 
 ### Panda Web Security Tools
 
@@ -959,7 +959,7 @@ Ask your agent
 
 - “Check SPF, DKIM and DMARC for these 10 domains and list the fixes.”
 - “Which of these domains expire in the next 90 days, and who is the registrar?”
-[GitHub](https://github.com/pandadad0214/panda-web-security-tools) [PyPI 0.2.0](https://pypi.org/project/panda-web-security-tools/) [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.pandadad0214/panda-web-security-tools) [Glama](https://glama.ai/mcp/servers/pandadad0214/panda-web-security-tools) [MCP Repository](https://mcprepository.com/pandadad0214/panda-web-security-tools)
+[GitHub](https://github.com/pandadad0214/panda-web-security-tools) [PyPI 0.2.1](https://pypi.org/project/panda-web-security-tools/) [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.pandadad0214/panda-web-security-tools) [Glama](https://glama.ai/mcp/servers/pandadad0214/panda-web-security-tools) [MCP Repository](https://mcprepository.com/pandadad0214/panda-web-security-tools)
 
 [](https://glama.ai/mcp/servers/pandadad0214/panda-web-security-tools) [](https://m8ven.ai/mcp/pandadad0214/panda-web-security-tools?s=readme)
 MCPPyPI 1.9.1Official Registry
@@ -1397,6 +1397,7 @@ Last updated November 16, 2026.
 
 Source: https://pandafederation.com/whats-new/
 
+- 2026-12-19 Release [panda-web-security-tools v0.2.1](https://github.com/pandadad0214/panda-web-security-tools/releases/tag/v0.2.1) — MCP server: 7 site and email safety tools - SPF/DKIM/DMARC, AI/SEO audit, prompt-injection scan, RSS monitor.
 - 2026-12-17 Release [panda-federation-tools v1.9.1](https://github.com/pandadad0214/panda-federation-tools/releases/tag/v1.9.1) — Give Claude, Cursor or any MCP client 40 public-data tools on Apify: research, public funding, leads, web security.
 - 2026-12-17 MCP Registry [Panda Research MCP (hosted subset) 1.9.1 on the Official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.pandadad0214/panda-research-mcp) — Hosted research subset: check citations, catch fake/retracted papers, search OpenAlex & PubMed.
 - 2026-12-10 Apify [New Apify Actor: Google News Monitor: Only-New Brand & Keyword Alerts](https://apify.com/pandadad0214/google-news-monitor) — Use this to get only the new Google News articles about your brand, competitors or topics, with syndicated copies folded into one row, real publisher URLs…
@@ -1493,7 +1494,7 @@ Source: https://pandafederation.com/whats-new/
 - 2026-10-29 Apify [New Apify Actor: Citation Generator API: DOI to APA, MLA, Chicago & BibTeX](https://apify.com/pandadad0214/citation-formatter) — Turn DOIs, ISBNs, PMIDs, arXiv IDs, titles or messy references into APA 7, MLA 9, Chicago, Harvard, IEEE, Vancouver, BibTeX and RIS. Still live for…
 - 2026-10-28 Apify [New Apify Actor: Fake Citation Checker: AI-Hallucinated Refs + APA, MLA, BibTeX](https://apify.com/pandadad0214/reference-checker) — Check a bibliography, DOIs or titles from ChatGPT or any draft for fake (AI-hallucinated), miscited and retracted citations, then format the real ones.…
 
-95 entries. Rebuilt 2026-12-19 (Arizona time).
+96 entries. Rebuilt 2026-12-19 (Arizona time).
 
 
 ---

@@ -2,6 +2,7 @@
 
 Source: https://pandafederation.com/whats-new/
 
+- 2026-12-19 Release [panda-web-security-tools v0.2.1](https://github.com/pandadad0214/panda-web-security-tools/releases/tag/v0.2.1) — MCP server: 7 site and email safety tools - SPF/DKIM/DMARC, AI/SEO audit, prompt-injection scan, RSS monitor.
 - 2026-12-17 Release [panda-federation-tools v1.9.1](https://github.com/pandadad0214/panda-federation-tools/releases/tag/v1.9.1) — Give Claude, Cursor or any MCP client 40 public-data tools on Apify: research, public funding, leads, web security.
 - 2026-12-17 MCP Registry [Panda Research MCP (hosted subset) 1.9.1 on the Official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.pandadad0214/panda-research-mcp) — Hosted research subset: check citations, catch fake/retracted papers, search OpenAlex & PubMed.
 - 2026-12-10 Apify [New Apify Actor: Google News Monitor: Only-New Brand & Keyword Alerts](https://apify.com/pandadad0214/google-news-monitor) — Use this to get only the new Google News articles about your brand, competitors or topics, with syndicated copies folded into one row, real publisher URLs…
@@ -98,4 +99,4 @@ Source: https://pandafederation.com/whats-new/
 - 2026-10-29 Apify [New Apify Actor: Citation Generator API: DOI to APA, MLA, Chicago & BibTeX](https://apify.com/pandadad0214/citation-formatter) — Turn DOIs, ISBNs, PMIDs, arXiv IDs, titles or messy references into APA 7, MLA 9, Chicago, Harvard, IEEE, Vancouver, BibTeX and RIS. Still live for…
 - 2026-10-28 Apify [New Apify Actor: Fake Citation Checker: AI-Hallucinated Refs + APA, MLA, BibTeX](https://apify.com/pandadad0214/reference-checker) — Check a bibliography, DOIs or titles from ChatGPT or any draft for fake (AI-hallucinated), miscited and retracted citations, then format the real ones.…
 
-95 entries. Rebuilt 2026-12-19 (Arizona time).
+96 entries. Rebuilt 2026-12-19 (Arizona time).
