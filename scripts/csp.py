@@ -13,12 +13,14 @@ import re
 SOURCES = [
     ("default-src", "'self'"),
     ("script-src", "'self' {hashes} https://static.cloudflareinsights.com https://www.clarity.ms "
-                   "https://*.clarity.ms https://cdn.jsdelivr.net"),
+                   "https://*.clarity.ms https://cdn.jsdelivr.net "
+                   "https://analytics.ahrefs.com"),
     ("style-src", "'self' 'unsafe-inline' https://fonts.googleapis.com"),
     ("font-src", "'self' https://fonts.gstatic.com"),
     ("img-src", "'self' data: https:"),
     ("connect-src", "'self' https://forms.pandafederation.com https://cloudflareinsights.com "
-                    "https://*.cloudflareinsights.com https://*.clarity.ms https://c.bing.com"),
+                    "https://*.cloudflareinsights.com https://*.clarity.ms https://c.bing.com "
+                    "https://analytics.ahrefs.com"),
     ("frame-src", "'none'"),
     ("object-src", "'none'"),
     ("base-uri", "'self'"),

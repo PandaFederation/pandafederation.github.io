@@ -1,5 +1,5 @@
-"""Site chrome: one nav, one footer link row, the analytics beacon and the
-Microsoft Clarity tag,
+"""Site chrome: one nav, one footer link row, the analytics beacon, the
+Microsoft Clarity tag and the Ahrefs Web Analytics tag,
 applied to every HTML page so they never drift apart."""
 import glob
 import os
@@ -55,6 +55,9 @@ CLARITY = """<script type="text/javascript">
         y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
     })(window, document, "clarity", "script", "zr58ipl6uu");
 </script>"""
+
+AHREFS_KEY = "2PdusYbgwQJCtCe3k2KI1Q"  # Ahrefs Web Analytics data key (public, cookieless)
+AHREFS = f'<script src="https://analytics.ahrefs.com/analytics.js" data-key="{AHREFS_KEY}" async></script>'
 
 
 def _prefix(path):
@@ -148,6 +151,23 @@ def run(get, read, write, warn, values, actors):
                  or re.search(r'<head[^>]*>\n', s2))
             if m and m.start() < s2.index("</head>"):
                 s2 = s2[:m.end()] + CLARITY + "\n" + s2[m.end():]
+        # Ahrefs Web Analytics: add once inside <head>, right after the Clarity
+        # snippet (or after the viewport meta), so later pages get it too.
+        if "analytics.ahrefs.com/analytics.js" not in s2 and "</head>" in s2:
+            head_end = s2.index("</head>")
+            m_end = None
+            c = s2.find(CLARITY)
+            if c != -1 and c < head_end:
+                nl = s2.find("\n", c + len(CLARITY))
+                m_end = nl + 1 if nl != -1 and nl < head_end else c + len(CLARITY)
+            else:
+                m = (re.search(r'<meta name="viewport"[^>]*>\n', s2)
+                     or re.search(r'<meta charset[^>]*>\n', s2)
+                     or re.search(r'<head[^>]*>\n', s2))
+                if m and m.start() < head_end:
+                    m_end = m.end()
+            if m_end is not None:
+                s2 = s2[:m_end] + AHREFS + "\n" + s2[m_end:]
         # Content-Security-Policy meta (hashes of this page's inline scripts).
         s2 = csp.apply(s2)
         if write(p, s2):

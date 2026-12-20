@@ -42,6 +42,7 @@ def shell(read, *, title, description, canonical, prefix, body, current=None, ex
         y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
     }})(window, document, "clarity", "script", "zr58ipl6uu");
 </script>
+<script src="https://analytics.ahrefs.com/analytics.js" data-key="2PdusYbgwQJCtCe3k2KI1Q" async></script>
 <title>{t} · Panda Federation</title>
 <meta name="description" content="{d}">
 <link rel="canonical" href="{canonical}">
