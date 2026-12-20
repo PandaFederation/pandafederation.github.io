@@ -82,7 +82,7 @@ def pricing(a):
     model = pi.get("pricingModel")
     store = f"https://apify.com/{OWNER}/{a['name']}"
     if model == "FREE":
-        return ({"@type": "Offer", "url": store, "price": "0", "priceCurrency": "USD", "isAccessibleForFree": True}, "free")
+        return ({"@type": "Offer", "url": store, "price": "0", "priceCurrency": "USD"}, "free")
     if model != "PAY_PER_EVENT":
         return None, None
     specs, text, main = [], [], None
@@ -351,6 +351,8 @@ def run(get, read, write, warn, values, actors):
                        "applicationCategory": "DeveloperApplication", "operatingSystem": "Apify platform (cloud)",
                        "description": a.get("description", ""), "publisher": {"@id": f"{SITE}/#org"}}
                 offer, _ = pricing(a)
+                if (a.get("currentPricingInfo") or {}).get("pricingModel") == "FREE":
+                    app["isAccessibleForFree"] = True
                 if offer:
                     app["offers"] = offer
                 items.append({"@type": "ListItem", "position": n, "item": app})
@@ -359,9 +361,15 @@ def run(get, read, write, warn, values, actors):
         if p == "mcp.html":
             items = []
             for n, s in enumerate(servers, 1):
-                app = {"@type": "SoftwareApplication", "name": s["name"], "applicationCategory": "DeveloperApplication",
-                       "description": s["description"], "url": s.get("homepage") or s.get("repo"), "codeRepository": s.get("repo"),
-                       "isAccessibleForFree": True, "publisher": {"@id": f"{SITE}/#org"}}
+                item_url = s.get("homepage") or s.get("repo")
+                app = {"@type": ["SoftwareApplication", "SoftwareSourceCode"] if s.get("repo") else "SoftwareApplication",
+                       "name": s["name"], "applicationCategory": "DeveloperApplication",
+                       "description": s["description"], "url": item_url,
+                       "isAccessibleForFree": True,
+                       "offers": {"@type": "Offer", "url": item_url, "price": "0", "priceCurrency": "USD"},
+                       "publisher": {"@id": f"{SITE}/#org"}}
+                if s.get("repo"):
+                    app["codeRepository"] = s["repo"]
                 if s.get("pypi_version"):
                     app["softwareVersion"] = s["pypi_version"]
                     app["downloadUrl"] = s["pypi"]
@@ -373,14 +381,15 @@ def run(get, read, write, warn, values, actors):
             for n, a in enumerate(cat.get("apps", []), 1):
                 item_url = a.get("homepage") or a.get("repo")
                 item_url = _abs_url(item_url, "apps.html") if item_url else None
-                app = {"@type": "SoftwareApplication", "name": a["name"],
+                app = {"@type": ["SoftwareApplication", "SoftwareSourceCode"] if a.get("repo") else "SoftwareApplication",
+                       "name": a["name"],
                        "applicationCategory": "DeveloperApplication",
                        "description": a.get("description") or "",
-                       "url": item_url, "publisher": {"@id": f"{SITE}/#org"}}
+                       "url": item_url, "isAccessibleForFree": True,
+                       "offers": {"@type": "Offer", "url": item_url, "price": "0", "priceCurrency": "USD"},
+                       "publisher": {"@id": f"{SITE}/#org"}}
                 if a.get("repo"):
                     app["codeRepository"] = a["repo"]
-                if (a.get("description") or "").lower().startswith("free "):
-                    app["isAccessibleForFree"] = True
                 items.append({"@type": "ListItem", "position": n, "item": app})
             return {"@context": ctx, "@graph": [org, {"@type": "CollectionPage", "url": url, "name": "Apps & Repos",
                     "description": desc, "mainEntity": {"@type": "ItemList", "numberOfItems": len(items), "itemListElement": items}}]}
@@ -398,6 +407,7 @@ def run(get, read, write, warn, values, actors):
                        "publisher": {"@id": f"{SITE}/#org"}}
                 if re.search(r"Free skill", body):
                     app["isAccessibleForFree"] = True
+                    app["offers"] = {"@type": "Offer", "url": item_url, "price": "0", "priceCurrency": "USD"}
                 items.append({"@type": "ListItem", "position": n, "item": app})
             expected = int(values["agensi_skills"])
             if len(items) != expected:
@@ -418,7 +428,9 @@ def run(get, read, write, warn, values, actors):
             if i:
                 return {"@context": ctx, "@graph": [org, {"@type": "BlogPosting", "url": url,
                         "headline": f"Digest #{i['number']}: {i.get('title', '')}", "description": i["lede"],
-                        "datePublished": i["date"], "author": {"@id": f"{SITE}/#org"}, "publisher": {"@id": f"{SITE}/#org"},
+                        "image": f"{SITE}/assets/og.png",
+                        "datePublished": i["date"], "dateModified": i["date"],
+                        "author": {"@id": f"{SITE}/#org"}, "publisher": {"@id": f"{SITE}/#org"},
                         "isPartOf": {"@type": "Blog", "url": f"{SITE}/digest/"}}]}
         POLICY_PAGES = {
             "contact.html": ("ContactPage", "Contact"),
@@ -480,33 +492,85 @@ def run(get, read, write, warn, values, actors):
         s = read(p)
         if 'http-equiv="refresh"' in s or "</head>" not in s:
             continue
+        def _breadcrumb(path, html_src):
+            if path == "index.html":
+                return None
+            url = f"{SITE}/" + (path[:-len("index.html")] if path.endswith("index.html") else path)
+            title_m = re.search(r"<title>(.*?)</title>", html_src, re.S)
+            label = _plain(title_m.group(1)).split("·")[0].strip() if title_m else path
+            crumbs = [{"@type": "ListItem", "position": 1, "name": "Home", "item": f"{SITE}/"}]
+            if re.match(r"digest/\d{3}-", path):
+                crumbs.append({"@type": "ListItem", "position": 2, "name": "Weekly Digest", "item": f"{SITE}/digest/"})
+                crumbs.append({"@type": "ListItem", "position": 3, "name": label, "item": url})
+            else:
+                crumbs.append({"@type": "ListItem", "position": 2, "name": label, "item": url})
+            return {"@type": "BreadcrumbList", "itemListElement": crumbs}
+
+        def _faq_node(path, html_src):
+            faq_sec = re.search(r'<section[^>]*class="[^"]*faq[^"]*"[^>]*>(.*?)</section>', html_src, re.S)
+            if not faq_sec:
+                return None
+            qa = []
+            for m_item in re.finditer(r'<details[^>]*>\s*<summary>(.*?)</summary>(.*?)</details>', faq_sec.group(1), re.S):
+                q_txt = _plain(m_item.group(1))
+                a_txt = _plain(m_item.group(2))
+                if q_txt and a_txt:
+                    qa.append({"@type": "Question", "name": q_txt, "acceptedAnswer": {"@type": "Answer", "text": a_txt}})
+            if not qa:
+                return None
+            url = f"{SITE}/" + (path[:-len("index.html")] if path.endswith("index.html") else path)
+            return {"@type": "FAQPage", "url": url, "mainEntity": qa}
+
         if p in OWN_LD:
             # Hand-written JSON-LD stays as written; only link its author and
             # publisher to the sitewide Organization node (same name and url).
+            def _node_types(node):
+                t = node.get("@type")
+                if isinstance(t, list):
+                    return set(t)
+                return {t} if t else set()
+
             def _link_org(node):
                 for key in ("author", "publisher"):
                     v = node.get(key)
                     if isinstance(v, dict) and v.get("@type") == "Organization" and v.get("url") == f"{SITE}/":
                         v["@id"] = f"{SITE}/#org"
-                if node.get("@type") == "SoftwareApplication" and "publisher" not in node:
+                if "SoftwareApplication" in _node_types(node) and "publisher" not in node:
                     node["publisher"] = {"@id": f"{SITE}/#org"}
 
             def fix(m):
                 d = json.loads(m.group(1))
-                for node in d.get("@graph", [d]):
+                nodes = d.get("@graph", [d])
+                for node in nodes:
                     _link_org(node)
                 if p == "quiet-file-team-mcp/index.html":
                     q = next((x for x in servers if x["id"] == "quiet-file-team-mcp"), {})
+                    target = next((n for n in nodes if "SoftwareApplication" in _node_types(n)), d)
                     if q.get("pypi_version"):
-                        d["softwareVersion"] = q["pypi_version"]
-                        d["downloadUrl"] = q["pypi"]
-                    d["sameAs"] = [u for u in (q.get("pypi"), q.get("registry")) if u]
+                        target["softwareVersion"] = q["pypi_version"]
+                        target["downloadUrl"] = q["pypi"]
+                    target["sameAs"] = [u for u in (q.get("pypi"), q.get("registry")) if u]
+                if "@graph" in d:
+                    bc = _breadcrumb(p, s)
+                    if bc and not any("BreadcrumbList" in _node_types(n) for n in d["@graph"]):
+                        d["@graph"].append(bc)
+                    faq = _faq_node(p, s)
+                    if faq and not any("FAQPage" in _node_types(n) for n in d["@graph"]):
+                        d["@graph"].append(faq)
                 ind = 1 if re.match(r'\{\n "', m.group(1)) else 2  # keep the page's own indent
                 return '<script type="application/ld+json">\n' + json.dumps(d, indent=ind, ensure_ascii=False) + "\n</script>"
             s2 = re.sub(r'<script type="application/ld\+json">\s*(.*?)\s*</script>', fix, s, count=1, flags=re.S)
         else:
+            ld_obj = page_ld(p)
+            if isinstance(ld_obj, dict) and "@graph" in ld_obj:
+                bc = _breadcrumb(p, s)
+                if bc:
+                    ld_obj["@graph"].append(bc)
+                faq = _faq_node(p, s)
+                if faq:
+                    ld_obj["@graph"].append(faq)
             s2 = LD_RE.sub("", s)
-            s2 = s2.replace("</head>", _ld(page_ld(p)) + "\n</head>", 1)
+            s2 = s2.replace("</head>", _ld(ld_obj) + "\n</head>", 1)
         if write(p, s2):
             changed.append(p)
 

@@ -370,3 +370,11 @@ pre.snippet, .card pre { background: #0b1220; border: 1px solid var(--line); bor
 
 /* Grid items default to min-width:auto, so a wide sample table pushed the home page past the screen on phones. */
 .samples > *, .grid > *, .flagships > * { min-width: 0; }
+
+/* FAQ sections */
+.faq { margin-top: 36px; padding-top: 24px; border-top: 1px solid var(--border, #263042); }
+.faq h2 { font-size: 1.25rem; margin: 0 0 14px; }
+.faq-item { border: 1px solid var(--border, #263042); border-radius: 10px; padding: 12px 16px; margin-bottom: 10px; background: var(--surface, rgba(255,255,255,0.02)); }
+.faq-item summary { cursor: pointer; font-weight: 600; list-style: none; }
+.faq-item summary::-webkit-details-marker { display: none; }
+.faq-item p { margin: 10px 0 0; opacity: 0.9; line-height: 1.55; }

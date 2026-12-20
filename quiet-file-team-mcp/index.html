@@ -37,35 +37,75 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "SoftwareApplication",
-  "name": "Quiet File Team MCP",
-  "applicationCategory": "DeveloperApplication",
-  "operatingSystem": "Linux, macOS, Windows",
-  "license": "https://opensource.org/licenses/MIT",
-  "url": "https://pandafederation.com/quiet-file-team-mcp/",
-  "image": "https://pandafederation.com/assets/quiet-file-team-mcp-logo.png",
-  "description": "Six free offline MCP tools that explain, configure and check a Quiet File Team. No network calls, no paid APIs.",
-  "author": {
-    "@type": "Organization",
-    "name": "Panda Federation",
-    "url": "https://pandafederation.com/",
-    "@id": "https://pandafederation.com/#org"
-  },
-  "codeRepository": "https://github.com/pandadad0214/quiet-file-team-mcp",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD"
-  },
-  "softwareVersion": "0.1.3",
-  "downloadUrl": "https://pypi.org/project/quiet-file-team-mcp/",
-  "sameAs": [
-    "https://pypi.org/project/quiet-file-team-mcp/",
-    "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.pandadad0214/quiet-file-team-mcp"
-  ],
-  "publisher": {
-    "@id": "https://pandafederation.com/#org"
-  }
+  "@graph": [
+    {
+      "@type": [
+        "SoftwareApplication",
+        "SoftwareSourceCode"
+      ],
+      "name": "Quiet File Team MCP",
+      "applicationCategory": "DeveloperApplication",
+      "operatingSystem": "Linux, macOS, Windows",
+      "license": "https://opensource.org/licenses/MIT",
+      "url": "https://pandafederation.com/quiet-file-team-mcp/",
+      "image": "https://pandafederation.com/assets/quiet-file-team-mcp-logo.png",
+      "description": "Six free offline MCP tools that explain, configure and check a Quiet File Team. No network calls, no paid APIs.",
+      "author": {
+        "@type": "Organization",
+        "name": "Panda Federation",
+        "url": "https://pandafederation.com/",
+        "@id": "https://pandafederation.com/#org"
+      },
+      "codeRepository": "https://github.com/pandadad0214/quiet-file-team-mcp",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "softwareVersion": "0.1.3",
+      "downloadUrl": "https://pypi.org/project/quiet-file-team-mcp/",
+      "sameAs": [
+        "https://pypi.org/project/quiet-file-team-mcp/",
+        "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.pandadad0214/quiet-file-team-mcp"
+      ],
+      "publisher": {
+        "@id": "https://pandafederation.com/#org"
+      }
+    },
+    {
+      "@type": "TechArticle",
+      "headline": "Quiet File Team MCP: Six Free Offline MCP Tools for Agent Teams",
+      "description": "Six free offline MCP tools that explain, configure and check a Quiet File Team. No network calls, no paid APIs. MIT.",
+      "url": "https://pandafederation.com/quiet-file-team-mcp/",
+      "mainEntityOfPage": "https://pandafederation.com/quiet-file-team-mcp/",
+      "image": "https://pandafederation.com/assets/quiet-file-team-mcp-logo.png",
+      "datePublished": "2026-12-01",
+      "dateModified": "2026-12-20",
+      "author": {
+        "@id": "https://pandafederation.com/#org"
+      },
+      "publisher": {
+        "@id": "https://pandafederation.com/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://pandafederation.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Quiet File Team MCP",
+          "item": "https://pandafederation.com/quiet-file-team-mcp/"
+        }
+      ]
+    }
+  ]
 }
 </script>
 <!-- Chrome WebMCP origin-trial token for this origin. Expires 2027-03-29. -->
@@ -84,7 +124,7 @@
   <div class="nav-inner">
     <a class="brand" href="/"><img src="../assets/logo.png" width="36" height="36" alt="">Panda Federation</a>
     <button class="menu-btn" type="button" aria-expanded="false" aria-label="Open menu">Menu</button>
-    <nav class="tabs" aria-label="Primary"><a href="/">Home</a><a href="../mcp.html" aria-current="page">MCP Servers</a><a href="../apify.html">Apify Tools</a><a href="../apps.html">Apps &amp; Repos</a><a href="../services.html">Services</a><a href="../data-broker-removal/">Data Broker Removal</a><a href="../whats-new/">What&#39;s New</a><a href="../about.html">About</a></nav>
+    <nav class="tabs" aria-label="Primary"><a href="/">Home</a><a href="../mcp.html" aria-current="page">MCP Servers</a><a href="../apify.html">Apify Tools</a><a href="../apps.html">Apps &amp; Repos</a><a href="../services.html">Services</a><a href="../data-broker-removal/">Data Broker Removal</a><a href="../agensi.html">Agensi Skills</a><a href="../digest/">Weekly Digest</a><a href="../whats-new/">What&#39;s New</a><a href="../about.html">About</a></nav>
   </div>
 </header>
 <main id="main" class="wrap">
@@ -95,14 +135,14 @@
       <h1>Quiet File Team MCP</h1>
       <p>Six free offline MCP tools for file-first agent teams</p>
       <p class="meta"><span class="pill">Free</span><span class="pill muted">MIT</span><span class="pill muted">No network calls</span><span class="pill muted">stdio / uvx</span><span class="pill muted">PyPI <span data-gen="pypi:quiet-file-team-mcp">0.1.3</span></span><span class="pill muted">Official MCP Registry</span></p>
-      <p class="badges listing-badges"><a href="https://alternativeto.net/software/quiet-file-team-mcp/about/?utm_source=badge&amp;utm_medium=referral" target="_blank" rel="noopener"><img src="https://alternativeto.net/static/badges/badge-compact-color.svg" alt="Quiet File Team MCP | AlternativeTo" width="244" height="79" loading="lazy"></a> <a href="https://devhunt.org/tool/quiet-file-team-mcp" target="_blank" rel="noopener"><img src="https://devhunt.org/badge/quiet-file-team-mcp.svg" alt="Quiet File Team MCP: Featured on DevHunt" width="220" height="54" loading="lazy"></a> <a href="https://glama.ai/mcp/servers/pandadad0214/quiet-file-team-mcp" target="_blank" rel="noopener"><img src="https://glama.ai/mcp/servers/pandadad0214/quiet-file-team-mcp/badges/score.svg" alt="pandadad0214/quiet-file-team-mcp MCP server" width="110" height="20" loading="lazy" class="b-small b-glama"></a></p>
+      <p class="badges listing-badges"><a href="https://alternativeto.net/software/quiet-file-team-mcp/about/?utm_source=badge&amp;utm_medium=referral" target="_blank" rel="noopener"><img src="../assets/badges/alternativeto-compact.svg" alt="Quiet File Team MCP | AlternativeTo" width="244" height="79" loading="lazy"></a> <a href="https://devhunt.org/tool/quiet-file-team-mcp" target="_blank" rel="noopener"><img src="https://devhunt.org/badge/quiet-file-team-mcp.svg" alt="Quiet File Team MCP: Featured on DevHunt" width="220" height="54" loading="lazy"></a> <a href="https://glama.ai/mcp/servers/pandadad0214/quiet-file-team-mcp" target="_blank" rel="noopener"><img src="https://glama.ai/mcp/servers/pandadad0214/quiet-file-team-mcp/badges/score.svg" alt="pandadad0214/quiet-file-team-mcp MCP server" width="110" height="20" loading="lazy" class="b-small b-glama"></a></p>
     </header>
   </div>
 
   <div class="stack">
     <article class="card">
       <p>Quiet File Team MCP gives Claude, Cursor or any MCP client six offline tools that explain, configure and check a Quiet File Team — several bots sharing one computer through files. Nothing leaves your machine: no network calls, no file reads of your disk, no paid APIs.</p>
-      <p>Use it with the free <a href="../quiet-file-team/">Bash core</a> (scripts on <a href="https://github.com/pandadad0214/quiet-file-team">GitHub</a>), or with the optional paid <a href="https://agensi.io/skills/quiet-file-team-setup-kit">Quiet File Team Setup Kit</a> on Agensi when you want a guided install.</p>
+      <p>Use it with the free <a href="../quiet-file-team/">Bash core</a> (scripts on <a href="https://github.com/pandadad0214/quiet-file-team">GitHub</a>), or with the optional paid <a href="https://www.agensi.io/skills/quiet-file-team-setup-kit">Quiet File Team Setup Kit</a> on Agensi when you want a guided install.</p>
     </article>
 
     <article class="card">
@@ -132,7 +172,7 @@
         <ul>
           <li><strong>Free MCP companion</strong> — this page. Install with the uvx command above. Source is on <a href="https://github.com/pandadad0214/quiet-file-team-mcp">GitHub</a>.</li>
           <li><strong>Free Bash core</strong> — product page: <a href="../quiet-file-team/">Quiet File Team</a>. Clone <a href="https://github.com/pandadad0214/quiet-file-team">quiet-file-team</a>, set TEAM_DIR to the checkout, and follow its README. This MCP explains and checks a team; it does not install those scripts.</li>
-          <li><strong>Quiet File Team Setup Kit</strong> — paid Agensi skill, one-time price on the live listing. Guided local install, ready rules, and practice files. <a href="https://agensi.io/skills/quiet-file-team-setup-kit">Open Agensi</a></li>
+          <li><strong>Quiet File Team Setup Kit</strong> — paid Agensi skill, one-time price on the live listing. Guided local install, ready rules, and practice files. <a href="https://www.agensi.io/skills/quiet-file-team-setup-kit">Open Agensi</a></li>
           <li><strong>Setup kit generator</strong> — paid Apify Actor that builds a configured starter ZIP. List rate is on the Apify Tools card and on <a href="../pricing.html">the pricing page</a>; the Store page is authoritative. <a href="https://apify.com/pandadad0214/quiet-file-team-setup">Open Apify Store</a></li>
           <li><strong>Paid → free</strong> — keep your folder, drop the optional kit rules and keep using the free Bash core with this companion; neither needs the paid kit. Full steps are on the <a href="../quiet-file-team/">Quiet File Team</a> page.</li>
         </ul>
@@ -148,14 +188,14 @@
         <a href="../quiet-file-team/">Free Bash core</a>
         <a href="https://github.com/pandadad0214/quiet-file-team" rel="noopener">Core GitHub repo</a>
         <a href="https://glama.ai/mcp/servers/pandadad0214/quiet-file-team-mcp" rel="noopener">Glama</a>
-        <a href="https://agensi.io/skills/quiet-file-team-setup-kit" rel="noopener">Agensi setup kit (price on Agensi)</a>
+        <a href="https://www.agensi.io/skills/quiet-file-team-setup-kit" rel="noopener">Agensi setup kit (price on Agensi)</a>
         <a href="https://apify.com/pandadad0214/quiet-file-team-setup" rel="noopener">Apify Store</a>
         <a href="../mcp.html">All MCP servers</a>
         <a href="https://x.com/PandaFedHQ" rel="noopener">Follow on X: @PandaFedHQ</a>
       </div>
     </article>
   </div>
-  <p class="note" style="margin-top:28px">Built by Panda Federation · MIT License · Product page for Quiet File Team MCP.</p>
+  <p class="note" style="margin-top:28px">Built by Panda Federation · MIT License · Product page for Quiet File Team MCP · Updated <time datetime="2026-12-20">December 20, 2026</time>.</p>
 </main>
 <footer class="site">
   <div class="foot-inner">
@@ -226,7 +266,7 @@
       <li><a href="https://toolfound.com/tool/panda-federation-tools-2?ref=badge" rel="noopener"><img src="https://toolfound.com/badge/panda-federation-tools-2/light-small.svg" alt="Panda Federation Tools on Toolfound" width="120" height="28" loading="lazy"></a></li>
       <li><a href="https://devhunt.org/tool/panda-federation-tools" target="_blank" rel="noopener"><img src="https://devhunt.org/badge/panda-federation-tools.svg" alt="Panda Federation Tools: Featured on DevHunt" width="220" height="54" loading="lazy"></a></li>
       <li><a href="https://www.producthunt.com/products/panda-federation-tools/launches/panda-federation-tools?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-panda-federation-tools" target="_blank" rel="noopener noreferrer"><img alt="Panda Federation Tools - Official public data and research tools for your AI agent | Product Hunt" width="250" height="54" loading="lazy" src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1310189&amp;theme=light&amp;t=1795978845137"></a></li>
-      <li><a href="https://tinylaunch.com" target="_blank" rel="noopener"><img src="https://tinylaunch.com/tinylaunch_badge_live_now.svg" alt="TinyLaunch Badge: Live Now" width="202" height="61" loading="lazy"></a></li>
+      <li><a href="https://tinylaunch.com" target="_blank" rel="noopener"><img src="https://www.tinylaunch.com/tinylaunch_badge_live_now.svg" alt="TinyLaunch Badge: Live Now" width="202" height="61" loading="lazy"></a></li>
       <li><a href="https://websitelaunches.com/site/pandafederation.com" target="_blank" rel="noopener"><img src="https://websitelaunches.com/badge/pandafederation.com.svg" alt="Established online - Public launch record" width="255" height="55" loading="lazy"></a></li>
       <li><a href="https://whatisnew.today/p/panda-federation?ref=badge" target="_blank" rel="noopener"><img src="https://whatisnew.today/badge/panda-federation.svg?theme=dark" alt="Panda Federation on What’s New Today" width="172" height="40"></a></li>
       <li><a href="https://mcpcollection.com/server/panda-federation-tools" target="_blank" rel="noopener"><img src="https://mcpcollection.com/badge/panda-federation-tools.svg" alt="Listed on MCP Collection" width="170" height="20" loading="lazy"></a></li>

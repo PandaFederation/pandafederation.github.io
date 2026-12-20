@@ -105,7 +105,7 @@ def run(get, read, write, warn, values, actors):
         slug = f"{int(meta['number']):03d}-{meta['date']}"
         published.append((meta, slug))
         page = shell(read, title=document_title(meta),
-                     description=f"Panda Federation weekly digest #{meta['number']}, {meta['date']}: MCP, Apify and public-data news with our take.",
+                     description=f"Panda Federation weekly digest #{meta['number']} ({meta['date']}): curated MCP server, Apify Actor, and public-data updates for AI agents with our take.",
                      canonical=f"{SITE}/digest/{slug}/", prefix="../../", current="whats-new/",
                      body=f'<article class="prose"><p class="kicker">Digest #{html.escape(meta["number"])} · <time datetime="{meta["date"]}">{meta["date"]}</time></p>'
                           f'<h1>{html.escape(meta.get("title", ""))}</h1>{md(body)}'
@@ -123,6 +123,6 @@ def run(get, read, write, warn, values, actors):
     <p>A short weekly read: three to six dated items on MCP, Apify and official public-data sources, each with our own take and a link to the source, plus what we shipped.</p>
   </header>
   {listing}"""
-    page = shell(read, title="Weekly digest", description="Panda Federation weekly digest: MCP, Apify and public-data source news with our own take.",
+    page = shell(read, title="Weekly digest", description="Panda Federation weekly digest: dated updates on MCP servers, Apify Actors, and public-data sources for AI agents, with our own take and links.",
                  canonical=f"{SITE}/digest/", prefix="../", body=body, current="whats-new/")
     return ["digest/index.html"] if write("digest/index.html", page) else []

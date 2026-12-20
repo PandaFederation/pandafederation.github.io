@@ -17,6 +17,8 @@ NAV = [
     ("apps.html", "Apps &amp; Repos"),
     ("services.html", "Services"),
     ("data-broker-removal/", "Data Broker Removal"),
+    ("agensi.html", "Agensi Skills"),
+    ("digest/", "Weekly Digest"),
     ("whats-new/", "What&#39;s New"),
     ("about.html", "About"),
 ]

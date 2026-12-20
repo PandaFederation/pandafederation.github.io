@@ -3,7 +3,7 @@
 Source: https://pandafederation.com/mcp.html
 
 ## All servers
-MCPPyPI 0.2.0Official Registry
+MCPFreePyPI 0.2.0Official Registry
 
 ### Panda Research Tools
 
@@ -27,7 +27,7 @@ Ask your agent
 [GitHub](https://github.com/pandadad0214/panda-research-tools) [PyPI 0.2.0](https://pypi.org/project/panda-research-tools/) [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.pandadad0214/panda-research-tools) [Glama](https://glama.ai/mcp/servers/pandadad0214/panda-research-tools) [MCP Repository](https://mcprepository.com/pandadad0214/panda-research-tools)
 
 [](https://trustedmcp.io/l/5i9jxtssjsksrhl6bhv6) [](https://m8ven.ai/mcp/pandadad0214/panda-research-tools?s=readme) [](https://glama.ai/mcp/servers/pandadad0214/panda-research-tools)
-MCPPyPI 0.2.0Official Registry
+MCPFreePyPI 0.2.0Official Registry
 
 ### Panda Public Funding Tools
 
@@ -51,7 +51,7 @@ Ask your agent
 [GitHub](https://github.com/pandadad0214/panda-public-funding-tools) [PyPI 0.2.0](https://pypi.org/project/panda-public-funding-tools/) [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.pandadad0214/panda-public-funding-tools) [Glama](https://glama.ai/mcp/servers/pandadad0214/panda-public-funding-tools) [MCP Repository](https://mcprepository.com/pandadad0214/panda-public-funding-tools) [cursor.directory](https://cursor.directory/plugins/panda-public-funding-tools)
 
 [](https://m8ven.ai/mcp/pandadad0214/panda-public-funding-tools?s=readme) [](https://glama.ai/mcp/servers/pandadad0214/panda-public-funding-tools)
-MCPPyPI 0.2.0Official Registry
+MCPFreePyPI 0.2.0Official Registry
 
 ### Panda Leads Tools
 
@@ -75,7 +75,7 @@ Ask your agent
 [GitHub](https://github.com/pandadad0214/panda-leads-tools) [PyPI 0.2.0](https://pypi.org/project/panda-leads-tools/) [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.pandadad0214/panda-leads-tools) [Glama](https://glama.ai/mcp/servers/pandadad0214/panda-leads-tools) [MCP Repository](https://mcprepository.com/pandadad0214/panda-leads-tools)
 
 [](https://m8ven.ai/mcp/pandadad0214/panda-leads-tools?s=readme) [](https://glama.ai/mcp/servers/pandadad0214/panda-leads-tools)
-MCPPyPI 0.2.1Official Registry
+MCPFreePyPI 0.2.1Official Registry
 
 ### Panda Web Security Tools
 
@@ -99,7 +99,7 @@ Ask your agent
 [GitHub](https://github.com/pandadad0214/panda-web-security-tools) [PyPI 0.2.1](https://pypi.org/project/panda-web-security-tools/) [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.pandadad0214/panda-web-security-tools) [Glama](https://glama.ai/mcp/servers/pandadad0214/panda-web-security-tools) [MCP Repository](https://mcprepository.com/pandadad0214/panda-web-security-tools)
 
 [](https://glama.ai/mcp/servers/pandadad0214/panda-web-security-tools) [](https://m8ven.ai/mcp/pandadad0214/panda-web-security-tools?s=readme)
-MCPPyPI 1.9.1Official Registry
+MCPFreePyPI 1.9.1Official Registry
 
 ### Panda Federation Tools (umbrella)
 
@@ -125,7 +125,7 @@ Ask your agent
 All six servers, including this umbrella package, are on the Official MCP Registry.
 
 [](https://launchmcp.co/mcp/servers/pandadad0214/panda-federation-tools?utm_source=badge&utm_medium=referral) [](https://m8ven.ai/mcp/pandadad0214-panda-federation-tools-ta5xv3?s=readme) [](https://glama.ai/mcp/servers/pandadad0214/panda-federation-tools) [](https://www.producthunt.com/products/panda-federation-tools/launches/panda-federation-tools?embed=true&utm_source=badge-featured&utm_medium=badge&utm_campaign=badge-panda-federation-tools) [](https://tinylaunch.com)
-MCPPyPI 0.1.3Official Registry
+MCPFreePyPI 0.1.3Official Registry
 
 ### Quiet File Team MCP
 
@@ -149,3 +149,14 @@ Ask your agent
 [Product page](quiet-file-team-mcp/) [Free Bash core](quiet-file-team/) [GitHub](https://github.com/pandadad0214/quiet-file-team-mcp) [PyPI](https://pypi.org/project/quiet-file-team-mcp/) [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.pandadad0214/quiet-file-team-mcp) [Glama](https://glama.ai/mcp/servers/pandadad0214/quiet-file-team-mcp) [MCP Repository](https://mcprepository.com/pandadad0214/quiet-file-team-mcp) [DevHunt](https://devhunt.org/tool/quiet-file-team-mcp)
 
 [](https://glama.ai/mcp/servers/pandadad0214/quiet-file-team-mcp)
+
+## Frequently asked questions
+Are Panda Federation MCP servers free to install?
+
+Yes. All six Python MCP servers are MIT-licensed, published on PyPI and the Official MCP Registry, and free to install with a single uvx command in Cursor, Claude Desktop, or Windsurf.
+Do I need an API key to run these MCP servers?
+
+Quiet File Team MCP runs 100% offline with zero API keys. The four public-data domain servers and the umbrella server connect to your Apify account token to run pay-per-event public-data Actors on demand.
+Should I install a focused domain server or the umbrella server?
+
+Pick a focused server (Research, Public Funding, Leads, or Web Security) to keep your AI client's tool list small and token usage low. Use the umbrella panda-federation-tools server if you want every tool in one config entry.

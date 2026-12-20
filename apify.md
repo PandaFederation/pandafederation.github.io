@@ -12,7 +12,7 @@ research
 Check a bibliography, DOIs or paper titles for fake (AI-hallucinated), miscited or retracted references.
 
 List rate: 0.01 USD per reference checked (down to 0.007 on paid Apify plans). The Apify Store page is authoritative.
-[Apify Store](https://apify.com/pandadad0214/reference-checker) [Agensi (free)](https://agensi.io/skills/citation-check-fake-miscited-retracted-references)research
+[Apify Store](https://apify.com/pandadad0214/reference-checker) [Agensi (free)](https://www.agensi.io/skills/citation-check-fake-miscited-retracted-references)research
 
 ### Citation Generator API: DOI to APA, MLA, Chicago & BibTeX
 
@@ -26,7 +26,7 @@ List rate: 0.003 USD per citation formatted (down to 0.0021 on paid Apify plans)
 Find scholarly papers on a topic through OpenAlex, with filters and BibTeX/RIS export. A Google Scholar scraper alternative.
 
 List rate: 0.003 USD per paper found (down to 0.0021 on paid Apify plans); 0.0025 USD per expert found (down to 0.00175 on paid Apify plans). The Apify Store page is authoritative.
-[Apify Store](https://apify.com/pandadad0214/literature-search) [Agensi (free)](https://agensi.io/skills/literature-review-starter-papers-pubmed-table-citations)research
+[Apify Store](https://apify.com/pandadad0214/literature-search) [Agensi (free)](https://www.agensi.io/skills/literature-review-starter-papers-pubmed-table-citations)research
 
 ### PubMed Scraper: Articles, Abstracts & Evidence Table to Excel
 
@@ -47,28 +47,28 @@ List rate: 0.01 USD per reference tool call (down to 0.007 on paid Apify plans);
 Find US federal funding: open and forecasted Grants.gov opportunities plus funded NIH and NSF awards.
 
 List rate: 0.003 USD per grant found (down to 0.0021 on paid Apify plans). The Apify Store page is authoritative.
-[Apify Store](https://apify.com/pandadad0214/grants-finder) [Agensi (free)](https://agensi.io/skills/federal-funding-radar-grants-contract-recompetes)research
+[Apify Store](https://apify.com/pandadad0214/grants-finder) [Agensi (free)](https://www.agensi.io/skills/federal-funding-radar-grants-contract-recompetes)research
 
 ### PDF Table Extractor: PDF to Excel & CSV Converter with OCR
 
 Extract tables from PDF files into Excel and CSV, with OCR for scans.
 
 List rate: 0.001 USD per page analysed (down to 0.0007 on paid Apify plans); 0.003 USD per table extracted (down to 0.0021 on paid Apify plans); 0.02 USD per scanned page ocr (down to 0.014 on paid Apify plans). The Apify Store page is authoritative.
-[Apify Store](https://apify.com/pandadad0214/pdf-table-extractor) [Agensi (free)](https://agensi.io/skills/pdf-tables-to-excel-csv-reports-statements-filings)leads
+[Apify Store](https://apify.com/pandadad0214/pdf-table-extractor) [Agensi (free)](https://www.agensi.io/skills/pdf-tables-to-excel-csv-reports-statements-filings)leads
 
 ### NPI Registry Scraper: US Doctors & Healthcare Provider Leads
 
 Build lists of US healthcare providers from the official NPI Registry by specialty and place.
 
 List rate: 0.0015 USD per provider in list (down to 0.00105 on paid Apify plans). The Apify Store page is authoritative.
-[Apify Store](https://apify.com/pandadad0214/npi-provider-lists) [Agensi (free)](https://agensi.io/skills/healthcare-provider-lists-npi-by-specialty-territory)research
+[Apify Store](https://apify.com/pandadad0214/npi-provider-lists) [Agensi (free)](https://www.agensi.io/skills/healthcare-provider-lists-npi-by-specialty-territory)research
 
 ### Google Scholar Author Alternative: Find Experts & KOLs by Topic
 
 Find academic experts and key opinion leaders on a research topic.
 
 List rate: 0.0025 USD per expert found (down to 0.00175 on paid Apify plans). The Apify Store page is authoritative.
-[Apify Store](https://apify.com/pandadad0214/researcher-expert-finder) [Agensi (free)](https://agensi.io/skills/expert-kol-finder-ranked-academic-experts-by-topic)funding
+[Apify Store](https://apify.com/pandadad0214/researcher-expert-finder) [Agensi (free)](https://www.agensi.io/skills/expert-kol-finder-ranked-academic-experts-by-topic)funding
 
 ### USAspending Scraper: Federal Contract Awards & Recompete Finder
 
@@ -82,28 +82,28 @@ List rate: 0.002 USD per contract found (down to 0.0014 on paid Apify plans). Th
 List local businesses by category and city from OpenStreetMap, with address and public contact fields.
 
 List rate: 0.001 USD per business found (down to 0.0007 on paid Apify plans). The Apify Store page is authoritative.
-[Apify Store](https://apify.com/pandadad0214/local-business-leads) [Agensi (free)](https://agensi.io/skills/local-business-prospecting-osm-leads-website-audit)leads
+[Apify Store](https://apify.com/pandadad0214/local-business-leads) [Agensi (free)](https://www.agensi.io/skills/local-business-prospecting-osm-leads-website-audit)leads
 
 ### Podcast Leads Finder: Podcast Host Emails & Guest Booking List
 
 Find podcasts to pitch by topic, including host contacts published in show RSS feeds.
 
 List rate: 0.004 USD per podcast found (down to 0.0028 on paid Apify plans). The Apify Store page is authoritative.
-[Apify Store](https://apify.com/pandadad0214/podcast-leads-finder) [Agensi (free)](https://agensi.io/skills/podcast-guest-booking-active-shows-host-contacts-pitches)security
+[Apify Store](https://apify.com/pandadad0214/podcast-leads-finder) [Agensi (free)](https://www.agensi.io/skills/podcast-guest-booking-active-shows-host-contacts-pitches)security
 
 ### AI Search & SEO Audit: GEO, llms.txt & Schema Checker
 
 Audit pages for SEO and AI-search readiness: schema, crawler rules, scores and related checks.
 
 List rate: 0.004 USD per page audited (down to 0.0028 on paid Apify plans). The Apify Store page is authoritative.
-[Apify Store](https://apify.com/pandadad0214/ai-search-seo-audit) [Agensi (paid)](https://agensi.io/skills/geo-seo-site-audit-real-crawl-0-100-score-0-004-page)security
+[Apify Store](https://apify.com/pandadad0214/ai-search-seo-audit) [Agensi (paid)](https://www.agensi.io/skills/geo-seo-site-audit-real-crawl-0-100-score-0-004-page)security
 
 ### SPF, DKIM & DMARC Checker: Bulk Email Domain Security Audit
 
 Check SPF, DKIM, DMARC and related email authentication for a list of domains.
 
 List rate: 0.002 USD per domain checked (down to 0.0014 on paid Apify plans). The Apify Store page is authoritative.
-[Apify Store](https://apify.com/pandadad0214/email-domain-security-checker) [Agensi (free)](https://agensi.io/skills/email-deliverability-audit-live-spf-dkim-dmarc-in-bulk)leads
+[Apify Store](https://apify.com/pandadad0214/email-domain-security-checker) [Agensi (free)](https://www.agensi.io/skills/email-deliverability-audit-live-spf-dkim-dmarc-in-bulk)leads
 
 ### Company Hiring Signals: Job Openings & Hiring Intent by Company
 
@@ -117,21 +117,21 @@ List rate: 0.003 USD per company analyzed (down to 0.0021 on paid Apify plans). 
 Enrich company domains with name, description, public contact fields, socials and tech stack.
 
 List rate: 0.003 USD per domain enriched (down to 0.0021 on paid Apify plans). The Apify Store page is authoritative.
-[Apify Store](https://apify.com/pandadad0214/company-website-enricher) [Agensi (free)](https://agensi.io/skills/b2b-lead-generation-enrichment)leads
+[Apify Store](https://apify.com/pandadad0214/company-website-enricher) [Agensi (free)](https://www.agensi.io/skills/b2b-lead-generation-enrichment)leads
 
 ### Topic Trends Tracker: Google Trends Alternative, Real Numbers
 
 Compare public interest in topics over time using Wikipedia pageviews.
 
 List rate: 0.002 USD per topic tracked (down to 0.0014 on paid Apify plans). The Apify Store page is authoritative.
-[Apify Store](https://apify.com/pandadad0214/topic-trends-tracker) [Agensi (free)](https://agensi.io/skills/topic-trends-google-trends-alternative-with-real-numbers)leads
+[Apify Store](https://apify.com/pandadad0214/topic-trends-tracker) [Agensi (free)](https://www.agensi.io/skills/topic-trends-google-trends-alternative-with-real-numbers)leads
 
 ### Trucking Company Leads: New FMCSA Carriers, Email & Phone
 
 Fresh trucking leads from official FMCSA data: new USDOT carriers, brokers and freight forwarders.
 
 List rate: 0.002 USD per carrier returned (down to 0.0014 on paid Apify plans). The Apify Store page is authoritative.
-[Apify Store](https://apify.com/pandadad0214/trucking-company-leads) [Agensi (free)](https://agensi.io/skills/trucking-logistics-leads-new-fmcsa-carriers-brokers)leads
+[Apify Store](https://apify.com/pandadad0214/trucking-company-leads) [Agensi (free)](https://www.agensi.io/skills/trucking-logistics-leads-new-fmcsa-carriers-brokers)leads
 
 ### Company Team & Decision-Maker Finder: Names, Titles, Emails
 
@@ -145,7 +145,7 @@ List rate: 0.002 USD per person found (down to 0.0014 on paid Apify plans). The 
 Watch pages for changes: added and removed text, change percent, price changes and keyword alerts.
 
 List rate: 0.0015 USD per page checked (down to 0.00105 on paid Apify plans). The Apify Store page is authoritative.
-[Apify Store](https://apify.com/pandadad0214/website-change-monitor) [Agensi (free)](https://agensi.io/skills/website-change-monitor-page-diffs-prices-alerts)security
+[Apify Store](https://apify.com/pandadad0214/website-change-monitor) [Agensi (free)](https://www.agensi.io/skills/website-change-monitor-page-diffs-prices-alerts)security
 
 ### RSS & Atom Feed Monitor: Only New Items
 
@@ -159,84 +159,84 @@ List rate: 0.0005 USD per feed item returned (down to 0.00035 on paid Apify plan
 Find open SBIR and STTR topics from US agencies by keyword, with close dates and topic text.
 
 List rate: 0.003 USD per topic found (down to 0.0021 on paid Apify plans). The Apify Store page is authoritative.
-[Apify Store](https://apify.com/pandadad0214/sbir-sttr-topic-radar) [Agensi (paid)](https://agensi.io/skills/sbir-sttr-topic-radar-live-open-topics-fit-scores-dates)funding
+[Apify Store](https://apify.com/pandadad0214/sbir-sttr-topic-radar) [Agensi (paid)](https://www.agensi.io/skills/sbir-sttr-topic-radar-live-open-topics-fit-scores-dates)funding
 
 ### SEC Financials to Excel: EDGAR XBRL Comps & Model Data
 
 Standardized income statement, balance sheet and cash-flow lines for US-listed companies from SEC EDGAR XBRL.
 
 List rate: 0.002 USD per company-year of financials (down to 0.0014 on paid Apify plans). The Apify Store page is authoritative.
-[Apify Store](https://apify.com/pandadad0214/sec-financials-excel) [Agensi (paid)](https://agensi.io/skills/sec-financials-to-comps-dcf-excel-edgar-xbrl-cited)security
+[Apify Store](https://apify.com/pandadad0214/sec-financials-excel) [Agensi (paid)](https://www.agensi.io/skills/sec-financials-to-comps-dcf-excel-edgar-xbrl-cited)security
 
 ### Hidden AI Instructions Scanner: Prompt Injection Detector
 
 Free scanner for web pages that hide text from people but address AI agents.
 
 Free on the Apify Store.
-[Apify Store](https://apify.com/pandadad0214/hidden-ai-instructions-scanner) [Agensi (free)](https://agensi.io/skills/hidden-ai-instructions-check-vet-pages-for-agents) [GitHub](https://github.com/pandadad0214/hidden-ai-instructions-watch)funding
+[Apify Store](https://apify.com/pandadad0214/hidden-ai-instructions-scanner) [Agensi (free)](https://www.agensi.io/skills/hidden-ai-instructions-check-vet-pages-for-agents) [GitHub](https://github.com/pandadad0214/hidden-ai-instructions-watch)funding
 
 ### Federal Register Monitor: New Rules & Comment Deadlines
 
 Track new US federal rules, proposed rules and notices, including comment deadlines.
 
 List rate: 0.001 USD per document returned (down to 0.0007 on paid Apify plans). The Apify Store page is authoritative.
-[Apify Store](https://apify.com/pandadad0214/federal-register-monitor) [Agensi (free)](https://agensi.io/skills/federal-register-monitor-rules-deadlines)funding
+[Apify Store](https://apify.com/pandadad0214/federal-register-monitor) [Agensi (free)](https://www.agensi.io/skills/federal-register-monitor-rules-deadlines)funding
 
 ### Product Recall Monitor: FDA Food, Drug, Device & CPSC Recalls
 
 One feed of US product recalls from FDA and CPSC sources.
 
 List rate: 0.0015 USD per recall returned (down to 0.00105 on paid Apify plans). The Apify Store page is authoritative.
-[Apify Store](https://apify.com/pandadad0214/product-recall-monitor) [Agensi (free)](https://agensi.io/skills/product-recall-monitor-fda-cpsc-feed)leads
+[Apify Store](https://apify.com/pandadad0214/product-recall-monitor) [Agensi (free)](https://www.agensi.io/skills/product-recall-monitor-fda-cpsc-feed)leads
 
 ### VIN Decoder + Recalls: Bulk NHTSA Specs & Safety Recalls
 
 Bulk-decode VINs with the official NHTSA vPIC API and list related recall campaigns.
 
 List rate: 0.001 USD per vin decoded (down to 0.0007 on paid Apify plans). The Apify Store page is authoritative.
-[Apify Store](https://apify.com/pandadad0214/vin-decoder-recalls) [Agensi (free)](https://agensi.io/skills/vin-decoder-nhtsa-recalls-bulk)leads
+[Apify Store](https://apify.com/pandadad0214/vin-decoder-recalls) [Agensi (free)](https://www.agensi.io/skills/vin-decoder-nhtsa-recalls-bulk)leads
 
 ### Nonprofit Leads: IRS Charities & Foundations by State
 
 Nonprofit and foundation lists from the official IRS Exempt Organizations file.
 
 List rate: 0.001 USD per nonprofit returned (down to 0.0007 on paid Apify plans). The Apify Store page is authoritative.
-[Apify Store](https://apify.com/pandadad0214/nonprofit-leads-irs) [Agensi (free)](https://agensi.io/skills/nonprofit-leads-irs-charities-by-state)funding
+[Apify Store](https://apify.com/pandadad0214/nonprofit-leads-irs) [Agensi (free)](https://www.agensi.io/skills/nonprofit-leads-irs-charities-by-state)funding
 
 ### Clinical Trial Leads: Sponsors, Sites & Contacts
 
 Find clinical trials from the official ClinicalTrials.gov API by condition, drug, sponsor and place.
 
 List rate: 0.002 USD per trial returned (down to 0.0014 on paid Apify plans). The Apify Store page is authoritative.
-[Apify Store](https://apify.com/pandadad0214/clinical-trial-leads) [Agensi (free)](https://agensi.io/skills/clinical-trial-leads-sponsors-contacts-sites)leads
+[Apify Store](https://apify.com/pandadad0214/clinical-trial-leads) [Agensi (free)](https://www.agensi.io/skills/clinical-trial-leads-sponsors-contacts-sites)leads
 
 ### Florida New Business Leads: New LLCs & Corporations Daily
 
 New Florida LLCs, corporations and nonprofits from official Sunbiz daily data.
 
 List rate: 0.0015 USD per business returned (down to 0.00105 on paid Apify plans). The Apify Store page is authoritative.
-[Apify Store](https://apify.com/pandadad0214/florida-new-business-leads) [Agensi (free)](https://agensi.io/skills/florida-new-business-leads-new-llcs-corps-daily)security
+[Apify Store](https://apify.com/pandadad0214/florida-new-business-leads) [Agensi (free)](https://www.agensi.io/skills/florida-new-business-leads-new-llcs-corps-daily)security
 
 ### Domain Availability Checker & WHOIS Expiry (RDAP): Names x TLDs
 
 Check if domain names are available across many TLDs (names x TLDs, brandable variations) or bulk-check domains: registrar, expiry date, days left. Official RDAP. Excel/CSV.
 
 List rate: 0.001 USD per domain checked (down to 0.0007 on paid Apify plans). The Apify Store page is authoritative.
-[Apify Store](https://apify.com/pandadad0214/bulk-domain-whois-expiry) [Agensi (free)](https://agensi.io/skills/bulk-domain-whois-expiry-check-rdap-to-excel)leads
+[Apify Store](https://apify.com/pandadad0214/bulk-domain-whois-expiry) [Agensi (free)](https://www.agensi.io/skills/bulk-domain-whois-expiry-check-rdap-to-excel)leads
 
 ### Building Permit Leads: New Permits, Contractors & Job Values
 
 Newly issued building permits from eight US city open-data portals.
 
 List rate: 0.0015 USD per permit returned (down to 0.00105 on paid Apify plans). The Apify Store page is authoritative.
-[Apify Store](https://apify.com/pandadad0214/building-permit-leads) [Agensi (free)](https://agensi.io/skills/building-permit-leads-new-permits-contractors-job-values)apps
+[Apify Store](https://apify.com/pandadad0214/building-permit-leads) [Agensi (free)](https://www.agensi.io/skills/building-permit-leads-new-permits-contractors-job-values)apps
 
 ### Manual Remake: Confusing Manual to Clear Printable PDF
 
 Turn a confusing manual into a clear English print PDF. Free sample and paid Text-only and Standard remake editions are on the Store listing.
 
 List rate: 39 USD per standard remake; 9 USD per text-only remake. The Apify Store page is authoritative.
-[Apify Store](https://apify.com/pandadad0214/manual-remake) [Agensi (free)](https://agensi.io/skills/manual-remake-confusing-manual-to-clear-pdf) [GitHub](https://github.com/pandadad0214/manual-remake)
+[Apify Store](https://apify.com/pandadad0214/manual-remake) [Agensi (free)](https://www.agensi.io/skills/manual-remake-confusing-manual-to-clear-pdf) [GitHub](https://github.com/pandadad0214/manual-remake)
 
 #### Switch editions
 
@@ -250,28 +250,28 @@ leads
 New Texas LLCs and corporations from official Comptroller franchise taxpayer open data.
 
 List rate: 0.0015 USD per business returned (down to 0.00105 on paid Apify plans). The Apify Store page is authoritative.
-[Apify Store](https://apify.com/pandadad0214/texas-new-business-leads) [Agensi (free)](https://agensi.io/skills/texas-new-business-leads-new-franchise-taxpayers)leads
+[Apify Store](https://apify.com/pandadad0214/texas-new-business-leads) [Agensi (free)](https://www.agensi.io/skills/texas-new-business-leads-new-franchise-taxpayers)leads
 
 ### H-1B LCA Visa Sponsor Leads: DOL Employers, Jobs & Wages
 
 H-1B LCA visa sponsor leads from official U.S. Department of Labor filings: employers, jobs and wages.
 
 List rate: 0.002 USD per lca case returned (down to 0.0014 on paid Apify plans). The Apify Store page is authoritative.
-[Apify Store](https://apify.com/pandadad0214/h1b-lca-sponsor-leads) [Agensi (free)](https://agensi.io/skills/h-1b-lca-sponsor-leads-employers-jobs-wages)research
+[Apify Store](https://apify.com/pandadad0214/h1b-lca-sponsor-leads) [Agensi (free)](https://www.agensi.io/skills/h-1b-lca-sponsor-leads-employers-jobs-wages)research
 
 ### Wayback Machine Snapshot Finder: Archive Dates & URLs
 
 Find Internet Archive Wayback Machine snapshots for pages or domains via the official CDX API.
 
 List rate: 0.001 USD per snapshot returned (down to 0.0007 on paid Apify plans). The Apify Store page is authoritative.
-[Apify Store](https://apify.com/pandadad0214/wayback-snapshot-finder) [Agensi (free)](https://agensi.io/skills/wayback-machine-snapshot-finder-archive-dates-urls)apps
+[Apify Store](https://apify.com/pandadad0214/wayback-snapshot-finder) [Agensi (free)](https://www.agensi.io/skills/wayback-machine-snapshot-finder-archive-dates-urls)apps
 
 ### Quiet File Team Setup Kit Generator
 
 Generate a configured Quiet File Team starter ZIP so several bots can share one computer through files. Paid generator; the free kit lives on GitHub.
 
 List rate: 29 USD per complete setup kit. The Apify Store page is authoritative.
-[Apify Store](https://apify.com/pandadad0214/quiet-file-team-setup) [Agensi (paid)](https://agensi.io/skills/quiet-file-team-setup-kit)
+[Apify Store](https://apify.com/pandadad0214/quiet-file-team-setup) [Agensi (paid)](https://www.agensi.io/skills/quiet-file-team-setup-kit)
 
 #### Switch editions
 
@@ -285,7 +285,7 @@ leads
 New York LLCs, corporations and other DOS entities from official data.ny.gov Active Corporations data.
 
 List rate: 0.0015 USD per business returned (down to 0.00105 on paid Apify plans). The Apify Store page is authoritative.
-[Apify Store](https://apify.com/pandadad0214/new-york-new-business-leads) [Agensi (free)](https://agensi.io/skills/new-york-new-business-leads-new-llcs-corps)leads
+[Apify Store](https://apify.com/pandadad0214/new-york-new-business-leads) [Agensi (free)](https://www.agensi.io/skills/new-york-new-business-leads-new-llcs-corps)leads
 
 ### Colorado New Business Leads: New SOS Filings Daily
 
@@ -313,14 +313,14 @@ List rate: 0.0015 USD per opportunity returned (down to 0.00105 on paid Apify pl
 Search official EU TED (Tenders Electronic Daily) public procurement notices.
 
 List rate: 0.002 USD per notice returned (down to 0.0014 on paid Apify plans). The Apify Store page is authoritative.
-[Apify Store](https://apify.com/pandadad0214/eu-ted-tenders) [Agensi (free)](https://agensi.io/skills/eu-ted-tenders-public-procurement-notices)security
+[Apify Store](https://apify.com/pandadad0214/eu-ted-tenders) [Agensi (free)](https://www.agensi.io/skills/eu-ted-tenders-public-procurement-notices)security
 
 ### Broken Link Checker & Redirect Map Validator: Bulk URL Status
 
 Check a site migration redirect map or any URL list in bulk: every redirect hop, final status and a verdict per old URL (correct, works with issues, broken) with the reason. Sitemap check, only-changed monitoring, and crawl mode for broken links.
 
 List rate: 0.001 USD per link checked (down to 0.0007 on paid Apify plans). The Apify Store page is authoritative.
-[Apify Store](https://apify.com/pandadad0214/broken-link-checker) [Agensi (free)](https://agensi.io/skills/broken-link-checker-404s-redirects-to-excel)security
+[Apify Store](https://apify.com/pandadad0214/broken-link-checker) [Agensi (free)](https://www.agensi.io/skills/broken-link-checker-404s-redirects-to-excel)security
 
 ### Google News Monitor: Only-New Brand & Keyword Alerts
 
@@ -335,3 +335,14 @@ Get only the new Hacker News stories and comments that mention your brand, produ
 
 List rate: 0.0015 USD per mention returned (down to 0.00105 on paid Apify plans). The Apify Store page is authoritative.
 [Apify Store](https://apify.com/pandadad0214/hacker-news-mention-monitor)
+
+## Frequently asked questions
+How does pay-per-event pricing work on Panda Federation Apify Actors?
+
+You pay only for the results each Actor returns on the Apify platform, with no monthly subscription required from Panda Federation. Exact per-event rates and paid-plan discounts are published on each Actor's Apify Store page.
+Can AI agents like Claude, Cursor, or ChatGPT call these Apify Actors directly?
+
+Yes. Every Actor returns structured JSON and CSV/Excel datasets via the Apify API, and you can also connect them to Claude, Cursor, or Windsurf using our free Python MCP servers on the MCP Servers page.
+Where does the data come from?
+
+All Panda Federation Actors query official public registries, government databases, academic indexes (OpenAlex, PubMed, SEC EDGAR, Grants.gov, SAM.gov), and live public web endpoints with cited source URLs.
