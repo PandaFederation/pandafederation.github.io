@@ -4,7 +4,7 @@ Source: https://pandafederation.com/pricing.html
 
 # Pricing — Panda Federation tools
 
-Apify list rates rebuilt from the Apify Store API when this site builds (2026-12-19). The same sentences appear on the Apify tool cards at [https://pandafederation.com/apify.html](https://pandafederation.com/apify.html). The Store page is authoritative. For tiered events, the list rate is the Apify free-plan tier; paid Apify plans pay less. Every run also has Apify's small Actor-start event.
+Apify list rates rebuilt from the Apify Store API when this site builds (2026-12-20). The same sentences appear on the Apify tool cards at [https://pandafederation.com/apify.html](https://pandafederation.com/apify.html). The Store page is authoritative. For tiered events, the list rate is the Apify free-plan tier; paid Apify plans pay less. Every run also has Apify's small Actor-start event.
 
 ## Apify Actors
 
@@ -36,16 +36,16 @@ Apify list rates rebuilt from the Apify Store API when this site builds (2026-12
 - [Building Permit Leads: New Permits, Contractors & Job Values](https://apify.com/pandadad0214/building-permit-leads): List rate: 0.0015 USD per permit returned (down to 0.00105 on paid Apify plans). The Apify Store page is authoritative.
 - [Colorado New Business Leads: New SOS Filings Daily](https://apify.com/pandadad0214/colorado-new-business-leads): List rate: 0.0015 USD per business returned (down to 0.00105 on paid Apify plans). The Apify Store page is authoritative.
 - [Company Hiring Signals: Job Openings & Hiring Intent by Company](https://apify.com/pandadad0214/company-hiring-signals): List rate: 0.003 USD per company analyzed (down to 0.0021 on paid Apify plans). The Apify Store page is authoritative.
-- [Company Team & Decision-Maker Finder: Names, Titles, Emails](https://apify.com/pandadad0214/company-team-finder): List rate: 0.002 USD per person found (down to 0.0014 on paid Apify plans). The Apify Store page is authoritative.
+- [Company Team & Decision-Maker Finder + Website Enricher](https://apify.com/pandadad0214/company-team-finder): List rate: 0.002 USD per person found (down to 0.0014 on paid Apify plans). The Apify Store page is authoritative.
 - [Company Website Enricher: Tech Stack, Emails & Socials](https://apify.com/pandadad0214/company-website-enricher): List rate: 0.003 USD per domain enriched (down to 0.0021 on paid Apify plans). The Apify Store page is authoritative.
-- [Florida New Business Leads: New LLCs & Corporations Daily](https://apify.com/pandadad0214/florida-new-business-leads): List rate: 0.0015 USD per business returned (down to 0.00105 on paid Apify plans). The Apify Store page is authoritative.
+- [Florida & Multi-State New Business Leads (FL, TX, NY, CO)](https://apify.com/pandadad0214/florida-new-business-leads): List rate: 0.0015 USD per business returned (down to 0.00105 on paid Apify plans). The Apify Store page is authoritative.
 - [France Company Leads: SIREN, Directors, Revenue](https://apify.com/pandadad0214/france-company-leads): List rate: 0.002 USD per company returned (down to 0.0014 on paid Apify plans). The Apify Store page is authoritative.
 - [H-1B LCA Visa Sponsor Leads: DOL Employers, Jobs & Wages](https://apify.com/pandadad0214/h1b-lca-sponsor-leads): List rate: 0.002 USD per lca case returned (down to 0.0014 on paid Apify plans). The Apify Store page is authoritative.
 - [Local Business Leads: Google Maps Alternative (OpenStreetMap)](https://apify.com/pandadad0214/local-business-leads): List rate: 0.001 USD per business found (down to 0.0007 on paid Apify plans). The Apify Store page is authoritative.
 - [New York New Business Leads: New DOS Filings](https://apify.com/pandadad0214/new-york-new-business-leads): List rate: 0.0015 USD per business returned (down to 0.00105 on paid Apify plans). The Apify Store page is authoritative.
 - [Nonprofit Leads: IRS Charities & Foundations by State](https://apify.com/pandadad0214/nonprofit-leads-irs): List rate: 0.001 USD per nonprofit returned (down to 0.0007 on paid Apify plans). The Apify Store page is authoritative.
 - [NPI Registry Scraper: NPPES Healthcare Providers by Specialty](https://apify.com/pandadad0214/npi-provider-lists): List rate: 0.0015 USD per provider in list (down to 0.00105 on paid Apify plans). The Apify Store page is authoritative.
-- [Podcast Leads Finder: Podcast Host Emails & Guest Booking List](https://apify.com/pandadad0214/podcast-leads-finder): List rate: 0.004 USD per podcast found (down to 0.0028 on paid Apify plans). The Apify Store page is authoritative.
+- [Podcast Directory Scraper: Host Contacts & Guest Booking List](https://apify.com/pandadad0214/podcast-leads-finder): List rate: 0.004 USD per podcast found (down to 0.0028 on paid Apify plans). The Apify Store page is authoritative.
 - [Texas New Business Leads: New Franchise Taxpayers](https://apify.com/pandadad0214/texas-new-business-leads): List rate: 0.0015 USD per business returned (down to 0.00105 on paid Apify plans). The Apify Store page is authoritative.
 - [Topic Trends Tracker: Google Trends Alternative, Real Numbers](https://apify.com/pandadad0214/topic-trends-tracker): List rate: 0.002 USD per topic tracked (down to 0.0014 on paid Apify plans). The Apify Store page is authoritative.
 - [Trucking Company Leads: New FMCSA Carriers, Email & Phone](https://apify.com/pandadad0214/trucking-company-leads): List rate: 0.002 USD per carrier returned (down to 0.0014 on paid Apify plans). The Apify Store page is authoritative.
