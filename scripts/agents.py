@@ -44,7 +44,7 @@ SAME_AS = [
 LD_RE = re.compile(r'\n?[ \t]*<script type="application/ld\+json">.*?</script>', re.S)
 SKIP = ("node_modules/", ".git/")
 # pages whose JSON-LD is hand-written for that product; only facts get patched
-OWN_LD = ("data-broker-removal/index.html", "quiet-file-team/index.html", "quiet-file-team-mcp/index.html", "tools/hts-tariff-lookup/index.html")
+OWN_LD = ("data-broker-removal/index.html", "quiet-file-team/index.html", "quiet-file-team-mcp/index.html", "tools/hts-tariff-lookup/index.html", "tools/dataset-merge-dedupe/index.html", "tools/hidden-ai-scanner/index.html", "tools/intl-public-tenders/index.html", "tools/us-product-recalls/index.html")
 
 
 def _text(s):
@@ -232,6 +232,12 @@ def run(get, read, write, warn, values, actors):
     L += ["## Free tools & guides", "",
           f"- Free US HTS Tariff & Duty Rate Lookup (official USITC Revision 24 data, 324 high-demand codes, no ads): {SITE}/tools/hts-tariff-lookup/ — "
           f"open JSON snapshot: {SITE}/tools/hts-tariff-lookup/hts-data.json",
+          f"- Free In-Browser CSV & JSON Dataset Merge, Dedupe & Clean (100% client-side, zero uploads): {SITE}/tools/dataset-merge-dedupe/",
+          f"- Free Hidden AI Prompt-Injection & Invisible Text Scanner (100% client-side Unicode, bidi, HTML/CSS & injection checker): {SITE}/tools/hidden-ai-scanner/",
+          f"- Free International Public Tenders Explorer (305 official UK, Australia & Canada notices, no ads): {SITE}/tools/intl-public-tenders/ — "
+          f"open JSON snapshot: {SITE}/tools/intl-public-tenders/tenders-data.json",
+          f"- Free US Product Recall Lookup (275 official openFDA Food/Drug/Device & CPSC recalls, no ads): {SITE}/tools/us-product-recalls/ — "
+          f"open JSON snapshot: {SITE}/tools/us-product-recalls/recalls-data.json",
           f"- Free data broker removal guide + US state law map (not legal advice): {SITE}/data-broker-removal/ — "
           f"plain-text notes and JSON: {SITE}/data-broker-removal/llms.txt", ""]
 

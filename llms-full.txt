@@ -830,6 +830,34 @@ Free tool · Official USITC
 Search 324 high-demand US Harmonized Tariff Schedule (HTS) codes with official Column 1 General (MFN), Special (FTA), and Column 2 duty rates directly from USITC. No ads, no sign-up, downloadable JSON snapshot.
 [Open free lookup](tools/hts-tariff-lookup/) [USITC JSON](tools/hts-tariff-lookup/hts-data.json)
 
+Free tool · Client-side
+
+### CSV & JSON Dataset Merge, Dedupe & Clean
+
+Drop or paste multiple CSV, JSON, and JSONL files to merge headers, normalize emails and domains, deduplicate by key column, and export clean CSV/JSON entirely in your browser.
+[Open free tool](tools/dataset-merge-dedupe/) [Apify Actor](https://apify.com/pandadad0214/dataset-merge-dedupe)
+
+Free tool · AI Security
+
+### Hidden AI Prompt-Injection & Invisible Text Scanner
+
+Scan text, emails, Markdown, or HTML in your browser for zero-width & bidi Unicode, decoded Unicode Tag smuggling, hidden CSS/HTML comments, and prompt-injection phrases.
+[Open free scanner](tools/hidden-ai-scanner/) [Free Apify Actor](https://apify.com/pandadad0214/hidden-ai-instructions-scanner)
+
+Free tool · UK · AU · CA
+
+### International Public Tenders Explorer
+
+Search 305 live official government tender and contract notices from UK Find a Tender, UK Contracts Finder, Australia AusTender, and CanadaBuys. Direct official links and open JSON/CSV.
+[Open tender explorer](tools/intl-public-tenders/) [Tenders JSON](tools/intl-public-tenders/tenders-data.json)
+
+Free tool · openFDA & CPSC
+
+### US Product Recall Lookup (FDA & CPSC)
+
+Search 275 recent official US product recalls across FDA Food, Drugs, Medical Devices, and CPSC consumer products by agency, Class I–III severity, brand, or hazard.
+[Open recall lookup](tools/us-product-recalls/) [Recalls JSON](tools/us-product-recalls/recalls-data.json)
+
 Free guide
 
 ### Data broker removal guide + state law map
@@ -1460,6 +1488,95 @@ Last updated November 16, 2026.
 
 ---
 
+# Free In-Browser CSV & JSON Dataset Merge, Dedupe & Clean · Panda Federation
+
+Source: https://pandafederation.com/tools/dataset-merge-dedupe/
+
+Free Browser Tool · 100% Client-Side Privacy
+
+# Free CSV & JSON Dataset Merge, Dedupe & Clean
+
+Drop or paste multiple CSV, JSON, or JSONL files to merge headers, normalize emails and domains, deduplicate by any key column, and export clean CSV or JSON — entirely inside your browser with zero uploads.
+**Drop CSV, JSON, or JSONL files here** — or click to choose multiple files
+ Add pasted datasetLoad sample CRM + Lead datasetsClear allLoaded datasetsDeduplicate by column(s) Trim whitespace Case-insensitive keys Normalize emails Normalize domains/URLs Strip empty rows Fill blanks from duplicatesKeep first rowKeep last rowSources0Rows In0Duplicates Removed0Unique Clean Rows0Download Clean CSVDownload Clean JSONCopy CSV
+
+## Need scheduled merges, Apify Datasets, or API automation?
+
+Run our cloud **Dataset Merge, Dedupe & Clean** Actor on Apify ($0.0001/clean row) to combine Apify Datasets and remote CSV/JSON URLs automatically, or grab the open-source CLI on GitHub.
+[Run on Apify Store](https://apify.com/pandadad0214/dataset-merge-dedupe)[Open-Source CLI on GitHub](https://github.com/pandadad0214/dataset-merge-dedupe)
+
+## Cite or link this free tool
+
+```
+Panda Federation, "Free In-Browser CSV & JSON Dataset Merge, Dedupe & Clean," https://pandafederation.com/tools/dataset-merge-dedupe/ (accessed December 21, 2026).
+```
+Copy citation
+
+## Frequently Asked Questions
+
+### Do my CSV or JSON files get uploaded to a server?
+
+No. Every parse, merge, normalization, and deduplication step runs 100% locally inside your web browser. No rows ever leave your device.
+
+### Can I merge CSV and JSON files that have slightly different column headers?
+
+Yes. The tool builds the union of all headers across every loaded CSV, JSON, and JSONL source. When **Fill blanks from duplicates** is enabled, missing values in the kept row are populated from matching duplicate rows.
+
+### How do I automate large or scheduled dataset merges via API?
+
+For multi-megabyte datasets, Apify Datasets, or scheduled ETL workflows, use our [Dataset Merge, Dedupe & Clean Actor on Apify](https://apify.com/pandadad0214/dataset-merge-dedupe) or our [GitHub CLI](https://github.com/pandadad0214/dataset-merge-dedupe).
+
+**More free Panda Federation tools:** [US HTS Tariff Lookup](../hts-tariff-lookup/) · [CSV & JSON Merge/Dedupe](../dataset-merge-dedupe/) · [Hidden AI Injection Scanner](../hidden-ai-scanner/) · [International Public Tenders](../intl-public-tenders/) · [US Product Recall Lookup](../us-product-recalls/)
+
+Built by Panda Federation · 100% client-side in-browser utility — your files never leave your device · Updated December 21, 2026.
+
+
+---
+
+# Free Hidden AI Prompt-Injection & Invisible Text Scanner · Panda Federation
+
+Source: https://pandafederation.com/tools/hidden-ai-scanner/
+
+Free Security Tool · 100% Client-Side
+
+# Free Hidden AI Prompt-Injection & Invisible Text Scanner
+
+Paste any resume, email, Markdown document, or HTML snippet to uncover invisible Unicode Tag smuggling, zero-width & bidi characters, hidden CSS/HTML comments, and covert AI prompt-injection phrases — plus 1-click text sanitization.
+Example: Hidden HTML/CSS InjectionExample: Unicode Tag SmugglingExample: Bidi Override SpoofingExample: Clean TextScan nowCopy sanitized textDownload JSON reportRisk Level—Total Findings0Hidden Unicode0Hidden HTML/CSS0Injection Phrases0SeverityCategoryPositionDetail / Decoded PayloadSanitized output (invisible Unicode, HTML comments & hidden elements stripped)
+
+## Need to scan live URLs with full browser computed-CSS checks?
+
+Run our **free Hidden AI Instructions Scanner** Actor on Apify to audit live web pages in bulk (including off-screen, same-color, and stylesheet-hidden text), or explore our open-source watch repo on GitHub.
+[Run Free on Apify Store](https://apify.com/pandadad0214/hidden-ai-instructions-scanner)[View Watch Repo on GitHub](https://github.com/pandadad0214/hidden-ai-instructions-watch)
+
+## Cite or link this free scanner
+
+```
+Panda Federation, "Free Hidden AI Prompt-Injection & Invisible Text Scanner," https://pandafederation.com/tools/hidden-ai-scanner/ (accessed December 21, 2026).
+```
+Copy citation
+
+## Frequently Asked Questions
+
+### What hidden prompt-injection techniques does this scanner detect?
+
+It detects zero-width and bidi-override Unicode characters (U+200B–U+200F, U+202A–U+202E, U+2060–U+206F, U+FEFF), decodes covert ASCII text smuggled inside Unicode Tag blocks (U+E0000–U+E007F), flags HTML comments, catches hidden CSS (`display:none`, `opacity:0`, `font-size:0`, white text), and detects common AI instruction-override phrases.
+
+### Is the text I paste sent to any external server or LLM?
+
+No. Every check and sanitization runs deterministically in your own browser. Nothing leaves your device.
+
+### How can I scan live web pages automatically in bulk?
+
+Use our free [Hidden AI Instructions Scanner Actor on Apify](https://apify.com/pandadad0214/hidden-ai-instructions-scanner) (no per-result charge) or check our [GitHub repository](https://github.com/pandadad0214/hidden-ai-instructions-watch).
+
+**More free Panda Federation tools:** [US HTS Tariff Lookup](../hts-tariff-lookup/) · [CSV & JSON Merge/Dedupe](../dataset-merge-dedupe/) · [Hidden AI Injection Scanner](../hidden-ai-scanner/) · [International Public Tenders](../intl-public-tenders/) · [US Product Recall Lookup](../us-product-recalls/)
+
+Built by Panda Federation · 100% client-side security scanner — nothing you paste is ever sent to a server · Updated December 21, 2026.
+
+
+---
+
 # Free US HTS Tariff & Duty Rate Lookup · Panda Federation
 
 Source: https://pandafederation.com/tools/hts-tariff-lookup/
@@ -1536,6 +1653,94 @@ No. The rates shown here are the base Chapter 1–97 schedule rates from USITC. 
 This free browser tool indexes 324 high-demand tariff lines across 12 major import categories for instant zero-latency search. To search the entire live USITC schedule (~26,250 tariff lines) in bulk via CSV, REST API, or MCP for AI agents, use Panda Federation's [HTS Code & US Tariff Lookup Actor on Apify](https://apify.com/pandadad0214/hts-tariff-lookup) or our [open-source Python CLI on GitHub](https://github.com/pandadad0214/hts-tariff-lookup).
 
 Built by Panda Federation · Source: USITC Harmonized Tariff Schedule (hts.usitc.gov) · Updated December 21, 2026.
+
+
+---
+
+# Free International Public Tenders Explorer (UK, Australia, Canada) · Panda Federation
+
+Source: https://pandafederation.com/tools/intl-public-tenders/
+
+Free Public-Data Explorer · UK · Australia · Canada
+
+# Free International Public Tenders Explorer
+
+Search **305** real official government tenders and contract notices from **UK Find a Tender**, **UK Contracts Finder**, **Australia AusTender**, and **CanadaBuys** — no login, direct official links, and open JSON/CSV export.
+All statusesOpenActiveComplete / AwardedSort: Newest publishedSort: Highest valueSort: Nearest deadlineAll CountriesUnited Kingdom (UK)Australia (AU)Canada (CA) Only show notices with disclosed valueLoading notices...Copy shareable linkExport CSV[Raw JSON](tenders-data.json)Country / FeedNotice Title & IDProcuring BuyerCategory / StatusValuePublished / DeadlineLoading official procurement notices...
+
+## Want live scheduled monitoring, custom keyword filters, or Excel exports?
+
+Self-host our open-source **International Public Tenders** CLI & Actor source on GitHub right now (Apify Store public listing is queued and rolling out next).
+[Get Open-Source CLI on GitHub](https://github.com/pandadad0214/international-public-tenders)[Also try: Free US HTS Tariff Lookup](../../tools/hts-tariff-lookup/)
+
+## Cite this open procurement dataset
+
+```
+Panda Federation, "Free International Public Tenders Explorer (UK, Australia, Canada)," official OCDS & CanadaBuys snapshot (updated 2026-12-21), https://pandafederation.com/tools/intl-public-tenders/
+```
+Copy citation
+
+## Frequently Asked Questions
+
+### Which official government procurement portals are included?
+
+Notices are fetched directly from four official unauthenticated government feeds: [UK Find a Tender](https://www.find-tender.service.gov.uk/), [UK Contracts Finder](https://www.contractsfinder.service.gov.uk/), [Australia AusTender](https://www.tenders.gov.au/), and [CanadaBuys Open Data](https://canadabuys.canada.ca/).
+
+### How often is the dataset refreshed?
+
+Our automated weekly refresh pipeline updates [tenders-data.json](tenders-data.json) directly from the official APIs (last refreshed 2026-12-21). Every title links straight to the authoritative government notice.
+
+### How can I run custom keyword monitors or pull full historical feeds?
+
+Clone or install our open-source [international-public-tenders](https://github.com/pandadad0214/international-public-tenders) tool on GitHub. Apify Store publication is queued.
+
+**More free Panda Federation tools:** [US HTS Tariff Lookup](../hts-tariff-lookup/) · [CSV & JSON Merge/Dedupe](../dataset-merge-dedupe/) · [Hidden AI Injection Scanner](../hidden-ai-scanner/) · [International Public Tenders](../intl-public-tenders/) · [US Product Recall Lookup](../us-product-recalls/)
+
+Built by Panda Federation · Official public procurement data: UK Find a Tender, UK Contracts Finder, Australia AusTender & CanadaBuys · Updated December 21, 2026.
+
+
+---
+
+# Free US Product Recall Lookup (FDA Food, Drug, Device & CPSC) · Panda Federation
+
+Source: https://pandafederation.com/tools/us-product-recalls/
+
+Free Public-Data Lookup · Official openFDA & CPSC
+
+# Free US Product Recall Lookup (FDA & CPSC)
+
+Search **275** recent official US product recalls across **FDA Food**, **FDA Drugs**, **FDA Medical Devices**, and **CPSC Consumer Products** — filter by agency, recall class, brand, or hazard, with direct federal notice links and CSV/JSON export.
+All classificationsFDA Class I (Highest Risk)FDA Class IIFDA Class IIICPSC Consumer RecallAll SourcesFDA FoodFDA DrugFDA Medical DeviceCPSC ConsumerLoading recalls...Copy shareable linkExport CSV[Raw JSON](recalls-data.json)Source & Recall #Class & DateProduct (Official Notice)Reason / HazardRecalling FirmDistribution & QtyLoading official FDA & CPSC recalls...
+
+## Need automated supplier/brand recall alerts or full historical queries?
+
+Run our **Product Recall Monitor** Actor on Apify to filter live openFDA & CPSC feeds by keyword, firm, US state, class, and date range with ready-to-share Excel/CSV exports.
+[Run on Apify Store](https://apify.com/pandadad0214/product-recall-monitor)[Browse all 48 Apify Tools](../../apify.html)
+
+## Cite this open US recalls snapshot
+
+```
+Panda Federation, "Free US Product Recall Lookup (FDA Food, Drug, Device & CPSC)," official openFDA & SaferProducts.gov snapshot (updated 2026-12-21), https://pandafederation.com/tools/us-product-recalls/
+```
+Copy citation
+
+## Frequently Asked Questions
+
+### Where do these US product recall records come from?
+
+Every record is pulled directly from official US federal public APIs: the [openFDA Enforcement API](https://open.fda.gov/) (food, drug, and medical device recalls) and the [US CPSC SaferProducts.gov API](https://www.saferproducts.gov/) (consumer products). Last refreshed 2026-12-21.
+
+### What do FDA Class I, Class II, and Class III classifications mean?
+
+**Class I** is the most serious — a reasonable probability that use of or exposure to the product will cause serious adverse health consequences or death. **Class II** covers temporary or medically reversible health problems. **Class III** covers products unlikely to cause adverse health reactions but that violate FDA regulations.
+
+### How can I monitor recalls for specific brands, states, or suppliers automatically?
+
+Use Panda Federation's [Product Recall Monitor Actor on Apify](https://apify.com/pandadad0214/product-recall-monitor) for scheduled runs, state filtering, and Excel/CSV reporting.
+
+**More free Panda Federation tools:** [US HTS Tariff Lookup](../hts-tariff-lookup/) · [CSV & JSON Merge/Dedupe](../dataset-merge-dedupe/) · [Hidden AI Injection Scanner](../hidden-ai-scanner/) · [International Public Tenders](../intl-public-tenders/) · [US Product Recall Lookup](../us-product-recalls/)
+
+Built by Panda Federation · Official US federal data: openFDA Enforcement API (api.fda.gov) & CPSC SaferProducts.gov · Updated December 21, 2026.
 
 
 ---

@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<!-- csp --><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-rYft6buOAgxcAj3d3MBz1x0P39+DqI3/7J7obnK95Y0=' https://static.cloudflareinsights.com https://www.clarity.ms https://*.clarity.ms https://cdn.jsdelivr.net https://analytics.ahrefs.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://forms.pandafederation.com https://cloudflareinsights.com https://*.cloudflareinsights.com https://*.clarity.ms https://c.bing.com https://analytics.ahrefs.com; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self' https://forms.pandafederation.com; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin"><!-- /csp -->
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "zr58ipl6uu");
+</script>
+<script src="https://analytics.ahrefs.com/analytics.js" data-key="2PdusYbgwQJCtCe3k2KI1Q" async></script>
+<title>Free US Product Recall Lookup (FDA Food, Drug, Device &amp; CPSC) · Panda Federation</title>
+<meta name="description" content="Search 275 recent official US product recalls across FDA Food, Drugs, Medical Devices (openFDA) and CPSC consumer products. Instant filter, Class I-III &amp; CSV.">
+<link rel="canonical" href="https://pandafederation.com/tools/us-product-recalls/">
+<meta name="theme-color" content="#0f1420">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Panda Federation">
+<meta property="og:title" content="Free US Product Recall Lookup (FDA Food, Drug, Device &amp; CPSC) · Panda Federation">
+<meta property="og:description" content="Search 275 recent official US product recalls across FDA Food, Drugs, Medical Devices (openFDA) and CPSC consumer products. Instant filter, Class I-III &amp; CSV.">
+<meta property="og:url" content="https://pandafederation.com/tools/us-product-recalls/">
+<meta property="og:image" content="https://pandafederation.com/assets/og.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Free US Product Recall Lookup (FDA Food, Drug, Device &amp; CPSC) · Panda Federation">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@PandaFedHQ">
+<meta name="twitter:title" content="Free US Product Recall Lookup (FDA Food, Drug, Device &amp; CPSC) · Panda Federation">
+<meta name="twitter:description" content="Search 275 recent official US product recalls across FDA Food, Drugs, Medical Devices (openFDA) and CPSC consumer products. Instant filter, Class I-III &amp; CSV.">
+<meta name="twitter:image" content="https://pandafederation.com/assets/og.png">
+<link rel="icon" type="image/png" href="../../assets/favicon.png">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../css/site.css">
+<style>
+.hts-shell { display: grid; gap: 18px; }
+.hts-controls {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 20px;
+  display: grid;
+  gap: 14px;
+}
+.hts-search-row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+.hts-input, .hts-select, .hts-textarea {
+  background: #0b101c;
+  color: var(--head);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 11px 14px;
+  font: inherit;
+  font-size: 15px;
+}
+.hts-input { flex: 1 1 260px; }
+.hts-textarea { width: 100%; min-height: 140px; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13.5px; resize: vertical; box-sizing: border-box; }
+.hts-input:focus, .hts-select:focus, .hts-textarea:focus { outline: 2px solid var(--accent); border-color: var(--accent); }
+.hts-pills { display: flex; flex-wrap: wrap; gap: 8px; }
+.hts-pill {
+  background: #0b101c;
+  color: var(--ink);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 6px 13px;
+  font: inherit;
+  font-size: 13px;
+  cursor: pointer;
+}
+.hts-pill:hover { border-color: var(--accent); color: var(--head); }
+.hts-pill.is-active { background: var(--accent); color: #0b101c; border-color: var(--accent); font-weight: 600; }
+.hts-meta-bar { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; align-items: center; font-size: 13.5px; color: var(--muted); }
+.hts-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 10px; }
+.hts-stat { background: #0b101c; border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+.hts-stat-label { font-size: 12px; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; }
+.hts-stat-val { font-size: 22px; font-weight: 700; color: var(--head); margin-top: 2px; }
+.hts-table-wrap { overflow-x: auto; background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); }
+.hts-table { width: 100%; border-collapse: collapse; font-size: 14px; }
+.hts-table th, .hts-table td { text-align: left; padding: 11px 13px; border-bottom: 1px solid var(--line); vertical-align: top; }
+.hts-table th { font-size: 12px; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); background: #0b101c; white-space: nowrap; }
+.hts-table tr:last-child td { border-bottom: none; }
+.hts-empty { text-align: center; color: var(--muted); padding: 28px !important; }
+.hts-check { display: inline-flex; align-items: center; gap: 7px; font-size: 13.5px; color: var(--ink); cursor: pointer; }
+.hts-btn-sec {
+  background: #0b101c; color: var(--head); border: 1px solid var(--line); border-radius: 10px;
+  padding: 9px 14px; font: inherit; font-size: 13.5px; font-weight: 600; cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; gap: 6px;
+}
+.hts-btn-sec:hover:not(:disabled) { border-color: var(--accent); color: var(--accent); }
+.hts-btn-sec:disabled { opacity: .45; cursor: not-allowed; }
+.hts-cta {
+  background: linear-gradient(135deg, rgba(110, 231, 183, .08), rgba(96, 165, 250, .08));
+  border: 1px solid var(--line); border-radius: var(--radius); padding: 20px; display: grid; gap: 10px;
+}
+.hts-cite {
+  background: #0b101c; border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13px; color: var(--ink); white-space: pre-wrap;
+}
+.dmd-drop {
+  border: 2px dashed var(--line); border-radius: 12px; padding: 22px; text-align: center; cursor: pointer; background: #0b101c;
+}
+.dmd-drop:hover, .dmd-drop.is-drag { border-color: var(--accent); }
+.dmd-chip { display: inline-flex; align-items: center; gap: 6px; background: #0b101c; border: 1px solid var(--line); border-radius: 999px; padding: 5px 11px; font-size: 13px; margin: 4px 6px 4px 0; }
+.dmd-chip-x { background: none; border: none; color: var(--muted); cursor: pointer; font-size: 16px; line-height: 1; padding: 0 2px; }
+.dmd-chip-x:hover { color: #f87171; }
+.dmd-empty-note { color: var(--muted); font-size: 13.5px; margin: 0; }
+.hai-sev { display: inline-block; padding: 3px 8px; border-radius: 6px; font-size: 11.5px; font-weight: 700; letter-spacing: .04em; }
+.hai-sev-high { background: rgba(248, 113, 113, .18); color: #fca5a5; border: 1px solid rgba(248, 113, 113, .4); }
+.hai-sev-medium { background: rgba(251, 191, 36, .16); color: #fcd34d; border: 1px solid rgba(251, 191, 36, .4); }
+.hai-sev-low { background: rgba(96, 165, 250, .16); color: #93c5fd; border: 1px solid rgba(96, 165, 250, .4); }
+.hai-risk-high { color: #fca5a5 !important; }
+.hai-risk-medium { color: #fcd34d !important; }
+.hai-risk-low { color: #93c5fd !important; }
+.hai-risk-clean { color: #6ee7b7 !important; }
+.tnd-cc { display: inline-block; padding: 3px 8px; border-radius: 6px; font-size: 12px; font-weight: 700; }
+.tnd-cc-uk { background: rgba(96, 165, 250, .18); color: #93c5fd; }
+.tnd-cc-au { background: rgba(251, 191, 36, .18); color: #fcd34d; }
+.tnd-cc-ca { background: rgba(248, 113, 113, .18); color: #fca5a5; }
+.tnd-tag { display: inline-block; background: #0b101c; border: 1px solid var(--line); border-radius: 6px; padding: 2px 7px; font-size: 12px; color: var(--ink); }
+.tnd-sub { font-size: 12px; color: var(--muted); margin-top: 3px; word-break: break-word; }
+.tnd-link { color: var(--head); font-weight: 600; text-decoration: none; }
+.tnd-link:hover { color: var(--accent); text-decoration: underline; }
+.tnd-num { white-space: nowrap; font-variant-numeric: tabular-nums; font-weight: 600; color: var(--head); }
+.rec-sev { display: inline-block; padding: 3px 8px; border-radius: 6px; font-size: 12px; font-weight: 700; white-space: nowrap; }
+.rec-sev-1 { background: rgba(248, 113, 113, .2); color: #fca5a5; border: 1px solid rgba(248, 113, 113, .4); }
+.rec-sev-2 { background: rgba(251, 191, 36, .18); color: #fcd34d; border: 1px solid rgba(251, 191, 36, .4); }
+.rec-sev-3 { background: rgba(96, 165, 250, .18); color: #93c5fd; border: 1px solid rgba(96, 165, 250, .4); }
+.rec-sev-cpsc { background: rgba(167, 139, 250, .18); color: #c4b5fd; border: 1px solid rgba(167, 139, 250, .4); }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://pandafederation.com/#org",
+      "name": "Panda Federation",
+      "url": "https://pandafederation.com/",
+      "logo": "https://pandafederation.com/assets/logo.png",
+      "description": "Public-data tools for AI agents, free to install and pay per result on Apify: check references, find grants and bids, pull lead lists and audit domains.",
+      "sameAs": [
+        "https://github.com/pandadad0214",
+        "https://x.com/PandaFedHQ",
+        "https://apify.com/pandadad0214",
+        "https://www.agensi.io/creators/panda-federation",
+        "https://dev.to/pandadad0214",
+        "https://www.producthunt.com/products/panda-federation-tools",
+        "https://www.fiverr.com/pandafederation",
+        "https://www.upwork.com/freelancers/~010efd521970a9d3e1",
+        "https://peerlist.io/pandadad0214/project/panda-federation-tools",
+        "https://www.saashub.com/panda-federation-tools",
+        "https://submitaitools.org/pandadad0214-github-io-panda-federation-tools/"
+      ],
+      "email": "support@pandafederation.com",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "email": "support@pandafederation.com",
+        "url": "https://pandafederation.com/contact.html",
+        "availableLanguage": "English"
+      }
+    },
+    {
+      "@type": "CollectionPage",
+      "url": "https://pandafederation.com/tools/us-product-recalls/",
+      "name": "Free US Product Recall Lookup (FDA & CPSC)",
+      "description": "Search 275 recent official US product recalls across FDA Food, Drugs, Medical Devices (openFDA) and CPSC consumer products. Instant filter, Class I-III & CSV.",
+      "mainEntity": {
+        "@type": "ItemList",
+        "name": "Free US Product Recall Lookup (FDA & CPSC)",
+        "numberOfItems": 1,
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "item": {
+              "@type": "WebPage",
+              "name": "Cite this open US recalls snapshot",
+              "url": "https://open.fda.gov/",
+              "description": "Every record is pulled directly from official US federal public APIs: the openFDA Enforcement API (food, drug, and medical device recalls) and the US CPSC SaferProducts.gov API (consumer products). Last refreshed 2026-12-21 ."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://pandafederation.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Free US Product Recall Lookup (FDA Food, Drug, Device & CPSC)",
+          "item": "https://pandafederation.com/tools/us-product-recalls/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<!-- agent-discovery -->
+<link rel="alternate" type="text/plain" href="../../llms.txt" title="llms.txt">
+<link rel="describedby" href="../../llms.txt">
+<link rel="alternate" type="text/markdown" href="index.md">
+<link rel="ai-catalog" href="../../.well-known/ai-catalog.json" type="application/ai-catalog+json">
+<link rel="ard" href="../../.well-known/ard.json" type="application/json">
+<!-- /agent-discovery -->
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav">
+  <div class="nav-inner">
+    <a class="brand" href="/"><img src="../../assets/logo.png" width="36" height="36" alt="">Panda Federation</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-label="Open menu">Menu</button>
+    <nav class="nav-links" aria-label="Primary"></nav>
+  </div>
+</header>
+<main id="main" class="wrap">
+  <p class="kicker">Free Public-Data Lookup · Official openFDA &amp; CPSC</p>
+  <h1>Free US Product Recall Lookup (FDA &amp; CPSC)</h1>
+  <p class="lead">Search <strong id="rec-total">275</strong> recent official US product recalls across <strong>FDA Food</strong>, <strong>FDA Drugs</strong>, <strong>FDA Medical Devices</strong>, and <strong>CPSC Consumer Products</strong> — filter by agency, recall class, brand, or hazard, with direct federal notice links and CSV/JSON export.</p>
+
+  <div class="hts-shell">
+    <section class="hts-controls" aria-label="Recall search and filters">
+      <div class="hts-search-row">
+        <input id="rec-q" type="search" class="hts-input" placeholder="Search product, brand, recalling firm, hazard, allergen, or recall # (e.g. Listeria, battery, peanut)..." aria-label="Search recalls">
+        <select id="rec-class" class="hts-select" aria-label="Filter by recall class">
+          <option value="ALL">All classifications</option>
+          <option value="Class I">FDA Class I (Highest Risk)</option>
+          <option value="Class II">FDA Class II</option>
+          <option value="Class III">FDA Class III</option>
+          <option value="CPSC Recall">CPSC Consumer Recall</option>
+        </select>
+      </div>
+      <div class="hts-pills" role="group" aria-label="Filter by federal source">
+        <button type="button" class="hts-pill is-active" data-source="ALL">All Sources</button>
+        <button type="button" class="hts-pill" data-source="FDA Food">FDA Food</button>
+        <button type="button" class="hts-pill" data-source="FDA Drug">FDA Drug</button>
+        <button type="button" class="hts-pill" data-source="FDA Device">FDA Medical Device</button>
+        <button type="button" class="hts-pill" data-source="CPSC Consumer">CPSC Consumer</button>
+      </div>
+      <div class="hts-meta-bar">
+        <span id="rec-count">Loading recalls...</span>
+        <div class="hts-search-row">
+          <button id="btn-share" type="button" class="hts-btn-sec">Copy shareable link</button>
+          <button id="btn-export-csv" type="button" class="hts-btn-sec">Export CSV</button>
+          <a class="hts-btn-sec" href="recalls-data.json">Raw JSON</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="hts-table-wrap">
+      <table class="hts-table">
+        <thead>
+          <tr><th>Source &amp; Recall #</th><th>Class &amp; Date</th><th>Product (Official Notice)</th><th>Reason / Hazard</th><th>Recalling Firm</th><th>Distribution &amp; Qty</th></tr>
+        </thead>
+        <tbody id="rec-tbody"><tr><td colspan="6" class="hts-empty">Loading official FDA &amp; CPSC recalls...</td></tr></tbody>
+      </table>
+    </div>
+
+    <section class="hts-cta">
+      <h2 style="margin:0">Need automated supplier/brand recall alerts or full historical queries?</h2>
+      <p style="margin:0">Run our <strong>Product Recall Monitor</strong> Actor on Apify to filter live openFDA &amp; CPSC feeds by keyword, firm, US state, class, and date range with ready-to-share Excel/CSV exports.</p>
+      <div class="hts-search-row">
+        <a class="btn" href="https://apify.com/pandadad0214/product-recall-monitor" target="_blank" rel="noopener">Run on Apify Store</a>
+        <a class="hts-btn-sec" href="../../apify.html">Browse all 48 Apify Tools</a>
+      </div>
+    </section>
+
+    <article class="card">
+      <h2>Cite this open US recalls snapshot</h2>
+      <pre id="cite-box" class="hts-cite">Panda Federation, "Free US Product Recall Lookup (FDA Food, Drug, Device & CPSC)," official openFDA & SaferProducts.gov snapshot (updated 2026-12-21), https://pandafederation.com/tools/us-product-recalls/</pre>
+      <button id="btn-copy-cite" type="button" class="hts-btn-sec" style="margin-top:10px">Copy citation</button>
+
+      <h2 style="margin-top:24px">Frequently Asked Questions</h2>
+      <h3>Where do these US product recall records come from?</h3>
+      <p>Every record is pulled directly from official US federal public APIs: the <a href="https://open.fda.gov/" target="_blank" rel="noopener">openFDA Enforcement API</a> (food, drug, and medical device recalls) and the <a href="https://www.saferproducts.gov/" target="_blank" rel="noopener">US CPSC SaferProducts.gov API</a> (consumer products). Last refreshed <span id="rec-updated">2026-12-21</span>.</p>
+      <h3>What do FDA Class I, Class II, and Class III classifications mean?</h3>
+      <p><strong>Class I</strong> is the most serious — a reasonable probability that use of or exposure to the product will cause serious adverse health consequences or death. <strong>Class II</strong> covers temporary or medically reversible health problems. <strong>Class III</strong> covers products unlikely to cause adverse health reactions but that violate FDA regulations.</p>
+      <h3>How can I monitor recalls for specific brands, states, or suppliers automatically?</h3>
+      <p>Use Panda Federation's <a href="https://apify.com/pandadad0214/product-recall-monitor" target="_blank" rel="noopener">Product Recall Monitor Actor on Apify</a> for scheduled runs, state filtering, and Excel/CSV reporting.</p>
+    </article>
+  </div>
+  <p class="note" style="margin-top:20px"><strong>More free Panda Federation tools:</strong> <a href="../hts-tariff-lookup/">US HTS Tariff Lookup</a> · <a href="../dataset-merge-dedupe/">CSV &amp; JSON Merge/Dedupe</a> · <a href="../hidden-ai-scanner/">Hidden AI Injection Scanner</a> · <a href="../intl-public-tenders/">International Public Tenders</a> · <a href="../us-product-recalls/">US Product Recall Lookup</a></p>
+  <p class="note" style="margin-top:12px">Built by Panda Federation · Official US federal data: openFDA Enforcement API (api.fda.gov) & CPSC SaferProducts.gov · Updated <time datetime="2026-12-21">December 21, 2026</time>.</p>
+</main>
+<footer class="site">
+  <div class="foot-inner"></div>
+
+  
+  
+<!-- machine-copies -->
+    <div class="machine-copies"><span>Markdown &amp; agent copies:</span> <a href="../../about.md">about.md</a> · <a href="../../agensi.md">agensi.md</a> · <a href="../../apify.md">apify.md</a> · <a href="../../apps.md">apps.md</a> · <a href="../../books.md">books.md</a> · <a href="../../contact.md">contact.md</a> · <a href="../../data-broker-removal/guide.md">data-broker-removal/guide.md</a> · <a href="../../data-broker-removal/index.md">data-broker-removal/index.md</a> · <a href="../../data-broker-removal/state-law-map.md">data-broker-removal/state-law-map.md</a> · <a href="../../digest/001-2026-11-12/index.md">digest/001-2026-11-12/index.md</a> · <a href="../../digest/index.md">digest/index.md</a> · <a href="../../index.md">index.md</a> · <a href="../../mcp.md">mcp.md</a> · <a href="../../pricing.md">pricing.md</a> · <a href="../../privacy.md">privacy.md</a> · <a href="../../quiet-file-team-mcp/index.md">quiet-file-team-mcp/index.md</a> · <a href="../../quiet-file-team/index.md">quiet-file-team/index.md</a> · <a href="../../refunds.md">refunds.md</a> · <a href="../../services.md">services.md</a> · <a href="../../terms.md">terms.md</a> · <a href="../../tools/dataset-merge-dedupe/index.md">tools/dataset-merge-dedupe/index.md</a> · <a href="../../tools/hidden-ai-scanner/index.md">tools/hidden-ai-scanner/index.md</a> · <a href="../../tools/hts-tariff-lookup/index.md">tools/hts-tariff-lookup/index.md</a> · <a href="../../tools/intl-public-tenders/index.md">tools/intl-public-tenders/index.md</a> · <a href="../../tools/us-product-recalls/index.md">tools/us-product-recalls/index.md</a> · <a href="../../whats-new/index.md">whats-new/index.md</a> · <a href="../../data-broker-removal/webmcp-catalog.json">data-broker-removal/webmcp-catalog.json</a> · <a href="../../quiet-file-team-mcp/webmcp-catalog.json">quiet-file-team-mcp/webmcp-catalog.json</a> · <a href="../../quiet-file-team/webmcp-catalog.json">quiet-file-team/webmcp-catalog.json</a> · <a href="../../webmcp-catalog.json">webmcp-catalog.json</a> · <a href="../../.well-known/webmcp.json">.well-known/webmcp.json</a> · <a href="../../data-broker-removal/optout-sites.json">data-broker-removal/optout-sites.json</a></div>
+    <!-- /machine-copies -->
+  </footer>
+<script src="../../js/nav.js" defer></script>
+<script src="../../js/us-product-recalls.js" defer></script>
+<!-- cf-beacon --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "4c08ba2f90764497865713996270e0e5"}'></script><!-- /cf-beacon -->
+</body>
+</html>

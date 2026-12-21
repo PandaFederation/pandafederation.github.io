@@ -1,0 +1,40 @@
+# Free US Product Recall Lookup (FDA Food, Drug, Device & CPSC) · Panda Federation
+
+Source: https://pandafederation.com/tools/us-product-recalls/
+
+Free Public-Data Lookup · Official openFDA & CPSC
+
+# Free US Product Recall Lookup (FDA & CPSC)
+
+Search **275** recent official US product recalls across **FDA Food**, **FDA Drugs**, **FDA Medical Devices**, and **CPSC Consumer Products** — filter by agency, recall class, brand, or hazard, with direct federal notice links and CSV/JSON export.
+All classificationsFDA Class I (Highest Risk)FDA Class IIFDA Class IIICPSC Consumer RecallAll SourcesFDA FoodFDA DrugFDA Medical DeviceCPSC ConsumerLoading recalls...Copy shareable linkExport CSV[Raw JSON](recalls-data.json)Source & Recall #Class & DateProduct (Official Notice)Reason / HazardRecalling FirmDistribution & QtyLoading official FDA & CPSC recalls...
+
+## Need automated supplier/brand recall alerts or full historical queries?
+
+Run our **Product Recall Monitor** Actor on Apify to filter live openFDA & CPSC feeds by keyword, firm, US state, class, and date range with ready-to-share Excel/CSV exports.
+[Run on Apify Store](https://apify.com/pandadad0214/product-recall-monitor)[Browse all 48 Apify Tools](../../apify.html)
+
+## Cite this open US recalls snapshot
+
+```
+Panda Federation, "Free US Product Recall Lookup (FDA Food, Drug, Device & CPSC)," official openFDA & SaferProducts.gov snapshot (updated 2026-12-21), https://pandafederation.com/tools/us-product-recalls/
+```
+Copy citation
+
+## Frequently Asked Questions
+
+### Where do these US product recall records come from?
+
+Every record is pulled directly from official US federal public APIs: the [openFDA Enforcement API](https://open.fda.gov/) (food, drug, and medical device recalls) and the [US CPSC SaferProducts.gov API](https://www.saferproducts.gov/) (consumer products). Last refreshed 2026-12-21.
+
+### What do FDA Class I, Class II, and Class III classifications mean?
+
+**Class I** is the most serious — a reasonable probability that use of or exposure to the product will cause serious adverse health consequences or death. **Class II** covers temporary or medically reversible health problems. **Class III** covers products unlikely to cause adverse health reactions but that violate FDA regulations.
+
+### How can I monitor recalls for specific brands, states, or suppliers automatically?
+
+Use Panda Federation's [Product Recall Monitor Actor on Apify](https://apify.com/pandadad0214/product-recall-monitor) for scheduled runs, state filtering, and Excel/CSV reporting.
+
+**More free Panda Federation tools:** [US HTS Tariff Lookup](../hts-tariff-lookup/) · [CSV & JSON Merge/Dedupe](../dataset-merge-dedupe/) · [Hidden AI Injection Scanner](../hidden-ai-scanner/) · [International Public Tenders](../intl-public-tenders/) · [US Product Recall Lookup](../us-product-recalls/)
+
+Built by Panda Federation · Official US federal data: openFDA Enforcement API (api.fda.gov) & CPSC SaferProducts.gov · Updated December 21, 2026.

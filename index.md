@@ -20,6 +20,34 @@ Free tool · Official USITC
 Search 324 high-demand US Harmonized Tariff Schedule (HTS) codes with official Column 1 General (MFN), Special (FTA), and Column 2 duty rates directly from USITC. No ads, no sign-up, downloadable JSON snapshot.
 [Open free lookup](tools/hts-tariff-lookup/) [USITC JSON](tools/hts-tariff-lookup/hts-data.json)
 
+Free tool · Client-side
+
+### CSV & JSON Dataset Merge, Dedupe & Clean
+
+Drop or paste multiple CSV, JSON, and JSONL files to merge headers, normalize emails and domains, deduplicate by key column, and export clean CSV/JSON entirely in your browser.
+[Open free tool](tools/dataset-merge-dedupe/) [Apify Actor](https://apify.com/pandadad0214/dataset-merge-dedupe)
+
+Free tool · AI Security
+
+### Hidden AI Prompt-Injection & Invisible Text Scanner
+
+Scan text, emails, Markdown, or HTML in your browser for zero-width & bidi Unicode, decoded Unicode Tag smuggling, hidden CSS/HTML comments, and prompt-injection phrases.
+[Open free scanner](tools/hidden-ai-scanner/) [Free Apify Actor](https://apify.com/pandadad0214/hidden-ai-instructions-scanner)
+
+Free tool · UK · AU · CA
+
+### International Public Tenders Explorer
+
+Search 305 live official government tender and contract notices from UK Find a Tender, UK Contracts Finder, Australia AusTender, and CanadaBuys. Direct official links and open JSON/CSV.
+[Open tender explorer](tools/intl-public-tenders/) [Tenders JSON](tools/intl-public-tenders/tenders-data.json)
+
+Free tool · openFDA & CPSC
+
+### US Product Recall Lookup (FDA & CPSC)
+
+Search 275 recent official US product recalls across FDA Food, Drugs, Medical Devices, and CPSC consumer products by agency, Class I–III severity, brand, or hazard.
+[Open recall lookup](tools/us-product-recalls/) [Recalls JSON](tools/us-product-recalls/recalls-data.json)
+
 Free guide
 
 ### Data broker removal guide + state law map
