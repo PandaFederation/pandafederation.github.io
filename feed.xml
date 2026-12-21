@@ -5,8 +5,15 @@
   <link href="https://pandafederation.com/feed.xml" rel="self"/>
   <link href="https://pandafederation.com/whats-new/"/>
   <id>https://pandafederation.com/whats-new/</id>
-  <updated>2026-12-21T06:49:48Z</updated>
+  <updated>2026-12-21T06:50:02Z</updated>
   <author><name>Panda Federation</name><uri>https://pandafederation.com/</uri></author>
+  <entry>
+    <title>bulk-file-image-downloader v1.0.0</title>
+    <link href="https://github.com/pandadad0214/bulk-file-image-downloader/releases/tag/v1.0.0"/>
+    <id>tag:pandafederation.com,2026:918886a701dec4590d78268e2a7cf2f31e115a25</id>
+    <updated>2026-12-21T06:50:02Z</updated>
+    <summary>Download files and images in bulk from URLs or Apify datasets with SHA-256 deduplication, MIME/size filtering, image dimension detection, and Key-Value Store…</summary>
+  </entry>
   <entry>
     <title>New Apify Actor: Only-New Digest &amp; Webhook Alerts — Delta Tracker for Datasets</title>
     <link href="https://apify.com/pandadad0214/only-new-digest-alerts"/>
@@ -349,12 +356,5 @@
     <id>tag:pandafederation.com,2026:a66821048e4b4d7b62093029cd2bd8c962301ba8</id>
     <updated>2026-11-06T21:14:10Z</updated>
     <summary>Six free offline MCP tools that explain, configure and check a Quiet File Team (bots sharing files).</summary>
-  </entry>
-  <entry>
-    <title>Watchdog_Panda v0.2.0</title>
-    <link href="https://github.com/pandadad0214/Watchdog_Panda/releases/tag/v0.2.0"/>
-    <id>tag:pandafederation.com,2026:4cca21649e69882c4cf09564fe74192eeb959fe9</id>
-    <updated>2026-11-06T17:02:00Z</updated>
-    <summary>Restart a local process when it disappears, with backoff, a restart cap and a failure hook. Bash only.</summary>
   </entry>
 </feed>

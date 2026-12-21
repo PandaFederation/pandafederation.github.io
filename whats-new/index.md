@@ -2,6 +2,7 @@
 
 Source: https://pandafederation.com/whats-new/
 
+- 2026-12-20 Release [bulk-file-image-downloader v1.0.0](https://github.com/pandadad0214/bulk-file-image-downloader/releases/tag/v1.0.0) — Download files and images in bulk from URLs or Apify datasets with SHA-256 deduplication, MIME/size filtering, image dimension detection, and Key-Value Store…
 - 2026-12-20 Apify [New Apify Actor: Only-New Digest & Webhook Alerts — Delta Tracker for Datasets](https://apify.com/pandadad0214/only-new-digest-alerts) — Track seen items across scheduled runs, emit only genuinely new rows to your dataset, generate a clean Markdown digest (DIGEST.md), and alert Slack, Discord…
 - 2026-12-20 Release [international-public-tenders v1.0.0](https://github.com/pandadad0214/international-public-tenders/releases/tag/v1.0.0) — Search and normalize official public government tenders & contract awards from the UK, Australia, and Canada into unified OCDS records.
 - 2026-12-20 Release [only-new-digest-alerts v1.0.0](https://github.com/pandadad0214/only-new-digest-alerts/releases/tag/v1.0.0) — Track seen items across scheduled runs, emit only genuinely new rows, generate DIGEST.md, and send Slack/Discord/JSON webhook alerts.
@@ -106,4 +107,4 @@ Source: https://pandafederation.com/whats-new/
 - 2026-10-29 Apify [New Apify Actor: Citation Generator API: DOI to APA, MLA, Chicago & BibTeX](https://apify.com/pandadad0214/citation-formatter) — Turn DOIs, ISBNs, PMIDs, arXiv IDs, titles or messy references into APA 7, MLA 9, Chicago, Harvard, IEEE, Vancouver, BibTeX and RIS. Still live for…
 - 2026-10-28 Apify [New Apify Actor: Fake Citation Checker: AI-Hallucinated Refs + APA, MLA, BibTeX](https://apify.com/pandadad0214/reference-checker) — Check a bibliography, DOIs or titles from ChatGPT or any draft for fake (AI-hallucinated), miscited and retracted citations, then format the real ones.…
 
-103 entries. Rebuilt 2026-12-20 (Arizona time).
+104 entries. Rebuilt 2026-12-21 (Arizona time).
