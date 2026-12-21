@@ -348,7 +348,14 @@ List rate: 0.0015 USD per hts result returned (down to 0.00105 on paid Apify pla
 Merge multiple Apify datasets, JSON/JSONL/CSV URLs, or inline items with email/domain/URL/phone normalization, exact and nested-key deduplication, field merging, and schema cleanup.
 
 List rate: 0.0001 USD per clean unique row returned (down to 0.00007 on paid Apify plans). The Apify Store page is authoritative.
-[Apify Store](https://apify.com/pandadad0214/dataset-merge-dedupe)
+[Apify Store](https://apify.com/pandadad0214/dataset-merge-dedupe)apps
+
+### Only-New Digest & Webhook Alerts — Delta Tracker for Datasets
+
+Track seen items across scheduled Apify runs using persistent Key-Value Store state, emit only genuinely new rows, build Markdown/JSON digests, and deliver optional Slack, Discord, or generic webhook alerts.
+
+List rate: 0.0002 USD per new item emitted (down to 0.00014 on paid Apify plans). The Apify Store page is authoritative.
+[Apify Store](https://apify.com/pandadad0214/only-new-digest-alerts)
 
 ## Frequently asked questions
 How does pay-per-event pricing work on Panda Federation Apify Actors?

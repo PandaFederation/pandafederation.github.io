@@ -2,7 +2,7 @@
 
 > Official public data your agent can check, cite and use. Public-data tools for AI agents, free to install and pay per result on Apify: check references, find grants and bids, pull lead lists and audit domains. Official site: https://pandafederation.com/
 
-At a glance: 47 public Apify Actors, 6 MCP servers (42 tools across the four focused domain servers), 7 apps and repos, 36 Agensi skills. These numbers are rebuilt from the Apify Store, PyPI, the MCP Registry and GitHub on every site build.
+At a glance: 48 public Apify Actors, 6 MCP servers (42 tools across the four focused domain servers), 7 apps and repos, 36 Agensi skills. These numbers are rebuilt from the Apify Store, PyPI, the MCP Registry and GitHub on every site build.
 
 This site includes read-only WebMCP tools (list_servers, list_tools, search_tools, get_install_command, get_links, list_actors, list_apps, list_editions) when a browser exposes the WebMCP API (window.toolManager or document.modelContext). Catalog: https://pandafederation.com/webmcp-catalog.json
 
@@ -19,7 +19,7 @@ Install and client-config snippets for every server: https://pandafederation.com
 
 ## Apify Actors
 
-47 public Actors, read live from the Apify Store. 46 are pay-per-event and 1 is free. Per-event rates below are read from the Apify Store API each time this site builds (list rate = Apify free plan; paid Apify plans pay less). Every run also has Apify's small Actor-start event. The Store page is authoritative. Sources are official or public. Cards with descriptions: https://pandafederation.com/apify.html
+48 public Actors, read live from the Apify Store. 47 are pay-per-event and 1 is free. Per-event rates below are read from the Apify Store API each time this site builds (list rate = Apify free plan; paid Apify plans pay less). Every run also has Apify's small Actor-start event. The Store page is authoritative. Sources are official or public. Cards with descriptions: https://pandafederation.com/apify.html
 
 ### Research
 - Academic Research MCP Server: OpenAlex, PubMed & Citation Check: https://apify.com/pandadad0214/panda-research-mcp — 0.01 USD per reference tool call (down to 0.007 on paid Apify plans); 0.02 USD per search tool call (down to 0.014 on paid Apify plans)
@@ -77,6 +77,9 @@ Install and client-config snippets for every server: https://pandafederation.com
 - Dataset Merge, Dedupe & Clean — Apify, JSON, JSONL & CSV: https://apify.com/pandadad0214/dataset-merge-dedupe — 0.0001 USD per clean unique row returned (down to 0.00007 on paid Apify plans)
 - Manual Remake: Confusing Manual to Clear Printable PDF: https://apify.com/pandadad0214/manual-remake — 39 USD per standard remake; 9 USD per text-only remake
 - Quiet File Team Setup Kit Generator: https://apify.com/pandadad0214/quiet-file-team-setup — 29 USD per complete setup kit
+
+### Other
+- Only-New Digest & Webhook Alerts — Delta Tracker for Datasets: https://apify.com/pandadad0214/only-new-digest-alerts — 0.0002 USD per new item emitted (down to 0.00014 on paid Apify plans)
 
 ## Local-first apps and repos
 

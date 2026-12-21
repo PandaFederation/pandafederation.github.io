@@ -5,8 +5,29 @@
   <link href="https://pandafederation.com/feed.xml" rel="self"/>
   <link href="https://pandafederation.com/whats-new/"/>
   <id>https://pandafederation.com/whats-new/</id>
-  <updated>2026-12-21T06:28:02Z</updated>
+  <updated>2026-12-21T06:49:48Z</updated>
   <author><name>Panda Federation</name><uri>https://pandafederation.com/</uri></author>
+  <entry>
+    <title>New Apify Actor: Only-New Digest &amp; Webhook Alerts — Delta Tracker for Datasets</title>
+    <link href="https://apify.com/pandadad0214/only-new-digest-alerts"/>
+    <id>tag:pandafederation.com,2026:6908f7775e6885a4575e9aa39199b66aa8928c71</id>
+    <updated>2026-12-21T06:49:48Z</updated>
+    <summary>Track seen items across scheduled runs, emit only genuinely new rows to your dataset, generate a clean Markdown digest (DIGEST.md), and alert Slack, Discord…</summary>
+  </entry>
+  <entry>
+    <title>international-public-tenders v1.0.0</title>
+    <link href="https://github.com/pandadad0214/international-public-tenders/releases/tag/v1.0.0"/>
+    <id>tag:pandafederation.com,2026:be1d0c39a1c7e1315fad3af98a0712a2622dcea9</id>
+    <updated>2026-12-21T06:49:33Z</updated>
+    <summary>Search and normalize official public government tenders &amp; contract awards from the UK, Australia, and Canada into unified OCDS records.</summary>
+  </entry>
+  <entry>
+    <title>only-new-digest-alerts v1.0.0</title>
+    <link href="https://github.com/pandadad0214/only-new-digest-alerts/releases/tag/v1.0.0"/>
+    <id>tag:pandafederation.com,2026:1eeb7489f5d062227db3795c23303eff156e63cc</id>
+    <updated>2026-12-21T06:48:01Z</updated>
+    <summary>Track seen items across scheduled runs, emit only genuinely new rows, generate DIGEST.md, and send Slack/Discord/JSON webhook alerts.</summary>
+  </entry>
   <entry>
     <title>New Apify Actor: HTS Code &amp; US Tariff Lookup: Duty Rates by Code or Product</title>
     <link href="https://apify.com/pandadad0214/hts-tariff-lookup"/>
@@ -335,26 +356,5 @@
     <id>tag:pandafederation.com,2026:4cca21649e69882c4cf09564fe74192eeb959fe9</id>
     <updated>2026-11-06T17:02:00Z</updated>
     <summary>Restart a local process when it disappears, with backoff, a restart cap and a failure hook. Bash only.</summary>
-  </entry>
-  <entry>
-    <title>Steel_Panda v0.3.0</title>
-    <link href="https://github.com/pandadad0214/Steel_Panda/releases/tag/v0.3.0"/>
-    <id>tag:pandafederation.com,2026:4bbcbc1a09ce7882e42ca1f2fb15607f5d62c8a0</id>
-    <updated>2026-11-06T16:59:23Z</updated>
-    <summary>Run every shell script in a folder, log each exit code, fail if any task fails. Local Bash, no network.</summary>
-  </entry>
-  <entry>
-    <title>manual-remake v0.1.4</title>
-    <link href="https://github.com/pandadad0214/manual-remake/releases/tag/v0.1.4"/>
-    <id>tag:pandafederation.com,2026:a9396dd1a228b98913512be5a43a8199acc69ab7</id>
-    <updated>2026-11-06T15:46:18Z</updated>
-    <summary>Rewrite a confusing manual (PDF or photos) into a clear, printable English PDF. Free sample on Apify.</summary>
-  </entry>
-  <entry>
-    <title>New Apify Actor: Wayback Machine Snapshot Finder: Archive Dates &amp; URLs</title>
-    <link href="https://apify.com/pandadad0214/wayback-snapshot-finder"/>
-    <id>tag:pandafederation.com,2026:a774f5bde48e6897318781b24a698c635b747389</id>
-    <updated>2026-11-06T15:36:29Z</updated>
-    <summary>Find Internet Archive Wayback Machine snapshots for pages or whole domains via the official CDX API. Capture dates, archive URLs, status, MIME type and first…</summary>
   </entry>
 </feed>

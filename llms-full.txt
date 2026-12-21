@@ -510,7 +510,14 @@ List rate: 0.0015 USD per hts result returned (down to 0.00105 on paid Apify pla
 Merge multiple Apify datasets, JSON/JSONL/CSV URLs, or inline items with email/domain/URL/phone normalization, exact and nested-key deduplication, field merging, and schema cleanup.
 
 List rate: 0.0001 USD per clean unique row returned (down to 0.00007 on paid Apify plans). The Apify Store page is authoritative.
-[Apify Store](https://apify.com/pandadad0214/dataset-merge-dedupe)
+[Apify Store](https://apify.com/pandadad0214/dataset-merge-dedupe)apps
+
+### Only-New Digest & Webhook Alerts — Delta Tracker for Datasets
+
+Track seen items across scheduled Apify runs using persistent Key-Value Store state, emit only genuinely new rows, build Markdown/JSON digests, and deliver optional Slack, Discord, or generic webhook alerts.
+
+List rate: 0.0002 USD per new item emitted (down to 0.00014 on paid Apify plans). The Apify Store page is authoritative.
+[Apify Store](https://apify.com/pandadad0214/only-new-digest-alerts)
 
 ## Frequently asked questions
 How does pay-per-event pricing work on Panda Federation Apify Actors?
@@ -812,7 +819,7 @@ Public-data tools for AI agents. Free to install, pay per result on Apify.
 Catch fake or retracted references, find federal grants and bids, pull official lead lists, and audit domains. Every tool reads official sources and runs in the browser on Apify or inside Claude, Cursor and other MCP clients.
 [Find a tool](apify.html)[or add the MCP servers →](mcp.html)
 
-6 MCP servers · 47 public Apify Actors · 7 apps & repos · 36 live Agensi skills. Counts update automatically from the Apify Store, PyPI and GitHub. Apify list rates are on each tool card and on [the pricing page](pricing.html); the Store page is authoritative.
+6 MCP servers · 48 public Apify Actors · 7 apps & repos · 36 live Agensi skills. Counts update automatically from the Apify Store, PyPI and GitHub. Apify list rates are on each tool card and on [the pricing page](pricing.html); the Store page is authoritative.
 
 ## Start free
 
@@ -1069,7 +1076,7 @@ Source: https://pandafederation.com/pricing.html
 
 # Pricing — Panda Federation tools
 
-Apify list rates rebuilt from the Apify Store API when this site builds (2026-12-20). The same sentences appear on the Apify tool cards at [https://pandafederation.com/apify.html](https://pandafederation.com/apify.html). The Store page is authoritative. For tiered events, the list rate is the Apify free-plan tier; paid Apify plans pay less. Every run also has Apify's small Actor-start event.
+Apify list rates rebuilt from the Apify Store API when this site builds (2026-12-21). The same sentences appear on the Apify tool cards at [https://pandafederation.com/apify.html](https://pandafederation.com/apify.html). The Store page is authoritative. For tiered events, the list rate is the Apify free-plan tier; paid Apify plans pay less. Every run also has Apify's small Actor-start event.
 
 ## Apify Actors
 
@@ -1134,6 +1141,10 @@ Apify list rates rebuilt from the Apify Store API when this site builds (2026-12
 - [Dataset Merge, Dedupe & Clean — Apify, JSON, JSONL & CSV](https://apify.com/pandadad0214/dataset-merge-dedupe): List rate: 0.0001 USD per clean unique row returned (down to 0.00007 on paid Apify plans). The Apify Store page is authoritative.
 - [Manual Remake: Confusing Manual to Clear Printable PDF](https://apify.com/pandadad0214/manual-remake): List rate: 39 USD per standard remake; 9 USD per text-only remake. The Apify Store page is authoritative.
 - [Quiet File Team Setup Kit Generator](https://apify.com/pandadad0214/quiet-file-team-setup): List rate: 29 USD per complete setup kit. The Apify Store page is authoritative.
+
+### Other
+
+- [Only-New Digest & Webhook Alerts — Delta Tracker for Datasets](https://apify.com/pandadad0214/only-new-digest-alerts): List rate: 0.0002 USD per new item emitted (down to 0.00014 on paid Apify plans). The Apify Store page is authoritative.
 
 ## MCP servers
 
@@ -1446,6 +1457,9 @@ Last updated November 16, 2026.
 
 Source: https://pandafederation.com/whats-new/
 
+- 2026-12-20 Apify [New Apify Actor: Only-New Digest & Webhook Alerts — Delta Tracker for Datasets](https://apify.com/pandadad0214/only-new-digest-alerts) — Track seen items across scheduled runs, emit only genuinely new rows to your dataset, generate a clean Markdown digest (DIGEST.md), and alert Slack, Discord…
+- 2026-12-20 Release [international-public-tenders v1.0.0](https://github.com/pandadad0214/international-public-tenders/releases/tag/v1.0.0) — Search and normalize official public government tenders & contract awards from the UK, Australia, and Canada into unified OCDS records.
+- 2026-12-20 Release [only-new-digest-alerts v1.0.0](https://github.com/pandadad0214/only-new-digest-alerts/releases/tag/v1.0.0) — Track seen items across scheduled runs, emit only genuinely new rows, generate DIGEST.md, and send Slack/Discord/JSON webhook alerts.
 - 2026-12-20 Apify [New Apify Actor: HTS Code & US Tariff Lookup: Duty Rates by Code or Product](https://apify.com/pandadad0214/hts-tariff-lookup) — Look up US HTS codes and import duty rates from the official USITC Harmonized Tariff Schedule by HTS code, product keywords or a batch list. General, Special…
 - 2026-12-20 Release [hts-tariff-lookup v1.0.0](https://github.com/pandadad0214/hts-tariff-lookup/releases/tag/v1.0.0) — Look up US HTS codes and tariff rates from the official USITC schedule by HTS code or product keywords. Apify Actor + CLI.
 - 2026-12-20 Apify [New Apify Actor: Dataset Merge, Dedupe & Clean — Apify, JSON, JSONL & CSV](https://apify.com/pandadad0214/dataset-merge-dedupe) — Merge multiple Apify Datasets, JSON/JSONL/CSV URLs, or inline JSON arrays into one clean deduplicated dataset. Normalize emails, URLs, domains, and phones…
@@ -1547,7 +1561,7 @@ Source: https://pandafederation.com/whats-new/
 - 2026-10-29 Apify [New Apify Actor: Citation Generator API: DOI to APA, MLA, Chicago & BibTeX](https://apify.com/pandadad0214/citation-formatter) — Turn DOIs, ISBNs, PMIDs, arXiv IDs, titles or messy references into APA 7, MLA 9, Chicago, Harvard, IEEE, Vancouver, BibTeX and RIS. Still live for…
 - 2026-10-28 Apify [New Apify Actor: Fake Citation Checker: AI-Hallucinated Refs + APA, MLA, BibTeX](https://apify.com/pandadad0214/reference-checker) — Check a bibliography, DOIs or titles from ChatGPT or any draft for fake (AI-hallucinated), miscited and retracted citations, then format the real ones.…
 
-100 entries. Rebuilt 2026-12-20 (Arizona time).
+103 entries. Rebuilt 2026-12-20 (Arizona time).
 
 
 ---
