@@ -93,8 +93,9 @@ Install and client-config snippets for every server: https://pandafederation.com
 
 More: https://pandafederation.com/apps.html. Quiet File Team plain-text notes: https://pandafederation.com/quiet-file-team/llms.txt and https://pandafederation.com/quiet-file-team-mcp/llms.txt
 
-## Free guides
+## Free tools & guides
 
+- Free US HTS Tariff & Duty Rate Lookup (official USITC Revision 24 data, 324 high-demand codes, no ads): https://pandafederation.com/tools/hts-tariff-lookup/ — open JSON snapshot: https://pandafederation.com/tools/hts-tariff-lookup/hts-data.json
 - Free data broker removal guide + US state law map (not legal advice): https://pandafederation.com/data-broker-removal/ — plain-text notes and JSON: https://pandafederation.com/data-broker-removal/llms.txt
 
 ## Updates

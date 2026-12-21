@@ -24,7 +24,7 @@ NAV = [
 ]
 SECTION = {
     "index.html": "/", "mcp.html": "mcp.html", "quiet-file-team-mcp/index.html": "mcp.html",
-    "apify.html": "apify.html", "apps.html": "apps.html", "quiet-file-team/index.html": "apps.html",
+    "apify.html": "apify.html", "tools/hts-tariff-lookup/index.html": "apify.html", "apps.html": "apps.html", "quiet-file-team/index.html": "apps.html",
     "services.html": "services.html", "agensi.html": "services.html",
     "data-broker-removal/index.html": "data-broker-removal/", "whats-new/index.html": "whats-new/",
     "about.html": "about.html",

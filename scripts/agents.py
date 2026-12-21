@@ -44,7 +44,7 @@ SAME_AS = [
 LD_RE = re.compile(r'\n?[ \t]*<script type="application/ld\+json">.*?</script>', re.S)
 SKIP = ("node_modules/", ".git/")
 # pages whose JSON-LD is hand-written for that product; only facts get patched
-OWN_LD = ("data-broker-removal/index.html", "quiet-file-team/index.html", "quiet-file-team-mcp/index.html")
+OWN_LD = ("data-broker-removal/index.html", "quiet-file-team/index.html", "quiet-file-team-mcp/index.html", "tools/hts-tariff-lookup/index.html")
 
 
 def _text(s):
@@ -229,7 +229,9 @@ def run(get, read, write, warn, values, actors):
     L += ["", f"More: {SITE}/apps.html. Quiet File Team plain-text notes: {SITE}/quiet-file-team/llms.txt and "
           f"{SITE}/quiet-file-team-mcp/llms.txt", ""]
 
-    L += ["## Free guides", "",
+    L += ["## Free tools & guides", "",
+          f"- Free US HTS Tariff & Duty Rate Lookup (official USITC Revision 24 data, 324 high-demand codes, no ads): {SITE}/tools/hts-tariff-lookup/ — "
+          f"open JSON snapshot: {SITE}/tools/hts-tariff-lookup/hts-data.json",
           f"- Free data broker removal guide + US state law map (not legal advice): {SITE}/data-broker-removal/ — "
           f"plain-text notes and JSON: {SITE}/data-broker-removal/llms.txt", ""]
 

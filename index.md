@@ -13,6 +13,13 @@ Catch fake or retracted references, find federal grants and bids, pull official 
 
 ## Start free
 
+Free tool · Official USITC
+
+### US HTS Tariff & Duty Rate Lookup
+
+Search 324 high-demand US Harmonized Tariff Schedule (HTS) codes with official Column 1 General (MFN), Special (FTA), and Column 2 duty rates directly from USITC. No ads, no sign-up, downloadable JSON snapshot.
+[Open free lookup](tools/hts-tariff-lookup/) [USITC JSON](tools/hts-tariff-lookup/hts-data.json)
+
 Free guide
 
 ### Data broker removal guide + state law map

@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<!-- csp --><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-rYft6buOAgxcAj3d3MBz1x0P39+DqI3/7J7obnK95Y0=' https://static.cloudflareinsights.com https://www.clarity.ms https://*.clarity.ms https://cdn.jsdelivr.net https://analytics.ahrefs.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://forms.pandafederation.com https://cloudflareinsights.com https://*.cloudflareinsights.com https://*.clarity.ms https://c.bing.com https://analytics.ahrefs.com; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self' https://forms.pandafederation.com; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin"><!-- /csp -->
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "zr58ipl6uu");
+</script>
+<script src="https://analytics.ahrefs.com/analytics.js" data-key="2PdusYbgwQJCtCe3k2KI1Q" async></script>
+<title>Free US HTS Tariff &amp; Duty Rate Lookup · Panda Federation</title>
+<meta name="description" content="Free US HTS tariff & duty rate lookup built from official USITC data. Search 324 top HTS codes, Column 1 General/Special & Column 2 rates, no ads.">
+<link rel="canonical" href="https://pandafederation.com/tools/hts-tariff-lookup/">
+<meta name="theme-color" content="#0f1420">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Panda Federation">
+<meta property="og:title" content="Free US HTS Tariff &amp; Duty Rate Lookup · Panda Federation">
+<meta property="og:description" content="Free US HTS tariff & duty rate lookup built from official USITC data. Search 324 top HTS codes, Column 1 General/Special & Column 2 rates, no ads.">
+<meta property="og:url" content="https://pandafederation.com/tools/hts-tariff-lookup/">
+<meta property="og:image" content="https://pandafederation.com/assets/og.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Free US HTS Tariff &amp; Duty Rate Lookup · Panda Federation">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@PandaFedHQ">
+<meta name="twitter:title" content="Free US HTS Tariff &amp; Duty Rate Lookup · Panda Federation">
+<meta name="twitter:description" content="Free US HTS tariff & duty rate lookup built from official USITC data. Search 324 top HTS codes, Column 1 General/Special & Column 2 rates, no ads.">
+<meta name="twitter:image" content="https://pandafederation.com/assets/og.png">
+<link rel="icon" type="image/png" href="../../assets/favicon.png">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../css/site.css">
+<style>
+.hts-shell { display: grid; gap: 18px; }
+.hts-controls {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 20px;
+  display: grid;
+  gap: 14px;
+}
+.hts-search-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+.hts-input {
+  flex: 1 1 280px;
+  background: #0b101c;
+  color: var(--head);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 12px 14px;
+  font-size: 15px;
+  font-family: var(--sans);
+}
+.hts-input:focus { outline: 2px solid var(--accent); border-color: var(--accent); }
+.hts-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 13.5px;
+  color: var(--sub);
+  cursor: pointer;
+  user-select: none;
+}
+.hts-examples {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  color: var(--muted);
+}
+.hts-chip, .hts-pill, .hts-mini-btn {
+  background: #121a2b;
+  color: var(--sub);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 5px 11px;
+  font-size: 12.5px;
+  font-weight: 600;
+  cursor: pointer;
+  font-family: var(--sans);
+}
+.hts-chip:hover, .hts-pill:hover, .hts-mini-btn:hover {
+  border-color: var(--accent);
+  color: var(--head);
+}
+.hts-pill.active {
+  background: #223047;
+  color: var(--accent);
+  border-color: var(--accent);
+}
+.hts-cats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.hts-status-bar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  font-size: 13.5px;
+  color: var(--sub);
+}
+.hts-table-card {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 16px;
+}
+.hts-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13.5px;
+}
+.hts-table th, .hts-table td {
+  text-align: left;
+  vertical-align: top;
+  padding: 10px 10px;
+  border-bottom: 1px solid var(--line);
+}
+.hts-table th {
+  color: var(--muted);
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: .06em;
+  white-space: nowrap;
+}
+.hts-code-cell { min-width: 168px; }
+.hts-code-row { display: flex; align-items: center; gap: 6px; }
+.hts-code {
+  color: var(--head);
+  font-weight: 700;
+  font-size: 13.5px;
+  background: #0b101c;
+  padding: 2px 6px;
+  border-radius: 6px;
+  border: 1px solid var(--line);
+}
+.hts-mini-btn { padding: 2px 8px; font-size: 11.5px; }
+.hts-mini-btn.copied, .btn.copied { border-color: var(--ok); color: var(--ok); }
+.hts-row-links { margin-top: 4px; font-size: 12px; color: var(--muted); }
+.hts-cat-tag { margin-top: 4px; font-size: 11.5px; color: var(--muted); }
+.hts-desc-cell { min-width: 260px; }
+.hts-desc { color: var(--head); font-weight: 600; }
+.hts-ctx { color: var(--muted); font-size: 12px; margin-top: 4px; line-height: 1.4; }
+.rate-pill {
+  display: inline-block;
+  padding: 3px 9px;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 12.5px;
+  white-space: nowrap;
+}
+.rate-free { background: rgba(34, 197, 94, .16); color: #86efac; border: 1px solid rgba(34, 197, 94, .35); }
+.rate-duty { background: rgba(245, 158, 11, .14); color: #fcd34d; border: 1px solid rgba(245, 158, 11, .35); }
+.hts-special { max-width: 220px; font-size: 12.5px; color: var(--sub); }
+.hts-col2, .hts-units { white-space: nowrap; color: var(--sub); }
+.hts-empty {
+  padding: 24px 12px;
+  text-align: center;
+  color: var(--sub);
+}
+.hts-grid-2 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 18px;
+}
+.hts-cite-box {
+  background: #0b101c;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 12px;
+  margin: 8px 0 12px;
+  font-size: 12.5px;
+  overflow-x: auto;
+  color: var(--sub);
+}
+.hts-disclaimer {
+  border-left: 3px solid var(--check);
+  background: rgba(245, 158, 11, .07);
+  padding: 14px 16px;
+  border-radius: 0 10px 10px 0;
+  font-size: 13.5px;
+  color: var(--sub);
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": [
+        "WebApplication",
+        "SoftwareApplication"
+      ],
+      "name": "Free US HTS Tariff & Duty Rate Lookup",
+      "url": "https://pandafederation.com/tools/hts-tariff-lookup/",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web",
+      "description": "Free US HTS tariff & duty rate lookup built from official USITC data. Search 324 top HTS codes, Column 1 General/Special & Column 2 rates, no ads.",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD",
+        "url": "https://pandafederation.com/tools/hts-tariff-lookup/"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "Panda Federation",
+        "url": "https://pandafederation.com/",
+        "@id": "https://pandafederation.com/#org"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Panda Federation",
+        "url": "https://pandafederation.com/",
+        "@id": "https://pandafederation.com/#org"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "name": "Curated Official USITC Harmonized Tariff Schedule (HTS) Duty Rate Snapshot",
+      "description": "324 official 8- and 10-digit US Harmonized Tariff Schedule (HTS) lines across 12 high-demand import categories, fetched directly from the USITC HTS REST API (hts.usitc.gov), including Column 1 General (MFN), Column 1 Special, and Column 2 duty rates and units of quantity.",
+      "url": "https://pandafederation.com/tools/hts-tariff-lookup/",
+      "isAccessibleForFree": true,
+      "creator": {
+        "@type": "Organization",
+        "name": "Panda Federation",
+        "url": "https://pandafederation.com/"
+      },
+      "distribution": [
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "application/json",
+          "contentUrl": "https://pandafederation.com/tools/hts-tariff-lookup/hts-data.json"
+        }
+      ],
+      "license": "https://www.usa.gov/government-copyright"
+    },
+    {
+      "@type": "FAQPage",
+      "url": "https://pandafederation.com/tools/hts-tariff-lookup/",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Where do these US HTS tariff codes and duty rates come from?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Every code, description, unit of quantity, and base duty rate on this page is pulled directly from the official United States International Trade Commission (USITC) Harmonized Tariff Schedule public API at hts.usitc.gov (Revision 24, 2026) and saved as a transparent, downloadable JSON snapshot."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the difference between Column 1 General, Column 1 Special, and Column 2 rates?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Column 1 General (MFN) is the standard base duty rate for imports from countries with Normal Trade Relations with the United States. Column 1 Special shows preferential or duty-free rates under US free trade agreements and preference programs (such as USMCA, AU, KR, and SG) when rules of origin are met. Column 2 applies to imports from countries without Normal Trade Relations."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does this free lookup include Chapter 99 Section 301 or Section 232 additional tariffs?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The rates shown here are the base Chapter 1–97 schedule rates from USITC. Additional duties under Chapter 99 (such as Section 301, Section 232, or reciprocal tariffs), antidumping/countervailing duties (AD/CVD), quotas, and merchandise processing fees are not calculated. Always confirm final landed duties with CBP or a licensed customs broker."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How can I search all 26,000+ USITC HTS lines or run bulk CSV/API lookups?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "This free browser tool indexes 324 high-demand tariff lines across 12 major import categories for instant zero-latency search. To search the entire live USITC schedule (~26,250 tariff lines) in bulk via CSV, REST API, or MCP for AI agents, use Panda Federation's HTS Code & US Tariff Lookup Actor on Apify or our open-source Python CLI on GitHub."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://pandafederation.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Free US HTS Tariff & Duty Rate Lookup",
+          "item": "https://pandafederation.com/tools/hts-tariff-lookup/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<!-- agent-discovery -->
+<link rel="alternate" type="text/plain" href="../../llms.txt" title="llms.txt">
+<link rel="describedby" href="../../llms.txt">
+<link rel="alternate" type="text/markdown" href="index.md">
+<link rel="ai-catalog" href="../../.well-known/ai-catalog.json" type="application/ai-catalog+json">
+<link rel="ard" href="../../.well-known/ard.json" type="application/json">
+<!-- /agent-discovery -->
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav">
+  <div class="nav-inner">
+    <a class="brand" href="/"><img src="../../assets/logo.png" width="36" height="36" alt="">Panda Federation</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-label="Open menu">Menu</button>
+    <nav class="tabs" aria-label="Primary"><a href="/">Home</a><a href="../../mcp.html">MCP Servers</a><a href="../../apify.html" aria-current="page">Apify Tools</a><a href="../../apps.html">Apps &amp; Repos</a><a href="../../services.html">Services</a><a href="../../data-broker-removal/">Data Broker Removal</a><a href="../../agensi.html">Agensi Skills</a><a href="../../digest/">Weekly Digest</a><a href="../../whats-new/">What&#39;s New</a><a href="../../about.html">About</a></nav>
+  </div>
+</header>
+
+<main id="main" class="wrap">
+  <div class="page-head">
+    <p class="kicker">Free public-data tool · Official USITC HTS · No ads, no sign-up</p>
+    <h1>Free US HTS Tariff &amp; Duty Rate Lookup</h1>
+    <p>Instant, ad-free browser lookup for official US Harmonized Tariff Schedule (HTS) codes, Column 1 General (MFN) duty rates, Column 1 Special (FTA) rates, Column 2 rates, and units of quantity — built directly from the official <a href="https://hts.usitc.gov/" target="_blank" rel="noopener">USITC Harmonized Tariff Schedule</a>.</p>
+    <p class="note" id="hts-meta">Loading official USITC HTS Revision 24 (2026) snapshot…</p>
+  </div>
+
+  <div class="hts-shell">
+    <section class="hts-controls" aria-label="Search and filter HTS codes">
+      <div class="hts-search-row">
+        <label class="skip" for="hts-q">Search by HTS code or product keyword</label>
+        <input id="hts-q" class="hts-input" type="search" placeholder="Search by HTS code (e.g. 8471.30, 6109) or keyword (lithium, coffee, drone, steel)…" autocomplete="off">
+        <button id="hts-clear" class="btn ghost" type="button">Reset</button>
+        <button id="hts-share" class="btn ghost" type="button">Copy search link</button>
+      </div>
+
+      <div class="hts-examples">
+        <span>Try:</span>
+        <button type="button" class="hts-chip" data-hts-example="8471.30">8471.30 (laptops)</button>
+        <button type="button" class="hts-chip" data-hts-example="lithium">lithium battery</button>
+        <button type="button" class="hts-chip" data-hts-example="6109.10">6109.10 (cotton t-shirts)</button>
+        <button type="button" class="hts-chip" data-hts-example="solar">solar cells</button>
+        <button type="button" class="hts-chip" data-hts-example="coffee">coffee</button>
+        <button type="button" class="hts-chip" data-hts-example="drone">drones (8806)</button>
+        <button type="button" class="hts-chip" data-hts-example="steel">steel</button>
+        <label class="hts-toggle"><input id="hts-free-only" type="checkbox"> Duty-free (General = Free) only</label>
+      </div>
+
+      <div id="hts-cats" class="hts-cats" role="group" aria-label="Filter by product category"></div>
+    </section>
+
+    <div class="hts-status-bar">
+      <div id="hts-status">Loading official USITC records…</div>
+      <div>
+        <a href="hts-data.json">Download JSON snapshot</a> ·
+        <a href="https://hts.usitc.gov/" target="_blank" rel="noopener">Official USITC HTS</a>
+      </div>
+    </div>
+
+    <section class="hts-table-card" aria-label="HTS lookup results">
+      <div class="table-wrap">
+        <table class="hts-table">
+          <thead>
+            <tr>
+              <th scope="col">HTS Code</th>
+              <th scope="col">Official Description &amp; Hierarchy</th>
+              <th scope="col">General (MFN)</th>
+              <th scope="col">Special (FTAs)</th>
+              <th scope="col">Column 2</th>
+              <th scope="col">Unit</th>
+            </tr>
+          </thead>
+          <tbody id="hts-tbody">
+            <tr><td colspan="6">Loading official USITC tariff data…</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div id="hts-empty" class="hts-empty" hidden>
+        <p><strong>No matching HTS lines in this 324-code curated snapshot.</strong></p>
+        <p>Need to search all ~26,250 live USITC tariff lines, including niche chapters or Chapter 99 notes? Try our <a href="https://apify.com/pandadad0214/hts-tariff-lookup" target="_blank" rel="noopener">full HTS Code &amp; US Tariff Lookup Actor on Apify</a> or search <a href="https://hts.usitc.gov/" target="_blank" rel="noopener">hts.usitc.gov</a> directly.</p>
+      </div>
+    </section>
+
+    <div class="hts-disclaimer" role="note">
+      <strong>Official reference disclaimer:</strong> All HTS numbers, descriptions, units, and base duty rates come directly from the official USITC Harmonized Tariff Schedule (<code>hts.usitc.gov</code>). This free tool is for reference only and is not legal, customs, or classification advice. Rates shown are Column 1 General (MFN), Column 1 Special, and Column 2 base schedule rates; additional Chapter 99 tariffs (such as Section 301 or Section 232 measures), antidumping/countervailing duties (AD/CVD), quotas, and fees are not calculated. Confirm final classifications and duties with CBP or a licensed customs broker.
+    </div>
+
+    <div class="hts-grid-2">
+      <article class="card">
+        <p class="kicker">Bulk CSV · REST API · MCP for AI agents</p>
+        <h2>How to automate bulk HTS lookups</h2>
+        <p>Looking up hundreds of SKUs, enriching a supplier catalog, or letting an AI agent verify US tariff rates? Our full-schedule tool queries the live USITC export (~26,250+ tariff lines) with up to 100 codes or keywords per run, Chapter 99 flags, and CBP CROSS ruling links.</p>
+        <div class="cta-row" style="margin-top:14px">
+          <a class="btn" href="https://apify.com/pandadad0214/hts-tariff-lookup" target="_blank" rel="noopener">Run bulk lookups on Apify</a>
+          <a class="btn ghost" href="https://github.com/pandadad0214/hts-tariff-lookup" target="_blank" rel="noopener">Open-source Python CLI (GitHub)</a>
+        </div>
+        <pre style="margin-top:14px"><code>curl -X POST "https://api.apify.com/v2/acts/pandadad0214~hts-tariff-lookup/run-sync-get-dataset-items?token=$APIFY_TOKEN" \
+  -H "Content-Type: application/json" \
+  -d '{"queries": ["8471.30", "lithium ion battery", "6109.10"], "maxResultsPerQuery": 5}'</code></pre>
+      </article>
+
+      <article class="card">
+        <p class="kicker">Cite or link this free tool</p>
+        <h2>Citation &amp; open JSON snapshot</h2>
+        <p>Journalists, e-commerce guides, importers, and developers are welcome to link directly to this free tool, deep-link any search (<code>?q=8471.30</code>), or read the static JSON snapshot directly.</p>
+        <p class="note" style="margin-bottom:4px"><strong>Markdown link</strong> <button type="button" class="hts-mini-btn" data-copy-target="cite-md">Copy</button></p>
+        <pre id="cite-md" class="hts-cite-box">[Free US HTS Tariff &amp; Duty Rate Lookup (Official USITC Data)](https://pandafederation.com/tools/hts-tariff-lookup/)</pre>
+        <p class="note" style="margin-bottom:4px"><strong>HTML link</strong> <button type="button" class="hts-mini-btn" data-copy-target="cite-html">Copy</button></p>
+        <pre id="cite-html" class="hts-cite-box">&lt;a href="https://pandafederation.com/tools/hts-tariff-lookup/"&gt;Free US HTS Tariff &amp;amp; Duty Rate Lookup (Official USITC Data)&lt;/a&gt;</pre>
+        <p class="note" style="margin-bottom:4px"><strong>Static JSON snapshot URL</strong> <button type="button" class="hts-mini-btn" data-copy-target="cite-json">Copy</button></p>
+        <pre id="cite-json" class="hts-cite-box">https://pandafederation.com/tools/hts-tariff-lookup/hts-data.json</pre>
+      </article>
+    </div>
+
+    <article class="card">
+      <h2>Frequently asked questions</h2>
+      <h3>Where do these US HTS tariff codes and duty rates come from?</h3>
+      <p>Every code, description, unit of quantity, and base duty rate on this page is pulled directly from the official United States International Trade Commission (USITC) Harmonized Tariff Schedule public API at <a href="https://hts.usitc.gov/" target="_blank" rel="noopener">hts.usitc.gov</a> (Revision 24, 2026) and saved as a transparent, downloadable <a href="hts-data.json">JSON snapshot</a>.</p>
+      <h3>What is the difference between Column 1 General, Column 1 Special, and Column 2 rates?</h3>
+      <p><strong>Column 1 General (MFN)</strong> is the standard base duty rate for imports from countries with Normal Trade Relations with the United States. <strong>Column 1 Special</strong> shows preferential or duty-free rates under US free trade agreements and preference programs (such as USMCA, AU, KR, and SG) when rules of origin are met. <strong>Column 2</strong> applies to imports from countries without Normal Trade Relations.</p>
+      <h3>Does this free lookup include Chapter 99 Section 301 or Section 232 additional tariffs?</h3>
+      <p>No. The rates shown here are the base Chapter 1–97 schedule rates from USITC. Additional duties under Chapter 99 (such as Section 301, Section 232, or reciprocal tariffs), antidumping/countervailing duties (AD/CVD), quotas, and merchandise processing fees are not calculated. Always confirm final landed duties with CBP or a licensed customs broker.</p>
+      <h3>How can I search all 26,000+ USITC HTS lines or run bulk CSV/API lookups?</h3>
+      <p>This free browser tool indexes 324 high-demand tariff lines across 12 major import categories for instant zero-latency search. To search the entire live USITC schedule (~26,250 tariff lines) in bulk via CSV, REST API, or MCP for AI agents, use Panda Federation's <a href="https://apify.com/pandadad0214/hts-tariff-lookup" target="_blank" rel="noopener">HTS Code &amp; US Tariff Lookup Actor on Apify</a> or our <a href="https://github.com/pandadad0214/hts-tariff-lookup" target="_blank" rel="noopener">open-source Python CLI on GitHub</a>.</p>
+    </article>
+  </div>
+  <p class="note" style="margin-top:28px">Built by Panda Federation · Source: USITC Harmonized Tariff Schedule (hts.usitc.gov) · Updated <time datetime="2026-12-21">December 21, 2026</time>.</p>
+</main>
+<footer class="site">
+  <div class="foot-inner">
+    <div>
+      <strong>Panda Federation</strong><br>
+      Built slow. Built steady. Built sovereign.
+    </div>
+    <div>
+      <a href="https://github.com/pandadad0214">GitHub</a> ·
+      <a href="https://x.com/PandaFedHQ">Follow on X: @PandaFedHQ</a> ·
+      <a href="https://apify.com/pandadad0214">Apify Store</a> ·
+      <a href="https://shop.pandafederation.com/">Shop</a> ·
+      <a href="../../whats-new/">What&#39;s New</a> ·
+      <a href="../../feed.xml">Atom feed</a> ·
+      <a href="../../llms.txt">llms.txt</a> ·
+      <a href="../../pricing.html">Pricing</a> ·
+      <a href="../../books.html">Books</a> ·
+      <a href="../../about.html">About</a> ·
+      <a href="../../contact.html">Contact</a> ·
+      <a href="../../refunds.html">Refunds</a> ·
+      <a href="../../privacy.html">Privacy</a> ·
+      <a href="../../terms.html">Terms</a> ·
+      <a href="../../llms-full.txt">llms-full.txt</a> ·
+      <a href="../../quiet-file-team/llms.txt">Quiet File Team llms.txt</a> ·
+      <a href="../../quiet-file-team-mcp/llms.txt">Quiet File Team MCP llms.txt</a> ·
+      <a href="../../data-broker-removal/llms.txt">Data broker removal llms.txt</a> ·
+      <a href="../../data-broker-removal/guide.md">Data broker guide (Markdown)</a>
+    </div>
+    <div class="oath">Email <a href="mailto:support@pandafederation.com">support@pandafederation.com</a>. We do not publish a phone number or a street address.</div>
+  </div>
+
+  
+  
+  
+  
+<!-- machine-copies -->
+    <div class="machine-copies"><span>Markdown &amp; agent copies:</span> <a href="../../about.md">about.md</a> · <a href="../../agensi.md">agensi.md</a> · <a href="../../apify.md">apify.md</a> · <a href="../../apps.md">apps.md</a> · <a href="../../books.md">books.md</a> · <a href="../../contact.md">contact.md</a> · <a href="../../data-broker-removal/guide.md">data-broker-removal/guide.md</a> · <a href="../../data-broker-removal/index.md">data-broker-removal/index.md</a> · <a href="../../data-broker-removal/state-law-map.md">data-broker-removal/state-law-map.md</a> · <a href="../../digest/001-2026-11-12/index.md">digest/001-2026-11-12/index.md</a> · <a href="../../digest/index.md">digest/index.md</a> · <a href="../../index.md">index.md</a> · <a href="../../mcp.md">mcp.md</a> · <a href="../../pricing.md">pricing.md</a> · <a href="../../privacy.md">privacy.md</a> · <a href="../../quiet-file-team-mcp/index.md">quiet-file-team-mcp/index.md</a> · <a href="../../quiet-file-team/index.md">quiet-file-team/index.md</a> · <a href="../../refunds.md">refunds.md</a> · <a href="../../services.md">services.md</a> · <a href="../../terms.md">terms.md</a> · <a href="../../tools/hts-tariff-lookup/index.md">tools/hts-tariff-lookup/index.md</a> · <a href="../../whats-new/index.md">whats-new/index.md</a> · <a href="../../data-broker-removal/webmcp-catalog.json">data-broker-removal/webmcp-catalog.json</a> · <a href="../../quiet-file-team-mcp/webmcp-catalog.json">quiet-file-team-mcp/webmcp-catalog.json</a> · <a href="../../quiet-file-team/webmcp-catalog.json">quiet-file-team/webmcp-catalog.json</a> · <a href="../../webmcp-catalog.json">webmcp-catalog.json</a> · <a href="../../.well-known/webmcp.json">.well-known/webmcp.json</a> · <a href="../../data-broker-removal/optout-sites.json">data-broker-removal/optout-sites.json</a></div>
+    <!-- /machine-copies -->
+  </footer>
+<script src="../../js/nav.js" defer></script>
+<script src="../../js/hts-lookup.js" defer></script>
+<!-- cf-beacon --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "4c08ba2f90764497865713996270e0e5"}'></script><!-- /cf-beacon -->
+</body>
+</html>
