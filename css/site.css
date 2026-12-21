@@ -378,3 +378,7 @@ pre.snippet, .card pre { background: #0b1220; border: 1px solid var(--line); bor
 .faq-item summary { cursor: pointer; font-weight: 600; list-style: none; }
 .faq-item summary::-webkit-details-marker { display: none; }
 .faq-item p { margin: 10px 0 0; opacity: 0.9; line-height: 1.55; }
+
+/* Footer row linking every Markdown mirror and agent catalog */
+.machine-copies { max-width: 1100px; margin: 14px auto 0; padding: 10px 16px 0; font-size: 0.78rem; opacity: 0.75; line-height: 1.7; }
+.machine-copies span { font-weight: 600; margin-right: 6px; }

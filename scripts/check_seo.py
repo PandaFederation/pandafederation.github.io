@@ -26,6 +26,10 @@ BAD_SUBSTRINGS = [
     "https://agensi.io/skills/",
     "https://tinylaunch.com/tinylaunch_badge_live_now.svg",
     'href="https://tinylaunch.com/"',
+    'href="https://tinylaunch.com"',
+    "https://tinylaunch.com/tinylaunch_badge",
+    "pandadad0214-panda-federation-tools-ta5xv3?s=readme",
+    "https://trustedmcp.io/l/",
     "https://launchnest.io/badge/quiet-file-team.svg?variant=listed",
     "https://privacy.microsoft.com/privacystatement",
     "https://alternativeto.net/static/badges/badge-compact-color.svg",
@@ -99,6 +103,51 @@ def main() -> int:
                 errors.append(f"{p}: missing <time datetime> tag")
             if not (all_types & {"TechArticle", "Article", "BlogPosting", "Blog"}):
                 errors.append(f"{p}: missing Article/TechArticle/BlogPosting JSON-LD")
+
+    # Open Graph completeness on every page (404 included).
+    og_pages = sorted(set(pages) | ({"404.html"} if os.path.exists("404.html") else set()))
+    for p in og_pages:
+        s = open(p, encoding="utf-8").read()
+        for t in ("og:title", "og:description", "og:type", "og:url", "og:image", "og:site_name",
+                  "og:image:width", "og:image:height", "og:image:alt",
+                  "twitter:card", "twitter:title", "twitter:description", "twitter:image"):
+            if f'"{t}"' not in s:
+                errors.append(f"{p}: missing {t}")
+        if p in ARTICLE_PAGES:
+            for t in ("article:published_time", "article:modified_time"):
+                if f'"{t}"' not in s:
+                    errors.append(f"{p}: missing {t}")
+            if 'og:type" content="article"' not in s:
+                errors.append(f"{p}: og:type is not article")
+            blocks = re.findall(r'<script[^>]*type="application/ld\+json"[^>]*>(.*?)<\/script>', s, re.S)
+            tt: set[str] = set()
+            for b in blocks:
+                for node in walk(json.loads(b)):
+                    tt |= types(node)
+            if p != "digest/index.html" and "Article" not in tt:
+                errors.append(f"{p}: article page lacks @type Article")
+
+    # Sitemap coverage and internal in-links for every sitemap URL.
+    from urllib.parse import urljoin
+    sm = set(re.findall(r"<loc>([^<]+)</loc>", open("sitemap.xml", encoding="utf-8").read()))
+    site = "https://pandafederation.com/"
+    for p in pages:
+        u = site + (p[:-len("index.html")] if p.endswith("index.html") else p)
+        if u not in sm:
+            errors.append(f"{p}: indexable page missing from sitemap.xml")
+    inbound: dict[str, set[str]] = {}
+    for src in og_pages:
+        s = open(src, encoding="utf-8").read()
+        for tag in re.findall(r"<(?:a|link)\b[^>]*>", s):
+            m = re.search(r'href="([^"]+)"', tag)
+            if not m or "nofollow" in tag:
+                continue
+            u = urljoin(site + src, htmllib.unescape(m.group(1))).split("#")[0]
+            inbound.setdefault(u, set()).add(src)
+    for u in sorted(sm):
+        n = len(inbound.get(u, set()) - {u})
+        if n < 2:
+            errors.append(f"{u}: only {n} internal page(s) link to it (need >= 2)")
 
     if errors:
         for e in errors:

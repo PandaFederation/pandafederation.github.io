@@ -20,6 +20,9 @@ import glob
 import html as H
 import json
 import os
+import sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import csp  # noqa: E402
 import re
 from datetime import date, datetime, timedelta, timezone
 from html.parser import HTMLParser
@@ -64,6 +67,15 @@ def _issues(read):
             continue
         meta["slug"] = f"{int(meta['number']):03d}-{meta['date']}"
         meta["lede"] = next((l.strip() for l in m.group(2).splitlines() if l.strip() and not l.startswith("#")), "")
+        # dateModified: the later of the issue date and the last real change to
+        # the issue's Markdown source or its generated page (Arizona date).
+        mods = [meta["date"]]
+        for f in (p, f"digest/{meta['slug']}/index.html"):
+            if os.path.exists(f):
+                d = (_git_lastmods([f"{SITE}/{f}"]) or {}).get(f"{SITE}/{f}")
+                if d:
+                    mods.append(d)
+        meta["modified"] = max(mods)
         out.append(meta)
     return sorted(out, key=lambda x: x["date"], reverse=True)
 
@@ -420,16 +432,18 @@ def run(get, read, write, warn, values, actors):
         if p == "digest/index.html":
             return {"@context": ctx, "@graph": [org, {"@type": "Blog", "url": url, "name": "Panda Federation weekly digest",
                     "description": desc, "publisher": {"@id": f"{SITE}/#org"},
-                    "blogPost": [{"@type": "BlogPosting", "headline": f"Digest #{i['number']}: {i.get('title', '')}",
-                                  "datePublished": i["date"], "url": f"{SITE}/digest/{i['slug']}/"} for i in issues]}]}
+                    "datePublished": min((i["date"] for i in issues), default=None) or "2026-11-12",
+                    "dateModified": max((i.get("modified", i["date"]) for i in issues), default=None) or "2026-11-12",
+                    "blogPost": [{"@type": ["Article", "BlogPosting"], "headline": f"Digest #{i['number']}: {i.get('title', '')}",
+                                  "datePublished": i["date"], "dateModified": i.get("modified", i["date"]), "url": f"{SITE}/digest/{i['slug']}/"} for i in issues]}]}
         m = re.match(r"digest/(\d{3}-\d{4}-\d{2}-\d{2})/index\.html$", p)
         if m:
             i = next((x for x in issues if x["slug"] == m.group(1)), None)
             if i:
-                return {"@context": ctx, "@graph": [org, {"@type": "BlogPosting", "url": url,
+                return {"@context": ctx, "@graph": [org, {"@type": ["Article", "BlogPosting"], "url": url,
                         "headline": f"Digest #{i['number']}: {i.get('title', '')}", "description": i["lede"],
                         "image": f"{SITE}/assets/og.png",
-                        "datePublished": i["date"], "dateModified": i["date"],
+                        "datePublished": i["date"], "dateModified": i.get("modified", i["date"]),
                         "author": {"@id": f"{SITE}/#org"}, "publisher": {"@id": f"{SITE}/#org"},
                         "isPartOf": {"@type": "Blog", "url": f"{SITE}/digest/"}}]}
         POLICY_PAGES = {
@@ -602,6 +616,15 @@ def run(get, read, write, warn, values, actors):
         f"{SITE}/feed.xml",
         f"{SITE}/llms.txt",
         f"{SITE}/llms-full.txt",
+        f"{SITE}/quiet-file-team/llms.txt",
+        f"{SITE}/quiet-file-team-mcp/llms.txt",
+        f"{SITE}/data-broker-removal/llms.txt",
+        f"{SITE}/webmcp-catalog.json",
+        f"{SITE}/data-broker-removal/webmcp-catalog.json",
+        f"{SITE}/quiet-file-team/webmcp-catalog.json",
+        f"{SITE}/quiet-file-team-mcp/webmcp-catalog.json",
+        f"{SITE}/data-broker-removal/optout-sites.json",
+        f"{SITE}/data-broker-removal/state-law-map.json",
         f"{SITE}/pricing.md",
         f"{SITE}/.well-known/ai-catalog.json",
         f"{SITE}/.well-known/ard.json",
@@ -623,6 +646,16 @@ def run(get, read, write, warn, values, actors):
     if write("sitemap.xml", "\n".join(sm)):
         changed.append("sitemap.xml")
     changed += md_changed
+
+    # ---------- final head pass (after pricing.html is regenerated above):
+    # complete Open Graph image tags and article published/modified meta.
+    import chrome
+    for p in pages:
+        s = read(p)
+        s2 = chrome.finish_head(p, s)
+        s2 = csp.apply(s2)
+        if write(p, s2):
+            changed.append(p)
     return changed
 
 

@@ -44,6 +44,11 @@ FOOT_LINKS = [
     ("refunds.html", "Refunds"),
     ("privacy.html", "Privacy"),
     ("terms.html", "Terms"),
+    ("llms-full.txt", "llms-full.txt"),
+    ("quiet-file-team/llms.txt", "Quiet File Team llms.txt"),
+    ("quiet-file-team-mcp/llms.txt", "Quiet File Team MCP llms.txt"),
+    ("data-broker-removal/llms.txt", "Data broker removal llms.txt"),
+    ("data-broker-removal/guide.md", "Data broker guide (Markdown)"),
 ]
 BEACON_TOKEN = "4c08ba2f90764497865713996270e0e5"  # Cloudflare Web Analytics site token (public, cookie-free); empty = off
 OATH = ("Email <a href=\"mailto:support@pandafederation.com\">support@pandafederation.com</a>. We do not publish a phone number or a street address.")
@@ -60,6 +65,82 @@ CLARITY = """<script type="text/javascript">
 
 AHREFS_KEY = "2PdusYbgwQJCtCe3k2KI1Q"  # Ahrefs Web Analytics data key (public, cookieless)
 AHREFS = f'<script src="https://analytics.ahrefs.com/analytics.js" data-key="{AHREFS_KEY}" async></script>'
+
+
+ARTICLE_META_PAGES = {
+    "data-broker-removal/index.html", "quiet-file-team/index.html",
+    "quiet-file-team-mcp/index.html", "digest/index.html",
+    "digest/001-2026-11-12/index.html",
+}
+ARTICLE_TYPES = {"Article", "TechArticle", "BlogPosting", "Blog"}
+
+
+def _article_dates(html_src):
+    """(published, modified) from Article-type JSON-LD; Blog uses its newest post."""
+    import json
+    pub = mod = None
+    newest = None
+    for b in re.findall(r'<script type="application/ld\+json">(.*?)<\/script>', html_src, re.S):
+        try:
+            d = json.loads(b)
+        except ValueError:
+            continue
+        stack = [d]
+        while stack:
+            n = stack.pop()
+            if isinstance(n, list):
+                stack.extend(n); continue
+            if not isinstance(n, dict):
+                continue
+            t = n.get("@type")
+            ts = set(t) if isinstance(t, list) else {t}
+            if ts & ARTICLE_TYPES:
+                pub = pub or n.get("datePublished")
+                mod = mod or n.get("dateModified")
+            for bp in n.get("blogPost", []) or []:
+                if isinstance(bp, dict) and bp.get("datePublished"):
+                    newest = max(newest or "", bp.get("dateModified") or bp["datePublished"])
+            stack.extend(v for v in n.values() if isinstance(v, (dict, list)))
+    if not pub and newest:
+        pub = newest
+    if not mod and newest:
+        mod = newest
+    return pub, mod or pub
+
+
+def finish_head(p, s2):
+    """Idempotent: complete OG image tags and add article:* times on article pages."""
+    # Complete Open Graph image tags (width, height, alt, type) on every page.
+    # Square product logos make poor 1.91:1 social cards, so those pages use
+    # the site card instead.
+    if "quiet-file-team-mcp-logo.png" in s2:
+        s2 = s2.replace('<meta property="og:image" content="https://pandafederation.com/assets/quiet-file-team-mcp-logo.png">',
+                        '<meta property="og:image" content="https://pandafederation.com/assets/og.png">')
+        s2 = s2.replace('<meta name="twitter:image" content="https://pandafederation.com/assets/quiet-file-team-mcp-logo.png">',
+                        '<meta name="twitter:image" content="https://pandafederation.com/assets/og.png">')
+    og_img = re.search(r'<meta property="og:image" content="([^"]+)">', s2)
+    if og_img and "og:image:width" not in s2:
+        src = og_img.group(1)
+        alt_m = re.search(r'<meta property="og:title" content="([^"]*)"', s2)
+        alt = alt_m.group(1) if alt_m else "Panda Federation"
+        extra = (f'\n<meta property="og:image:type" content="image/png">'
+                 f'\n<meta property="og:image:width" content="1200">'
+                 f'\n<meta property="og:image:height" content="630">'
+                 f'\n<meta property="og:image:alt" content="{alt}">'
+                 f'\n<meta property="og:locale" content="en_US">')
+        s2 = s2[:og_img.end()] + extra + s2[og_img.end():]
+    # Article pages: og:type=article plus machine-readable published/modified
+    # times taken from the page's own Article/BlogPosting JSON-LD.
+    if p in ARTICLE_META_PAGES:
+        s2 = re.sub(r'<meta property="og:type" content="[^"]*">', '<meta property="og:type" content="article">', s2, count=1)
+        pub, mod = _article_dates(s2)
+        s2 = re.sub(r'\n?<meta property="article:(?:published|modified)_time"[^>]*>', "", s2)
+        if pub and mod:
+            tag = f'<meta property="og:type" content="article">'
+            i = s2.index(tag) + len(tag)
+            s2 = (s2[:i] + f'\n<meta property="article:published_time" content="{pub}">'
+                  f'\n<meta property="article:modified_time" content="{mod}">' + s2[i:])
+    return s2
 
 
 def _prefix(path):
@@ -104,6 +185,21 @@ def run(get, read, write, warn, values, actors):
         )
         s2 = re.sub(r'(<div class="foot-inner">\s*<div>.*?</div>\s*<div>)(.*?)(</div>)',
                     lambda m: m.group(1) + "\n      " + foot + "\n    " + m.group(3), s2, count=1, flags=re.S)
+        # Machine-readable copies row: every Markdown mirror and WebMCP catalog
+        # gets a dofollow link from every page, so none is an orphan or has a
+        # single incoming link.
+        copies = sorted(
+            m for m in glob.glob("**/*.md", recursive=True)
+            if not m.startswith(SKIP) and not m.startswith("digest/issues/")
+            and os.path.basename(m) != "README.md"
+        ) + sorted(j for j in glob.glob("**/webmcp-catalog.json", recursive=True) if not j.startswith(SKIP)) + ([".well-known/webmcp.json"] if os.path.exists(".well-known/webmcp.json") else []) + [j for j in ("data-broker-removal/optout-sites.json",) if os.path.exists(j)]
+        copies_html = (
+            '\n<!-- machine-copies -->\n    <div class="machine-copies"><span>Markdown &amp; agent copies:</span> '
+            + " · ".join(f'<a href="{pre}{c}">{c}</a>' for c in copies)
+            + "</div>\n    <!-- /machine-copies -->"
+        )
+        s2 = re.sub(r"\n?<!-- machine-copies -->.*?<!-- /machine-copies -->", "", s2, flags=re.S)
+        s2 = re.sub(r'(</footer>)', lambda m: copies_html + "\n  " + m.group(1), s2, count=1, flags=re.S)
         s2 = re.sub(r'(<div class="oath">)(.*?)(</div>)',
                     lambda m: m.group(1) + OATH + m.group(3), s2, count=1, flags=re.S)
         s2 = re.sub(r'(<a class="brand" href=")[^"]*(")', r"\1/\2", s2, count=1)

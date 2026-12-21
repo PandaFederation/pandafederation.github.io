@@ -739,7 +739,7 @@ Panda Federation · Free guide · Verified December 1, 2026 · Not legal advice.
 
 Source: https://pandafederation.com/digest/001-2026-11-12/
 
-Digest #1 · 2026-11-12
+Digest #1 · 2026-11-12 · Updated 2026-12-20
 
 # Server Actors, a release calendar for MCP, and an SEC deadline
 
@@ -911,7 +911,7 @@ Ask your agent
 - “Find recent PubMed studies on intermittent fasting and build an evidence table I can open in Excel.”
 [GitHub](https://github.com/pandadad0214/panda-research-tools) [PyPI 0.2.0](https://pypi.org/project/panda-research-tools/) [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.pandadad0214/panda-research-tools) [Glama](https://glama.ai/mcp/servers/pandadad0214/panda-research-tools) [MCP Repository](https://mcprepository.com/pandadad0214/panda-research-tools)
 
-[](https://trustedmcp.io/l/5i9jxtssjsksrhl6bhv6) [](https://m8ven.ai/mcp/pandadad0214/panda-research-tools?s=readme) [](https://glama.ai/mcp/servers/pandadad0214/panda-research-tools)
+[](https://trustedmcp.io/servers/panda-research-tools?utm_source=readme-badge&utm_medium=badge) [](https://m8ven.ai/mcp/pandadad0214/panda-research-tools?s=readme) [](https://glama.ai/mcp/servers/pandadad0214/panda-research-tools)
 MCPFreePyPI 0.2.0Official Registry
 
 ### Panda Public Funding Tools
@@ -1009,7 +1009,7 @@ Ask your agent
 
 All six servers, including this umbrella package, are on the Official MCP Registry.
 
-[](https://launchmcp.co/mcp/servers/pandadad0214/panda-federation-tools?utm_source=badge&utm_medium=referral) [](https://m8ven.ai/mcp/pandadad0214-panda-federation-tools-ta5xv3?s=readme) [](https://glama.ai/mcp/servers/pandadad0214/panda-federation-tools) [](https://www.producthunt.com/products/panda-federation-tools/launches/panda-federation-tools?embed=true&utm_source=badge-featured&utm_medium=badge&utm_campaign=badge-panda-federation-tools) [](https://tinylaunch.com)
+[](https://launchmcp.co/mcp/servers/pandadad0214/panda-federation-tools?utm_source=badge&utm_medium=referral) [](https://m8ven.ai/mcp/pandadad0214/panda-federation-tools?s=readme) [](https://glama.ai/mcp/servers/pandadad0214/panda-federation-tools) [](https://www.producthunt.com/products/panda-federation-tools/launches/panda-federation-tools?embed=true&utm_source=badge-featured&utm_medium=badge&utm_campaign=badge-panda-federation-tools) [](https://www.tinylaunch.com/)
 MCPFreePyPI 0.1.3Official Registry
 
 ### Quiet File Team MCP

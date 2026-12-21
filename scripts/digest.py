@@ -25,6 +25,22 @@ import re
 SITE = "https://pandafederation.com"
 
 
+
+def _updated(meta):
+    """' · Updated <date>' when the issue page changed after its publish date."""
+    import subprocess
+    f = f"digest/{meta['slug']}/index.html"
+    try:
+        iso = subprocess.run(["git", "log", "-1", "--format=%cI", "--", f, f"digest/issues"],
+                             capture_output=True, text=True, check=True).stdout.strip()
+    except Exception:  # noqa: BLE001
+        return ""
+    if not iso:
+        return ""
+    from datetime import datetime, timedelta, timezone
+    d = datetime.fromisoformat(iso).astimezone(timezone(timedelta(hours=-7))).date().isoformat()
+    return f' · Updated <time datetime="{d}">{d}</time>' if d > meta["date"] else ""
+
 def _load_page(path):
     ns = {"__file__": path}
     with open(path, encoding="utf-8") as f:
@@ -107,7 +123,7 @@ def run(get, read, write, warn, values, actors):
         page = shell(read, title=document_title(meta),
                      description=f"Panda Federation weekly digest #{meta['number']} ({meta['date']}): curated MCP server, Apify Actor, and public-data updates for AI agents with our take.",
                      canonical=f"{SITE}/digest/{slug}/", prefix="../../", current="whats-new/",
-                     body=f'<article class="prose"><p class="kicker">Digest #{html.escape(meta["number"])} · <time datetime="{meta["date"]}">{meta["date"]}</time></p>'
+                     body=f'<article class="prose"><p class="kicker">Digest #{html.escape(meta["number"])} · <time datetime="{meta["date"]}">{meta["date"]}</time>{_updated(dict(meta, slug=slug))}</p>'
                           f'<h1>{html.escape(meta.get("title", ""))}</h1>{md(body)}'
                           f'<p class="note"><a href="../">All issues</a> · <a href="../../whats-new/">What\'s New</a></p></article>')
         write(f"digest/{slug}/index.html", page)
