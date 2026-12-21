@@ -38,7 +38,6 @@ Apify list rates rebuilt from the Apify Store API when this site builds (2026-12
 - [Colorado New Business Leads: New SOS Filings Daily](https://apify.com/pandadad0214/colorado-new-business-leads): List rate: 0.0015 USD per business returned (down to 0.00105 on paid Apify plans). The Apify Store page is authoritative.
 - [Company Hiring Signals: Job Openings & Hiring Intent by Company](https://apify.com/pandadad0214/company-hiring-signals): List rate: 0.003 USD per company analyzed (down to 0.0021 on paid Apify plans). The Apify Store page is authoritative.
 - [Company Team & Decision-Maker Finder + Website Enricher](https://apify.com/pandadad0214/company-team-finder): List rate: 0.002 USD per person found (down to 0.0014 on paid Apify plans). The Apify Store page is authoritative.
-- [Company Website Enricher: Tech Stack, Emails & Socials](https://apify.com/pandadad0214/company-website-enricher): List rate: 0.003 USD per domain enriched (down to 0.0021 on paid Apify plans). The Apify Store page is authoritative.
 - [Florida & Multi-State New Business Leads (FL, TX, NY, CO)](https://apify.com/pandadad0214/florida-new-business-leads): List rate: 0.0015 USD per business returned (down to 0.00105 on paid Apify plans). The Apify Store page is authoritative.
 - [France Company Leads: SIREN, Directors, Revenue](https://apify.com/pandadad0214/france-company-leads): List rate: 0.002 USD per company returned (down to 0.0014 on paid Apify plans). The Apify Store page is authoritative.
 - [H-1B LCA Visa Sponsor Leads: DOL Employers, Jobs & Wages](https://apify.com/pandadad0214/h1b-lca-sponsor-leads): List rate: 0.002 USD per lca case returned (down to 0.0014 on paid Apify plans). The Apify Store page is authoritative.
@@ -51,6 +50,7 @@ Apify list rates rebuilt from the Apify Store API when this site builds (2026-12
 - [Topic Trends Tracker: Google Trends Alternative, Real Numbers](https://apify.com/pandadad0214/topic-trends-tracker): List rate: 0.002 USD per topic tracked (down to 0.0014 on paid Apify plans). The Apify Store page is authoritative.
 - [Trucking Company Leads: New FMCSA Carriers, Email & Phone](https://apify.com/pandadad0214/trucking-company-leads): List rate: 0.002 USD per carrier returned (down to 0.0014 on paid Apify plans). The Apify Store page is authoritative.
 - [VIN Decoder + Recalls: Bulk NHTSA Specs & Safety Recalls](https://apify.com/pandadad0214/vin-decoder-recalls): List rate: 0.001 USD per vin decoded (down to 0.0007 on paid Apify plans). The Apify Store page is authoritative.
+- [Website Contact Extractor & Tech Stack Enricher: Emails & Tech](https://apify.com/pandadad0214/company-website-enricher): List rate: 0.003 USD per domain enriched (down to 0.0021 on paid Apify plans). The Apify Store page is authoritative.
 
 ### Web and email security
 

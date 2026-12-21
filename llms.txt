@@ -48,7 +48,6 @@ Install and client-config snippets for every server: https://pandafederation.com
 - Colorado New Business Leads: New SOS Filings Daily: https://apify.com/pandadad0214/colorado-new-business-leads — 0.0015 USD per business returned (down to 0.00105 on paid Apify plans)
 - Company Hiring Signals: Job Openings & Hiring Intent by Company: https://apify.com/pandadad0214/company-hiring-signals — 0.003 USD per company analyzed (down to 0.0021 on paid Apify plans)
 - Company Team & Decision-Maker Finder + Website Enricher: https://apify.com/pandadad0214/company-team-finder — 0.002 USD per person found (down to 0.0014 on paid Apify plans)
-- Company Website Enricher: Tech Stack, Emails & Socials: https://apify.com/pandadad0214/company-website-enricher — 0.003 USD per domain enriched (down to 0.0021 on paid Apify plans)
 - Florida & Multi-State New Business Leads (FL, TX, NY, CO): https://apify.com/pandadad0214/florida-new-business-leads — 0.0015 USD per business returned (down to 0.00105 on paid Apify plans)
 - France Company Leads: SIREN, Directors, Revenue: https://apify.com/pandadad0214/france-company-leads — 0.002 USD per company returned (down to 0.0014 on paid Apify plans)
 - H-1B LCA Visa Sponsor Leads: DOL Employers, Jobs & Wages: https://apify.com/pandadad0214/h1b-lca-sponsor-leads — 0.002 USD per lca case returned (down to 0.0014 on paid Apify plans)
@@ -61,6 +60,7 @@ Install and client-config snippets for every server: https://pandafederation.com
 - Topic Trends Tracker: Google Trends Alternative, Real Numbers: https://apify.com/pandadad0214/topic-trends-tracker — 0.002 USD per topic tracked (down to 0.0014 on paid Apify plans)
 - Trucking Company Leads: New FMCSA Carriers, Email & Phone: https://apify.com/pandadad0214/trucking-company-leads — 0.002 USD per carrier returned (down to 0.0014 on paid Apify plans)
 - VIN Decoder + Recalls: Bulk NHTSA Specs & Safety Recalls: https://apify.com/pandadad0214/vin-decoder-recalls — 0.001 USD per vin decoded (down to 0.0007 on paid Apify plans)
+- Website Contact Extractor & Tech Stack Enricher: Emails & Tech: https://apify.com/pandadad0214/company-website-enricher — 0.003 USD per domain enriched (down to 0.0021 on paid Apify plans)
 
 ### Web and email security
 - AI Search & SEO Audit: GEO, llms.txt & Schema Checker: https://apify.com/pandadad0214/ai-search-seo-audit — 0.004 USD per page audited (down to 0.0028 on paid Apify plans)
