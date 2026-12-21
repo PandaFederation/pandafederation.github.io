@@ -1,4 +1,4 @@
-# Free US Product Recall Lookup (FDA Food, Drug, Device & CPSC) · Panda Federation
+# US Product Recall Lookup: FDA & CPSC Recalls · Panda Federation
 
 Source: https://pandafederation.com/tools/us-product-recalls/
 

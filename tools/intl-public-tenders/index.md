@@ -1,4 +1,4 @@
-# Free International Public Tenders Explorer (UK, Australia, Canada) · Panda Federation
+# UK, Australia & Canada Public Tenders Explorer · Panda Federation
 
 Source: https://pandafederation.com/tools/intl-public-tenders/
 

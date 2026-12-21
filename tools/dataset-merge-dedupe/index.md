@@ -1,4 +1,4 @@
-# Free In-Browser CSV & JSON Dataset Merge, Dedupe & Clean · Panda Federation
+# Free CSV & JSON Dataset Merge, Dedupe & Clean · Panda Federation
 
 Source: https://pandafederation.com/tools/dataset-merge-dedupe/
 

@@ -202,7 +202,7 @@ def run(get, read, write, warn, values, actors):
             + " · ".join(f'<a href="{pre}{c}">{c}</a>' for c in copies)
             + "</div>\n    <!-- /machine-copies -->"
         )
-        s2 = re.sub(r"\n?<!-- machine-copies -->.*?<!-- /machine-copies -->", "", s2, flags=re.S)
+        s2 = re.sub(r"(?:[ \t]*\n)*[ \t]*<!-- machine-copies -->.*?<!-- /machine-copies -->", "", s2, flags=re.S)
         s2 = re.sub(r'(</footer>)', lambda m: copies_html + "\n  " + m.group(1), s2, count=1, flags=re.S)
         s2 = re.sub(r'(<div class="oath">)(.*?)(</div>)',
                     lambda m: m.group(1) + OATH + m.group(3), s2, count=1, flags=re.S)

@@ -1,4 +1,4 @@
-# Panda Federation · Public-Data MCP Servers & Apify Tools for AI Agents
+# Panda Federation · Public-Data MCP Servers & Apify Tools
 
 Source: https://pandafederation.com/
 

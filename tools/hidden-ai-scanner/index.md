@@ -1,4 +1,4 @@
-# Free Hidden AI Prompt-Injection & Invisible Text Scanner · Panda Federation
+# Free Hidden AI Text & Prompt Injection Scanner · Panda Federation
 
 Source: https://pandafederation.com/tools/hidden-ai-scanner/
 
