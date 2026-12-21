@@ -59,6 +59,25 @@ def apify_actors() -> list[dict]:
     items = [i for i in d["items"] if i.get("username") == OWNER]
     if len(items) != d.get("total", len(items)):
         WARN.append(f"Apify store total {d.get('total')} != items {len(items)}")
+    # A newly published public Actor can take a while to show up in the Store
+    # listing. Count public Actors that already have a card on apify.html too,
+    # so counts, prices, llms.txt and JSON-LD stay complete in the meantime.
+    listed = {i["name"] for i in items}
+    try:
+        cards = set(re.findall(rf"apify\.com/{OWNER}/([a-z0-9-]+)", read("apify.html")))
+    except Exception:
+        cards = set()
+    for name in sorted(cards - listed):
+        try:
+            a = get(f"https://api.apify.com/v2/acts/{OWNER}~{name}")["data"]
+        except Exception:
+            continue
+        if a.get("isPublic") and not a.get("isDeprecated"):
+            items.append({
+                "name": name, "username": OWNER, "title": a.get("title") or name,
+                "description": a.get("description"),
+                "currentPricingInfo": (a.get("pricingInfos") or [None])[-1],
+            })
     return items
 
 

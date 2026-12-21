@@ -28,7 +28,7 @@
     "leads": 15,
     "web_security": 9,
     "quiet_file_team_mcp": 6,
-    "apify_actors_public": 45,
+    "apify_actors_public": 47,
     "apps_and_repos": 7
   },
   "servers": [
@@ -848,6 +848,20 @@
       "description": "Get only the new Hacker News stories and comments that mention your brand, product, competitors or domain, each match checked in the item's own text.",
       "family": "security",
       "url": "https://apify.com/pandadad0214/hacker-news-mention-monitor"
+    },
+    {
+      "id": "hts-tariff-lookup",
+      "title": "HTS Code & US Tariff Lookup: Duty Rates by Code or Product",
+      "description": "Look up US Harmonized Tariff Schedule (HTS) codes, Column 1 General/Special and Column 2 duty rates, and units from the official USITC 2026 schedule by HTS code or product keywords.",
+      "family": "funding",
+      "url": "https://apify.com/pandadad0214/hts-tariff-lookup"
+    },
+    {
+      "id": "dataset-merge-dedupe",
+      "title": "Dataset Merge, Dedupe & Clean — Apify, JSON, JSONL & CSV",
+      "description": "Merge multiple Apify datasets, JSON/JSONL/CSV URLs, or inline items with email/domain/URL/phone normalization, exact and nested-key deduplication, field merging, and schema cleanup.",
+      "family": "apps",
+      "url": "https://apify.com/pandadad0214/dataset-merge-dedupe"
     }
   ],
   "apps": [

@@ -334,7 +334,21 @@ List rate: 0.002 USD per new article returned (down to 0.0014 on paid Apify plan
 Get only the new Hacker News stories and comments that mention your brand, product, competitors or domain, each match checked in the item's own text.
 
 List rate: 0.0015 USD per mention returned (down to 0.00105 on paid Apify plans). The Apify Store page is authoritative.
-[Apify Store](https://apify.com/pandadad0214/hacker-news-mention-monitor)
+[Apify Store](https://apify.com/pandadad0214/hacker-news-mention-monitor)funding
+
+### HTS Code & US Tariff Lookup: Duty Rates by Code or Product
+
+Look up US Harmonized Tariff Schedule (HTS) codes, Column 1 General/Special and Column 2 duty rates, and units from the official USITC 2026 schedule by HTS code or product keywords.
+
+List rate: 0.0015 USD per hts result returned (down to 0.00105 on paid Apify plans). The Apify Store page is authoritative.
+[Apify Store](https://apify.com/pandadad0214/hts-tariff-lookup)apps
+
+### Dataset Merge, Dedupe & Clean — Apify, JSON, JSONL & CSV
+
+Merge multiple Apify datasets, JSON/JSONL/CSV URLs, or inline items with email/domain/URL/phone normalization, exact and nested-key deduplication, field merging, and schema cleanup.
+
+List rate: 0.0001 USD per clean unique row returned (down to 0.00007 on paid Apify plans). The Apify Store page is authoritative.
+[Apify Store](https://apify.com/pandadad0214/dataset-merge-dedupe)
 
 ## Frequently asked questions
 How does pay-per-event pricing work on Panda Federation Apify Actors?

@@ -25,6 +25,7 @@ Apify list rates rebuilt from the Apify Store API when this site builds (2026-12
 - [EU TED Tenders: Public Procurement Notices](https://apify.com/pandadad0214/eu-ted-tenders): List rate: 0.002 USD per notice returned (down to 0.0014 on paid Apify plans). The Apify Store page is authoritative.
 - [Federal Grant Finder for Grant Writers & Nonprofits: Grants.gov](https://apify.com/pandadad0214/grants-finder): List rate: 0.003 USD per grant found (down to 0.0021 on paid Apify plans). The Apify Store page is authoritative.
 - [Federal Register Monitor: New Rules & Comment Deadlines](https://apify.com/pandadad0214/federal-register-monitor): List rate: 0.001 USD per document returned (down to 0.0007 on paid Apify plans). The Apify Store page is authoritative.
+- [HTS Code & US Tariff Lookup: Duty Rates by Code or Product](https://apify.com/pandadad0214/hts-tariff-lookup): List rate: 0.0015 USD per hts result returned (down to 0.00105 on paid Apify plans). The Apify Store page is authoritative.
 - [Product Recall Monitor: FDA Food, Drug, Device & CPSC Recalls](https://apify.com/pandadad0214/product-recall-monitor): List rate: 0.0015 USD per recall returned (down to 0.00105 on paid Apify plans). The Apify Store page is authoritative.
 - [SAM.gov Contract Opportunities: Open Federal Bids, No API Key](https://apify.com/pandadad0214/sam-gov-opportunities): List rate: 0.0015 USD per opportunity returned (down to 0.00105 on paid Apify plans). The Apify Store page is authoritative.
 - [SBIR/STTR Topic Radar: Open Topics, Deadlines & DoD Q&A](https://apify.com/pandadad0214/sbir-sttr-topic-radar): List rate: 0.003 USD per topic found (down to 0.0021 on paid Apify plans). The Apify Store page is authoritative.
@@ -65,6 +66,7 @@ Apify list rates rebuilt from the Apify Store API when this site builds (2026-12
 
 ### Apps and kits
 
+- [Dataset Merge, Dedupe & Clean — Apify, JSON, JSONL & CSV](https://apify.com/pandadad0214/dataset-merge-dedupe): List rate: 0.0001 USD per clean unique row returned (down to 0.00007 on paid Apify plans). The Apify Store page is authoritative.
 - [Manual Remake: Confusing Manual to Clear Printable PDF](https://apify.com/pandadad0214/manual-remake): List rate: 39 USD per standard remake; 9 USD per text-only remake. The Apify Store page is authoritative.
 - [Quiet File Team Setup Kit Generator](https://apify.com/pandadad0214/quiet-file-team-setup): List rate: 29 USD per complete setup kit. The Apify Store page is authoritative.
 

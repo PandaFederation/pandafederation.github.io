@@ -549,6 +549,26 @@
       "categories": "News, automation, developer tools",
       "url": "https://apify.com/pandadad0214/rss-feed-monitor",
       "verified": "store_http_200_2026-11-10"
+    },
+    {
+      "id": "hts-tariff-lookup",
+      "title": "HTS Code & US Tariff Lookup: Duty Rates by Code or Product",
+      "family": "funding",
+      "url": "https://apify.com/pandadad0214/hts-tariff-lookup",
+      "blurb": "Look up US Harmonized Tariff Schedule (HTS) codes, Column 1 General/Special and Column 2 duty rates, and units from the official USITC 2026 schedule by HTS code or product keywords.",
+      "github": "https://github.com/pandadad0214/hts-tariff-lookup",
+      "release": "https://github.com/pandadad0214/hts-tariff-lookup/releases/tag/v1.0.0",
+      "verified": "store_api_public_2026-12-20"
+    },
+    {
+      "id": "dataset-merge-dedupe",
+      "title": "Dataset Merge, Dedupe & Clean — Apify, JSON, JSONL & CSV",
+      "family": "apps",
+      "url": "https://apify.com/pandadad0214/dataset-merge-dedupe",
+      "blurb": "Merge multiple Apify datasets, JSON/JSONL/CSV URLs, or inline items with email/domain/URL/phone normalization, exact and nested-key deduplication, field merging, and schema cleanup.",
+      "github": "https://github.com/pandadad0214/dataset-merge-dedupe",
+      "release": "https://github.com/pandadad0214/dataset-merge-dedupe/releases/tag/v1.0.0",
+      "verified": "store_api_public_2026-12-20"
     }
   ],
   "apps_and_repos": [
@@ -1076,7 +1096,7 @@
   },
   "counts": {
     "mcp_servers": 6,
-    "apify_actors_public": 45,
+    "apify_actors_public": 47,
     "apps_and_repos": 7,
     "fiverr_gigs": 4,
     "agensi_skills_live": 36,

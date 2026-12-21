@@ -496,7 +496,21 @@ List rate: 0.002 USD per new article returned (down to 0.0014 on paid Apify plan
 Get only the new Hacker News stories and comments that mention your brand, product, competitors or domain, each match checked in the item's own text.
 
 List rate: 0.0015 USD per mention returned (down to 0.00105 on paid Apify plans). The Apify Store page is authoritative.
-[Apify Store](https://apify.com/pandadad0214/hacker-news-mention-monitor)
+[Apify Store](https://apify.com/pandadad0214/hacker-news-mention-monitor)funding
+
+### HTS Code & US Tariff Lookup: Duty Rates by Code or Product
+
+Look up US Harmonized Tariff Schedule (HTS) codes, Column 1 General/Special and Column 2 duty rates, and units from the official USITC 2026 schedule by HTS code or product keywords.
+
+List rate: 0.0015 USD per hts result returned (down to 0.00105 on paid Apify plans). The Apify Store page is authoritative.
+[Apify Store](https://apify.com/pandadad0214/hts-tariff-lookup)apps
+
+### Dataset Merge, Dedupe & Clean — Apify, JSON, JSONL & CSV
+
+Merge multiple Apify datasets, JSON/JSONL/CSV URLs, or inline items with email/domain/URL/phone normalization, exact and nested-key deduplication, field merging, and schema cleanup.
+
+List rate: 0.0001 USD per clean unique row returned (down to 0.00007 on paid Apify plans). The Apify Store page is authoritative.
+[Apify Store](https://apify.com/pandadad0214/dataset-merge-dedupe)
 
 ## Frequently asked questions
 How does pay-per-event pricing work on Panda Federation Apify Actors?
@@ -798,7 +812,7 @@ Public-data tools for AI agents. Free to install, pay per result on Apify.
 Catch fake or retracted references, find federal grants and bids, pull official lead lists, and audit domains. Every tool reads official sources and runs in the browser on Apify or inside Claude, Cursor and other MCP clients.
 [Find a tool](apify.html)[or add the MCP servers →](mcp.html)
 
-6 MCP servers · 45 public Apify Actors · 7 apps & repos · 36 live Agensi skills. Counts update automatically from the Apify Store, PyPI and GitHub. Apify list rates are on each tool card and on [the pricing page](pricing.html); the Store page is authoritative.
+6 MCP servers · 47 public Apify Actors · 7 apps & repos · 36 live Agensi skills. Counts update automatically from the Apify Store, PyPI and GitHub. Apify list rates are on each tool card and on [the pricing page](pricing.html); the Store page is authoritative.
 
 ## Start free
 
@@ -1076,6 +1090,7 @@ Apify list rates rebuilt from the Apify Store API when this site builds (2026-12
 - [EU TED Tenders: Public Procurement Notices](https://apify.com/pandadad0214/eu-ted-tenders): List rate: 0.002 USD per notice returned (down to 0.0014 on paid Apify plans). The Apify Store page is authoritative.
 - [Federal Grant Finder for Grant Writers & Nonprofits: Grants.gov](https://apify.com/pandadad0214/grants-finder): List rate: 0.003 USD per grant found (down to 0.0021 on paid Apify plans). The Apify Store page is authoritative.
 - [Federal Register Monitor: New Rules & Comment Deadlines](https://apify.com/pandadad0214/federal-register-monitor): List rate: 0.001 USD per document returned (down to 0.0007 on paid Apify plans). The Apify Store page is authoritative.
+- [HTS Code & US Tariff Lookup: Duty Rates by Code or Product](https://apify.com/pandadad0214/hts-tariff-lookup): List rate: 0.0015 USD per hts result returned (down to 0.00105 on paid Apify plans). The Apify Store page is authoritative.
 - [Product Recall Monitor: FDA Food, Drug, Device & CPSC Recalls](https://apify.com/pandadad0214/product-recall-monitor): List rate: 0.0015 USD per recall returned (down to 0.00105 on paid Apify plans). The Apify Store page is authoritative.
 - [SAM.gov Contract Opportunities: Open Federal Bids, No API Key](https://apify.com/pandadad0214/sam-gov-opportunities): List rate: 0.0015 USD per opportunity returned (down to 0.00105 on paid Apify plans). The Apify Store page is authoritative.
 - [SBIR/STTR Topic Radar: Open Topics, Deadlines & DoD Q&A](https://apify.com/pandadad0214/sbir-sttr-topic-radar): List rate: 0.003 USD per topic found (down to 0.0021 on paid Apify plans). The Apify Store page is authoritative.
@@ -1116,6 +1131,7 @@ Apify list rates rebuilt from the Apify Store API when this site builds (2026-12
 
 ### Apps and kits
 
+- [Dataset Merge, Dedupe & Clean — Apify, JSON, JSONL & CSV](https://apify.com/pandadad0214/dataset-merge-dedupe): List rate: 0.0001 USD per clean unique row returned (down to 0.00007 on paid Apify plans). The Apify Store page is authoritative.
 - [Manual Remake: Confusing Manual to Clear Printable PDF](https://apify.com/pandadad0214/manual-remake): List rate: 39 USD per standard remake; 9 USD per text-only remake. The Apify Store page is authoritative.
 - [Quiet File Team Setup Kit Generator](https://apify.com/pandadad0214/quiet-file-team-setup): List rate: 29 USD per complete setup kit. The Apify Store page is authoritative.
 
@@ -1430,6 +1446,10 @@ Last updated November 16, 2026.
 
 Source: https://pandafederation.com/whats-new/
 
+- 2026-12-20 Apify [New Apify Actor: HTS Code & US Tariff Lookup: Duty Rates by Code or Product](https://apify.com/pandadad0214/hts-tariff-lookup) — Look up US HTS codes and import duty rates from the official USITC Harmonized Tariff Schedule by HTS code, product keywords or a batch list. General, Special…
+- 2026-12-20 Release [hts-tariff-lookup v1.0.0](https://github.com/pandadad0214/hts-tariff-lookup/releases/tag/v1.0.0) — Look up US HTS codes and tariff rates from the official USITC schedule by HTS code or product keywords. Apify Actor + CLI.
+- 2026-12-20 Apify [New Apify Actor: Dataset Merge, Dedupe & Clean — Apify, JSON, JSONL & CSV](https://apify.com/pandadad0214/dataset-merge-dedupe) — Merge multiple Apify Datasets, JSON/JSONL/CSV URLs, or inline JSON arrays into one clean deduplicated dataset. Normalize emails, URLs, domains, and phones…
+- 2026-12-20 Release [dataset-merge-dedupe v1.0.0](https://github.com/pandadad0214/dataset-merge-dedupe/releases/tag/v1.0.0) — Merge, deduplicate, and clean Apify datasets, JSON, JSONL, and CSV files — Apify Actor + standalone CLI.
 - 2026-12-19 Release [panda-web-security-tools v0.2.1](https://github.com/pandadad0214/panda-web-security-tools/releases/tag/v0.2.1) — MCP server: 7 site and email safety tools - SPF/DKIM/DMARC, AI/SEO audit, prompt-injection scan, RSS monitor.
 - 2026-12-17 Release [panda-federation-tools v1.9.1](https://github.com/pandadad0214/panda-federation-tools/releases/tag/v1.9.1) — Give Claude, Cursor or any MCP client 40 public-data tools on Apify: research, public funding, leads, web security.
 - 2026-12-17 MCP Registry [Panda Research MCP (hosted subset) 1.9.1 on the Official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.pandadad0214/panda-research-mcp) — Hosted research subset: check citations, catch fake/retracted papers, search OpenAlex & PubMed.
@@ -1527,7 +1547,7 @@ Source: https://pandafederation.com/whats-new/
 - 2026-10-29 Apify [New Apify Actor: Citation Generator API: DOI to APA, MLA, Chicago & BibTeX](https://apify.com/pandadad0214/citation-formatter) — Turn DOIs, ISBNs, PMIDs, arXiv IDs, titles or messy references into APA 7, MLA 9, Chicago, Harvard, IEEE, Vancouver, BibTeX and RIS. Still live for…
 - 2026-10-28 Apify [New Apify Actor: Fake Citation Checker: AI-Hallucinated Refs + APA, MLA, BibTeX](https://apify.com/pandadad0214/reference-checker) — Check a bibliography, DOIs or titles from ChatGPT or any draft for fake (AI-hallucinated), miscited and retracted citations, then format the real ones.…
 
-96 entries. Rebuilt 2026-12-20 (Arizona time).
+100 entries. Rebuilt 2026-12-20 (Arizona time).
 
 
 ---

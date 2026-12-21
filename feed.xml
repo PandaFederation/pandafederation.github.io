@@ -5,8 +5,36 @@
   <link href="https://pandafederation.com/feed.xml" rel="self"/>
   <link href="https://pandafederation.com/whats-new/"/>
   <id>https://pandafederation.com/whats-new/</id>
-  <updated>2026-12-19T20:19:42Z</updated>
+  <updated>2026-12-21T06:28:02Z</updated>
   <author><name>Panda Federation</name><uri>https://pandafederation.com/</uri></author>
+  <entry>
+    <title>New Apify Actor: HTS Code &amp; US Tariff Lookup: Duty Rates by Code or Product</title>
+    <link href="https://apify.com/pandadad0214/hts-tariff-lookup"/>
+    <id>tag:pandafederation.com,2026:16968c3392c12e6349d5e0fe7aabde1422a86328</id>
+    <updated>2026-12-21T06:28:02Z</updated>
+    <summary>Look up US HTS codes and import duty rates from the official USITC Harmonized Tariff Schedule by HTS code, product keywords or a batch list. General, Special…</summary>
+  </entry>
+  <entry>
+    <title>hts-tariff-lookup v1.0.0</title>
+    <link href="https://github.com/pandadad0214/hts-tariff-lookup/releases/tag/v1.0.0"/>
+    <id>tag:pandafederation.com,2026:c5fb90b25f1588a1adb69127c82ef6898222db6c</id>
+    <updated>2026-12-21T06:27:25Z</updated>
+    <summary>Look up US HTS codes and tariff rates from the official USITC schedule by HTS code or product keywords. Apify Actor + CLI.</summary>
+  </entry>
+  <entry>
+    <title>New Apify Actor: Dataset Merge, Dedupe &amp; Clean — Apify, JSON, JSONL &amp; CSV</title>
+    <link href="https://apify.com/pandadad0214/dataset-merge-dedupe"/>
+    <id>tag:pandafederation.com,2026:b3eabfa058fb7bcbbd3d67eb5dff7982ec7b4f2f</id>
+    <updated>2026-12-21T06:25:57Z</updated>
+    <summary>Merge multiple Apify Datasets, JSON/JSONL/CSV URLs, or inline JSON arrays into one clean deduplicated dataset. Normalize emails, URLs, domains, and phones…</summary>
+  </entry>
+  <entry>
+    <title>dataset-merge-dedupe v1.0.0</title>
+    <link href="https://github.com/pandadad0214/dataset-merge-dedupe/releases/tag/v1.0.0"/>
+    <id>tag:pandafederation.com,2026:360553f3a67b6139671341a13a12466a9a06eeac</id>
+    <updated>2026-12-21T06:25:38Z</updated>
+    <summary>Merge, deduplicate, and clean Apify datasets, JSON, JSONL, and CSV files — Apify Actor + standalone CLI.</summary>
+  </entry>
   <entry>
     <title>panda-web-security-tools v0.2.1</title>
     <link href="https://github.com/pandadad0214/panda-web-security-tools/releases/tag/v0.2.1"/>
@@ -328,33 +356,5 @@
     <id>tag:pandafederation.com,2026:a774f5bde48e6897318781b24a698c635b747389</id>
     <updated>2026-11-06T15:36:29Z</updated>
     <summary>Find Internet Archive Wayback Machine snapshots for pages or whole domains via the official CDX API. Capture dates, archive URLs, status, MIME type and first…</summary>
-  </entry>
-  <entry>
-    <title>panda-federation-tools v1.5.0</title>
-    <link href="https://github.com/pandadad0214/panda-federation-tools/releases/tag/v1.5.0"/>
-    <id>tag:pandafederation.com,2026:a63cc5d60928ed9336b17487f04e137e925c8487</id>
-    <updated>2026-11-06T15:36:23Z</updated>
-    <summary>Give Claude, Cursor or any MCP client 40 public-data tools on Apify: research, public funding, leads, web security.</summary>
-  </entry>
-  <entry>
-    <title>Panda Research MCP (hosted subset) 1.5.0 on the Official MCP Registry</title>
-    <link href="https://registry.modelcontextprotocol.io/v0/servers?search=io.github.pandadad0214/panda-research-mcp"/>
-    <id>tag:pandafederation.com,2026:7ef170cdb1565f55bd0ee6756624861abe655efc</id>
-    <updated>2026-11-06T15:35:51Z</updated>
-    <summary>Hosted research subset: check citations, catch fake/retracted papers, search OpenAlex &amp; PubMed.</summary>
-  </entry>
-  <entry>
-    <title>New Apify Actor: H-1B LCA Visa Sponsor Leads: DOL Employers, Jobs &amp; Wages</title>
-    <link href="https://apify.com/pandadad0214/h1b-lca-sponsor-leads"/>
-    <id>tag:pandafederation.com,2026:ce0214ba06aea9d5cc2f862871d6e762353720c1</id>
-    <updated>2026-11-06T15:33:01Z</updated>
-    <summary>Find H-1B, H-1B1 and E-3 visa sponsors from official DOL OFLC LCA disclosure data. One row per case with employer, job title, SOC, worksite, wage and status…</summary>
-  </entry>
-  <entry>
-    <title>New Apify Actor: Texas New Business Leads: New Franchise Taxpayers</title>
-    <link href="https://apify.com/pandadad0214/texas-new-business-leads"/>
-    <id>tag:pandafederation.com,2026:9c0e3d57f07c83670eaf52c1c1d8f78db81d4267</id>
-    <updated>2026-11-06T15:31:28Z</updated>
-    <summary>Get new Texas LLCs and corporations from official Comptroller franchise taxpayer open data: name, address, county, org type, SOS file number, charter date…</summary>
   </entry>
 </feed>

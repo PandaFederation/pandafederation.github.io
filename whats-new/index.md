@@ -2,6 +2,10 @@
 
 Source: https://pandafederation.com/whats-new/
 
+- 2026-12-20 Apify [New Apify Actor: HTS Code & US Tariff Lookup: Duty Rates by Code or Product](https://apify.com/pandadad0214/hts-tariff-lookup) — Look up US HTS codes and import duty rates from the official USITC Harmonized Tariff Schedule by HTS code, product keywords or a batch list. General, Special…
+- 2026-12-20 Release [hts-tariff-lookup v1.0.0](https://github.com/pandadad0214/hts-tariff-lookup/releases/tag/v1.0.0) — Look up US HTS codes and tariff rates from the official USITC schedule by HTS code or product keywords. Apify Actor + CLI.
+- 2026-12-20 Apify [New Apify Actor: Dataset Merge, Dedupe & Clean — Apify, JSON, JSONL & CSV](https://apify.com/pandadad0214/dataset-merge-dedupe) — Merge multiple Apify Datasets, JSON/JSONL/CSV URLs, or inline JSON arrays into one clean deduplicated dataset. Normalize emails, URLs, domains, and phones…
+- 2026-12-20 Release [dataset-merge-dedupe v1.0.0](https://github.com/pandadad0214/dataset-merge-dedupe/releases/tag/v1.0.0) — Merge, deduplicate, and clean Apify datasets, JSON, JSONL, and CSV files — Apify Actor + standalone CLI.
 - 2026-12-19 Release [panda-web-security-tools v0.2.1](https://github.com/pandadad0214/panda-web-security-tools/releases/tag/v0.2.1) — MCP server: 7 site and email safety tools - SPF/DKIM/DMARC, AI/SEO audit, prompt-injection scan, RSS monitor.
 - 2026-12-17 Release [panda-federation-tools v1.9.1](https://github.com/pandadad0214/panda-federation-tools/releases/tag/v1.9.1) — Give Claude, Cursor or any MCP client 40 public-data tools on Apify: research, public funding, leads, web security.
 - 2026-12-17 MCP Registry [Panda Research MCP (hosted subset) 1.9.1 on the Official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.pandadad0214/panda-research-mcp) — Hosted research subset: check citations, catch fake/retracted papers, search OpenAlex & PubMed.
@@ -99,4 +103,4 @@ Source: https://pandafederation.com/whats-new/
 - 2026-10-29 Apify [New Apify Actor: Citation Generator API: DOI to APA, MLA, Chicago & BibTeX](https://apify.com/pandadad0214/citation-formatter) — Turn DOIs, ISBNs, PMIDs, arXiv IDs, titles or messy references into APA 7, MLA 9, Chicago, Harvard, IEEE, Vancouver, BibTeX and RIS. Still live for…
 - 2026-10-28 Apify [New Apify Actor: Fake Citation Checker: AI-Hallucinated Refs + APA, MLA, BibTeX](https://apify.com/pandadad0214/reference-checker) — Check a bibliography, DOIs or titles from ChatGPT or any draft for fake (AI-hallucinated), miscited and retracted citations, then format the real ones.…
 
-96 entries. Rebuilt 2026-12-20 (Arizona time).
+100 entries. Rebuilt 2026-12-20 (Arizona time).
