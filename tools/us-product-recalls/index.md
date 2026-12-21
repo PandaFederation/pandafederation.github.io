@@ -35,6 +35,6 @@ Every record is pulled directly from official US federal public APIs: the [openF
 
 Use Panda Federation's [Product Recall Monitor Actor on Apify](https://apify.com/pandadad0214/product-recall-monitor) for scheduled runs, state filtering, and Excel/CSV reporting.
 
-**More free Panda Federation tools:** [US HTS Tariff Lookup](../hts-tariff-lookup/) · [CSV & JSON Merge/Dedupe](../dataset-merge-dedupe/) · [Hidden AI Injection Scanner](../hidden-ai-scanner/) · [International Public Tenders](../intl-public-tenders/) · [US Product Recall Lookup](../us-product-recalls/)
+**More free Panda Federation tools:** [All free tools](../) · [US HTS Tariff Lookup](../hts-tariff-lookup/) · [CSV & JSON Merge/Dedupe](../dataset-merge-dedupe/) · [Hidden AI Injection Scanner](../hidden-ai-scanner/) · [International Public Tenders](../intl-public-tenders/) · [US Product Recall Lookup](../us-product-recalls/)
 
 Built by Panda Federation · Official US federal data: openFDA Enforcement API (api.fda.gov) & CPSC SaferProducts.gov · Updated December 21, 2026.

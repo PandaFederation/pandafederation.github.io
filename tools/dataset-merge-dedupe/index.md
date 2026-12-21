@@ -36,6 +36,6 @@ Yes. The tool builds the union of all headers across every loaded CSV, JSON, and
 
 For multi-megabyte datasets, Apify Datasets, or scheduled ETL workflows, use our [Dataset Merge, Dedupe & Clean Actor on Apify](https://apify.com/pandadad0214/dataset-merge-dedupe) or our [GitHub CLI](https://github.com/pandadad0214/dataset-merge-dedupe).
 
-**More free Panda Federation tools:** [US HTS Tariff Lookup](../hts-tariff-lookup/) · [CSV & JSON Merge/Dedupe](../dataset-merge-dedupe/) · [Hidden AI Injection Scanner](../hidden-ai-scanner/) · [International Public Tenders](../intl-public-tenders/) · [US Product Recall Lookup](../us-product-recalls/)
+**More free Panda Federation tools:** [All free tools](../) · [US HTS Tariff Lookup](../hts-tariff-lookup/) · [CSV & JSON Merge/Dedupe](../dataset-merge-dedupe/) · [Hidden AI Injection Scanner](../hidden-ai-scanner/) · [International Public Tenders](../intl-public-tenders/) · [US Product Recall Lookup](../us-product-recalls/)
 
 Built by Panda Federation · 100% client-side in-browser utility — your files never leave your device · Updated December 21, 2026.

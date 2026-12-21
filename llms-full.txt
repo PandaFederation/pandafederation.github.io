@@ -1526,7 +1526,7 @@ Yes. The tool builds the union of all headers across every loaded CSV, JSON, and
 
 For multi-megabyte datasets, Apify Datasets, or scheduled ETL workflows, use our [Dataset Merge, Dedupe & Clean Actor on Apify](https://apify.com/pandadad0214/dataset-merge-dedupe) or our [GitHub CLI](https://github.com/pandadad0214/dataset-merge-dedupe).
 
-**More free Panda Federation tools:** [US HTS Tariff Lookup](../hts-tariff-lookup/) · [CSV & JSON Merge/Dedupe](../dataset-merge-dedupe/) · [Hidden AI Injection Scanner](../hidden-ai-scanner/) · [International Public Tenders](../intl-public-tenders/) · [US Product Recall Lookup](../us-product-recalls/)
+**More free Panda Federation tools:** [All free tools](../) · [US HTS Tariff Lookup](../hts-tariff-lookup/) · [CSV & JSON Merge/Dedupe](../dataset-merge-dedupe/) · [Hidden AI Injection Scanner](../hidden-ai-scanner/) · [International Public Tenders](../intl-public-tenders/) · [US Product Recall Lookup](../us-product-recalls/)
 
 Built by Panda Federation · 100% client-side in-browser utility — your files never leave your device · Updated December 21, 2026.
 
@@ -1570,7 +1570,7 @@ No. Every check and sanitization runs deterministically in your own browser. Not
 
 Use our free [Hidden AI Instructions Scanner Actor on Apify](https://apify.com/pandadad0214/hidden-ai-instructions-scanner) (no per-result charge) or check our [GitHub repository](https://github.com/pandadad0214/hidden-ai-instructions-watch).
 
-**More free Panda Federation tools:** [US HTS Tariff Lookup](../hts-tariff-lookup/) · [CSV & JSON Merge/Dedupe](../dataset-merge-dedupe/) · [Hidden AI Injection Scanner](../hidden-ai-scanner/) · [International Public Tenders](../intl-public-tenders/) · [US Product Recall Lookup](../us-product-recalls/)
+**More free Panda Federation tools:** [All free tools](../) · [US HTS Tariff Lookup](../hts-tariff-lookup/) · [CSV & JSON Merge/Dedupe](../dataset-merge-dedupe/) · [Hidden AI Injection Scanner](../hidden-ai-scanner/) · [International Public Tenders](../intl-public-tenders/) · [US Product Recall Lookup](../us-product-recalls/)
 
 Built by Panda Federation · 100% client-side security scanner — nothing you paste is ever sent to a server · Updated December 21, 2026.
 
@@ -1652,7 +1652,59 @@ No. The rates shown here are the base Chapter 1–97 schedule rates from USITC. 
 
 This free browser tool indexes 324 high-demand tariff lines across 12 major import categories for instant zero-latency search. To search the entire live USITC schedule (~26,250 tariff lines) in bulk via CSV, REST API, or MCP for AI agents, use Panda Federation's [HTS Code & US Tariff Lookup Actor on Apify](https://apify.com/pandadad0214/hts-tariff-lookup) or our [open-source Python CLI on GitHub](https://github.com/pandadad0214/hts-tariff-lookup).
 
+**More free Panda Federation tools:** [All free tools](../) · [CSV & JSON Merge/Dedupe](../dataset-merge-dedupe/) · [Hidden AI Injection Scanner](../hidden-ai-scanner/) · [International Public Tenders](../intl-public-tenders/) · [US Product Recall Lookup](../us-product-recalls/)
+
 Built by Panda Federation · Source: USITC Harmonized Tariff Schedule (hts.usitc.gov) · Updated December 21, 2026.
+
+
+---
+
+# Free Browser Tools: Tariffs, Data & Recalls · Panda Federation
+
+Source: https://pandafederation.com/tools/
+
+Free browser tools · No ads, no sign-up
+
+# Free Panda Federation Browser Tools
+
+Five free tools that run right in your browser or read official public data: US tariff and duty rates, CSV and JSON cleanup, hidden AI text checks, international public tenders, and US product recalls. Pick a tool below to open it.
+
+Free tool · Official USITC
+
+### US HTS Tariff & Duty Rate Lookup
+
+Search 324 high-demand US Harmonized Tariff Schedule (HTS) codes with official Column 1 General (MFN), Special (FTA), and Column 2 duty rates directly from USITC. No ads, no sign-up, downloadable JSON snapshot.
+[Open free lookup](hts-tariff-lookup/) [USITC JSON](hts-tariff-lookup/hts-data.json)
+
+Free tool · Client-side
+
+### CSV & JSON Dataset Merge, Dedupe & Clean
+
+Drop or paste multiple CSV, JSON, and JSONL files to merge headers, normalize emails and domains, deduplicate by key column, and export clean CSV/JSON entirely in your browser.
+[Open free tool](dataset-merge-dedupe/) [Apify Actor](https://apify.com/pandadad0214/dataset-merge-dedupe)
+
+Free tool · AI Security
+
+### Hidden AI Prompt-Injection & Invisible Text Scanner
+
+Scan text, emails, Markdown, or HTML in your browser for zero-width & bidi Unicode, decoded Unicode Tag smuggling, hidden CSS/HTML comments, and prompt-injection phrases.
+[Open free scanner](hidden-ai-scanner/) [Free Apify Actor](https://apify.com/pandadad0214/hidden-ai-instructions-scanner)
+
+Free tool · UK · AU · CA
+
+### International Public Tenders Explorer
+
+Search 305 live official government tender and contract notices from UK Find a Tender, UK Contracts Finder, Australia AusTender, and CanadaBuys. Direct official links and open JSON/CSV.
+[Open tender explorer](intl-public-tenders/) [Tenders JSON](intl-public-tenders/tenders-data.json)
+
+Free tool · openFDA & CPSC
+
+### US Product Recall Lookup (FDA & CPSC)
+
+Search 275 recent official US product recalls across FDA Food, Drugs, Medical Devices, and CPSC consumer products by agency, Class I–III severity, brand, or hazard.
+[Open recall lookup](us-product-recalls/) [Recalls JSON](us-product-recalls/recalls-data.json)
+
+Need bulk lookups, scheduled runs, or API access? See our [Apify tools](../apify.html) and [MCP servers](../mcp.html). Built by Panda Federation · Updated December 21, 2026.
 
 
 ---
@@ -1694,7 +1746,7 @@ Our automated weekly refresh pipeline updates [tenders-data.json](tenders-data.j
 
 Clone or install our open-source [international-public-tenders](https://github.com/pandadad0214/international-public-tenders) tool on GitHub. Apify Store publication is queued.
 
-**More free Panda Federation tools:** [US HTS Tariff Lookup](../hts-tariff-lookup/) · [CSV & JSON Merge/Dedupe](../dataset-merge-dedupe/) · [Hidden AI Injection Scanner](../hidden-ai-scanner/) · [International Public Tenders](../intl-public-tenders/) · [US Product Recall Lookup](../us-product-recalls/)
+**More free Panda Federation tools:** [All free tools](../) · [US HTS Tariff Lookup](../hts-tariff-lookup/) · [CSV & JSON Merge/Dedupe](../dataset-merge-dedupe/) · [Hidden AI Injection Scanner](../hidden-ai-scanner/) · [International Public Tenders](../intl-public-tenders/) · [US Product Recall Lookup](../us-product-recalls/)
 
 Built by Panda Federation · Official public procurement data: UK Find a Tender, UK Contracts Finder, Australia AusTender & CanadaBuys · Updated December 21, 2026.
 
@@ -1738,7 +1790,7 @@ Every record is pulled directly from official US federal public APIs: the [openF
 
 Use Panda Federation's [Product Recall Monitor Actor on Apify](https://apify.com/pandadad0214/product-recall-monitor) for scheduled runs, state filtering, and Excel/CSV reporting.
 
-**More free Panda Federation tools:** [US HTS Tariff Lookup](../hts-tariff-lookup/) · [CSV & JSON Merge/Dedupe](../dataset-merge-dedupe/) · [Hidden AI Injection Scanner](../hidden-ai-scanner/) · [International Public Tenders](../intl-public-tenders/) · [US Product Recall Lookup](../us-product-recalls/)
+**More free Panda Federation tools:** [All free tools](../) · [US HTS Tariff Lookup](../hts-tariff-lookup/) · [CSV & JSON Merge/Dedupe](../dataset-merge-dedupe/) · [Hidden AI Injection Scanner](../hidden-ai-scanner/) · [International Public Tenders](../intl-public-tenders/) · [US Product Recall Lookup](../us-product-recalls/)
 
 Built by Panda Federation · Official US federal data: openFDA Enforcement API (api.fda.gov) & CPSC SaferProducts.gov · Updated December 21, 2026.
 
