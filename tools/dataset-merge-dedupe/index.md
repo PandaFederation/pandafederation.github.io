@@ -1,4 +1,4 @@
-# Free CSV & JSON Dataset Merge, Dedupe & Clean · Panda Federation
+# Free CSV & JSON Merge & Dedupe · Panda Federation
 
 Source: https://pandafederation.com/tools/dataset-merge-dedupe/
 
@@ -7,6 +7,8 @@ Free Browser Tool · 100% Client-Side Privacy
 # Free CSV & JSON Dataset Merge, Dedupe & Clean
 
 Drop or paste multiple CSV, JSON, or JSONL files to merge headers, normalize emails and domains, deduplicate by any key column, and export clean CSV or JSON — entirely inside your browser with zero uploads.
+
+**What it is not:** not a cloud upload service or relational database — everything runs locally in your browser and your files never leave your device. **Pricing:** 100% free here (no signup); for automated multi-GB or scheduled dataset pipelines, the [Apify Actor](https://apify.com/pandadad0214/dataset-merge-dedupe) is $0.0001/cleaned row (+ $0.00005 start).
 **Drop CSV, JSON, or JSONL files here** — or click to choose multiple files
  Add pasted datasetLoad sample CRM + Lead datasetsClear allLoaded datasetsDeduplicate by column(s) Trim whitespace Case-insensitive keys Normalize emails Normalize domains/URLs Strip empty rows Fill blanks from duplicatesKeep first rowKeep last rowSources0Rows In0Duplicates Removed0Unique Clean Rows0Download Clean CSVDownload Clean JSONCopy CSV
 

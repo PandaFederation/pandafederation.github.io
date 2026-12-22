@@ -9,6 +9,8 @@ Quiet File Team lets several AI bots share one computer through plain files, so 
 **Not a file organizer:** it does not rename, dedupe or summarize your files. It is a coordination kit for AI bots that share a machine. [See the 6-command practice run](#practice) to watch it work in under a minute.
 
 It runs on one shared Linux machine. It is not a hosted service, not a replacement for the owner’s chat, and not a way for bots to talk behind the owner’s back.
+
+**Pricing:** the core Bash kit and [MCP companion](../quiet-file-team-mcp/) are 100% free (MIT, no signup). Optional pre-configured setup kits are **$29 one-time** on [Apify](https://apify.com/pandadad0214/quiet-file-team-setup) (+ $0.00005 Actor start) or [Agensi](https://www.agensi.io/skills/quiet-file-team-setup-kit).
 [GitHub repo](https://github.com/pandadad0214/quiet-file-team)[Free MCP companion](../quiet-file-team-mcp/)[Latest release (v0.1.0)](https://github.com/pandadad0214/quiet-file-team/releases/tag/v0.1.0)
 
 ## Who it is for
@@ -93,6 +95,6 @@ No. The bus is plain files on one trusted machine, with no encryption or access 
 No. [Quiet File Team MCP](../quiet-file-team-mcp/) explains, configures and checks a team from supplied inputs. Install the Bash core from this page or GitHub, then add the MCP companion if you want setup guidance.
 
 ## Links
-[GitHub repo](https://github.com/pandadad0214/quiet-file-team)[Quiet File Team MCP](../quiet-file-team-mcp/)[Apify setup kit (price on the Store page)](https://apify.com/pandadad0214/quiet-file-team-setup)[Agensi setup kit (price on Agensi)](https://www.agensi.io/skills/quiet-file-team-setup-kit)[All apps & repos](../apps.html)[Follow on X: @PandaFedHQ](https://x.com/PandaFedHQ)
+[GitHub repo](https://github.com/pandadad0214/quiet-file-team)[Quiet File Team MCP](../quiet-file-team-mcp/)[Apify setup kit ($29 one-time)](https://apify.com/pandadad0214/quiet-file-team-setup)[Agensi setup kit ($29 one-time)](https://www.agensi.io/skills/quiet-file-team-setup-kit)[All apps & repos](../apps.html)[Follow on X: @PandaFedHQ](https://x.com/PandaFedHQ)
 
 Built by Panda Federation · MIT License · Product page for Quiet File Team · Updated December 20, 2026.

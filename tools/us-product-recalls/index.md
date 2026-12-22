@@ -1,4 +1,4 @@
-# US Product Recall Lookup: FDA & CPSC Recalls · Panda Federation
+# US Product Recall Lookup (FDA & CPSC) · Panda Federation
 
 Source: https://pandafederation.com/tools/us-product-recalls/
 
@@ -7,6 +7,8 @@ Free Public-Data Lookup · Official openFDA & CPSC
 # Free US Product Recall Lookup (FDA & CPSC)
 
 Search **275** recent official US product recalls across **FDA Food**, **FDA Drugs**, **FDA Medical Devices**, and **CPSC Consumer Products** — filter by agency, recall class, brand, or hazard, with direct federal notice links and CSV/JSON export.
+
+**What it is not:** not medical or legal advice and not an official federal alert service — this is a free searchable snapshot of 275 recent openFDA & CPSC notices. **Try it fast:** type `Listeria` or `battery` below. **Pricing:** 100% free here (no signup); live scheduled monitoring via the [Apify Actor](https://apify.com/pandadad0214/product-recall-monitor) is $0.0015/recall (+ $0.00005 start).
 All classificationsFDA Class I (Highest Risk)FDA Class IIFDA Class IIICPSC Consumer RecallAll SourcesFDA FoodFDA DrugFDA Medical DeviceCPSC ConsumerLoading recalls...Copy shareable linkExport CSV[Raw JSON](recalls-data.json)Source & Recall #Class & DateProduct (Official Notice)Reason / HazardRecalling FirmDistribution & QtyLoading official FDA & CPSC recalls...
 
 ## Need automated supplier/brand recall alerts or full historical queries?

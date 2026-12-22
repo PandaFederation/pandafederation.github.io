@@ -1,4 +1,4 @@
-# Free Browser Tools: Tariffs, Data & Recalls · Panda Federation
+# Free Browser Tools: Tariffs, CSV, Recalls · Panda Federation
 
 Source: https://pandafederation.com/tools/
 
@@ -7,6 +7,8 @@ Free browser tools · No ads, no sign-up
 # Free Panda Federation Browser Tools
 
 Five free tools that run right in your browser or read official public data: US tariff and duty rates, CSV and JSON cleanup, hidden AI text checks, international public tenders, and US product recalls. Pick a tool below to open it.
+
+**What these are (and are not):** 100% free browser utilities and official public-data snapshots with no ads or signup. Client-side tools never upload your files; public-data explorers are not legal, customs, or medical advice. For bulk or scheduled API runs, each page links its pay-per-event Apify Actor with live rates.
 
 Free tool · Official USITC
 

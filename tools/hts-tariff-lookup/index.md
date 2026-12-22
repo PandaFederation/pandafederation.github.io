@@ -9,6 +9,8 @@ Free public-data tool · Official USITC HTS · No ads, no sign-up
 Instant, ad-free browser lookup for official US Harmonized Tariff Schedule (HTS) codes, Column 1 General (MFN) duty rates, Column 1 Special (FTA) rates, Column 2 rates, and units of quantity — built directly from the official [USITC Harmonized Tariff Schedule](https://hts.usitc.gov/).
 
 Loading official USITC HTS Revision 24 (2026) snapshot…
+
+**What it is not:** not a licensed customs broker or binding CBP ruling, and this free browser snapshot covers 324 top codes rather than all 17,000+ USITC lines or live Section 301/reciprocal surcharges. **Pricing:** 100% free here (no signup); for full-schedule API lookups, the [Apify Actor](https://apify.com/pandadad0214/hts-tariff-lookup) is $0.0015/result (+ $0.00005 start).
 Search by HTS code or product keywordResetCopy search linkTry:8471.30 (laptops)lithium battery6109.10 (cotton t-shirts)solar cellscoffeedrones (8806)steel Duty-free (General = Free) onlyLoading official USITC records…[Download JSON snapshot](hts-data.json) ·
  [Official USITC HTS](https://hts.usitc.gov/)HTS CodeOfficial Description & HierarchyGeneral (MFN)Special (FTAs)Column 2UnitLoading official USITC tariff data…
 

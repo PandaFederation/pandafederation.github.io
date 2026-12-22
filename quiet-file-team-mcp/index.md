@@ -2,7 +2,7 @@
 
 Source: https://pandafederation.com/quiet-file-team-mcp/
 
-Quiet File Team MCP gives Claude, Cursor or any MCP client six offline tools that explain, configure and check a Quiet File Team — several bots sharing one computer through files. Nothing leaves your machine: no network calls, no file reads of your disk, no paid APIs.
+Quiet File Team MCP gives Claude, Cursor or any MCP client six offline tools that explain, configure and check a Quiet File Team — several bots sharing one computer through files. **Not a file organizer or hosted service:** it does not rename files or install scripts automatically — it explains, configures, and validates a Quiet File Team from inputs you supply. **100% free (MIT, no signup, no API key).** Nothing leaves your machine: no network calls, no file reads of your disk, no paid APIs.
 
 Use it with the free [Bash core](../quiet-file-team/) (scripts on [GitHub](https://github.com/pandadad0214/quiet-file-team)), or with the optional paid [Quiet File Team Setup Kit](https://www.agensi.io/skills/quiet-file-team-setup-kit) on Agensi when you want a guided install.
 

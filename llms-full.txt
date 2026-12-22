@@ -821,6 +821,8 @@ Catch fake or retracted references, find federal grants and bids, pull official 
 
 6 MCP servers · 48 public Apify Actors · 7 apps & repos · 36 live Agensi skills. Counts update automatically from the Apify Store, PyPI and GitHub. Apify list rates are on each tool card and on [the pricing page](pricing.html); the Store page is authoritative.
 
+**What this is (and is not):** open-source local tools, free browser utilities, Python MCP servers, and pay-per-event public-data APIs on Apify — not a monthly SaaS subscription. Browser tools and MCP packages are free (MIT / no signup); Apify Actors bill per event to your own Apify account.
+
 ## Start free
 
 Free tool · Official USITC
@@ -1242,7 +1244,7 @@ Last updated December 15, 2026.
 
 Source: https://pandafederation.com/quiet-file-team-mcp/
 
-Quiet File Team MCP gives Claude, Cursor or any MCP client six offline tools that explain, configure and check a Quiet File Team — several bots sharing one computer through files. Nothing leaves your machine: no network calls, no file reads of your disk, no paid APIs.
+Quiet File Team MCP gives Claude, Cursor or any MCP client six offline tools that explain, configure and check a Quiet File Team — several bots sharing one computer through files. **Not a file organizer or hosted service:** it does not rename files or install scripts automatically — it explains, configures, and validates a Quiet File Team from inputs you supply. **100% free (MIT, no signup, no API key).** Nothing leaves your machine: no network calls, no file reads of your disk, no paid APIs.
 
 Use it with the free [Bash core](../quiet-file-team/) (scripts on [GitHub](https://github.com/pandadad0214/quiet-file-team)), or with the optional paid [Quiet File Team Setup Kit](https://www.agensi.io/skills/quiet-file-team-setup-kit) on Agensi when you want a guided install.
 
@@ -1292,6 +1294,8 @@ Quiet File Team lets several AI bots share one computer through plain files, so 
 **Not a file organizer:** it does not rename, dedupe or summarize your files. It is a coordination kit for AI bots that share a machine. [See the 6-command practice run](#practice) to watch it work in under a minute.
 
 It runs on one shared Linux machine. It is not a hosted service, not a replacement for the owner’s chat, and not a way for bots to talk behind the owner’s back.
+
+**Pricing:** the core Bash kit and [MCP companion](../quiet-file-team-mcp/) are 100% free (MIT, no signup). Optional pre-configured setup kits are **$29 one-time** on [Apify](https://apify.com/pandadad0214/quiet-file-team-setup) (+ $0.00005 Actor start) or [Agensi](https://www.agensi.io/skills/quiet-file-team-setup-kit).
 [GitHub repo](https://github.com/pandadad0214/quiet-file-team)[Free MCP companion](../quiet-file-team-mcp/)[Latest release (v0.1.0)](https://github.com/pandadad0214/quiet-file-team/releases/tag/v0.1.0)
 
 ## Who it is for
@@ -1376,7 +1380,7 @@ No. The bus is plain files on one trusted machine, with no encryption or access 
 No. [Quiet File Team MCP](../quiet-file-team-mcp/) explains, configures and checks a team from supplied inputs. Install the Bash core from this page or GitHub, then add the MCP companion if you want setup guidance.
 
 ## Links
-[GitHub repo](https://github.com/pandadad0214/quiet-file-team)[Quiet File Team MCP](../quiet-file-team-mcp/)[Apify setup kit (price on the Store page)](https://apify.com/pandadad0214/quiet-file-team-setup)[Agensi setup kit (price on Agensi)](https://www.agensi.io/skills/quiet-file-team-setup-kit)[All apps & repos](../apps.html)[Follow on X: @PandaFedHQ](https://x.com/PandaFedHQ)
+[GitHub repo](https://github.com/pandadad0214/quiet-file-team)[Quiet File Team MCP](../quiet-file-team-mcp/)[Apify setup kit ($29 one-time)](https://apify.com/pandadad0214/quiet-file-team-setup)[Agensi setup kit ($29 one-time)](https://www.agensi.io/skills/quiet-file-team-setup-kit)[All apps & repos](../apps.html)[Follow on X: @PandaFedHQ](https://x.com/PandaFedHQ)
 
 Built by Panda Federation · MIT License · Product page for Quiet File Team · Updated December 20, 2026.
 
@@ -1490,7 +1494,7 @@ Last updated November 16, 2026.
 
 ---
 
-# Free CSV & JSON Dataset Merge, Dedupe & Clean · Panda Federation
+# Free CSV & JSON Merge & Dedupe · Panda Federation
 
 Source: https://pandafederation.com/tools/dataset-merge-dedupe/
 
@@ -1499,6 +1503,8 @@ Free Browser Tool · 100% Client-Side Privacy
 # Free CSV & JSON Dataset Merge, Dedupe & Clean
 
 Drop or paste multiple CSV, JSON, or JSONL files to merge headers, normalize emails and domains, deduplicate by any key column, and export clean CSV or JSON — entirely inside your browser with zero uploads.
+
+**What it is not:** not a cloud upload service or relational database — everything runs locally in your browser and your files never leave your device. **Pricing:** 100% free here (no signup); for automated multi-GB or scheduled dataset pipelines, the [Apify Actor](https://apify.com/pandadad0214/dataset-merge-dedupe) is $0.0001/cleaned row (+ $0.00005 start).
 **Drop CSV, JSON, or JSONL files here** — or click to choose multiple files
  Add pasted datasetLoad sample CRM + Lead datasetsClear allLoaded datasetsDeduplicate by column(s) Trim whitespace Case-insensitive keys Normalize emails Normalize domains/URLs Strip empty rows Fill blanks from duplicatesKeep first rowKeep last rowSources0Rows In0Duplicates Removed0Unique Clean Rows0Download Clean CSVDownload Clean JSONCopy CSV
 
@@ -1535,7 +1541,7 @@ Built by Panda Federation · 100% client-side in-browser utility — your files 
 
 ---
 
-# Free Hidden AI Text & Prompt Injection Scanner · Panda Federation
+# Free Hidden AI Text & Prompt Scanner · Panda Federation
 
 Source: https://pandafederation.com/tools/hidden-ai-scanner/
 
@@ -1544,6 +1550,8 @@ Free Security Tool · 100% Client-Side
 # Free Hidden AI Prompt-Injection & Invisible Text Scanner
 
 Paste any resume, email, Markdown document, or HTML snippet to uncover invisible Unicode Tag smuggling, zero-width & bidi characters, hidden CSS/HTML comments, and covert AI prompt-injection phrases — plus 1-click text sanitization.
+
+**What it is not:** not a full web crawler, antivirus, or cloud upload service — it inspects text and HTML locally in your browser. **Pricing:** 100% free here (no signup) and $0 free on the [Apify Actor](https://apify.com/pandadad0214/hidden-ai-instructions-scanner) for automated URL scanning.
 Example: Hidden HTML/CSS InjectionExample: Unicode Tag SmugglingExample: Bidi Override SpoofingExample: Clean TextScan nowCopy sanitized textDownload JSON reportRisk Level—Total Findings0Hidden Unicode0Hidden HTML/CSS0Injection Phrases0SeverityCategoryPositionDetail / Decoded PayloadSanitized output (invisible Unicode, HTML comments & hidden elements stripped)
 
 ## Need to scan live URLs with full browser computed-CSS checks?
@@ -1590,6 +1598,8 @@ Free public-data tool · Official USITC HTS · No ads, no sign-up
 Instant, ad-free browser lookup for official US Harmonized Tariff Schedule (HTS) codes, Column 1 General (MFN) duty rates, Column 1 Special (FTA) rates, Column 2 rates, and units of quantity — built directly from the official [USITC Harmonized Tariff Schedule](https://hts.usitc.gov/).
 
 Loading official USITC HTS Revision 24 (2026) snapshot…
+
+**What it is not:** not a licensed customs broker or binding CBP ruling, and this free browser snapshot covers 324 top codes rather than all 17,000+ USITC lines or live Section 301/reciprocal surcharges. **Pricing:** 100% free here (no signup); for full-schedule API lookups, the [Apify Actor](https://apify.com/pandadad0214/hts-tariff-lookup) is $0.0015/result (+ $0.00005 start).
 Search by HTS code or product keywordResetCopy search linkTry:8471.30 (laptops)lithium battery6109.10 (cotton t-shirts)solar cellscoffeedrones (8806)steel Duty-free (General = Free) onlyLoading official USITC records…[Download JSON snapshot](hts-data.json) ·
  [Official USITC HTS](https://hts.usitc.gov/)HTS CodeOfficial Description & HierarchyGeneral (MFN)Special (FTAs)Column 2UnitLoading official USITC tariff data…
 
@@ -1661,7 +1671,7 @@ Built by Panda Federation · Source: USITC Harmonized Tariff Schedule (hts.usitc
 
 ---
 
-# Free Browser Tools: Tariffs, Data & Recalls · Panda Federation
+# Free Browser Tools: Tariffs, CSV, Recalls · Panda Federation
 
 Source: https://pandafederation.com/tools/
 
@@ -1670,6 +1680,8 @@ Free browser tools · No ads, no sign-up
 # Free Panda Federation Browser Tools
 
 Five free tools that run right in your browser or read official public data: US tariff and duty rates, CSV and JSON cleanup, hidden AI text checks, international public tenders, and US product recalls. Pick a tool below to open it.
+
+**What these are (and are not):** 100% free browser utilities and official public-data snapshots with no ads or signup. Client-side tools never upload your files; public-data explorers are not legal, customs, or medical advice. For bulk or scheduled API runs, each page links its pay-per-event Apify Actor with live rates.
 
 Free tool · Official USITC
 
@@ -1720,6 +1732,8 @@ Free Public-Data Explorer · UK · Australia · Canada
 # Free International Public Tenders Explorer
 
 Search **305** real official government tenders and contract notices from **UK Find a Tender**, **UK Contracts Finder**, **Australia AusTender**, and **CanadaBuys** — no login, direct official links, and open JSON/CSV export.
+
+**What it is not:** not a bid-writing service or official bidding portal — this is a free searchable snapshot of 305 official OCDS notices (always verify deadlines on the linked government notice). **Try it fast:** type `cyber` or `cloud` below. **Pricing:** 100% free here (no signup); live scheduled OCDS API runs via the Apify Actor are $0.001/tender (+ $0.00005 start).
 All statusesOpenActiveComplete / AwardedSort: Newest publishedSort: Highest valueSort: Nearest deadlineAll CountriesUnited Kingdom (UK)Australia (AU)Canada (CA) Only show notices with disclosed valueLoading notices...Copy shareable linkExport CSV[Raw JSON](tenders-data.json)Country / FeedNotice Title & IDProcuring BuyerCategory / StatusValuePublished / DeadlineLoading official procurement notices...
 
 ## Want live scheduled monitoring, custom keyword filters, or Excel exports?
@@ -1755,7 +1769,7 @@ Built by Panda Federation · Official public procurement data: UK Find a Tender,
 
 ---
 
-# US Product Recall Lookup: FDA & CPSC Recalls · Panda Federation
+# US Product Recall Lookup (FDA & CPSC) · Panda Federation
 
 Source: https://pandafederation.com/tools/us-product-recalls/
 
@@ -1764,6 +1778,8 @@ Free Public-Data Lookup · Official openFDA & CPSC
 # Free US Product Recall Lookup (FDA & CPSC)
 
 Search **275** recent official US product recalls across **FDA Food**, **FDA Drugs**, **FDA Medical Devices**, and **CPSC Consumer Products** — filter by agency, recall class, brand, or hazard, with direct federal notice links and CSV/JSON export.
+
+**What it is not:** not medical or legal advice and not an official federal alert service — this is a free searchable snapshot of 275 recent openFDA & CPSC notices. **Try it fast:** type `Listeria` or `battery` below. **Pricing:** 100% free here (no signup); live scheduled monitoring via the [Apify Actor](https://apify.com/pandadad0214/product-recall-monitor) is $0.0015/recall (+ $0.00005 start).
 All classificationsFDA Class I (Highest Risk)FDA Class IIFDA Class IIICPSC Consumer RecallAll SourcesFDA FoodFDA DrugFDA Medical DeviceCPSC ConsumerLoading recalls...Copy shareable linkExport CSV[Raw JSON](recalls-data.json)Source & Recall #Class & DateProduct (Official Notice)Reason / HazardRecalling FirmDistribution & QtyLoading official FDA & CPSC recalls...
 
 ## Need automated supplier/brand recall alerts or full historical queries?

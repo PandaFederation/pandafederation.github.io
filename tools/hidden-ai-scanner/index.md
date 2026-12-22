@@ -1,4 +1,4 @@
-# Free Hidden AI Text & Prompt Injection Scanner · Panda Federation
+# Free Hidden AI Text & Prompt Scanner · Panda Federation
 
 Source: https://pandafederation.com/tools/hidden-ai-scanner/
 
@@ -7,6 +7,8 @@ Free Security Tool · 100% Client-Side
 # Free Hidden AI Prompt-Injection & Invisible Text Scanner
 
 Paste any resume, email, Markdown document, or HTML snippet to uncover invisible Unicode Tag smuggling, zero-width & bidi characters, hidden CSS/HTML comments, and covert AI prompt-injection phrases — plus 1-click text sanitization.
+
+**What it is not:** not a full web crawler, antivirus, or cloud upload service — it inspects text and HTML locally in your browser. **Pricing:** 100% free here (no signup) and $0 free on the [Apify Actor](https://apify.com/pandadad0214/hidden-ai-instructions-scanner) for automated URL scanning.
 Example: Hidden HTML/CSS InjectionExample: Unicode Tag SmugglingExample: Bidi Override SpoofingExample: Clean TextScan nowCopy sanitized textDownload JSON reportRisk Level—Total Findings0Hidden Unicode0Hidden HTML/CSS0Injection Phrases0SeverityCategoryPositionDetail / Decoded PayloadSanitized output (invisible Unicode, HTML comments & hidden elements stripped)
 
 ## Need to scan live URLs with full browser computed-CSS checks?
