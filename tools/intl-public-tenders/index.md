@@ -37,6 +37,6 @@ Our automated weekly refresh pipeline updates [tenders-data.json](tenders-data.j
 
 Clone or install our open-source [international-public-tenders](https://github.com/pandadad0214/international-public-tenders) tool on GitHub. Apify Store publication is queued.
 
-**More free Panda Federation tools:** [All free tools](../) · [US HTS Tariff Lookup](../hts-tariff-lookup/) · [CSV & JSON Merge/Dedupe](../dataset-merge-dedupe/) · [Hidden AI Injection Scanner](../hidden-ai-scanner/) · [International Public Tenders](../intl-public-tenders/) · [US Product Recall Lookup](../us-product-recalls/)
+**More free Panda Federation tools:** [All free tools](../) · [US HTS Tariff Lookup](../hts-tariff-lookup/) · [CSV & JSON Merge/Dedupe](../dataset-merge-dedupe/) · [Hidden AI Injection Scanner](../hidden-ai-scanner/) · [International Public Tenders](../intl-public-tenders/) · [US Product Recall Lookup](../us-product-recalls/) · [US Federal Grants & SBIR/STTR Tracker](../us-federal-grants/)
 
 Built by Panda Federation · Official public procurement data: UK Find a Tender, UK Contracts Finder, Australia AusTender & CanadaBuys · Updated December 21, 2026.

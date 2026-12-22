@@ -1,0 +1,59 @@
+# US Federal Grants & SBIR/STTR Tracker · Panda Federation
+
+Source: https://pandafederation.com/tools/us-federal-grants/
+
+Free Public-Data Tracker · Official Grants.gov
+
+# US Federal Grants & SBIR/STTR Deadline Tracker
+
+Search **805** currently open US federal grant opportunities from official [Grants.gov](https://www.grants.gov/), including SBIR/STTR programs — filter by agency, deadline window, or keyword, watch deadline countdowns, and export CSV/JSON.
+
+**What it is:** a free, read-only browser search and deadline tracker over the latest official Grants.gov snapshot of open (posted) opportunities. **What it is not:** not a grant-writing service, not an application portal, and not a substitute for checking Grants.gov before you submit. **Try it fast:** type `SBIR` or `rural health` below, or tap a quick filter. **Pricing:** $0 here, no account; bulk, API, and scheduled monitoring via [Grants Finder](https://apify.com/pandadad0214/grants-finder) ($0.003 per grant found) and [SBIR/STTR Topic Radar](https://apify.com/pandadad0214/sbir-sttr-topic-radar) ($0.003 per topic found) are pay-per-event on the Apify Store.
+All OpenSBIR / STTR OnlyClosing ≤ 30 DaysClosing ≤ 60 DaysNIHNSFDOEDODAgency
+ All agenciesDeadline
+ All open≤ 14 days≤ 30 days≤ 60 days≤ 90 daysNo close dateSort
+ Soonest deadlineLatest postedAgency A–ZTitle A–Z SBIR/STTR onlyOpen grants (filtered / total)—Closing within 30 days—SBIR/STTR open—Federal agencies—Loading grants...Copy shareable linkExport CSVExport JSON[Full snapshot (JSON)](grants-data.json)DeadlineOpportunityAgencyPostedAssistance Listings (CFDA)Official linkLoading official Grants.gov opportunities...PreviousNextLoad more
+
+## Need bulk grant searches, API access, or scheduled deadline monitoring?
+
+This page is a free snapshot. For keyword and agency queries on demand, Excel/CSV exports, and scheduled runs, use Panda Federation's pay-per-event Apify Actors: **Grants Finder** (federal grants and awards) and **SBIR/STTR Topic Radar** (open SBIR/STTR topics, deadlines, and DoD Q&A). Pay-per-event on the Apify Store; the free Apify tier covers small runs.
+[Grants Finder on Apify](https://apify.com/pandadad0214/grants-finder)[SBIR/STTR Topic Radar on Apify](https://apify.com/pandadad0214/sbir-sttr-topic-radar)[Browse all Apify Tools](../../apify.html)
+
+```
+curl -X POST "https://api.apify.com/v2/acts/pandadad0214~grants-finder/run-sync-get-dataset-items?token=YOUR_APIFY_TOKEN" \
+ -H "Content-Type: application/json" \
+ -d '{"keywords": "SBIR", "sources": ["grants_gov"], "maxResultsPerSource": 25}'
+```
+
+## Cite this dataset
+
+Journalists, blogs, and university research or sponsored-programs offices are welcome to cite or link this snapshot. Suggested citation:
+
+```
+Panda Federation, "US Federal Grants & SBIR/STTR Deadline Tracker," official Grants.gov open opportunities snapshot (updated 2026-12-22), https://pandafederation.com/tools/us-federal-grants/
+```
+Copy citation
+
+Embed or link: `<a href="https://pandafederation.com/tools/us-federal-grants/">US Federal Grants & SBIR/STTR Deadline Tracker</a>` · Data file: [grants-data.json](grants-data.json)
+
+## Frequently Asked Questions
+
+### Where do these federal grant records come from?
+
+Every record is pulled from the official, public [Grants.gov](https://www.grants.gov/) search API (all opportunities with status "posted"). Snapshot generated 2026-12-22. Always confirm eligibility, deadlines, and submission instructions on the linked Grants.gov page.
+
+### Why are there only a few SBIR/STTR opportunities here?
+
+This tracker flags Grants.gov opportunities whose title or number mentions SBIR or STTR, such as NIH parent SBIR/STTR funding announcements. Individual agency SBIR/STTR topics are published on SBIR.gov; use the [SBIR/STTR Topic Radar](https://apify.com/pandadad0214/sbir-sttr-topic-radar) Actor to track those topics.
+
+### What does "No close date" mean?
+
+Some posted opportunities, such as rolling or continuously open programs, list no close date on Grants.gov. They appear last when sorted by soonest deadline and can be isolated with the "No close date" deadline filter.
+
+### Can I apply for a grant on this page?
+
+No. Applications are submitted through Grants.gov or the agency's own system. Use the "View on Grants.gov" link on each row to open the official notice.
+
+**More free Panda Federation tools:** [All free tools](../) · [US HTS Tariff Lookup](../hts-tariff-lookup/) · [CSV & JSON Merge/Dedupe](../dataset-merge-dedupe/) · [Hidden AI Injection Scanner](../hidden-ai-scanner/) · [International Public Tenders](../intl-public-tenders/) · [US Product Recall Lookup](../us-product-recalls/)
+
+Built by Panda Federation · Official US federal data: Grants.gov Search API (api.grants.gov) · Updated December 22, 2026.

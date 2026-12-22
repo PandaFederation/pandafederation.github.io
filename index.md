@@ -50,6 +50,13 @@ Free tool · openFDA & CPSC
 Search 275 recent official US product recalls across FDA Food, Drugs, Medical Devices, and CPSC consumer products by agency, Class I–III severity, brand, or hazard.
 [Open recall lookup](tools/us-product-recalls/) [Recalls JSON](tools/us-product-recalls/recalls-data.json)
 
+Free tool · Official Grants.gov
+
+### US Federal Grants & SBIR/STTR Deadline Tracker
+
+Search 805 currently open US federal grant opportunities from official Grants.gov, including SBIR/STTR programs, by agency, deadline window, or keyword, with deadline countdowns and CSV/JSON export.
+[Open grants tracker](tools/us-federal-grants/) [Grants JSON](tools/us-federal-grants/grants-data.json)
+
 Free guide
 
 ### Data broker removal guide + state law map

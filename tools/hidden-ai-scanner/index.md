@@ -37,6 +37,6 @@ No. Every check and sanitization runs deterministically in your own browser. Not
 
 Use our free [Hidden AI Instructions Scanner Actor on Apify](https://apify.com/pandadad0214/hidden-ai-instructions-scanner) (no per-result charge) or check our [GitHub repository](https://github.com/pandadad0214/hidden-ai-instructions-watch).
 
-**More free Panda Federation tools:** [All free tools](../) · [US HTS Tariff Lookup](../hts-tariff-lookup/) · [CSV & JSON Merge/Dedupe](../dataset-merge-dedupe/) · [Hidden AI Injection Scanner](../hidden-ai-scanner/) · [International Public Tenders](../intl-public-tenders/) · [US Product Recall Lookup](../us-product-recalls/)
+**More free Panda Federation tools:** [All free tools](../) · [US HTS Tariff Lookup](../hts-tariff-lookup/) · [CSV & JSON Merge/Dedupe](../dataset-merge-dedupe/) · [Hidden AI Injection Scanner](../hidden-ai-scanner/) · [International Public Tenders](../intl-public-tenders/) · [US Product Recall Lookup](../us-product-recalls/) · [US Federal Grants & SBIR/STTR Tracker](../us-federal-grants/)
 
 Built by Panda Federation · 100% client-side security scanner — nothing you paste is ever sent to a server · Updated December 21, 2026.

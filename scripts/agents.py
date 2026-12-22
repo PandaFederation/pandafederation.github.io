@@ -44,7 +44,7 @@ SAME_AS = [
 LD_RE = re.compile(r'\n?[ \t]*<script type="application/ld\+json">.*?</script>', re.S)
 SKIP = ("node_modules/", ".git/")
 # pages whose JSON-LD is hand-written for that product; only facts get patched
-OWN_LD = ("data-broker-removal/index.html", "quiet-file-team/index.html", "quiet-file-team-mcp/index.html", "tools/hts-tariff-lookup/index.html", "tools/dataset-merge-dedupe/index.html", "tools/hidden-ai-scanner/index.html", "tools/intl-public-tenders/index.html", "tools/us-product-recalls/index.html")
+OWN_LD = ("data-broker-removal/index.html", "quiet-file-team/index.html", "quiet-file-team-mcp/index.html", "tools/hts-tariff-lookup/index.html", "tools/dataset-merge-dedupe/index.html", "tools/hidden-ai-scanner/index.html", "tools/intl-public-tenders/index.html", "tools/us-product-recalls/index.html", "tools/us-federal-grants/index.html")
 
 
 def _text(s):
@@ -238,6 +238,8 @@ def run(get, read, write, warn, values, actors):
           f"open JSON snapshot: {SITE}/tools/intl-public-tenders/tenders-data.json",
           f"- Free US Product Recall Lookup (275 official openFDA Food/Drug/Device & CPSC recalls, no ads): {SITE}/tools/us-product-recalls/ — "
           f"open JSON snapshot: {SITE}/tools/us-product-recalls/recalls-data.json",
+          f"- Free US Federal Grants & SBIR/STTR Deadline Tracker ({805} open official Grants.gov opportunities, no ads): {SITE}/tools/us-federal-grants/ — "
+          f"open JSON snapshot: {SITE}/tools/us-federal-grants/grants-data.json",
           f"- Free data broker removal guide + US state law map (not legal advice): {SITE}/data-broker-removal/ — "
           f"plain-text notes and JSON: {SITE}/data-broker-removal/llms.txt", ""]
 

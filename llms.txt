@@ -100,6 +100,7 @@ More: https://pandafederation.com/apps.html. Quiet File Team plain-text notes: h
 - Free Hidden AI Prompt-Injection & Invisible Text Scanner (100% client-side Unicode, bidi, HTML/CSS & injection checker): https://pandafederation.com/tools/hidden-ai-scanner/
 - Free International Public Tenders Explorer (305 official UK, Australia & Canada notices, no ads): https://pandafederation.com/tools/intl-public-tenders/ — open JSON snapshot: https://pandafederation.com/tools/intl-public-tenders/tenders-data.json
 - Free US Product Recall Lookup (275 official openFDA Food/Drug/Device & CPSC recalls, no ads): https://pandafederation.com/tools/us-product-recalls/ — open JSON snapshot: https://pandafederation.com/tools/us-product-recalls/recalls-data.json
+- Free US Federal Grants & SBIR/STTR Deadline Tracker (805 open official Grants.gov opportunities, no ads): https://pandafederation.com/tools/us-federal-grants/ — open JSON snapshot: https://pandafederation.com/tools/us-federal-grants/grants-data.json
 - Free data broker removal guide + US state law map (not legal advice): https://pandafederation.com/data-broker-removal/ — plain-text notes and JSON: https://pandafederation.com/data-broker-removal/llms.txt
 
 ## Updates
