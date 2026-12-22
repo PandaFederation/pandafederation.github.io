@@ -193,6 +193,7 @@
     <article class="card">
       <h2>What it is</h2>
       <p>Quiet File Team lets several AI bots share one computer through plain files, so idle routines stop on <code>NO WORK</code> instead of spending tokens. It is a free, MIT-licensed Bash kit (pair notes, an append-only task queue, a board and an early-exit check) with no server, chat bus or LLM inside.</p>
+      <p><strong>Not a file organizer:</strong> it does not rename, dedupe or summarize your files. It is a coordination kit for AI bots that share a machine. <a href="#practice">See the 6-command practice run</a> to watch it work in under a minute.</p>
       <p>It runs on one shared Linux machine. It is not a hosted service, not a replacement for the owner’s chat, and not a way for bots to talk behind the owner’s back.</p>
       <div class="links">
         <a href="https://github.com/pandadad0214/quiet-file-team" rel="noopener">GitHub repo</a>
@@ -232,7 +233,7 @@ bash "$TEAM_DIR/has-work.sh" helper   # a fresh kit prints: NO WORK</pre>
         <li>Start every routine with <code>bash "$TEAM_DIR/has-work.sh" &lt;id&gt;</code> and stop the routine when it prints exactly <code>NO WORK</code>.</li>
         <li>Give each bot the core rules in the repo and paste the early-exit block into each routine. Then run the practice exercise once in a fresh folder.</li>
       </ol>
-      <p>A short practice run on an untouched demo log:</p>
+      <p id="practice">A short practice run on an untouched demo log:</p>
       <pre>export TEAM_DIR="$PWD/team"
 bash "$TEAM_DIR/task.sh" new lead helper "Sort a sample inbox"
 bash "$TEAM_DIR/task.sh" claim T0001 helper
