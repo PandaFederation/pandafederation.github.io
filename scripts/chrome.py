@@ -197,11 +197,20 @@ def run(get, read, write, warn, values, actors):
             if not m.startswith(SKIP) and not m.startswith("digest/issues/")
             and os.path.basename(m) != "README.md"
         ) + sorted(j for j in glob.glob("**/webmcp-catalog.json", recursive=True) if not j.startswith(SKIP)) + ([".well-known/webmcp.json"] if os.path.exists(".well-known/webmcp.json") else []) + [j for j in ("data-broker-removal/optout-sites.json",) if os.path.exists(j)]
-        copies_html = (
-            '\n<!-- machine-copies -->\n    <div class="machine-copies"><span>Markdown &amp; agent copies:</span> '
-            + " · ".join(f'<a href="{pre}{c}">{c}</a>' for c in copies)
-            + "</div>\n    <!-- /machine-copies -->"
-        )
+        if p == "quiet-file-team/index.html":
+            copies_html = (
+                '\n<!-- machine-copies -->\n    <div class="machine-copies"><span>For AI agents:</span> '
+                '<a href="llms.txt">llms.txt</a> · <a href="index.md">index.md</a> · '
+                '<a href="webmcp-catalog.json">webmcp-catalog.json</a> · '
+                f'<a href="{pre}llms.txt">Site llms.txt</a>'
+                "</div>\n    <!-- /machine-copies -->"
+            )
+        else:
+            copies_html = (
+                '\n<!-- machine-copies -->\n    <div class="machine-copies"><span>Markdown &amp; agent copies:</span> '
+                + " · ".join(f'<a href="{pre}{c}">{c}</a>' for c in copies)
+                + "</div>\n    <!-- /machine-copies -->"
+            )
         s2 = re.sub(r"(?:[ \t]*\n)*[ \t]*<!-- machine-copies -->.*?<!-- /machine-copies -->", "", s2, flags=re.S)
         s2 = re.sub(r'(</footer>)', lambda m: copies_html + "\n  " + m.group(1), s2, count=1, flags=re.S)
         s2 = re.sub(r'(<div class="oath">)(.*?)(</div>)',
