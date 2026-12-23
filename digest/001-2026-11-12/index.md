@@ -2,7 +2,7 @@
 
 Source: https://pandafederation.com/digest/001-2026-11-12/
 
-Digest #1 · 2026-11-12 · Updated 2026-12-22
+Digest #1 · 2026-11-12 · Updated 2026-12-23
 
 # Server Actors, a release calendar for MCP, and an SEC deadline
 
