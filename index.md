@@ -57,6 +57,13 @@ Free tool · Official Grants.gov
 Search 805 currently open US federal grant opportunities from official Grants.gov, including SBIR/STTR programs, by agency, deadline window, or keyword, with deadline countdowns and CSV/JSON export.
 [Open grants tracker](tools/us-federal-grants/) [Grants JSON](tools/us-federal-grants/grants-data.json)
 
+Free tool · Official NHTSA
+
+### VIN Decoder & NHTSA Safety Recall Lookup
+
+Decode any 17-character VIN in your browser with the NHTSA check digit, country, manufacturer, model year, plant, and serial, then search 1,125 official NHTSA vehicle safety recall campaigns.
+[Open VIN decoder](tools/vin-recall-lookup/) [Recalls JSON](tools/vin-recall-lookup/recalls-data.json)
+
 Free guide
 
 ### Data broker removal guide + state law map

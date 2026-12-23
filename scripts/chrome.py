@@ -28,7 +28,7 @@ SECTION = {
     "tools/dataset-merge-dedupe/index.html": "apify.html",
     "tools/hidden-ai-scanner/index.html": "apify.html",
     "tools/intl-public-tenders/index.html": "apify.html",
-    "tools/us-product-recalls/index.html": "apify.html", "tools/us-federal-grants/index.html": "apify.html", "apps.html": "apps.html", "quiet-file-team/index.html": "apps.html",
+    "tools/us-product-recalls/index.html": "apify.html", "tools/us-federal-grants/index.html": "apify.html", "tools/vin-recall-lookup/index.html": "apify.html", "apps.html": "apps.html", "quiet-file-team/index.html": "apps.html",
     "services.html": "services.html", "agensi.html": "services.html",
     "data-broker-removal/index.html": "data-broker-removal/", "whats-new/index.html": "whats-new/",
     "about.html": "about.html",

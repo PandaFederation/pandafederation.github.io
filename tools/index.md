@@ -6,7 +6,7 @@ Free browser tools · No ads, no sign-up
 
 # Free Panda Federation Browser Tools
 
-Six free tools that run right in your browser or read official public data: US tariff and duty rates, CSV and JSON cleanup, hidden AI text checks, international public tenders, US product recalls, and US federal grants & SBIR/STTR deadlines. Pick a tool below to open it.
+Seven free tools that run right in your browser or read official public data: US tariff and duty rates, CSV and JSON cleanup, hidden AI text checks, international public tenders, US product recalls, US federal grants & SBIR/STTR deadlines, and VIN decoding with NHTSA vehicle safety recalls. Pick a tool below to open it.
 
 **What these are (and are not):** 100% free browser utilities and official public-data snapshots with no ads or signup. Client-side tools never upload your files; public-data explorers are not legal, customs, or medical advice. For bulk or scheduled API runs, each page links its pay-per-event Apify Actor with live rates.
 
@@ -51,5 +51,12 @@ Free tool · Official Grants.gov
 
 Search 805 currently open US federal grant opportunities from official Grants.gov, including SBIR/STTR programs, by agency, deadline window, or keyword, with deadline countdowns and CSV/JSON export.
 [Open grants tracker](us-federal-grants/) [Grants JSON](us-federal-grants/grants-data.json)
+
+Free tool · Official NHTSA
+
+### VIN Decoder & NHTSA Safety Recall Lookup
+
+Decode any 17-character VIN in your browser with the NHTSA check digit, country, manufacturer, model year, plant, and serial, then search 1,125 official NHTSA vehicle safety recall campaigns.
+[Open VIN decoder](vin-recall-lookup/) [Recalls JSON](vin-recall-lookup/recalls-data.json)
 
 Need bulk lookups, scheduled runs, or API access? See our [Apify tools](../apify.html) and [MCP servers](../mcp.html). Built by Panda Federation · Updated December 21, 2026.

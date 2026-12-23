@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<!-- csp --><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-rYft6buOAgxcAj3d3MBz1x0P39+DqI3/7J7obnK95Y0=' https://static.cloudflareinsights.com https://www.clarity.ms https://*.clarity.ms https://cdn.jsdelivr.net https://analytics.ahrefs.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://forms.pandafederation.com https://cloudflareinsights.com https://*.cloudflareinsights.com https://*.clarity.ms https://c.bing.com https://analytics.ahrefs.com; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self' https://forms.pandafederation.com; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin"><!-- /csp -->
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "zr58ipl6uu");
+</script>
+<script src="https://analytics.ahrefs.com/analytics.js" data-key="2PdusYbgwQJCtCe3k2KI1Q" async></script>
+<title>VIN Decoder &amp; NHTSA Recall Lookup · Panda Federation</title>
+<meta name="description" content="Free VIN decoder with ISO 3779 check-digit validation plus 1,125 official NHTSA vehicle safety recall campaigns. Search by make, model year, or severity.">
+<link rel="canonical" href="https://pandafederation.com/tools/vin-recall-lookup/">
+<meta name="theme-color" content="#0f1420">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Panda Federation">
+<meta property="og:title" content="VIN Decoder &amp; NHTSA Recall Lookup · Panda Federation">
+<meta property="og:description" content="Free VIN decoder with ISO 3779 check-digit validation plus 1,125 official NHTSA vehicle safety recall campaigns. Search by make, model year, or severity.">
+<meta property="og:url" content="https://pandafederation.com/tools/vin-recall-lookup/">
+<meta property="og:image" content="https://pandafederation.com/assets/og.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="VIN Decoder &amp; NHTSA Recall Lookup · Panda Federation">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@PandaFedHQ">
+<meta name="twitter:title" content="VIN Decoder &amp; NHTSA Recall Lookup · Panda Federation">
+<meta name="twitter:description" content="Free VIN decoder with ISO 3779 check-digit validation plus 1,125 official NHTSA vehicle safety recall campaigns. Search by make, model year, or severity.">
+<meta name="twitter:image" content="https://pandafederation.com/assets/og.png">
+<link rel="icon" type="image/png" href="../../assets/favicon.png">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../css/site.css">
+<style>
+.hts-shell { display: grid; gap: 18px; }
+.hts-controls {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 20px;
+  display: grid;
+  gap: 14px;
+}
+.hts-search-row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+.hts-input, .hts-select, .hts-textarea {
+  background: #0b101c;
+  color: var(--head);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 11px 14px;
+  font: inherit;
+  font-size: 15px;
+}
+.hts-input { flex: 1 1 260px; }
+.hts-textarea { width: 100%; min-height: 140px; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13.5px; resize: vertical; box-sizing: border-box; }
+.hts-input:focus, .hts-select:focus, .hts-textarea:focus { outline: 2px solid var(--accent); border-color: var(--accent); }
+.hts-pills { display: flex; flex-wrap: wrap; gap: 8px; }
+.hts-pill {
+  background: #0b101c;
+  color: var(--ink);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 6px 13px;
+  font: inherit;
+  font-size: 13px;
+  cursor: pointer;
+}
+.hts-pill:hover { border-color: var(--accent); color: var(--head); }
+.hts-pill.is-active { background: var(--accent); color: #0b101c; border-color: var(--accent); font-weight: 600; }
+.hts-meta-bar { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; align-items: center; font-size: 13.5px; color: var(--muted); }
+.hts-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 10px; }
+.hts-stat { background: #0b101c; border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+.hts-stat-label { font-size: 12px; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; }
+.hts-stat-val { font-size: 22px; font-weight: 700; color: var(--head); margin-top: 2px; }
+.hts-table-wrap { overflow-x: auto; background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); }
+.hts-table { width: 100%; border-collapse: collapse; font-size: 14px; }
+.hts-table th, .hts-table td { text-align: left; padding: 11px 13px; border-bottom: 1px solid var(--line); vertical-align: top; }
+.hts-table th { font-size: 12px; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); background: #0b101c; white-space: nowrap; }
+.hts-table tr:last-child td { border-bottom: none; }
+.hts-empty { text-align: center; color: var(--muted); padding: 28px !important; }
+.hts-check { display: inline-flex; align-items: center; gap: 7px; font-size: 13.5px; color: var(--ink); cursor: pointer; }
+.hts-btn-sec {
+  background: #0b101c; color: var(--head); border: 1px solid var(--line); border-radius: 10px;
+  padding: 9px 14px; font: inherit; font-size: 13.5px; font-weight: 600; cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; gap: 6px;
+}
+.hts-btn-sec:hover:not(:disabled) { border-color: var(--accent); color: var(--accent); }
+.hts-btn-sec:disabled { opacity: .45; cursor: not-allowed; }
+.hts-cta {
+  background: linear-gradient(135deg, rgba(110, 231, 183, .08), rgba(96, 165, 250, .08));
+  border: 1px solid var(--line); border-radius: var(--radius); padding: 20px; display: grid; gap: 10px;
+}
+.hts-cite {
+  background: #0b101c; border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13px; color: var(--ink); white-space: pre-wrap;
+}
+.dmd-drop {
+  border: 2px dashed var(--line); border-radius: 12px; padding: 22px; text-align: center; cursor: pointer; background: #0b101c;
+}
+.dmd-drop:hover, .dmd-drop.is-drag { border-color: var(--accent); }
+.dmd-chip { display: inline-flex; align-items: center; gap: 6px; background: #0b101c; border: 1px solid var(--line); border-radius: 999px; padding: 5px 11px; font-size: 13px; margin: 4px 6px 4px 0; }
+.dmd-chip-x { background: none; border: none; color: var(--muted); cursor: pointer; font-size: 16px; line-height: 1; padding: 0 2px; }
+.dmd-chip-x:hover { color: #f87171; }
+.dmd-empty-note { color: var(--muted); font-size: 13.5px; margin: 0; }
+.hai-sev { display: inline-block; padding: 3px 8px; border-radius: 6px; font-size: 11.5px; font-weight: 700; letter-spacing: .04em; }
+.hai-sev-high { background: rgba(248, 113, 113, .18); color: #fca5a5; border: 1px solid rgba(248, 113, 113, .4); }
+.hai-sev-medium { background: rgba(251, 191, 36, .16); color: #fcd34d; border: 1px solid rgba(251, 191, 36, .4); }
+.hai-sev-low { background: rgba(96, 165, 250, .16); color: #93c5fd; border: 1px solid rgba(96, 165, 250, .4); }
+.hai-risk-high { color: #fca5a5 !important; }
+.hai-risk-medium { color: #fcd34d !important; }
+.hai-risk-low { color: #93c5fd !important; }
+.hai-risk-clean { color: #6ee7b7 !important; }
+.tnd-cc { display: inline-block; padding: 3px 8px; border-radius: 6px; font-size: 12px; font-weight: 700; }
+.tnd-cc-uk { background: rgba(96, 165, 250, .18); color: #93c5fd; }
+.tnd-cc-au { background: rgba(251, 191, 36, .18); color: #fcd34d; }
+.tnd-cc-ca { background: rgba(248, 113, 113, .18); color: #fca5a5; }
+.tnd-tag { display: inline-block; background: #0b101c; border: 1px solid var(--line); border-radius: 6px; padding: 2px 7px; font-size: 12px; color: var(--ink); }
+.tnd-sub { font-size: 12px; color: var(--muted); margin-top: 3px; word-break: break-word; }
+.tnd-link { color: var(--head); font-weight: 600; text-decoration: none; }
+.tnd-link:hover { color: var(--accent); text-decoration: underline; }
+.tnd-num { white-space: nowrap; font-variant-numeric: tabular-nums; font-weight: 600; color: var(--head); }
+.rec-sev { display: inline-block; padding: 3px 8px; border-radius: 6px; font-size: 12px; font-weight: 700; white-space: nowrap; }
+.rec-sev-1 { background: rgba(248, 113, 113, .2); color: #fca5a5; border: 1px solid rgba(248, 113, 113, .4); }
+.rec-sev-2 { background: rgba(251, 191, 36, .18); color: #fcd34d; border: 1px solid rgba(251, 191, 36, .4); }
+.rec-sev-3 { background: rgba(96, 165, 250, .18); color: #93c5fd; border: 1px solid rgba(96, 165, 250, .4); }
+.rec-sev-cpsc { background: rgba(167, 139, 250, .18); color: #c4b5fd; border: 1px solid rgba(167, 139, 250, .4); }
+
+.grt-dl { display: inline-block; padding: 3px 8px; border-radius: 6px; font-size: 12px; font-weight: 700; white-space: nowrap; }
+.grt-dl-urgent { background: rgba(248, 113, 113, .2); color: #fca5a5; border: 1px solid rgba(248, 113, 113, .4); }
+.grt-dl-soon { background: rgba(251, 191, 36, .18); color: #fcd34d; border: 1px solid rgba(251, 191, 36, .4); }
+.grt-dl-ok { background: rgba(110, 231, 183, .14); color: #6ee7b7; border: 1px solid rgba(110, 231, 183, .35); }
+.grt-dl-none { background: #0b101c; color: var(--muted); border: 1px solid var(--line); }
+.grt-sbir { display: inline-block; padding: 2px 7px; border-radius: 6px; font-size: 11.5px; font-weight: 700; background: rgba(167, 139, 250, .18); color: #c4b5fd; border: 1px solid rgba(167, 139, 250, .4); margin-top: 4px; }
+.grt-pager { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between; font-size: 13.5px; color: var(--muted); }
+.grt-code { background: #0b101c; border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12.5px; color: var(--ink); white-space: pre-wrap; overflow-x: auto; margin: 0; }
+.grt-filters { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+.grt-filters label { font-size: 13px; color: var(--muted); display: inline-flex; gap: 6px; align-items: center; }
+
+.vin-mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; letter-spacing: .08em; text-transform: uppercase; }
+.vin-result { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px; display: grid; gap: 14px; }
+.vin-result[hidden] { display: none; }
+.vin-badges { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.vin-badge { display: inline-block; padding: 4px 10px; border-radius: 6px; font-size: 12.5px; font-weight: 700; }
+.vin-pass { background: rgba(110, 231, 183, .14); color: #6ee7b7; border: 1px solid rgba(110, 231, 183, .35); }
+.vin-fail { background: rgba(248, 113, 113, .2); color: #fca5a5; border: 1px solid rgba(248, 113, 113, .4); }
+.vin-warn { background: rgba(251, 191, 36, .18); color: #fcd34d; border: 1px solid rgba(251, 191, 36, .4); }
+.vin-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 10px; }
+.vin-cell { background: #0b101c; border: 1px solid var(--line); border-radius: 10px; padding: 10px 13px; }
+.vin-cell .k { font-size: 12px; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; }
+.vin-cell .v { font-size: 15.5px; font-weight: 600; color: var(--head); margin-top: 2px; word-break: break-word; }
+.vin-cell .s { font-size: 12px; color: var(--muted); margin-top: 2px; }
+.vin-map { display: flex; flex-wrap: wrap; gap: 3px; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+.vin-map span { display: inline-flex; flex-direction: column; align-items: center; min-width: 26px; padding: 4px 3px; border-radius: 6px; background: #0b101c; border: 1px solid var(--line); color: var(--head); font-size: 15px; font-weight: 700; }
+.vin-map span small { font-size: 9.5px; color: var(--muted); font-weight: 500; }
+.vin-map span.seg-wmi { border-color: rgba(96, 165, 250, .55); }
+.vin-map span.seg-vds { border-color: rgba(167, 139, 250, .5); }
+.vin-map span.seg-chk { border-color: rgba(251, 191, 36, .6); }
+.vin-map span.seg-year { border-color: rgba(110, 231, 183, .6); }
+.vin-map span.seg-plant { border-color: rgba(244, 114, 182, .55); }
+.vin-map span.seg-serial { border-color: rgba(148, 163, 184, .5); }
+.vin-err { color: #fca5a5; margin: 0; }
+.vin-cards { display: grid; gap: 12px; }
+.vin-card { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px 18px; display: grid; gap: 8px; }
+.vin-card h3 { margin: 0; font-size: 16.5px; }
+.vin-card-top { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; justify-content: space-between; }
+.vin-card p { margin: 0; font-size: 14px; }
+.vin-card .lbl { color: var(--muted); font-weight: 600; }
+.vin-examples { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; font-size: 13.5px; color: var(--muted); }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "url": "https://pandafederation.com/tools/vin-recall-lookup/",
+      "name": "Free VIN Decoder & NHTSA Safety Recall Lookup",
+      "description": "Free VIN decoder with ISO 3779 check-digit validation plus 1,125 official NHTSA vehicle safety recall campaigns. Search by make, model year, or severity.",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any (web browser)",
+      "browserRequirements": "Requires JavaScript",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://pandafederation.com/#org"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "name": "NHTSA Vehicle Safety Recall Campaigns Snapshot",
+      "description": "The 1,125 newest official NHTSA vehicle safety recall campaigns (reports received September 11, 2025 to December 18, 2026), aggregated per NHTSA campaign number from the NHTSA Office of Defects Investigation recalls flat file.",
+      "url": "https://pandafederation.com/tools/vin-recall-lookup/",
+      "license": "https://www.usa.gov/government-works",
+      "isAccessibleForFree": true,
+      "creator": {
+        "@type": "GovernmentOrganization",
+        "name": "National Highway Traffic Safety Administration",
+        "url": "https://www.nhtsa.gov/"
+      },
+      "distribution": {
+        "@type": "DataDownload",
+        "encodingFormat": "application/json",
+        "contentUrl": "https://pandafederation.com/tools/vin-recall-lookup/recalls-data.json"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://pandafederation.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Free Browser Tools",
+          "item": "https://pandafederation.com/tools/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Free VIN Decoder & NHTSA Safety Recall Lookup",
+          "item": "https://pandafederation.com/tools/vin-recall-lookup/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<!-- agent-discovery -->
+<link rel="alternate" type="text/plain" href="../../llms.txt" title="llms.txt">
+<link rel="describedby" href="../../llms.txt">
+<link rel="alternate" type="text/markdown" href="index.md">
+<link rel="ai-catalog" href="../../.well-known/ai-catalog.json" type="application/ai-catalog+json">
+<link rel="ard" href="../../.well-known/ard.json" type="application/json">
+<!-- /agent-discovery -->
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav">
+  <div class="nav-inner">
+    <a class="brand" href="/"><img src="../../assets/logo.png" width="36" height="36" alt="">Panda Federation</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-label="Open menu">Menu</button>
+    <nav class="tabs" aria-label="Primary"><a href="/">Home</a><a href="../../mcp.html">MCP Servers</a><a href="../../apify.html" aria-current="page">Apify Tools</a><a href="../../apps.html">Apps &amp; Repos</a><a href="../../services.html">Services</a><a href="../../data-broker-removal/">Data Broker Removal</a><a href="../../agensi.html">Agensi Skills</a><a href="../../digest/">Weekly Digest</a><a href="../../whats-new/">What&#39;s New</a><a href="../../about.html">About</a></nav>
+  </div>
+</header>
+<main id="main" class="wrap">
+  <p class="kicker">Free VIN Decoder · Official NHTSA Recall Data</p>
+  <h1>Free VIN Decoder &amp; NHTSA Safety Recall Lookup</h1>
+  <p class="lead">Decode any 17-character vehicle identification number (VIN) in your browser — country, manufacturer (WMI), model year, assembly plant code, serial number, and the official NHTSA modulo-11 check digit — then search <strong id="vin-total">1,125</strong> recent official NHTSA vehicle safety recall campaigns by make, model year, keyword, or Do Not Drive / Park Outside advisory.</p>
+  <p class="note"><strong>What it is:</strong> a free, client-side ISO 3779 17-character VIN decoder and check-digit validator, paired with a searchable snapshot of official NHTSA vehicle safety recall campaigns from the NHTSA recalls flat file. <strong>What it is not:</strong> not a VIN-specific check of whether <em>your</em> car's recall repair was completed, not a Carfax or title history, and not legal or mechanic advice — for open-recall and repair-completion status on one specific VIN, check <a href="https://www.nhtsa.gov/recalls" target="_blank" rel="noopener">nhtsa.gov/recalls</a>. <strong>Try it fast:</strong> paste a VIN below or tap an example VIN. <strong>Pricing:</strong> $0 here, no account, and your VIN never leaves your browser; bulk VIN decoding via <a href="https://apify.com/pandadad0214/vin-decoder-recalls" target="_blank" rel="noopener">VIN Decoder + Recalls</a> is $0.001 per VIN decoded on the Apify Store.</p>
+
+  <div class="hts-shell">
+    <section class="hts-controls" aria-label="VIN decoder" id="decoder">
+      <h2 style="margin:0">1. Decode a VIN</h2>
+      <form id="vin-form" class="hts-search-row" novalidate>
+        <input id="vin-input" type="text" class="hts-input vin-mono" maxlength="25" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="Enter a 17-character VIN (e.g. 1HGCM82633A004352)" aria-label="Vehicle identification number">
+        <button type="submit" class="btn">Decode VIN</button>
+        <button type="button" id="btn-vin-clear" class="hts-btn-sec">Clear</button>
+      </form>
+      <div class="vin-examples" role="group" aria-label="Example VINs">
+        <span>Example VINs:</span>
+        <button type="button" class="hts-pill" data-vin="1HGCM82633A004352">Honda Accord 2003</button>
+        <button type="button" class="hts-pill" data-vin="5YJ3E1EA2KF317000">Tesla Model 3 2019</button>
+        <button type="button" class="hts-pill" data-vin="1FTFW1ET9DFC10312">Ford F-150 2013</button>
+        <button type="button" class="hts-pill" data-vin="4T1BF1FK0CU000000">Toyota Camry 2012</button>
+      </div>
+      <p class="note" style="margin:0">Decoding runs entirely in your browser. Nothing you type is uploaded or stored.</p>
+    </section>
+
+    <section class="vin-result" id="vin-result" aria-live="polite" hidden>
+      <div class="vin-badges">
+        <strong id="vin-shown" class="vin-mono" style="font-size:18px"></strong>
+        <span id="vin-check-badge" class="vin-badge"></span>
+      </div>
+      <p id="vin-error" class="vin-err" hidden></p>
+      <div id="vin-details">
+        <div class="vin-map" id="vin-map" aria-label="VIN position map"></div>
+        <p class="note" style="margin:8px 0 0">Positions 1–3 WMI · 4–8 vehicle attributes · 9 check digit · 10 model year · 11 plant · 12–17 serial.</p>
+        <div class="vin-grid" id="vin-grid" style="margin-top:12px"></div>
+        <div class="hts-search-row" style="margin-top:12px">
+          <button type="button" id="btn-filter-recalls" class="btn">Filter recalls for this Make &amp; Year</button>
+          <a id="vin-nhtsa-link" class="hts-btn-sec" href="https://www.nhtsa.gov/recalls" target="_blank" rel="noopener">Check this VIN on NHTSA.gov</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="hts-controls" aria-label="NHTSA recall search and filters" id="recalls">
+      <h2 style="margin:0">2. Official NHTSA Safety Recall Explorer</h2>
+      <div class="hts-search-row">
+        <input id="rcl-q" type="search" class="hts-input" placeholder="Search campaign #, make, model, component, summary, or manufacturer (e.g. air bag, camera, 26V824000)..." aria-label="Search recalls">
+      </div>
+      <div class="grt-filters">
+        <label>Make
+          <select id="rcl-make" class="hts-select" aria-label="Filter by make"><option value="ALL">All makes</option></select>
+        </label>
+        <label>Model year
+          <select id="rcl-year" class="hts-select" aria-label="Filter by model year"><option value="ALL">All model years</option></select>
+        </label>
+        <label>Sort
+          <select id="rcl-sort" class="hts-select" aria-label="Sort results">
+            <option value="newest">Newest first</option>
+            <option value="units">Most units affected</option>
+            <option value="campaign">Campaign #</option>
+          </select>
+        </label>
+      </div>
+      <div class="hts-pills" role="group" aria-label="Severity filter">
+        <button type="button" class="hts-pill is-active" data-sev="all">All recalls</button>
+        <button type="button" class="hts-pill" data-sev="dnd">Do Not Drive</button>
+        <button type="button" class="hts-pill" data-sev="park">Park Outside</button>
+        <button type="button" class="hts-pill" data-sev="advisory">Any advisory</button>
+        <button type="button" class="hts-pill" id="btn-reset-filters">Reset filters</button>
+      </div>
+      <div class="hts-stats" aria-label="Summary statistics">
+        <div class="hts-stat"><div class="hts-stat-label">Campaigns (filtered / total)</div><div class="hts-stat-val"><span id="stat-campaigns">—</span></div></div>
+        <div class="hts-stat"><div class="hts-stat-label">Potential units affected</div><div class="hts-stat-val"><span id="stat-units">—</span></div></div>
+        <div class="hts-stat"><div class="hts-stat-label">Do Not Drive / Park Outside</div><div class="hts-stat-val"><span id="stat-advisory">—</span></div></div>
+        <div class="hts-stat"><div class="hts-stat-label">Snapshot date</div><div class="hts-stat-val"><span id="stat-snapshot">2026-12-23</span></div></div>
+      </div>
+      <div class="hts-meta-bar">
+        <span id="rcl-count">Loading NHTSA recall snapshot...</span>
+        <div class="hts-search-row">
+          <button id="btn-share" type="button" class="hts-btn-sec">Copy shareable link</button>
+          <button id="btn-export-csv" type="button" class="hts-btn-sec">Export CSV</button>
+          <button id="btn-export-json" type="button" class="hts-btn-sec">Export JSON</button>
+          <a class="hts-btn-sec" href="recalls-data.json" download>Full snapshot (JSON)</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="vin-cards" id="rcl-cards"><p class="hts-empty">Loading official NHTSA recall campaigns...</p></div>
+    <div class="grt-pager">
+      <span id="rcl-page-info"></span>
+      <div class="hts-search-row">
+        <button id="btn-more" type="button" class="hts-btn-sec">Load more</button>
+      </div>
+    </div>
+
+    <section class="hts-cta">
+      <h2 style="margin:0">Need to decode hundreds or thousands of VINs with full NHTSA specs and recalls?</h2>
+      <p style="margin:0">This page decodes one VIN at a time in your browser and shows a snapshot of recent campaigns. For bulk lists, use Panda Federation's <strong>VIN Decoder + Recalls</strong> Apify Actor: it decodes up to 10,000 VINs per run with the official NHTSA vPIC API (year, make, model, trim, body, engine, fuel, drivetrain, GVWR, plant, safety features) and adds NHTSA recall campaigns and complaint counts for each make/model/year, with Excel and CSV output. Pay-per-event on the Apify Store: <strong>$0.001 per VIN decoded</strong> on the free Apify plan (down to $0.0007 on paid Apify plans), plus a small Actor Start fee; VINs that cannot be decoded are skipped for free.</p>
+      <div class="hts-search-row">
+        <a class="btn" href="https://apify.com/pandadad0214/vin-decoder-recalls" target="_blank" rel="noopener">VIN Decoder + Recalls on Apify</a>
+        <a class="hts-btn-sec" href="https://github.com/pandadad0214/panda-federation-tools" target="_blank" rel="noopener">Panda Federation Tools on GitHub</a>
+        <a class="hts-btn-sec" href="../../apify.html">Browse all Apify Tools</a>
+      </div>
+      <pre class="grt-code">curl -X POST "https://api.apify.com/v2/acts/pandadad0214~vin-decoder-recalls/run-sync-get-dataset-items?token=YOUR_APIFY_TOKEN" \
+  -H "Content-Type: application/json" \
+  -d '{"vins": ["1HGCM82633A004352", "5YJ3E1EA2KF317000"], "includeRecalls": true, "maxResults": 2}'</pre>
+    </section>
+
+    <article class="card">
+      <h2>Cite this dataset</h2>
+      <p>Journalists, blogs, repair shops, and researchers are welcome to cite or link this snapshot. Suggested citation:</p>
+      <pre id="cite-box" class="hts-cite">Panda Federation, "Free VIN Decoder &amp; NHTSA Safety Recall Lookup," official NHTSA vehicle safety recalls snapshot (updated 2026-12-23), https://pandafederation.com/tools/vin-recall-lookup/</pre>
+      <button id="btn-copy-cite" type="button" class="hts-btn-sec" style="margin-top:10px">Copy citation</button>
+      <p style="margin-top:10px">Embed or link: <code>&lt;a href="https://pandafederation.com/tools/vin-recall-lookup/"&gt;Free VIN Decoder &amp; NHTSA Safety Recall Lookup&lt;/a&gt;</code> · Data file: <a href="recalls-data.json">recalls-data.json</a></p>
+
+      <h2 style="margin-top:24px">Frequently Asked Questions</h2>
+      <h3>Where do these recall records come from?</h3>
+      <p>Every campaign comes from the official, public <a href="https://www.nhtsa.gov/nhtsa-datasets-and-apis" target="_blank" rel="noopener">NHTSA recalls flat file</a> published by the U.S. Department of Transportation's National Highway Traffic Safety Administration. The snapshot keeps the 1,125 newest vehicle recall campaigns, one record per NHTSA campaign number, covering reports received <span id="rcl-range">2025-09-11 to 2026-12-18</span>. Snapshot generated <span id="rcl-updated">2026-12-23</span>.</p>
+      <h3>Does a matching recall mean my vehicle is affected?</h3>
+      <p>Not necessarily. Recalls usually cover specific production ranges within a model year, and a listed recall may already have been repaired. Enter your full VIN at <a href="https://www.nhtsa.gov/recalls" target="_blank" rel="noopener">nhtsa.gov/recalls</a> or contact the manufacturer to see open recalls for your exact vehicle.</p>
+      <h3>What does the check digit tell me?</h3>
+      <p>Position 9 of a North American VIN is a check digit calculated from the other 16 characters with the NHTSA modulo-11 formula. If it does not match, the VIN was mistyped or is not valid. A passing check digit confirms the VIN is well-formed; it does not prove the vehicle exists.</p>
+      <h3>Why can the model year be ambiguous?</h3>
+      <p>The position-10 year code repeats every 30 years (for example, "A" is 1980 or 2010). For vehicles built for North America, NHTSA's rule is that position 7 is numeric for 1980–2009 and alphabetic for 2010–2039, which this decoder uses. Some vehicles outside that rule can differ, so confirm the year on the vehicle label or with a full NHTSA vPIC decode.</p>
+      <h3>What do "Do Not Drive" and "Park Outside" mean?</h3>
+      <p>These are NHTSA consumer advisories recorded on the recall. "Do Not Drive" means owners are advised not to drive the vehicle until it is repaired. "Park Outside" means owners are advised to park it away from structures because of fire risk. Follow the advisory and the manufacturer's instructions.</p>
+    </article>
+  </div>
+  <p class="note" style="margin-top:20px"><strong>More free Panda Federation tools:</strong> <a href="../">All free tools</a> · <a href="../us-product-recalls/">US Product Recall Lookup</a> · <a href="../hts-tariff-lookup/">US HTS Tariff Lookup</a> · <a href="../dataset-merge-dedupe/">CSV &amp; JSON Merge/Dedupe</a> · <a href="../hidden-ai-scanner/">Hidden AI Injection Scanner</a> · <a href="../intl-public-tenders/">International Public Tenders</a> · <a href="../us-federal-grants/">US Federal Grants Tracker</a></p>
+  <p class="note" style="margin-top:12px">Built by Panda Federation · Official US federal data: NHTSA recalls flat file (static.nhtsa.gov) · Updated <time datetime="2026-12-23">December 23, 2026</time>.</p>
+</main>
+<footer class="site">
+  <div class="foot-inner"></div>
+  
+<!-- machine-copies -->
+    <div class="machine-copies"><span>Markdown &amp; agent copies:</span> <a href="../../about.md">about.md</a> · <a href="../../agensi.md">agensi.md</a> · <a href="../../apify.md">apify.md</a> · <a href="../../apps.md">apps.md</a> · <a href="../../books.md">books.md</a> · <a href="../../contact.md">contact.md</a> · <a href="../../data-broker-removal/guide.md">data-broker-removal/guide.md</a> · <a href="../../data-broker-removal/index.md">data-broker-removal/index.md</a> · <a href="../../data-broker-removal/state-law-map.md">data-broker-removal/state-law-map.md</a> · <a href="../../digest/001-2026-11-12/index.md">digest/001-2026-11-12/index.md</a> · <a href="../../digest/index.md">digest/index.md</a> · <a href="../../index.md">index.md</a> · <a href="../../mcp.md">mcp.md</a> · <a href="../../pricing.md">pricing.md</a> · <a href="../../privacy.md">privacy.md</a> · <a href="../../quiet-file-team-mcp/index.md">quiet-file-team-mcp/index.md</a> · <a href="../../quiet-file-team/index.md">quiet-file-team/index.md</a> · <a href="../../refunds.md">refunds.md</a> · <a href="../../services.md">services.md</a> · <a href="../../terms.md">terms.md</a> · <a href="../../tools/dataset-merge-dedupe/index.md">tools/dataset-merge-dedupe/index.md</a> · <a href="../../tools/hidden-ai-scanner/index.md">tools/hidden-ai-scanner/index.md</a> · <a href="../../tools/hts-tariff-lookup/index.md">tools/hts-tariff-lookup/index.md</a> · <a href="../../tools/index.md">tools/index.md</a> · <a href="../../tools/intl-public-tenders/index.md">tools/intl-public-tenders/index.md</a> · <a href="../../tools/us-federal-grants/index.md">tools/us-federal-grants/index.md</a> · <a href="../../tools/us-product-recalls/index.md">tools/us-product-recalls/index.md</a> · <a href="../../tools/vin-recall-lookup/index.md">tools/vin-recall-lookup/index.md</a> · <a href="../../whats-new/index.md">whats-new/index.md</a> · <a href="../../data-broker-removal/webmcp-catalog.json">data-broker-removal/webmcp-catalog.json</a> · <a href="../../quiet-file-team-mcp/webmcp-catalog.json">quiet-file-team-mcp/webmcp-catalog.json</a> · <a href="../../quiet-file-team/webmcp-catalog.json">quiet-file-team/webmcp-catalog.json</a> · <a href="../../webmcp-catalog.json">webmcp-catalog.json</a> · <a href="../../.well-known/webmcp.json">.well-known/webmcp.json</a> · <a href="../../data-broker-removal/optout-sites.json">data-broker-removal/optout-sites.json</a></div>
+    <!-- /machine-copies -->
+  </footer>
+<script src="../../js/nav.js" defer></script>
+<script src="vin-recall-lookup.js" defer></script>
+<!-- cf-beacon --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "4c08ba2f90764497865713996270e0e5"}'></script><!-- /cf-beacon -->
+</body>
+</html>
