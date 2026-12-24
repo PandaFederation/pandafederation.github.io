@@ -31,7 +31,7 @@ Web scraping, PDF-to-Excel, and research data automation under the Panda Federat
 ### Agensi skills
 
 Free and paid skills that wrap our tools for Claude, Cursor and other agents, each linked to its Apify Actor.
-[See all 36 skills](agensi.html) [Agensi creator page](https://www.agensi.io/creators/panda-federation)
+[See all 39 skills](agensi.html) [Agensi creator page](https://www.agensi.io/creators/panda-federation)
 
 ## Writing and launches
 

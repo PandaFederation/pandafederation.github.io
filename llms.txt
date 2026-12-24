@@ -2,7 +2,7 @@
 
 > Official public data your agent can check, cite and use. Public-data tools for AI agents, free to install and pay per result on Apify: check references, find grants and bids, pull lead lists and audit domains. Official site: https://pandafederation.com/
 
-At a glance: 48 public Apify Actors, 6 MCP servers (42 tools across the four focused domain servers), 7 apps and repos, 36 Agensi skills. These numbers are rebuilt from the Apify Store, PyPI, the MCP Registry and GitHub on every site build.
+At a glance: 48 public Apify Actors, 6 MCP servers (42 tools across the four focused domain servers), 7 apps and repos, 39 Agensi skills. These numbers are rebuilt from the Apify Store, PyPI, the MCP Registry and GitHub on every site build.
 
 This site includes read-only WebMCP tools (list_servers, list_tools, search_tools, get_install_command, get_links, list_actors, list_apps, list_editions) when a browser exposes the WebMCP API (window.toolManager or document.modelContext). Catalog: https://pandafederation.com/webmcp-catalog.json
 
@@ -126,7 +126,7 @@ This site does not take card payments. Apify Actors and the Quiet File Team setu
 ## Services and skills
 
 - Services: https://pandafederation.com/services.html
-- 36 Agensi skills, each linked to its related Apify Actor: https://pandafederation.com/agensi.html
+- 39 Agensi skills, each linked to its related Apify Actor: https://pandafederation.com/agensi.html
 
 ## Other entry points
 

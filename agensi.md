@@ -2,10 +2,19 @@
 
 Source: https://pandafederation.com/agensi.html
 
-36 live skills.
+39 live skills.
 
 ## All skills
 Free skill
+
+### International Public Tenders Explorer (UK, AU, CA)
+[Agensi](https://www.agensi.io/skills/international-public-tenders-explorer-uk-au-ca) [Related Actor](https://apify.com/pandadad0214/international-public-tenders)Free skill
+
+### CSV & JSON Dataset Merge, Dedupe & Clean
+[Agensi](https://www.agensi.io/skills/csv-json-dataset-merge-dedupe-clean) [Related Actor](https://apify.com/pandadad0214/dataset-merge-dedupe)Free skill
+
+### US HTS Tariff & Duty Rate Lookup (USITC)
+[Agensi](https://www.agensi.io/skills/us-hts-tariff-duty-rate-lookup-usitc) [Related Actor](https://apify.com/pandadad0214/hts-tariff-lookup)Free skill
 
 ### Broken Link Checker: 404s & Redirects to Excel
 [Agensi](https://www.agensi.io/skills/broken-link-checker-404s-redirects-to-excel) [Related Actor](https://apify.com/pandadad0214/broken-link-checker)Free skill
