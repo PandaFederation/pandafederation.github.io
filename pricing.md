@@ -54,7 +54,7 @@ Apify list rates rebuilt from the Apify Store API when this site builds (2026-12
 
 ### Web and email security
 
-- [AI Search & SEO Audit: GEO, llms.txt & Schema Checker](https://apify.com/pandadad0214/ai-search-seo-audit): List rate: 0.004 USD per page audited (down to 0.0028 on paid Apify plans). The Apify Store page is authoritative.
+- [AI Search & SEO Audit: GEO, AI Crawlers, llms.txt & Schema](https://apify.com/pandadad0214/ai-search-seo-audit): List rate: 0.004 USD per page audited (down to 0.0028 on paid Apify plans). The Apify Store page is authoritative.
 - [Broken Link Checker & Redirect Map Validator: Bulk URL Status](https://apify.com/pandadad0214/broken-link-checker): List rate: 0.001 USD per link checked (down to 0.0007 on paid Apify plans). The Apify Store page is authoritative.
 - [Domain Availability Checker & WHOIS Expiry (RDAP): Names x TLDs](https://apify.com/pandadad0214/bulk-domain-whois-expiry): List rate: 0.001 USD per domain checked (down to 0.0007 on paid Apify plans). The Apify Store page is authoritative.
 - [Google News Monitor: Only-New Brand & Keyword Alerts](https://apify.com/pandadad0214/google-news-monitor): List rate: 0.002 USD per new article returned (down to 0.0014 on paid Apify plans). The Apify Store page is authoritative.

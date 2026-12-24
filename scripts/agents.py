@@ -44,7 +44,7 @@ SAME_AS = [
 LD_RE = re.compile(r'\n?[ \t]*<script type="application/ld\+json">.*?</script>', re.S)
 SKIP = ("node_modules/", ".git/")
 # pages whose JSON-LD is hand-written for that product; only facts get patched
-OWN_LD = ("data-broker-removal/index.html", "quiet-file-team/index.html", "quiet-file-team-mcp/index.html", "tools/hts-tariff-lookup/index.html", "tools/dataset-merge-dedupe/index.html", "tools/hidden-ai-scanner/index.html", "tools/intl-public-tenders/index.html", "tools/us-product-recalls/index.html", "tools/us-federal-grants/index.html", "tools/vin-recall-lookup/index.html")
+OWN_LD = ("data-broker-removal/index.html", "quiet-file-team/index.html", "quiet-file-team-mcp/index.html", "tools/hts-tariff-lookup/index.html", "tools/dataset-merge-dedupe/index.html", "tools/hidden-ai-scanner/index.html", "tools/intl-public-tenders/index.html", "tools/us-product-recalls/index.html", "tools/us-federal-grants/index.html", "tools/vin-recall-lookup/index.html", "tools/h1b-visa-sponsors/index.html")
 
 
 def _text(s):
@@ -242,6 +242,8 @@ def run(get, read, write, warn, values, actors):
           f"open JSON snapshot: {SITE}/tools/us-federal-grants/grants-data.json",
           f"- Free VIN Decoder & NHTSA Safety Recall Lookup (client-side ISO 3779 VIN decoder & check digit + {1125} official NHTSA vehicle safety recall campaigns, no ads): {SITE}/tools/vin-recall-lookup/ — "
           f"open JSON snapshot: {SITE}/tools/vin-recall-lookup/recalls-data.json",
+          f"- Free H-1B LCA Visa Sponsor & Wage Explorer (top {1500} employers by certified LCA cases in the official DOL OFLC FY2026 Q4 disclosure file, no ads): {SITE}/tools/h1b-visa-sponsors/ — "
+          f"open JSON snapshot: {SITE}/tools/h1b-visa-sponsors/h1b-data.json",
           f"- Free data broker removal guide + US state law map (not legal advice): {SITE}/data-broker-removal/ — "
           f"plain-text notes and JSON: {SITE}/data-broker-removal/llms.txt", ""]
 

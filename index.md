@@ -64,6 +64,13 @@ Free tool · Official NHTSA
 Decode any 17-character VIN in your browser with the NHTSA check digit, country, manufacturer, model year, plant, and serial, then search 1,125 official NHTSA vehicle safety recall campaigns.
 [Open VIN decoder](tools/vin-recall-lookup/) [Recalls JSON](tools/vin-recall-lookup/recalls-data.json)
 
+Free tool · Official DOL OFLC
+
+### H-1B LCA Visa Sponsor & Wage Explorer
+
+Search the 1,500 employers with the most certified H-1B, H-1B1, and E-3 Labor Condition Applications in the official DOL FY2026 Q4 disclosure file by employer, worksite state, occupation, visa class, or median offered wage.
+[Open H-1B explorer](tools/h1b-visa-sponsors/) [H-1B JSON](tools/h1b-visa-sponsors/h1b-data.json)
+
 Free guide
 
 ### Data broker removal guide + state law map
