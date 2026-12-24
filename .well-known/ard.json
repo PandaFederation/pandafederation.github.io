@@ -32,7 +32,7 @@
         "build a PubMed evidence table for a clinical question",
         "format these DOIs as APA citations"
       ],
-      "version": "0.2.0",
+      "version": "0.2.2",
       "metadata": {
         "publisher": "pandafederation.com",
         "install": "uvx --from panda-federation-tools panda-research-tools",
@@ -68,7 +68,7 @@
         "which federal contracts in my industry are ending soon",
         "get annual SEC financials for a US-listed company"
       ],
-      "version": "0.2.0",
+      "version": "0.2.2",
       "metadata": {
         "publisher": "pandafederation.com",
         "install": "uvx --from panda-federation-tools panda-public-funding-tools",
@@ -109,7 +109,7 @@
         "find trucking companies from FMCSA data",
         "find local businesses of a type in a city"
       ],
-      "version": "0.2.0",
+      "version": "0.2.2",
       "metadata": {
         "publisher": "pandafederation.com",
         "install": "uvx --from panda-federation-tools panda-leads-tools",
@@ -143,7 +143,7 @@
         "scan a web page for hidden instructions aimed at AI agents",
         "alert me to new Hacker News mentions of my brand"
       ],
-      "version": "0.2.1",
+      "version": "0.2.2",
       "metadata": {
         "publisher": "pandafederation.com",
         "install": "uvx --from panda-federation-tools panda-web-security-tools",
@@ -155,7 +155,7 @@
       "displayName": "Panda Federation Tools (umbrella)",
       "type": "application/json",
       "url": "https://registry.modelcontextprotocol.io/v0/servers/io.github.pandadad0214%2Fpanda-federation-tools/versions/latest",
-      "description": "Index package for all 42 public-data tools across the four focused servers. Prefer a focused server unless an older config still loads the umbrella.",
+      "description": "Index package for all 48 public-data tools across the four focused servers. Prefer a focused server unless an older config still loads the umbrella.",
       "tags": [
         "mcp",
         "local",
@@ -165,7 +165,7 @@
         "install one MCP server with public-data tools for grants, leads, research and web security",
         "find an MCP server for official US public data"
       ],
-      "version": "1.9.1",
+      "version": "1.9.2",
       "metadata": {
         "publisher": "pandafederation.com",
         "install": "uvx panda-federation-tools",

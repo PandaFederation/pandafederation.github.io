@@ -22,11 +22,11 @@
   },
   "counts": {
     "focused_mcp_servers": 4,
-    "focused_tools": 42,
-    "research": 8,
-    "public_funding": 10,
-    "leads": 15,
-    "web_security": 9,
+    "focused_tools": 48,
+    "research": 10,
+    "public_funding": 12,
+    "leads": 16,
+    "web_security": 10,
     "quiet_file_team_mcp": 6,
     "apify_actors_public": 48,
     "apps_and_repos": 7
@@ -35,12 +35,12 @@
     {
       "id": "panda-research-tools",
       "name": "Panda Research Tools",
-      "tool_count": 8,
+      "tool_count": 10,
       "description": "8 research-integrity tools: citation checks, OpenAlex and literature search, PubMed evidence tables, experts, PDF tables, Wayback snapshots and topic trends.",
       "repo": "https://github.com/pandadad0214/panda-research-tools",
       "homepage": "https://pandadad0214.github.io/panda-federation-tools/",
       "pypi": "https://pypi.org/project/panda-research-tools/",
-      "pypi_version": "0.2.0",
+      "pypi_version": "0.2.2",
       "registry": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.pandadad0214/panda-research-tools",
       "listings": {
         "glama": "https://glama.ai/mcp/servers/pandadad0214/panda-research-tools",
@@ -119,12 +119,12 @@
     {
       "id": "panda-public-funding-tools",
       "name": "Panda Public Funding Tools",
-      "tool_count": 10,
+      "tool_count": 12,
       "description": "10 public-funding tools: grants, contracts, SAM.gov bids, SBIR/STTR, SEC financials, clinical trials, Federal Register, recalls, VIN decode and EU tenders.",
       "repo": "https://github.com/pandadad0214/panda-public-funding-tools",
       "homepage": "https://pandadad0214.github.io/panda-federation-tools/",
       "pypi": "https://pypi.org/project/panda-public-funding-tools/",
-      "pypi_version": "0.2.0",
+      "pypi_version": "0.2.2",
       "registry": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.pandadad0214/panda-public-funding-tools",
       "listings": {
         "glama": "https://glama.ai/mcp/servers/pandadad0214/panda-public-funding-tools",
@@ -218,12 +218,12 @@
     {
       "id": "panda-leads-tools",
       "name": "Panda Leads Tools",
-      "tool_count": 15,
+      "tool_count": 16,
       "description": "15 public lead tools: NPI, podcasts, local businesses, hiring, enrichment, teams, trucking, IRS nonprofits, building permits, new Florida, Texas, New York and Colorado businesses, H-1B sponsors and French companies.",
       "repo": "https://github.com/pandadad0214/panda-leads-tools",
       "homepage": "https://pandadad0214.github.io/panda-federation-tools/",
       "pypi": "https://pypi.org/project/panda-leads-tools/",
-      "pypi_version": "0.2.0",
+      "pypi_version": "0.2.2",
       "registry": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.pandadad0214/panda-leads-tools",
       "listings": {
         "glama": "https://glama.ai/mcp/servers/pandadad0214/panda-leads-tools",
@@ -351,12 +351,12 @@
     {
       "id": "panda-web-security-tools",
       "name": "Panda Web Security Tools",
-      "tool_count": 9,
+      "tool_count": 10,
       "description": "8 site and email safety tools: SPF/DKIM/DMARC, AI/SEO audit, hidden-AI scanner, domain WHOIS/expiry, broken links, website change monitor, RSS feed monitor and Hacker News mention monitor.",
       "repo": "https://github.com/pandadad0214/panda-web-security-tools",
       "homepage": "https://pandadad0214.github.io/panda-federation-tools/",
       "pypi": "https://pypi.org/project/panda-web-security-tools/",
-      "pypi_version": "0.2.1",
+      "pypi_version": "0.2.2",
       "registry": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.pandadad0214/panda-web-security-tools",
       "listings": {
         "glama": "https://glama.ai/mcp/servers/pandadad0214/panda-web-security-tools",
@@ -435,12 +435,12 @@
     {
       "id": "panda-federation-tools",
       "name": "Panda Federation Tools (umbrella)",
-      "tool_count": 42,
-      "description": "Index package for all 42 public-data tools across the four focused servers. Prefer a focused server unless an older config still loads the umbrella.",
+      "tool_count": 48,
+      "description": "Index package for all 48 public-data tools across the four focused servers. Prefer a focused server unless an older config still loads the umbrella.",
       "repo": "https://github.com/pandadad0214/panda-federation-tools",
       "homepage": "https://pandadad0214.github.io/panda-federation-tools/",
       "pypi": "https://pypi.org/project/panda-federation-tools/",
-      "pypi_version": "1.9.1",
+      "pypi_version": "1.9.2",
       "registry": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.pandadad0214/panda-federation-tools",
       "listings": {
         "glama": "https://glama.ai/mcp/servers/pandadad0214/panda-federation-tools",
