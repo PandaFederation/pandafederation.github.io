@@ -126,7 +126,7 @@
     {
       "id": "panda-federation-tools",
       "name": "Panda Federation Tools (umbrella)",
-      "blurb": "Give Claude, Cursor or any MCP client 42 public-data tools on Apify: research, federal funding, leads, web security.",
+      "blurb": "Give Claude, Cursor or any MCP client 48 public-data tools on Apify: research, federal funding, leads, web security.",
       "repo": "https://github.com/pandadad0214/panda-federation-tools",
       "homepage": "https://pandadad0214.github.io/panda-federation-tools/",
       "pypi": "https://pypi.org/project/panda-federation-tools/",
