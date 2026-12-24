@@ -68,14 +68,14 @@
     <link href="https://github.com/pandadad0214/panda-web-security-tools/releases/tag/v0.2.1"/>
     <id>tag:pandafederation.com,2026:c4693fa5746c71d623b03e3bfc0b8cc1b29fecaf</id>
     <updated>2026-12-19T20:19:42Z</updated>
-    <summary>MCP server: 7 site and email safety tools - SPF/DKIM/DMARC, AI/SEO audit, prompt-injection scan, RSS monitor.</summary>
+    <summary>MCP server: 9 site, email and agent-safety tools - SPF/DKIM/DMARC, AI/SEO audit, prompt-injection scan, WHOIS, broken links, RSS/HN/News monitors.</summary>
   </entry>
   <entry>
     <title>panda-federation-tools v1.9.1</title>
     <link href="https://github.com/pandadad0214/panda-federation-tools/releases/tag/v1.9.1"/>
     <id>tag:pandafederation.com,2026:8ca2f368d9414181fae59d536120248eb9b0235c</id>
     <updated>2026-12-17T18:48:34Z</updated>
-    <summary>Give Claude, Cursor or any MCP client 40 public-data tools on Apify: research, public funding, leads, web security.</summary>
+    <summary>Give Claude, Cursor or any MCP client 42 public-data tools on Apify: research, public funding, leads, web security.</summary>
   </entry>
   <entry>
     <title>Panda Research MCP (hosted subset) 1.9.1 on the Official MCP Registry</title>
@@ -96,7 +96,7 @@
     <link href="https://github.com/pandadad0214/panda-federation-tools/releases/tag/v1.9.0"/>
     <id>tag:pandafederation.com,2026:8c3bf5b8c9eab2612a16f1d532c96331a6f06d53</id>
     <updated>2026-12-03T17:04:30Z</updated>
-    <summary>Give Claude, Cursor or any MCP client 40 public-data tools on Apify: research, public funding, leads, web security.</summary>
+    <summary>Give Claude, Cursor or any MCP client 42 public-data tools on Apify: research, public funding, leads, web security.</summary>
   </entry>
   <entry>
     <title>Panda Research MCP (hosted subset) 1.9.0 on the Official MCP Registry</title>
@@ -117,7 +117,7 @@
     <link href="https://github.com/pandadad0214/panda-federation-tools/releases/tag/v1.8.1"/>
     <id>tag:pandafederation.com,2026:b163e4f0fcf5d74639887badf96fe05d98992170</id>
     <updated>2026-11-19T03:33:02Z</updated>
-    <summary>Give Claude, Cursor or any MCP client 40 public-data tools on Apify: research, public funding, leads, web security.</summary>
+    <summary>Give Claude, Cursor or any MCP client 42 public-data tools on Apify: research, public funding, leads, web security.</summary>
   </entry>
   <entry>
     <title>Panda Research MCP (hosted subset) 1.8.1 on the Official MCP Registry</title>
@@ -187,7 +187,7 @@
     <link href="https://github.com/pandadad0214/panda-web-security-tools/releases/tag/v0.2.0"/>
     <id>tag:pandafederation.com,2026:58a9b893333ab26c20800a60b980a10e06f3f98b</id>
     <updated>2026-11-10T15:54:25Z</updated>
-    <summary>MCP server: 7 site and email safety tools - SPF/DKIM/DMARC, AI/SEO audit, prompt-injection scan, RSS monitor.</summary>
+    <summary>MCP server: 9 site, email and agent-safety tools - SPF/DKIM/DMARC, AI/SEO audit, prompt-injection scan, WHOIS, broken links, RSS/HN/News monitors.</summary>
   </entry>
   <entry>
     <title>panda-research-tools v0.2.0</title>
@@ -215,7 +215,7 @@
     <link href="https://github.com/pandadad0214/panda-federation-tools/releases/tag/v1.8.0"/>
     <id>tag:pandafederation.com,2026:08f0c08e4944f1f4f4ac899deafe41f3e1a0ccc3</id>
     <updated>2026-11-10T15:51:33Z</updated>
-    <summary>Give Claude, Cursor or any MCP client 40 public-data tools on Apify: research, public funding, leads, web security.</summary>
+    <summary>Give Claude, Cursor or any MCP client 42 public-data tools on Apify: research, public funding, leads, web security.</summary>
   </entry>
   <entry>
     <title>Panda Research MCP (hosted subset) 1.8.0 on the Official MCP Registry</title>
@@ -236,7 +236,7 @@
     <link href="https://github.com/pandadad0214/panda-web-security-tools/releases/tag/v0.1.0"/>
     <id>tag:pandafederation.com,2026:b0841f0c4a9cc7d65e466e251e27b511b9702ac1</id>
     <updated>2026-11-09T21:14:39Z</updated>
-    <summary>MCP server: 7 site and email safety tools - SPF/DKIM/DMARC, AI/SEO audit, prompt-injection scan, RSS monitor.</summary>
+    <summary>MCP server: 9 site, email and agent-safety tools - SPF/DKIM/DMARC, AI/SEO audit, prompt-injection scan, WHOIS, broken links, RSS/HN/News monitors.</summary>
   </entry>
   <entry>
     <title>panda-leads-tools v0.1.0</title>
@@ -299,7 +299,7 @@
     <link href="https://github.com/pandadad0214/panda-federation-tools/releases/tag/v1.7.0"/>
     <id>tag:pandafederation.com,2026:e0eb594228b8033cf8c6a6873fc8d976d1a9423f</id>
     <updated>2026-11-09T01:27:55Z</updated>
-    <summary>Give Claude, Cursor or any MCP client 40 public-data tools on Apify: research, public funding, leads, web security.</summary>
+    <summary>Give Claude, Cursor or any MCP client 42 public-data tools on Apify: research, public funding, leads, web security.</summary>
   </entry>
   <entry>
     <title>Panda Research MCP (hosted subset) 1.7.0 on the Official MCP Registry</title>
@@ -334,7 +334,7 @@
     <link href="https://github.com/pandadad0214/panda-federation-tools/releases/tag/v1.6.0"/>
     <id>tag:pandafederation.com,2026:48e17bf9b1fedd40dd0370dd30e057195b34c7ad</id>
     <updated>2026-11-08T01:25:20Z</updated>
-    <summary>Give Claude, Cursor or any MCP client 40 public-data tools on Apify: research, public funding, leads, web security.</summary>
+    <summary>Give Claude, Cursor or any MCP client 42 public-data tools on Apify: research, public funding, leads, web security.</summary>
   </entry>
   <entry>
     <title>Panda Research MCP (hosted subset) 1.6.0 on the Official MCP Registry</title>
