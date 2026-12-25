@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<!-- csp --><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-5gaZn2DaI0mB6fT8MvKq2aIiAEVS2qWKkRTekgP07Js=' 'sha256-rYft6buOAgxcAj3d3MBz1x0P39+DqI3/7J7obnK95Y0=' https://static.cloudflareinsights.com https://www.clarity.ms https://*.clarity.ms https://cdn.jsdelivr.net https://analytics.ahrefs.com https://dns.google https://cloudflare-dns.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://forms.pandafederation.com https://cloudflareinsights.com https://*.cloudflareinsights.com https://*.clarity.ms https://c.bing.com https://analytics.ahrefs.com; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self' https://forms.pandafederation.com; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin"><!-- /csp -->
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "zr58ipl6uu");
+</script>
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "vzm66w3x8q");
+</script>
+<script src="https://analytics.ahrefs.com/analytics.js" data-key="2PdusYbgwQJCtCe3k2KI1Q" async></script>
+<title>Free SPF, DKIM &amp; DMARC Checker (Live DNS + Linter) · Panda Federation</title>
+<meta name="description" content="Free live SPF, DKIM, DMARC, MX, MTA-STS & TLS-RPT checker in your browser. Counts recursive SPF lookups, grades security A+–F, and generates DNS fixes.">
+<link rel="canonical" href="https://pandafederation.com/tools/email-security-checker/">
+<meta name="theme-color" content="#0f1420">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Panda Federation">
+<meta property="og:title" content="Free SPF, DKIM &amp; DMARC Checker (Live DNS + Linter) · Panda Federation">
+<meta property="og:description" content="Free live SPF, DKIM, DMARC, MX, MTA-STS & TLS-RPT checker in your browser. Counts recursive SPF lookups, grades security A+–F, and generates DNS fixes.">
+<meta property="og:url" content="https://pandafederation.com/tools/email-security-checker/">
+<meta property="og:image" content="https://pandafederation.com/assets/og.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Free SPF, DKIM &amp; DMARC Email Security Checker · Panda Federation">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@PandaFedHQ">
+<meta name="twitter:title" content="Free SPF, DKIM &amp; DMARC Checker (Live DNS + Linter) · Panda Federation">
+<meta name="twitter:description" content="Free live SPF, DKIM, DMARC, MX, MTA-STS & TLS-RPT checker in your browser. Counts recursive SPF lookups, grades security A+–F, and generates DNS fixes.">
+<meta name="twitter:image" content="https://pandafederation.com/assets/og.png">
+<link rel="icon" type="image/png" href="../../assets/favicon.png">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../../css/site.css">
+<style>
+.esc-wrap { display: grid; gap: 18px; margin-top: 16px; }
+.esc-tabs { display: flex; gap: 8px; flex-wrap: wrap; }
+.esc-tab { background: var(--panel); border: 1px solid var(--line); color: var(--sub); padding: 9px 16px; border-radius: 999px; font-weight: 700; font-size: 14px; cursor: pointer; }
+.esc-tab.active { background: #223047; color: var(--accent); border-color: var(--accent-dim); }
+.esc-panel { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px; }
+.esc-form-row { display: flex; flex-wrap: wrap; gap: 10px; align-items: stretch; }
+.esc-input { flex: 1 1 260px; background: var(--bg); border: 1px solid var(--line); color: var(--head); padding: 11px 14px; border-radius: 10px; font-size: 15px; font-family: inherit; }
+.esc-input:focus { outline: 2px solid var(--accent); border-color: var(--accent); }
+.esc-input-sm { flex: 1 1 220px; font-size: 13.5px; padding: 9px 12px; }
+.esc-btn { background: var(--accent); color: #0a1410; border: 0; padding: 11px 20px; border-radius: 10px; font-weight: 800; font-size: 14.5px; cursor: pointer; }
+.esc-btn:hover { filter: brightness(1.06); }
+.esc-btn-sec { background: transparent; border: 1px solid var(--line); color: var(--text); padding: 8px 13px; border-radius: 8px; font-weight: 600; font-size: 13.5px; cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; }
+.esc-btn-sec:hover { border-color: var(--accent); color: var(--accent); text-decoration: none; }
+.esc-btn-sm { background: #223047; border: 1px solid var(--line); color: var(--accent); padding: 4px 10px; border-radius: 6px; font-size: 12.5px; font-weight: 600; cursor: pointer; }
+.esc-btn-sm:hover { border-color: var(--accent); }
+.esc-samples { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 12px; font-size: 13px; color: var(--muted); }
+.esc-chip { background: var(--bg); border: 1px solid var(--line); color: var(--sub); padding: 5px 11px; border-radius: 999px; font-size: 12.5px; font-weight: 600; cursor: pointer; }
+.esc-chip:hover { border-color: var(--accent); color: var(--accent); }
+.esc-status { margin-top: 12px; font-size: 14px; color: var(--sub); min-height: 20px; }
+.esc-status-ok { color: var(--accent); }
+.esc-status-err { color: var(--fix); }
+.esc-summary { display: flex; flex-wrap: wrap; gap: 18px; align-items: center; background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px; margin-bottom: 16px; }
+.esc-grade-box { min-width: 108px; text-align: center; padding: 14px 16px; border-radius: 12px; border: 2px solid var(--line); background: var(--bg); }
+.esc-grade-good { border-color: var(--ok); }
+.esc-grade-warn { border-color: var(--check); }
+.esc-grade-bad { border-color: var(--fix); }
+.esc-grade-letter { font-size: 36px; font-weight: 900; line-height: 1.05; color: var(--head); }
+.esc-grade-score { font-size: 13px; color: var(--muted); margin-top: 4px; font-weight: 700; }
+.esc-summary-meta { flex: 1 1 280px; }
+.esc-summary-meta h2 { margin: 0 0 4px; font-size: 22px; }
+.esc-rubric { display: flex; flex-wrap: wrap; gap: 12px; margin: 10px 0; font-size: 13.5px; color: var(--sub); }
+.esc-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+.esc-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); gap: 16px; }
+.esc-card { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px; display: flex; flex-direction: column; gap: 10px; }
+.esc-card-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+.esc-card-head h3 { margin: 0; font-size: 17px; }
+.esc-badge { display: inline-block; padding: 3px 9px; border-radius: 999px; font-size: 11.5px; font-weight: 800; letter-spacing: .04em; text-transform: uppercase; }
+.esc-badge-pass { background: rgba(34,197,94,.16); color: #4ade80; border: 1px solid rgba(34,197,94,.35); }
+.esc-badge-warn { background: rgba(245,158,11,.16); color: #fbbf24; border: 1px solid rgba(245,158,11,.35); }
+.esc-badge-fail { background: rgba(239,68,68,.16); color: #f87171; border: 1px solid rgba(239,68,68,.35); }
+.esc-badge-info { background: rgba(125,211,168,.12); color: var(--sub); border: 1px solid var(--line); }
+.esc-code { background: var(--bg); border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; font-size: 12.5px; overflow-x: auto; white-space: pre-wrap; word-break: break-all; margin: 0; color: var(--text); }
+.esc-code-sm { font-size: 11.5px; max-height: 92px; overflow-y: auto; }
+.esc-issues { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; font-size: 13.5px; }
+.esc-issues li { display: flex; align-items: flex-start; gap: 8px; }
+.esc-kv { margin: 0; font-size: 14px; color: var(--sub); }
+.esc-tag-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+.esc-tag-grid > div { background: var(--bg); border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px; display: flex; flex-direction: column; font-size: 13px; }
+.esc-details { font-size: 13px; }
+.esc-details summary { cursor: pointer; color: var(--accent); font-weight: 600; }
+.esc-tree-node { margin-top: 8px; padding-left: 10px; border-left: 2px solid var(--line); }
+.esc-tree-rec { margin-top: 3px; font-size: 11.5px; color: var(--muted); word-break: break-all; }
+.esc-dkim-list { display: grid; gap: 10px; }
+.esc-dkim-top { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; justify-content: space-between; margin-bottom: 4px; font-size: 13px; }
+.esc-mx-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 4px; font-size: 13px; }
+.esc-transport-row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; font-size: 12.5px; word-break: break-all; }
+.esc-fixes { margin-top: 16px; }
+.esc-fix-item { background: var(--bg); border: 1px solid var(--line); border-radius: 10px; padding: 12px; display: grid; gap: 6px; }
+.esc-fix-head { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; }
+.esc-muted { color: var(--muted); }
+.esc-sm { font-size: 12.5px; margin: 0; }
+.esc-textarea { width: 100%; min-height: 96px; background: var(--bg); border: 1px solid var(--line); color: var(--head); padding: 12px; border-radius: 10px; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13px; resize: vertical; }
+.esc-cta { background: linear-gradient(135deg, rgba(125,211,168,.10), rgba(26,34,51,.95)); border: 1px solid var(--accent-dim); border-radius: var(--radius); padding: 20px; display: grid; gap: 12px; }
+.esc-table-wrap { overflow-x: auto; }
+.esc-table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+.esc-table th, .esc-table td { text-align: left; padding: 9px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+.esc-table th { color: var(--head); font-weight: 700; }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://pandafederation.com/#org",
+      "name": "Panda Federation",
+      "url": "https://pandafederation.com/",
+      "logo": "https://pandafederation.com/assets/logo.png",
+      "sameAs": [
+        "https://github.com/pandadad0214",
+        "https://x.com/PandaFedHQ",
+        "https://apify.com/pandadad0214"
+      ]
+    },
+    {
+      "@type": "WebApplication",
+      "url": "https://pandafederation.com/tools/email-security-checker/",
+      "name": "Free SPF, DKIM & DMARC Email Security Checker",
+      "description": "Free live SPF, DKIM, DMARC, MX, MTA-STS & TLS-RPT checker in your browser. Counts recursive SPF lookups, grades security A+–F, and generates DNS fixes.",
+      "applicationCategory": "SecurityApplication",
+      "operatingSystem": "Any (web browser)",
+      "browserRequirements": "Requires JavaScript",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "publisher": {
+        "@id": "https://pandafederation.com/#org"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://pandafederation.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Free Tools",
+          "item": "https://pandafederation.com/tools/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "SPF, DKIM & DMARC Checker",
+          "item": "https://pandafederation.com/tools/email-security-checker/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What does the RFC 7208 10-DNS-lookup limit mean for SPF?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "RFC 7208 section 4.6.4 limits SPF evaluation to at most 10 DNS-querying mechanisms (include, a, mx, ptr, exists, and redirect=) across the entire recursive include tree. Exceeding 10 lookups causes an SPF permerror, which makes SPF fail for legitimate mail. Mechanisms ip4, ip6, all, and exp do not count toward the 10-lookup limit."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why did my domain pass SPF and DMARC but show no DKIM selector?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "DNS does not allow listing all DKIM selectors on a domain. This tool probes 14 common selectors (google, selector1, selector2, default, k1, s1, s2, dkim, mail, mandrill, resend, pm, fm1, zoho) in parallel. If your email provider uses a custom selector name, enter it in the optional custom selector box (you can find it in the s= tag of a DKIM-Signature email header)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should my DMARC policy be p=none, p=quarantine, or p=reject?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Start with p=none plus a rua=mailto: reporting address for 1–2 weeks to verify every legitimate sender passes SPF or DKIM alignment. Once reports are clean, move to p=quarantine (sends spoofed mail to spam) and finally p=reject (strictest spoofing protection)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does this tool store my domain queries or send test emails?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Live lookups run directly from your browser to public DNS-over-HTTPS resolvers (dns.google with cloudflare-dns.com fallback), and the Offline Record Linter runs 100% locally with zero network requests. Panda Federation never receives or logs your domain queries and never sends emails."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<!-- agent-discovery -->
+<link rel="alternate" type="text/plain" href="../../llms.txt" title="llms.txt">
+<link rel="describedby" href="../../llms.txt">
+<link rel="alternate" type="text/markdown" href="index.md">
+<link rel="ai-catalog" href="../../.well-known/ai-catalog.json" type="application/ai-catalog+json">
+<link rel="ard" href="../../.well-known/ard.json" type="application/json">
+<!-- /agent-discovery -->
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav">
+  <div class="nav-inner">
+    <a class="brand" href="/"><img src="../../assets/logo.png" width="36" height="36" alt="">Panda Federation</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-label="Open menu">Menu</button>
+    <nav class="tabs" aria-label="Primary"><a href="/">Home</a><a href="../../mcp.html">MCP Servers</a><a href="../../apify.html">Apify Tools</a><a href="../../apps.html">Apps &amp; Repos</a><a href="../../services.html">Services</a><a href="../../data-broker-removal/">Data Broker Removal</a><a href="../../agensi.html">Agensi Skills</a><a href="../../digest/">Weekly Digest</a><a href="../../whats-new/">What&#39;s New</a><a href="../../about.html">About</a></nav>
+  </div>
+</header>
+<main id="main" class="wrap">
+  <p class="kicker">Free Email Security Tool · Live DNS-over-HTTPS + Offline Linter</p>
+  <h1>Free SPF, DKIM &amp; DMARC Checker</h1>
+  <p class="lead">Audit any domain's live <strong>SPF</strong> (with recursive RFC 7208 lookup counting), <strong>DMARC</strong>, <strong>DKIM</strong> selectors, <strong>MX</strong> mail provider, <strong>MTA-STS</strong>, and <strong>TLS-RPT</strong> records right in your browser — or lint raw TXT records completely offline.</p>
+  <p class="note"><strong>What this tool is (and is not):</strong> a 100% free, no-signup browser DNS checker and offline record linter that queries public DNS-over-HTTPS directly from your browser. It does <strong>not</strong> send test emails, access mailboxes, store your domain queries on our servers, or run bulk audits of hundreds of domains. For bulk CSV/Excel audits, API runs, or AI-agent MCP workflows, see the <a href="#bulk-api">Apify Actor &amp; GitHub MCP server</a> below.</p>
+
+  <div class="esc-wrap">
+    <div class="esc-tabs" role="tablist" aria-label="Checker mode">
+      <button id="tab-live" class="esc-tab active" type="button" role="tab" aria-selected="true" aria-controls="panel-live">Live Domain Check (DNS)</button>
+      <button id="tab-linter" class="esc-tab" type="button" role="tab" aria-selected="false" aria-controls="panel-linter">Offline Record Linter (Zero Network)</button>
+    </div>
+
+    <section id="panel-live" class="esc-panel" role="tabpanel" aria-labelledby="tab-live">
+      <form id="esc-form" novalidate>
+        <div class="esc-form-row">
+          <label class="skip" for="esc-domain">Domain or email address</label>
+          <input id="esc-domain" class="esc-input" type="text" placeholder="Enter a domain or email (e.g. pandafederation.com or user@stripe.com)" autocomplete="off" spellcheck="false">
+          <label class="skip" for="esc-selectors">Optional custom DKIM selectors</label>
+          <input id="esc-selectors" class="esc-input esc-input-sm" type="text" placeholder="Optional custom DKIM selectors (comma-separated)" autocomplete="off" spellcheck="false">
+          <button class="esc-btn" type="submit">Check Domain</button>
+        </div>
+      </form>
+      <div class="esc-samples">
+        <span>Try a live sample:</span>
+        <button type="button" class="esc-chip" data-sample-domain="pandafederation.com">pandafederation.com</button>
+        <button type="button" class="esc-chip" data-sample-domain="github.com">github.com</button>
+        <button type="button" class="esc-chip" data-sample-domain="stripe.com">stripe.com</button>
+        <button type="button" class="esc-chip" data-sample-domain="cloudflare.com">cloudflare.com</button>
+      </div>
+      <div id="esc-status" class="esc-status" role="status" aria-live="polite"></div>
+    </section>
+
+    <section id="panel-linter" class="esc-panel" role="tabpanel" aria-labelledby="tab-linter" hidden>
+      <p style="margin:0 0 10px">Paste any raw <code>v=spf1</code>, <code>v=DMARC1;</code>, or <code>v=DKIM1;</code> TXT record to validate syntax, tags, qualifiers, and key strength 100% offline with zero network calls.</p>
+      <label class="skip" for="linter-input">Raw SPF, DMARC, or DKIM TXT record</label>
+      <textarea id="linter-input" class="esc-textarea" placeholder="v=spf1 include:_spf.google.com ~all&#10;or&#10;v=DMARC1; p=reject; rua=mailto:dmarc@example.com; pct=100"></textarea>
+      <div class="esc-samples" style="margin-top:10px">
+        <button id="linter-run" class="esc-btn" type="button">Lint Record Offline</button>
+        <button type="button" class="esc-chip" data-sample-record="v=spf1 include:_spf.google.com ptr +all">Broken SPF (+all &amp; ptr)</button>
+        <button type="button" class="esc-chip" data-sample-record="v=DMARC1; p=none; pct=50">Weak DMARC (p=none, pct=50)</button>
+        <button type="button" class="esc-chip" data-sample-record="v=DKIM1; k=rsa; p=">Revoked DKIM (empty p=)</button>
+      </div>
+      <div id="linter-output" style="margin-top:14px"></div>
+    </section>
+
+    <div id="esc-results" hidden></div>
+
+    <section id="bulk-api" class="esc-cta">
+      <h2 style="margin:0">Need bulk domain audits (100s–10,000s of domains), Excel/CSV, or MCP access?</h2>
+      <p style="margin:0">This free browser tool checks one domain at a time. For bulk prospect lists, client portfolios, scheduled deliverability monitoring, BIMI checks, and Excel/CSV exports, use Panda Federation's public <strong>SPF, DKIM &amp; DMARC Checker</strong> Apify Actor or our open-source <strong>Panda Web Security Tools</strong> MCP server. Transparent pay-per-event pricing on Apify: <strong>$0.002 per domain checked</strong> on the free Apify plan (down to $0.0014 on paid Apify plans) + $0.00005 Actor start; unresolvable domains are free.</p>
+      <div class="esc-actions">
+        <a class="esc-btn" href="https://apify.com/pandadad0214/email-domain-security-checker" target="_blank" rel="noopener">Run Bulk Checker on Apify Store</a>
+        <a class="esc-btn-sec" href="https://github.com/pandadad0214/panda-web-security-tools" target="_blank" rel="noopener">MCP Server on GitHub</a>
+        <a class="esc-btn-sec" href="../../apify.html">Browse all Apify Tools</a>
+      </div>
+      <pre class="esc-code">curl -X POST "https://api.apify.com/v2/acts/pandadad0214~email-domain-security-checker/run-sync-get-dataset-items?token=YOUR_APIFY_TOKEN"   -H "Content-Type: application/json"   -d '{"domains": ["pandafederation.com", "github.com", "stripe.com"]}'</pre>
+    </section>
+
+    <article class="card">
+      <h2>Email Authentication Quick Reference</h2>
+      <div class="esc-table-wrap">
+        <table class="esc-table">
+          <thead>
+            <tr>
+              <th>Standard</th>
+              <th>DNS Host</th>
+              <th>Key Setting / Rule</th>
+              <th>What It Does</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>SPF</strong> (RFC 7208)</td>
+              <td><code>@</code> (root domain TXT)</td>
+              <td><code>-all</code> (hardfail) / <code>~all</code> (softfail) · Max <strong>10 DNS lookups</strong></td>
+              <td>Lists authorized sending IPs &amp; providers. Multiple SPF records or &gt;10 recursive lookups cause a <code>permerror</code>; <code>+all</code> lets anyone spoof you.</td>
+            </tr>
+            <tr>
+              <td><strong>DMARC</strong> (RFC 7489)</td>
+              <td><code>_dmarc.domain.com</code></td>
+              <td><code>p=none</code> → <code>p=quarantine</code> → <code>p=reject</code> + <code>rua=mailto:</code></td>
+              <td>Tells receiving servers how to handle mail that fails SPF &amp; DKIM alignment, and where to send daily XML aggregate reports.</td>
+            </tr>
+            <tr>
+              <td><strong>DKIM</strong> (RFC 6376)</td>
+              <td><code>selector._domainkey.domain.com</code></td>
+              <td>2048-bit RSA or Ed25519 public key (<code>p=</code>)</td>
+              <td>Cryptographically signs outgoing emails so receivers can verify the message was not forged or altered in transit. Empty <code>p=</code> revokes a key.</td>
+            </tr>
+            <tr>
+              <td><strong>MTA-STS &amp; TLS-RPT</strong></td>
+              <td><code>_mta-sts</code> &amp; <code>_smtp._tls</code></td>
+              <td><code>v=STSv1</code> / <code>v=TLSRPTv1</code></td>
+              <td>Enforces encrypted TLS delivery between mail servers and reports TLS negotiation failures.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2 style="margin-top:24px">Frequently Asked Questions</h2>
+      <h3>What does the RFC 7208 10-DNS-lookup limit mean for SPF?</h3>
+      <p>RFC 7208 §4.6.4 limits SPF evaluation to at most 10 DNS-querying mechanisms (<code>include</code>, <code>a</code>, <code>mx</code>, <code>ptr</code>, <code>exists</code>, and <code>redirect=</code>) across the entire recursive include tree. Exceeding 10 lookups causes an SPF <code>permerror</code>, which makes SPF fail even for legitimate mail. Mechanisms <code>ip4</code>, <code>ip6</code>, <code>all</code>, and <code>exp</code> do not count toward the 10-lookup limit.</p>
+      <h3>Why did my domain pass SPF and DMARC but show no DKIM selector?</h3>
+      <p>DNS does not allow enumerating all DKIM selectors on a domain. This tool probes 14 common selectors (<code>google</code>, <code>selector1</code>, <code>selector2</code>, <code>default</code>, <code>k1</code>, <code>s1</code>, <code>s2</code>, <code>dkim</code>, <code>mail</code>, <code>mandrill</code>, <code>resend</code>, <code>pm</code>, <code>fm1</code>, <code>zoho</code>) in parallel. If your provider uses a custom selector name, enter it in the optional custom selector input above (you can find it in the <code>s=</code> tag of a <code>DKIM-Signature</code> email header).</p>
+      <h3>Should my DMARC policy be <code>p=none</code>, <code>p=quarantine</code>, or <code>p=reject</code>?</h3>
+      <p>Start with <code>p=none</code> plus a <code>rua=mailto:</code> reporting address for 1–2 weeks to verify every legitimate sender passes SPF or DKIM alignment. Once reports are clean, upgrade to <code>p=quarantine</code> (sends spoofed mail to spam) and finally <code>p=reject</code> (strictest spoofing protection).</p>
+      <h3>Does this tool store my domain queries or send test emails?</h3>
+      <p>No. Live lookups run directly from your browser to public DNS-over-HTTPS resolvers (<code>dns.google</code> with <code>cloudflare-dns.com</code> fallback), and the Offline Record Linter runs 100% locally with zero network requests. Panda Federation never receives or logs your domain queries and never sends emails.</p>
+    </article>
+  </div>
+
+  <p class="note" style="margin-top:20px"><strong>More free Panda Federation tools:</strong> <a href="../">All free tools</a> · <a href="../h1b-visa-sponsors/">H-1B LCA Sponsor Explorer</a> · <a href="../vin-recall-lookup/">VIN Decoder &amp; NHTSA Recall Lookup</a> · <a href="../us-federal-grants/">US Federal Grants Tracker</a> · <a href="../us-product-recalls/">US Product Recall Lookup</a> · <a href="../hts-tariff-lookup/">US HTS Tariff Lookup</a> · <a href="../intl-public-tenders/">International Public Tenders</a> · <a href="../dataset-merge-dedupe/">CSV &amp; JSON Merge/Dedupe</a> · <a href="../hidden-ai-scanner/">Hidden AI Injection Scanner</a></p>
+  <p class="note" style="margin-top:12px">Built by Panda Federation · Live DNS via DNS-over-HTTPS (Google Public DNS &amp; Cloudflare 1.1.1.1) · Updated <time datetime="2026-12-25">December 25, 2026</time>.</p>
+</main>
+<footer class="site">
+  <div class="foot-inner">
+    <div>
+      <strong>Panda Federation</strong><br>
+      Built slow. Built steady. Built sovereign.
+    </div>
+    <div>
+      <a href="https://github.com/pandadad0214">GitHub</a> ·
+      <a href="https://x.com/PandaFedHQ">Follow on X: @PandaFedHQ</a> ·
+      <a href="https://apify.com/pandadad0214">Apify Store</a> ·
+      <a href="https://shop.pandafederation.com/">Shop</a> ·
+      <a href="../../whats-new/">What&#39;s New</a> ·
+      <a href="../../feed.xml">Atom feed</a> ·
+      <a href="../../llms.txt">llms.txt</a> ·
+      <a href="../../pricing.html">Pricing</a> ·
+      <a href="../../books.html">Books</a> ·
+      <a href="../../about.html">About</a> ·
+      <a href="../../contact.html">Contact</a> ·
+      <a href="../../refunds.html">Refunds</a> ·
+      <a href="../../privacy.html">Privacy</a> ·
+      <a href="../../terms.html">Terms</a> ·
+      <a href="../../llms-full.txt">llms-full.txt</a> ·
+      <a href="../../quiet-file-team/llms.txt">Quiet File Team llms.txt</a> ·
+      <a href="../../quiet-file-team-mcp/llms.txt">Quiet File Team MCP llms.txt</a> ·
+      <a href="../../data-broker-removal/llms.txt">Data broker removal llms.txt</a> ·
+      <a href="../../data-broker-removal/guide.md">Data broker guide (Markdown)</a>
+    </div>
+    <p class="foot-copy">© 2026 Panda Federation, LLC · A sovereign AI &amp; automation collective · <a href="mailto:support@pandafederation.com">support@pandafederation.com</a></p>
+  </div>
+  
+<!-- machine-copies -->
+    <div class="machine-copies"><span>Markdown &amp; agent copies:</span> <a href="../../about.md">about.md</a> · <a href="../../agensi.md">agensi.md</a> · <a href="../../apify.md">apify.md</a> · <a href="../../apps.md">apps.md</a> · <a href="../../books.md">books.md</a> · <a href="../../contact.md">contact.md</a> · <a href="../../data-broker-removal/guide.md">data-broker-removal/guide.md</a> · <a href="../../data-broker-removal/index.md">data-broker-removal/index.md</a> · <a href="../../data-broker-removal/state-law-map.md">data-broker-removal/state-law-map.md</a> · <a href="../../digest/001-2026-11-12/index.md">digest/001-2026-11-12/index.md</a> · <a href="../../digest/index.md">digest/index.md</a> · <a href="../../index.md">index.md</a> · <a href="../../mcp.md">mcp.md</a> · <a href="../../pricing.md">pricing.md</a> · <a href="../../privacy.md">privacy.md</a> · <a href="../../quiet-file-team-mcp/index.md">quiet-file-team-mcp/index.md</a> · <a href="../../quiet-file-team/index.md">quiet-file-team/index.md</a> · <a href="../../refunds.md">refunds.md</a> · <a href="../../services.md">services.md</a> · <a href="../../terms.md">terms.md</a> · <a href="../../tools/dataset-merge-dedupe/index.md">tools/dataset-merge-dedupe/index.md</a> · <a href="../../tools/email-security-checker/index.md">tools/email-security-checker/index.md</a> · <a href="../../tools/h1b-visa-sponsors/index.md">tools/h1b-visa-sponsors/index.md</a> · <a href="../../tools/hidden-ai-scanner/index.md">tools/hidden-ai-scanner/index.md</a> · <a href="../../tools/hts-tariff-lookup/index.md">tools/hts-tariff-lookup/index.md</a> · <a href="../../tools/index.md">tools/index.md</a> · <a href="../../tools/intl-public-tenders/index.md">tools/intl-public-tenders/index.md</a> · <a href="../../tools/us-federal-grants/index.md">tools/us-federal-grants/index.md</a> · <a href="../../tools/us-product-recalls/index.md">tools/us-product-recalls/index.md</a> · <a href="../../tools/vin-recall-lookup/index.md">tools/vin-recall-lookup/index.md</a> · <a href="../../whats-new/index.md">whats-new/index.md</a> · <a href="../../data-broker-removal/webmcp-catalog.json">data-broker-removal/webmcp-catalog.json</a> · <a href="../../quiet-file-team-mcp/webmcp-catalog.json">quiet-file-team-mcp/webmcp-catalog.json</a> · <a href="../../quiet-file-team/webmcp-catalog.json">quiet-file-team/webmcp-catalog.json</a> · <a href="../../webmcp-catalog.json">webmcp-catalog.json</a> · <a href="../../.well-known/webmcp.json">.well-known/webmcp.json</a> · <a href="../../data-broker-removal/optout-sites.json">data-broker-removal/optout-sites.json</a></div>
+    <!-- /machine-copies -->
+  </footer>
+<script src="../../js/nav.js" defer></script>
+<script src="app.js" defer></script>
+<script src="../../js/panda-webmcp.js" defer data-webmcp-catalog="../../webmcp-catalog.json" data-webmcp-scope="site"></script>
+<!-- cf-beacon --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "4c08ba2f90764497865713996270e0e5"}'></script><!-- /cf-beacon -->
+</body>
+</html>

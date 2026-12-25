@@ -6,7 +6,7 @@ Free browser tools · No ads, no sign-up
 
 # Free Panda Federation Browser Tools
 
-Eight free tools that run right in your browser or read official public data: US tariff and duty rates, CSV and JSON cleanup, hidden AI text checks, international public tenders, US product recalls, US federal grants & SBIR/STTR deadlines, VIN decoding with NHTSA vehicle safety recalls, and H-1B LCA visa sponsors and wages. Pick a tool below to open it.
+Nine free tools that run right in your browser or read official public data: US tariff and duty rates, CSV and JSON cleanup, hidden AI text checks, international public tenders, US product recalls, US federal grants & SBIR/STTR deadlines, VIN decoding with NHTSA vehicle safety recalls, H-1B LCA visa sponsors and wages, and live SPF, DKIM & DMARC email security checks. Pick a tool below to open it.
 
 **What these are (and are not):** 100% free browser utilities and official public-data snapshots with no ads or signup. Client-side tools never upload your files; public-data explorers are not legal, customs, or medical advice. For bulk or scheduled API runs, each page links its pay-per-event Apify Actor with live rates.
 
@@ -65,5 +65,12 @@ Free tool · Official DOL OFLC
 
 Search the 1,500 employers with the most certified H-1B, H-1B1, and E-3 Labor Condition Applications in the official DOL FY2026 Q4 disclosure file by employer, worksite state, occupation, visa class, or median offered wage.
 [Open H-1B explorer](h1b-visa-sponsors/) [H-1B JSON](h1b-visa-sponsors/h1b-data.json)
+
+Free tool · Live DNS-over-HTTPS
+
+### SPF, DKIM & DMARC Email Security Checker
+
+Audit any domain's live SPF (recursive RFC 7208 lookup count), DMARC, DKIM selectors, MX mail provider, MTA-STS, and TLS-RPT records in your browser, with A+–F grading, copy-paste DNS fixes, and an offline linter.
+[Open email checker](email-security-checker/) [Bulk Apify Actor](https://apify.com/pandadad0214/email-domain-security-checker)
 
 Need bulk lookups, scheduled runs, or API access? See our [Apify tools](../apify.html) and [MCP servers](../mcp.html). Built by Panda Federation · Updated December 21, 2026.

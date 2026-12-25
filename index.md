@@ -71,6 +71,13 @@ Free tool · Official DOL OFLC
 Search the 1,500 employers with the most certified H-1B, H-1B1, and E-3 Labor Condition Applications in the official DOL FY2026 Q4 disclosure file by employer, worksite state, occupation, visa class, or median offered wage.
 [Open H-1B explorer](tools/h1b-visa-sponsors/) [H-1B JSON](tools/h1b-visa-sponsors/h1b-data.json)
 
+Free tool · Live DNS-over-HTTPS
+
+### SPF, DKIM & DMARC Email Security Checker
+
+Audit any domain's live SPF (recursive RFC 7208 lookup count), DMARC, DKIM selectors, MX mail provider, MTA-STS, and TLS-RPT records in your browser, with A+–F grading, copy-paste DNS fixes, and an offline linter.
+[Open email checker](tools/email-security-checker/) [Bulk Apify Actor](https://apify.com/pandadad0214/email-domain-security-checker)
+
 Free guide
 
 ### Data broker removal guide + state law map

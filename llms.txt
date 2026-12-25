@@ -103,6 +103,7 @@ More: https://pandafederation.com/apps.html. Quiet File Team plain-text notes: h
 - Free US Federal Grants & SBIR/STTR Deadline Tracker (805 open official Grants.gov opportunities, no ads): https://pandafederation.com/tools/us-federal-grants/ — open JSON snapshot: https://pandafederation.com/tools/us-federal-grants/grants-data.json
 - Free VIN Decoder & NHTSA Safety Recall Lookup (client-side ISO 3779 VIN decoder & check digit + 1125 official NHTSA vehicle safety recall campaigns, no ads): https://pandafederation.com/tools/vin-recall-lookup/ — open JSON snapshot: https://pandafederation.com/tools/vin-recall-lookup/recalls-data.json
 - Free H-1B LCA Visa Sponsor & Wage Explorer (top 1500 employers by certified LCA cases in the official DOL OFLC FY2026 Q4 disclosure file, no ads): https://pandafederation.com/tools/h1b-visa-sponsors/ — open JSON snapshot: https://pandafederation.com/tools/h1b-visa-sponsors/h1b-data.json
+- Free SPF, DKIM & DMARC Email Security Checker (live browser DNS-over-HTTPS audit with recursive SPF lookup counter, A+–F score, DNS fix generator & offline linter, no ads): https://pandafederation.com/tools/email-security-checker/
 - Free data broker removal guide + US state law map (not legal advice): https://pandafederation.com/data-broker-removal/ — plain-text notes and JSON: https://pandafederation.com/data-broker-removal/llms.txt
 
 ## Updates
