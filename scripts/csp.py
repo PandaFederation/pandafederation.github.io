@@ -20,7 +20,7 @@ SOURCES = [
     ("img-src", "'self' data: https:"),
     ("connect-src", "'self' https://forms.pandafederation.com https://cloudflareinsights.com "
                     "https://*.cloudflareinsights.com https://*.clarity.ms https://c.bing.com "
-                    "https://analytics.ahrefs.com https://dns.google https://cloudflare-dns.com"),
+                    "https://analytics.ahrefs.com https://dns.google https://cloudflare-dns.com https://api.crossref.org https://api.openalex.org https://eutils.ncbi.nlm.nih.gov"),
     ("frame-src", "'none'"),
     ("object-src", "'none'"),
     ("base-uri", "'self'"),
