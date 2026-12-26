@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://pandafederation.com/</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://pandafederation.com/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://pandafederation.com/about.html</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://pandafederation.com/about.md</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://pandafederation.com/agensi.html</loc><lastmod>2026-12-25</lastmod></url>
@@ -19,7 +19,7 @@
   <url><loc>https://pandafederation.com/llms.txt</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://pandafederation.com/mcp.html</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://pandafederation.com/mcp.md</loc><lastmod>2026-12-25</lastmod></url>
-  <url><loc>https://pandafederation.com/pricing.html</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://pandafederation.com/pricing.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://pandafederation.com/pricing.md</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://pandafederation.com/privacy.html</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://pandafederation.com/privacy.md</loc><lastmod>2026-12-20</lastmod></url>
@@ -41,9 +41,9 @@
   <url><loc>https://pandafederation.com/data-broker-removal/state-law-map.json</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://pandafederation.com/data-broker-removal/state-law-map.md</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://pandafederation.com/data-broker-removal/webmcp-catalog.json</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://pandafederation.com/digest/</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://pandafederation.com/digest/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://pandafederation.com/digest/index.md</loc><lastmod>2026-11-13</lastmod></url>
-  <url><loc>https://pandafederation.com/quiet-file-team-mcp/</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://pandafederation.com/quiet-file-team-mcp/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://pandafederation.com/quiet-file-team-mcp/index.md</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://pandafederation.com/quiet-file-team-mcp/llms.txt</loc><lastmod>2026-11-11</lastmod></url>
   <url><loc>https://pandafederation.com/quiet-file-team-mcp/webmcp-catalog.json</loc><lastmod>2026-11-13</lastmod></url>
@@ -53,9 +53,9 @@
   <url><loc>https://pandafederation.com/quiet-file-team/webmcp-catalog.json</loc><lastmod>2026-11-13</lastmod></url>
   <url><loc>https://pandafederation.com/tools/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://pandafederation.com/tools/index.md</loc><lastmod>2026-12-25</lastmod></url>
-  <url><loc>https://pandafederation.com/whats-new/</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://pandafederation.com/whats-new/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://pandafederation.com/whats-new/index.md</loc><lastmod>2026-12-25</lastmod></url>
-  <url><loc>https://pandafederation.com/digest/001-2026-11-12/</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://pandafederation.com/digest/001-2026-11-12/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://pandafederation.com/digest/001-2026-11-12/index.md</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://pandafederation.com/tools/dataset-merge-dedupe/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://pandafederation.com/tools/dataset-merge-dedupe/index.md</loc><lastmod>2026-12-22</lastmod></url>
