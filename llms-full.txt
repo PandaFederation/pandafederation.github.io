@@ -46,7 +46,7 @@ Source: https://pandafederation.com/agensi.html
 Free skill
 
 ### International Public Tenders Explorer (UK, AU, CA)
-[Agensi](https://www.agensi.io/skills/international-public-tenders-explorer-uk-au-ca) [Related Actor](https://apify.com/pandadad0214/international-public-tenders)Free skill
+[Agensi](https://www.agensi.io/skills/international-public-tenders-explorer-uk-au-ca) [Free tool](/tools/intl-public-tenders/)Free skill
 
 ### CSV & JSON Dataset Merge, Dedupe & Clean
 [Agensi](https://www.agensi.io/skills/csv-json-dataset-merge-dedupe-clean) [Related Actor](https://apify.com/pandadad0214/dataset-merge-dedupe)Free skill
@@ -769,7 +769,7 @@ Panda Federation · Free guide · Verified December 1, 2026 · Not legal advice.
 
 Source: https://pandafederation.com/digest/001-2026-11-12/
 
-Digest #1 · 2026-11-12 · Updated 2026-12-25
+Digest #1 · 2026-11-12 · Updated 2026-12-26
 
 # Server Actors, a release calendar for MCP, and an SEC deadline
 

@@ -8,7 +8,7 @@ Source: https://pandafederation.com/agensi.html
 Free skill
 
 ### International Public Tenders Explorer (UK, AU, CA)
-[Agensi](https://www.agensi.io/skills/international-public-tenders-explorer-uk-au-ca) [Related Actor](https://apify.com/pandadad0214/international-public-tenders)Free skill
+[Agensi](https://www.agensi.io/skills/international-public-tenders-explorer-uk-au-ca) [Free tool](/tools/intl-public-tenders/)Free skill
 
 ### CSV & JSON Dataset Merge, Dedupe & Clean
 [Agensi](https://www.agensi.io/skills/csv-json-dataset-merge-dedupe-clean) [Related Actor](https://apify.com/pandadad0214/dataset-merge-dedupe)Free skill
