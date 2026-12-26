@@ -26,6 +26,7 @@ import csp  # noqa: E402
 import re
 from datetime import date, datetime, timedelta, timezone
 from html.parser import HTMLParser
+from urllib.parse import urljoin
 
 SITE = "https://pandafederation.com"
 OWNER = "pandadad0214"
@@ -903,6 +904,24 @@ def html_to_markdown(raw, url, title):
     return f"# {title}\n\nSource: {url}\n\n{md}\n"
 
 
+_MD_LINK = re.compile(r'\]\(([^)\s]+)((?:\s+"[^"]*")?)\)')
+
+
+def absolutize_md_links(md, page_url):
+    """Resolve relative Markdown link targets against the page they came from.
+
+    llms-full.txt lives at the site root, so relative links copied from inner
+    pages (for example ../tools/ or grants-data.json) would otherwise point at
+    root-level paths that do not exist.
+    """
+    def repl(m):
+        href = m.group(1)
+        if href.startswith("#") or re.match(r"^[a-zA-Z][a-zA-Z0-9+.-]*:", href):
+            return m.group(0)
+        return "](" + urljoin(page_url, href) + m.group(2) + ")"
+    return _MD_LINK.sub(repl, md)
+
+
 def write_markdown_mirrors(read, write, warn, pages):
     changed = []
     parts = ["# Panda Federation — full page markdown", "",
@@ -919,7 +938,7 @@ def write_markdown_mirrors(read, write, warn, pages):
         dest = _md_path(p)
         if write(dest, md):
             changed.append(dest)
-        parts.append(md)
+        parts.append(absolutize_md_links(md, url))
         parts.append("\n---\n")
     if write("llms-full.txt", "\n".join(parts).rstrip() + "\n"):
         changed.append("llms-full.txt")
