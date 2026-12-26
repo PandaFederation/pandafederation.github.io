@@ -5,8 +5,22 @@
   <link href="https://pandafederation.com/feed.xml" rel="self"/>
   <link href="https://pandafederation.com/whats-new/"/>
   <id>https://pandafederation.com/whats-new/</id>
-  <updated>2026-12-24T08:39:56Z</updated>
+  <updated>2026-12-25T22:40:26Z</updated>
   <author><name>Panda Federation</name><uri>https://pandafederation.com/</uri></author>
+  <entry>
+    <title>panda-federation-tools v1.9.3</title>
+    <link href="https://github.com/pandadad0214/panda-federation-tools/releases/tag/v1.9.3"/>
+    <id>tag:pandafederation.com,2026:c1c7ab46da7d0f707481df28458fdb269703edc3</id>
+    <updated>2026-12-25T22:40:26Z</updated>
+    <summary>48 public-data MCP tools for Claude, Cursor &amp; AI agents — research, federal funding, tariffs, B2B leads &amp; web security (4 focused domain servers)</summary>
+  </entry>
+  <entry>
+    <title>Panda Research MCP (compatibility alias; hosted subset) 1.9.3 on the Official MCP Registry</title>
+    <link href="https://registry.modelcontextprotocol.io/v0/servers?search=io.github.pandadad0214/panda-research-mcp"/>
+    <id>tag:pandafederation.com,2026:1417867fa1157d9c2da8ff539e68f454d8178221</id>
+    <updated>2026-12-25T22:39:59Z</updated>
+    <summary>Compatibility alias; new installs: panda-research-tools + funding/leads/web-security domain servers.</summary>
+  </entry>
   <entry>
     <title>panda-public-funding-tools v0.2.2</title>
     <link href="https://github.com/pandadad0214/panda-public-funding-tools/releases/tag/v0.2.2"/>
@@ -342,19 +356,5 @@
     <id>tag:pandafederation.com,2026:e0eb594228b8033cf8c6a6873fc8d976d1a9423f</id>
     <updated>2026-11-09T01:27:55Z</updated>
     <summary>48 public-data MCP tools for Claude, Cursor &amp; AI agents — research, federal funding, tariffs, B2B leads &amp; web security (4 focused domain servers)</summary>
-  </entry>
-  <entry>
-    <title>Panda Research MCP (hosted subset) 1.7.0 on the Official MCP Registry</title>
-    <link href="https://registry.modelcontextprotocol.io/v0/servers?search=io.github.pandadad0214/panda-research-mcp"/>
-    <id>tag:pandafederation.com,2026:890b8da9693748015ddaa0522641bac35c639ac7</id>
-    <updated>2026-11-09T01:27:27Z</updated>
-    <summary>Hosted research subset: check citations, catch fake/retracted papers, search OpenAlex &amp; PubMed.</summary>
-  </entry>
-  <entry>
-    <title>New Apify Actor: Broken Link Checker &amp; Redirect Map Validator: Bulk URL Status</title>
-    <link href="https://apify.com/pandadad0214/broken-link-checker"/>
-    <id>tag:pandafederation.com,2026:49239698018d4b467140cb25a2b8283d3e770823</id>
-    <updated>2026-11-08T15:29:02Z</updated>
-    <summary>Use this to check a site migration redirect map or any URL list in bulk: every redirect hop, final status and a verdict per old URL (correct, works with…</summary>
   </entry>
 </feed>

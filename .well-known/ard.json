@@ -165,7 +165,7 @@
         "install one MCP server with public-data tools for grants, leads, research and web security",
         "find an MCP server for official US public data"
       ],
-      "version": "1.9.2",
+      "version": "1.9.3",
       "metadata": {
         "publisher": "pandafederation.com",
         "install": "uvx panda-federation-tools",
