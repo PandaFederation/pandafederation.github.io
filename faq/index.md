@@ -1099,7 +1099,13 @@ Live 3D office for the 14-bot Panda Federation team, with real-time status chips
 
 Sovereign local-first AI companion with identity, memory, and adaptive prosody.
 
-## Agensi skills (38)
+## Agensi skills (39)
+
+- 
+
+### [International Public Tenders Explorer (UK, AU, CA)](https://www.agensi.io/skills/international-public-tenders-explorer-uk-au-ca)
+
+Free skill · on [Agent skills](/agensi.html#card-international-public-tenders-explorer-uk-au-ca)
 
 - 
 

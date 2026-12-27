@@ -523,8 +523,12 @@ def build_docs(site: str, live_actors: list[dict] | None = None) -> list[dict]:
             url: str | None = None
             external = False
 
+            # Agensi skills are listings on /agensi.html. A card's related internal link
+            # (e.g. "Free tool" -> /tools/..., or a future "Product page") points at a
+            # different item, so using it as the skill URL made the URL de-duplication
+            # below drop the skill whenever that page was already indexed.
             for lt, href in links:
-                if lt.lower().startswith("product page") and not href.startswith(("http://", "https://", "//")):
+                if link_mode != "agensi" and lt.lower().startswith("product page") and not href.startswith(("http://", "https://", "//")):
                     cand = sanitize_url(urljoin(page, href), allow_external=False)
                     if cand:
                         url = cand
@@ -538,13 +542,6 @@ def build_docs(site: str, live_actors: list[dict] | None = None) -> list[dict]:
                             m = re.search(r"apify\.com/[^/]+/([a-z0-9-]+)", cand, re.I)
                             if m:
                                 indexed_actor_slugs.add(m.group(1).lower())
-                            break
-            if not url and link_mode == "agensi":
-                for lt, href in links:
-                    if href.startswith(("/tools/", "tools/")):
-                        cand = sanitize_url(urljoin("/", href), allow_external=False)
-                        if cand:
-                            url = cand
                             break
             if not url:
                 cid = (card.get("id") or "").strip()
