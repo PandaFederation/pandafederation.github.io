@@ -183,7 +183,7 @@ def check_local(
     if primary_data:
         indexed_site_urls = {
             d["url"] for d in primary_data.get("docs", [])
-            if "#:~:text=" not in d.get("url", "") and not d.get("external")
+            if "#" not in d.get("url", "") and not d.get("external")
         }
         missing_from_index = sorted(public_urls - indexed_site_urls)
         stale_in_index = sorted(indexed_site_urls - public_urls)

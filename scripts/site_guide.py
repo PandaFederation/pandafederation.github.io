@@ -163,6 +163,8 @@ def clean_passages(lines: list[str]) -> list[str]:
             continue
         if len(t) < 90 and BADGE_LABELS_RE.fullmatch(t):
             continue
+        if re.match(r"^(Steps Pitfalls Opt-out links|Free MIT Bash|Free Verified .* No sign-up|Free Browser Tool ·)", t, re.I):
+            continue
         if t in seen:
             continue
         seen.add(t)
@@ -306,7 +308,7 @@ class _PageParser(HTMLParser):
         # Card tracking inside <main>
         if self._main_depth > 0:
             if self._card is None and tag == "article" and _has_class(attrs, "card"):
-                self._card = {"title": "", "links": [], "lines": []}
+                self._card = {"id": (attrs.get("id") or "").strip(), "title": "", "links": [], "lines": []}
                 self._card_depth = 1
                 self._card_buf = []
             elif self._card is not None:
@@ -545,7 +547,11 @@ def build_docs(site: str, live_actors: list[dict] | None = None) -> list[dict]:
                             url = cand
                             break
             if not url:
-                url = sanitize_url(page + _frag(title), allow_external=False)
+                cid = (card.get("id") or "").strip()
+                if cid and re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_-]{1,80}", cid):
+                    url = sanitize_url(page + "#" + cid, allow_external=False)
+                else:
+                    url = sanitize_url(page + _frag(title), allow_external=False)
             if not url:
                 continue
 
@@ -676,7 +682,7 @@ def file_sha256(path: str) -> str:
 
 
 def count_site_pages(docs: list[dict]) -> int:
-    return sum(1 for d in docs if "#:~:text=" not in d.get("url", "") and not d.get("external"))
+    return sum(1 for d in docs if "#" not in d.get("url", "") and not d.get("external"))
 
 
 def validate_index(

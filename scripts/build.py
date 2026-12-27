@@ -193,7 +193,14 @@ def main() -> int:
             WARN.append(f"{f}: unknown data-gen key {key}")
             return m.group(0)
 
-        if write(f, GEN_RE.sub(rep, s)):
+        s_out = GEN_RE.sub(rep, s)
+        if f == "agensi.html":
+            s_out = re.sub(
+                r"Browse \d+ free and paid Agensi skills",
+                f"Browse {values['agensi_skills']} free and paid Agensi skills",
+                s_out,
+            )
+        if write(f, s_out):
             changed.append(f)
 
     # JSON count blocks

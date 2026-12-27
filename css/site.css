@@ -118,6 +118,7 @@ main, .wrap { max-width: var(--max); margin: 0 auto; padding: 28px 20px 64px; }
   gap: 16px;
 }
 .card {
+  scroll-margin-top: 84px;
   background: var(--panel);
   border: 1px solid var(--line);
   border-radius: var(--radius);

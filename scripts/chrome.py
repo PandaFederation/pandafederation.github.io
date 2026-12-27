@@ -169,6 +169,38 @@ def _section(path):
     return SECTION.get(path)
 
 
+
+def _card_slug(title: str) -> str:
+    txt = re.sub(r"<[^>]+>", "", title)
+    txt = txt.replace("&amp;", "and").replace("&quot;", "").replace("&#39;", "")
+    slug = re.sub(r"[^a-z0-9]+", "-", txt.lower()).strip("-")
+    return "card-" + (slug[:56].rstrip("-") or "item")
+
+
+def _ensure_card_ids(html: str) -> str:
+    used: set[str] = set(re.findall(r'\bid="([^"]+)"', html))
+    def repl(m: re.Match) -> str:
+        open_tag, body = m.group(1), m.group(2)
+        if re.search(r'\bid\s*=', open_tag, re.I):
+            return m.group(0)
+        hm = re.search(r"<h[23][^>]*>(.*?)</h[23]>", body, re.S | re.I)
+        if not hm:
+            return m.group(0)
+        base = _card_slug(hm.group(1))
+        cid = base
+        n = 2
+        while cid in used:
+            cid = f"{base}-{n}"
+            n += 1
+        used.add(cid)
+        return open_tag[:-1] + f' id="{cid}">' + body
+    return re.sub(
+        r'(<article\b[^>]*\bclass="[^"]*\bcard\b[^"]*"[^>]*>)(.*?</article>)',
+        repl,
+        html,
+        flags=re.S | re.I,
+    )
+
 def run(get, read, write, warn, values, actors):
     changed = []
     pages = sorted(p for p in glob.glob("**/*.html", recursive=True) if not p.startswith(SKIP))
@@ -222,9 +254,11 @@ def run(get, read, write, warn, values, actors):
             beacon = ('<!-- cf-beacon --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" '
                       f"data-cf-beacon='{{\"token\": \"{BEACON_TOKEN}\"}}'></script><!-- /cf-beacon -->")
             s2 = s2.replace("</body>", beacon + "\n</body>", 1)
+        if p in ("mcp.html", "apps.html", "agensi.html", "apify.html", "services.html", "tools/index.html"):
+            s2 = _ensure_card_ids(s2)
         s2 = re.sub(r"\n?<!-- site-guide -->.*?<!-- /site-guide -->", "", s2, flags=re.S)
         is_noindex = bool(re.search(r'<meta\s+name=["\']robots["\'][^>]*noindex', s2, re.I))
-        if p != "404.html" and not p.startswith("site-guide/") and not is_noindex and "</body>" in s2:
+        if not p.startswith("site-guide/") and (p == "404.html" or not is_noindex) and "</body>" in s2:
             guide_tag = '<!-- site-guide --><script defer src="/site-guide/site-guide.js"></script><!-- /site-guide -->'
             s2 = s2.replace("</body>", guide_tag + "\n</body>", 1)
         # llms.txt v2 discovery links. Markdown mirrors are written by agents.py.
