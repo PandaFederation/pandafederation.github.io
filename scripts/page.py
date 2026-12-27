@@ -179,6 +179,9 @@ def write_pricing_html(read, write) -> bool:
     )
     if "cf-beacon" not in page and "</body>" in page:
         page = page.replace("</body>", beacon + "</body>", 1)
+    guide_tag = '<!-- site-guide --><script defer src="/site-guide/site-guide.js"></script><!-- /site-guide -->\n'
+    if "site-guide/site-guide.js" not in page and "</body>" in page:
+        page = page.replace("</body>", guide_tag + "</body>", 1)
     # pricing.html is rebuilt after chrome.py runs, so add the CSP meta here too.
     import os
     import sys

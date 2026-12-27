@@ -17,7 +17,7 @@ permissions:
   contents: read
 
 concurrency:
-  group: build-site
+  group: site-main-write
   cancel-in-progress: false
 
 jobs:
@@ -40,6 +40,17 @@ jobs:
         run: python3 scripts/build.py
       - name: Check catalog JSON-LD
         run: python3 scripts/check_jsonld.py
+      - name: Verify site-guide index & integrity
+        id: sg_check
+        continue-on-error: true
+        run: python3 scripts/site_guide_health.py --site .
+      - name: Retry site-guide self-heal if verification failed
+        id: sg_repair
+        if: steps.sg_check.outcome == 'failure'
+        continue-on-error: true
+        run: |
+          python3 scripts/site_guide_health.py --site . --repair
+          python3 scripts/site_guide_health.py --site .
       - name: Commit changes
         run: |
           if git diff --quiet; then echo "No changes"; exit 0; fi
@@ -48,3 +59,8 @@ jobs:
           git add -A
           git commit -m "Rebuild generated site data [automated]"
           git push
+      - name: Surface unresolved site-guide health failure
+        if: steps.sg_check.outcome == 'failure' && steps.sg_repair.outcome == 'failure'
+        run: |
+          echo "::error::Site-guide verification and self-heal both failed. Unrelated site updates were still committed, but site-guide needs attention."
+          exit 1

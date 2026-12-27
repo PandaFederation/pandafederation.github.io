@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "note": "Pinned trusted widget hashes. Update only via explicit manual approval: python3 scripts/site_guide.py --site . --approve-widget-baseline",
+  "assets": {
+    "site-guide.js": {
+      "sha256": "fd6d1c185fa72bf2748e2b4e7beaad79865e1bdef2acabbf1236c070568676ec",
+      "bytes": 36031
+    },
+    "site-guide.css": {
+      "sha256": "04d21f4aaca472d35646e44580ad41b89b5bc95e24064bb485d6fe2cc02824ec",
+      "bytes": 5709
+    }
+  }
+}

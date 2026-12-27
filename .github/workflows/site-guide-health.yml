@@ -1,0 +1,76 @@
+name: Site-guide health & self-heal
+
+# Periodic watchdog that checks /site-guide/ integrity, pinned widget baseline
+# hashes, page coverage drift, and live HTTPS parity against the trusted repo.
+# Repairs repo drift/corruption from trusted sources & verified git history
+# (committing only the exact files repaired), and triggers at most one bounded
+# GitHub Pages rebuild if live is missing, stale, or diverged from the repo.
+on:
+  schedule:
+    - cron: "23 */6 * * *"   # every 6 hours
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: site-main-write
+  cancel-in-progress: false
+
+jobs:
+  check-and-heal:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write   # needed only when self-healing commits a repair
+      pages: write      # needed only to trigger a bounded Pages rebuild on live drift/outage
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0   # full history so committed widget corruption can be restored from a verified revision
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+      - name: Check local repo site-guide integrity & drift
+        id: local_check
+        continue-on-error: true
+        run: python3 scripts/site_guide_health.py --site .
+      - name: Self-heal local repo if drift or corruption detected
+        if: steps.local_check.outcome == 'failure'
+        run: |
+          python3 scripts/site_guide_health.py --site . --repair --changed-files-out /tmp/site-guide-repaired-files.txt
+          python3 scripts/site_guide_health.py --site .
+      - name: Commit self-healing repair (changed files only)
+        id: commit_repair
+        if: steps.local_check.outcome == 'failure'
+        run: |
+          if [ ! -s /tmp/site-guide-repaired-files.txt ]; then
+            echo "No repaired files to commit"
+            echo "pushed=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          while IFS= read -r f; do
+            [ -n "$f" ] && git add -- "$f"
+          done < /tmp/site-guide-repaired-files.txt
+          if git diff --cached --quiet; then
+            echo "No staged repair diff"
+            echo "pushed=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Self-heal site-guide index [automated]"
+          git push
+          echo "pushed=true" >> "$GITHUB_OUTPUT"
+      - name: Verify live HTTPS site-guide against trusted repo (with bounded recovery)
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if [ "${{ steps.commit_repair.outputs.pushed }}" = "true" ]; then
+            sleep 30
+          fi
+          python3 scripts/site_guide_health.py \
+            --site . \
+            --live-url https://pandafederation.com \
+            --recover-live \
+            --github-repo "${{ github.repository }}"

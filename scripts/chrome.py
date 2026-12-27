@@ -222,6 +222,11 @@ def run(get, read, write, warn, values, actors):
             beacon = ('<!-- cf-beacon --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" '
                       f"data-cf-beacon='{{\"token\": \"{BEACON_TOKEN}\"}}'></script><!-- /cf-beacon -->")
             s2 = s2.replace("</body>", beacon + "\n</body>", 1)
+        s2 = re.sub(r"\n?<!-- site-guide -->.*?<!-- /site-guide -->", "", s2, flags=re.S)
+        is_noindex = bool(re.search(r'<meta\s+name=["\']robots["\'][^>]*noindex', s2, re.I))
+        if p != "404.html" and not p.startswith("site-guide/") and not is_noindex and "</body>" in s2:
+            guide_tag = '<!-- site-guide --><script defer src="/site-guide/site-guide.js"></script><!-- /site-guide -->'
+            s2 = s2.replace("</body>", guide_tag + "\n</body>", 1)
         # llms.txt v2 discovery links. Markdown mirrors are written by agents.py.
         # A directory llms.txt (for example /quiet-file-team/llms.txt) covers that path.
         md_name = "index.md" if os.path.basename(p) == "index.html" else (
