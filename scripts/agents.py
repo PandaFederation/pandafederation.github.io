@@ -470,6 +470,7 @@ def run(get, read, write, warn, values, actors):
             "privacy.html": ("WebPage", "Privacy"),
             "terms.html": ("WebPage", "Terms"),
             "pricing.html": ("WebPage", "Pricing"),
+            "faq/index.html": ("FAQPage", "Panda Federation F.A.Q. and site directory"),
         }
         if p in POLICY_PAGES:
             typ, name = POLICY_PAGES[p]

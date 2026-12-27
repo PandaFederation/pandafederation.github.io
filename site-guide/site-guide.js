@@ -685,6 +685,8 @@
     foot.appendChild(el("a", { href: siteHref("/pricing.html") }, "Pricing"));
     foot.appendChild(document.createTextNode(" · "));
     foot.appendChild(el("a", { href: siteHref("/refunds.html") }, "Refunds"));
+    foot.appendChild(document.createTextNode(" · "));
+    foot.appendChild(el("a", { href: siteHref("/faq/") }, "F.A.Q."));
     panel.appendChild(foot);
 
     var open = el("button", { type: "button", id: "pf-guide-open", "aria-expanded": "false", "aria-controls": id + "-panel" });
@@ -704,6 +706,8 @@
       p.appendChild(el("a", { href: siteHref("/tools/") }, "the free tools"));
       p.appendChild(document.createTextNode(" and "));
       p.appendChild(el("a", { href: siteHref("/pricing.html") }, "pricing"));
+      p.appendChild(document.createTextNode(", or read the "));
+      p.appendChild(el("a", { href: siteHref("/faq/") }, "F.A.Q. page"));
       p.appendChild(document.createTextNode("."));
       container.appendChild(p);
     }

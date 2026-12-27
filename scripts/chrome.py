@@ -46,6 +46,7 @@ FOOT_LINKS = [
     ("about.html", "About"),
     ("contact.html", "Contact"),
     ("refunds.html", "Refunds"),
+    ("faq/", "F.A.Q."),
     ("privacy.html", "Privacy"),
     ("terms.html", "Terms"),
     ("llms-full.txt", "llms-full.txt"),

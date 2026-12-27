@@ -44,7 +44,7 @@ VOID_TAGS = frozenset(
 EXCLUDE_FILES = frozenset({"404.html"})
 EXCLUDE_DIRS = frozenset({
     ".git", ".github", ".well-known", "node_modules", "scripts",
-    "site-guide", "drafts", "private", "tmp", "backup-before-mon133",
+    "site-guide", "faq", "drafts", "private", "tmp", "backup-before-mon133",
 })
 CORE_REQUIRED_PAGES = frozenset({
     "/", "/pricing.html", "/refunds.html", "/contact.html",

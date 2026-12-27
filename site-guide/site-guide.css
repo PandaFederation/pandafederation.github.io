@@ -51,6 +51,7 @@
 #pf-guide .pf-guide-more { display: inline-flex; align-items: center; justify-content: center; margin: 10px 0 4px; padding: 7px 12px; background: #0f1420; color: #9be3bf; border: 1px solid #3d7a5e; border-radius: 8px; font: inherit; font-size: 13px; font-weight: 600; cursor: pointer; }
 #pf-guide .pf-guide-more:hover { background: #162336; border-color: #7dd3a8; color: #fff; }
 #pf-guide .pf-guide-foot { margin: 10px 0 0; padding-top: 10px; border-top: 1px solid #2a3550; font-size: 13px; color: #c9d4e5; background: #1a2233; }
+#pf-guide .pf-guide-foot a { white-space: nowrap; }
 /* While the panel is open the launcher is hidden, so the panel can use that space. */
 #pf-guide[data-open] .pf-guide-panel { bottom: 0; max-height: min(calc(100vh - 32px), 760px); max-height: min(calc(100dvh - 32px), 760px); }
 /* After a search, starter suggestions stay compact and ALWAYS wrap (no clipped horizontal scroller). */

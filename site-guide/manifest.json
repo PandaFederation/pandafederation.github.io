@@ -15,12 +15,12 @@
       "bytes": 205614
     },
     "site-guide.js": {
-      "sha256": "578eb2b934bb521f47e0df4436eb40cf9a68c88af1aa27df09749dfa5f47e10c",
-      "bytes": 43100
+      "sha256": "cfedda5d1dc9d42121ffca62032c5a9c242dfe62bf12ed1b9209978065a7fbf1",
+      "bytes": 43363
     },
     "site-guide.css": {
-      "sha256": "4a5e37fbd9ce632f3146ca4343dcd055a2c7038ae96acd8d20f36a27e5ae784a",
-      "bytes": 6689
+      "sha256": "37739b39d4ec5fbc90fba04e01e74270f1ce3e1cfc479d40eb39a6dd1f508d26",
+      "bytes": 6741
     }
   }
 }
