@@ -4,7 +4,7 @@ Source: https://pandafederation.com/pricing.html
 
 # Pricing — Panda Federation tools
 
-Apify list rates rebuilt from the Apify Store API when this site builds (2026-12-26). The same sentences appear on the Apify tool cards at [https://pandafederation.com/apify.html](https://pandafederation.com/apify.html). The Store page is authoritative. For tiered events, the list rate is the Apify free-plan tier; paid Apify plans pay less. Every run also has Apify's small Actor-start event.
+Apify list rates rebuilt from the Apify Store API when this site builds (2026-12-27). The same sentences appear on the Apify tool cards at [https://pandafederation.com/apify.html](https://pandafederation.com/apify.html). The Store page is authoritative. For tiered events, the list rate is the Apify free-plan tier; paid Apify plans pay less. Every run also has Apify's small Actor-start event.
 
 ## Apify Actors
 
@@ -58,7 +58,7 @@ Apify list rates rebuilt from the Apify Store API when this site builds (2026-12
 - [Broken Link Checker & Redirect Map Validator: Bulk URL Status](https://apify.com/pandadad0214/broken-link-checker): List rate: 0.001 USD per link checked (down to 0.0007 on paid Apify plans). The Apify Store page is authoritative.
 - [Domain Availability Checker & WHOIS Expiry (RDAP): Names x TLDs](https://apify.com/pandadad0214/bulk-domain-whois-expiry): List rate: 0.001 USD per domain checked (down to 0.0007 on paid Apify plans). The Apify Store page is authoritative.
 - [Google News Monitor: Only-New Brand & Keyword Alerts](https://apify.com/pandadad0214/google-news-monitor): List rate: 0.002 USD per new article returned (down to 0.0014 on paid Apify plans). The Apify Store page is authoritative.
-- [Hacker News Mention Monitor: Brand & Keyword Alerts](https://apify.com/pandadad0214/hacker-news-mention-monitor): List rate: 0.0015 USD per mention returned (down to 0.00105 on paid Apify plans). The Apify Store page is authoritative.
+- [Hacker News Scraper & Keyword Monitor](https://apify.com/pandadad0214/hacker-news-mention-monitor): List rate: 0.0015 USD per mention returned (down to 0.00105 on paid Apify plans). The Apify Store page is authoritative.
 - [Hidden AI Instructions Scanner: Prompt Injection Detector](https://apify.com/pandadad0214/hidden-ai-instructions-scanner): Free on the Apify Store.
 - [RSS & Atom Feed Monitor: Only New Items](https://apify.com/pandadad0214/rss-feed-monitor): List rate: 0.0005 USD per feed item returned (down to 0.00035 on paid Apify plans). The Apify Store page is authoritative.
 - [SPF, DKIM & DMARC Checker: Bulk Email Domain Security Audit](https://apify.com/pandadad0214/email-domain-security-checker): List rate: 0.002 USD per domain checked (down to 0.0014 on paid Apify plans). The Apify Store page is authoritative.

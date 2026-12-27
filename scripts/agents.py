@@ -45,7 +45,7 @@ SAME_AS = [
 LD_RE = re.compile(r'\n?[ \t]*<script type="application/ld\+json">.*?</script>', re.S)
 SKIP = ("node_modules/", ".git/")
 # pages whose JSON-LD is hand-written for that product; only facts get patched
-OWN_LD = ("data-broker-removal/index.html", "quiet-file-team/index.html", "quiet-file-team-mcp/index.html", "tools/hts-tariff-lookup/index.html", "tools/dataset-merge-dedupe/index.html", "tools/hidden-ai-scanner/index.html", "tools/intl-public-tenders/index.html", "tools/us-product-recalls/index.html", "tools/us-federal-grants/index.html", "tools/vin-recall-lookup/index.html", "tools/h1b-visa-sponsors/index.html", "tools/email-security-checker/index.html", "tools/citation-checker/index.html")
+OWN_LD = ("data-broker-removal/index.html", "quiet-file-team/index.html", "quiet-file-team-mcp/index.html", "tools/hts-tariff-lookup/index.html", "tools/dataset-merge-dedupe/index.html", "tools/hidden-ai-scanner/index.html", "tools/intl-public-tenders/index.html", "tools/us-product-recalls/index.html", "tools/us-federal-grants/index.html", "tools/vin-recall-lookup/index.html", "tools/h1b-visa-sponsors/index.html", "tools/email-security-checker/index.html", "tools/citation-checker/index.html", "tools/federal-register/index.html")
 
 
 def _text(s):
@@ -247,6 +247,7 @@ def run(get, read, write, warn, values, actors):
           f"open JSON snapshot: {SITE}/tools/h1b-visa-sponsors/h1b-data.json",
           f"- Free SPF, DKIM & DMARC Email Security Checker (live browser DNS-over-HTTPS audit with recursive SPF lookup counter, A+–F score, DNS fix generator & offline linter, no ads): {SITE}/tools/email-security-checker/",
           f"- Free Academic Citation & Retraction Checker (live DOI, PMID, title & batch bibliography checks against Crossref, OpenAlex & PubMed, with APA & BibTeX, no ads): {SITE}/tools/citation-checker/",
+          f"- Free Federal Register Tracker (official US final rules, proposed rules, upcoming effective dates, executive orders and public comment deadlines, with live archive search and CSV, JSON & calendar exports, no ads): {SITE}/tools/federal-register/",
           f"- Free data broker removal guide + US state law map (not legal advice): {SITE}/data-broker-removal/ — "
           f"plain-text notes and JSON: {SITE}/data-broker-removal/llms.txt", ""]
 

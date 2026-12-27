@@ -71,6 +71,13 @@ Free tool · Official DOL OFLC
 Search the 1,500 employers with the most certified H-1B, H-1B1, and E-3 Labor Condition Applications in the official DOL FY2026 Q4 disclosure file by employer, worksite state, occupation, visa class, or median offered wage.
 [Open H-1B explorer](tools/h1b-visa-sponsors/) [H-1B JSON](tools/h1b-visa-sponsors/h1b-data.json)
 
+Free tool · Official FederalRegister.gov
+
+### Federal Register Rules & Comment Deadlines Tracker
+
+Search 1,551 official Federal Register documents for upcoming final rules, proposed rules, presidential documents, and public comment deadlines. Export CSV, JSON, or calendar dates.
+[Open Federal Register tracker](tools/federal-register/) [Bulk Apify Actor](https://apify.com/pandadad0214/federal-register-monitor)
+
 Free tool · Live scholarly metadata
 
 ### Academic Citation & Retraction Checker

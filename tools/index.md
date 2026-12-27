@@ -6,7 +6,7 @@ Free browser tools · No ads, no sign-up
 
 # Free Panda Federation Browser Tools
 
-Nine free tools that run right in your browser or read official public data: US tariff and duty rates, CSV and JSON cleanup, hidden AI text checks, international public tenders, US product recalls, US federal grants & SBIR/STTR deadlines, VIN decoding with NHTSA vehicle safety recalls, H-1B LCA visa sponsors and wages, and live SPF, DKIM & DMARC email security checks. Pick a tool below to open it.
+Eleven free tools that run right in your browser or read official public data: Federal Register rules and comment deadlines, academic citation and retraction checks, US tariff and duty rates, CSV and JSON cleanup, hidden AI text checks, international public tenders, US product recalls, US federal grants & SBIR/STTR deadlines, VIN decoding with NHTSA vehicle safety recalls, H-1B LCA visa sponsors and wages, and live SPF, DKIM & DMARC email security checks. Pick a tool below to open it.
 
 **What these are (and are not):** 100% free browser utilities and official public-data snapshots with no ads or signup. Client-side tools never upload your files; public-data explorers are not legal, customs, or medical advice. For bulk or scheduled API runs, each page links its pay-per-event Apify Actor with live rates.
 
@@ -65,6 +65,13 @@ Free tool · Official DOL OFLC
 
 Search the 1,500 employers with the most certified H-1B, H-1B1, and E-3 Labor Condition Applications in the official DOL FY2026 Q4 disclosure file by employer, worksite state, occupation, visa class, or median offered wage.
 [Open H-1B explorer](h1b-visa-sponsors/) [H-1B JSON](h1b-visa-sponsors/h1b-data.json)
+
+Free tool · Official FederalRegister.gov
+
+### Federal Register Rules & Comment Deadlines Tracker
+
+Search 1,551 official Federal Register documents for upcoming final rules, proposed rules, presidential documents, and public comment deadlines. Export CSV, JSON, or calendar dates.
+[Open Federal Register tracker](federal-register/) [Bulk Apify Actor](https://apify.com/pandadad0214/federal-register-monitor)
 
 Free tool · Live scholarly metadata
 

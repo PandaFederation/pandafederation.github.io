@@ -162,11 +162,11 @@
     <summary>Hosted research subset: check citations, catch fake/retracted papers, search OpenAlex &amp; PubMed.</summary>
   </entry>
   <entry>
-    <title>New Apify Actor: Hacker News Mention Monitor: Brand &amp; Keyword Alerts</title>
+    <title>New Apify Actor: Hacker News Scraper &amp; Keyword Monitor</title>
     <link href="https://apify.com/pandadad0214/hacker-news-mention-monitor"/>
-    <id>tag:pandafederation.com,2026:d839c33976a69857fce05b27757726c135d6f1b5</id>
+    <id>tag:pandafederation.com,2026:fdaeec3e6ab8da8a20d6d943f2cac6fa21d05fa0</id>
     <updated>2026-12-03T15:37:36Z</updated>
-    <summary>Use this to get only the new Hacker News stories and comments that mention your brand, product, competitors or website domain, each match verified in the…</summary>
+    <summary>Scrape Hacker News stories, comments, Ask HN, and Show HN by keyword or domain—and monitor for new mentions on a schedule. Every match is verified in the…</summary>
   </entry>
   <entry>
     <title>panda-federation-tools v1.8.1</title>
