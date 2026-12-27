@@ -83,6 +83,18 @@ UI_PREFIX = (
     "browse all apify tools",
 )
 LINK_ONLY_RE = re.compile(r"^(open|browse|get|see|view)\b", re.I)
+AGENSI_VERIFIED_DESCS: dict[str, str] = {
+    "rfp-compliance-matrix-incumbent-intel-federal-proposals": (
+        "Shreds federal RFP Sections C, L, and M into a cited compliance matrix and pulls incumbent contract intel from public federal data."
+    ),
+    "medical-writing-pack-evidence-tables-ref-checks-kols": (
+        "Build live PubMed evidence tables, verify references for retractions, and find top medical experts using real data."
+    ),
+    "panda-federation-mcp-4-focused-public-data-servers": (
+        "Four focused MCP servers (research, public-funding, leads, web-security), not one mega-server."
+    ),
+}
+
 BADGE_LABELS_RE = re.compile(
     r"^(GitHub|DevHunt|Agensi( \(\w+\))?|Apify Store|AlternativeTo|PyPI( [\d.]+)?|MCP Registry|Glama|"
     r"MCP Repository|cursor\.directory|Docs|Product page|Free Bash core|MCP product page|"
@@ -138,6 +150,8 @@ def sanitize_url(url: str, *, allow_external: bool = True) -> str | None:
 
 def _clean_text(s: str) -> str:
     s = CONTROL_CHARS_RE.sub("", s)
+    s = re.sub(r"([A-Za-z0-9])(https?://)", r"\1 \2", s)
+    s = re.sub(r"\bat the Actor rates above\b", "at the Apify Actor list rates", s)
     s = re.sub(r"\s+", " ", s).strip()
     s = re.sub(r"\s+([,.;:?!])", r"\1", s)
     return s
@@ -558,6 +572,42 @@ def build_docs(site: str, live_actors: list[dict] | None = None) -> list[dict]:
                 if p.lower() not in ("mcp", "free", "app", "free skill", "official registry")
                 and not p.lower().startswith("pypi ")
             ]
+            enriched_desc = ""
+            if link_mode == "agensi" and not ps:
+                # Pull real descriptions from the card's own linked site page or Apify Actor card.
+                for _lt, href in links:
+                    if not href or "agensi.io/" in href:
+                        continue
+                    if "apify.com/" in href:
+                        cand_url = sanitize_url(href, allow_external=True)
+                        if cand_url:
+                            for d_existing in docs:
+                                if d_existing.get("url") == cand_url:
+                                    cand_p = next(
+                                        (p for p in (d_existing.get("passages") or []) if not p.startswith("List rate")),
+                                        d_existing.get("desc") or "",
+                                    )
+                                    if cand_p:
+                                        enriched_desc = cand_p
+                                        break
+                    elif not href.startswith(("http://", "https://", "//")):
+                        cand_path = sanitize_url(urljoin(page, href), allow_external=False)
+                        if cand_path and cand_path in parsed_pages:
+                            cand_d = _clean_text(parsed_pages[cand_path].description)
+                            if cand_d:
+                                enriched_desc = cand_d
+                    if enriched_desc:
+                        break
+                if not enriched_desc:
+                    for _lt, href in links:
+                        if "agensi.io/skills/" in href:
+                            slug_key = href.rstrip("/").rsplit("/", 1)[-1].lower()
+                            if slug_key in AGENSI_VERIFIED_DESCS:
+                                enriched_desc = AGENSI_VERIFIED_DESCS[slug_key]
+                                break
+                if enriched_desc:
+                    ps = [enriched_desc]
+
             if not ps:
                 where = {
                     "/agensi.html": "Agent skills",
@@ -572,7 +622,7 @@ def build_docs(site: str, live_actors: list[dict] | None = None) -> list[dict]:
                 "title": title,
                 "url": url,
                 "kind": label,
-                "desc": "",
+                "desc": enriched_desc or (ps[0] if (link_mode == "agensi" and ps and not ps[0].startswith("An Agensi skill from Panda Federation")) else ""),
                 "passages": ps[:8],
                 "listedOn": page,
             }
@@ -650,6 +700,33 @@ def build_docs(site: str, live_actors: list[dict] | None = None) -> list[dict]:
                     "listedOn": "/apps.html",
                 })
                 indexed_titles_lower.add(name.lower())
+
+    # Index a single lightweight F.A.Q. & Site Directory entry (without scraping
+    # every compiled answer, so search results are never flooded with duplicates).
+    faq_file = os.path.join(site, "faq", "index.html")
+    if os.path.isfile(faq_file):
+        try:
+            faq_raw = open(faq_file, encoding="utf-8", errors="replace").read()
+            faq_p = _PageParser()
+            faq_p.feed(faq_raw)
+            faq_p.close()
+            if not faq_p.noindex and not faq_p.private_page and faq_p.has_main:
+                docs.append({
+                    "title": "F.A.Q. & Site Directory",
+                    "url": "/faq/",
+                    "kind": "F.A.Q.",
+                    "desc": (
+                        "Compiled F.A.Q. (frequently asked questions) and complete site directory of public "
+                        "Panda Federation pages, free browser tools, MCP servers, Apify Actors, apps, and Agensi skills."
+                    ),
+                    "passages": [
+                        "Frequently asked questions (FAQ / F.A.Q.) and site directory for Panda Federation: "
+                        "answers on pricing, free tools, MCP server installation, refunds, privacy, and contacting support, "
+                        "plus a directory of every public page, tool, Actor, app, and skill.",
+                    ],
+                })
+        except OSError:
+            pass
 
     # De-duplicate by URL (keep first)
     seen: set[str] = set()

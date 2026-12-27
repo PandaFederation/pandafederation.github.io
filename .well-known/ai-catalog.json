@@ -25,7 +25,7 @@
       "extensions": {
         "com.pandafederation.artifact": {
           "format": "Official MCP Registry server entry (server.json inside)",
-          "install": "uvx --from panda-federation-tools panda-research-tools",
+          "install": "uvx panda-research-tools",
           "homepage": "https://pandadad0214.github.io/panda-federation-tools/"
         }
       }
@@ -49,7 +49,7 @@
       "extensions": {
         "com.pandafederation.artifact": {
           "format": "Official MCP Registry server entry (server.json inside)",
-          "install": "uvx --from panda-federation-tools panda-public-funding-tools",
+          "install": "uvx panda-public-funding-tools",
           "homepage": "https://pandadad0214.github.io/panda-federation-tools/"
         }
       }
@@ -73,7 +73,7 @@
       "extensions": {
         "com.pandafederation.artifact": {
           "format": "Official MCP Registry server entry (server.json inside)",
-          "install": "uvx --from panda-federation-tools panda-leads-tools",
+          "install": "uvx panda-leads-tools",
           "homepage": "https://pandadad0214.github.io/panda-federation-tools/"
         }
       }
@@ -97,7 +97,7 @@
       "extensions": {
         "com.pandafederation.artifact": {
           "format": "Official MCP Registry server entry (server.json inside)",
-          "install": "uvx --from panda-federation-tools panda-web-security-tools",
+          "install": "uvx panda-web-security-tools",
           "homepage": "https://pandadad0214.github.io/panda-federation-tools/"
         }
       }
@@ -215,25 +215,25 @@
     {
       "type": "mcp-server",
       "name": "Panda Research Tools",
-      "install": "uvx --from panda-federation-tools panda-research-tools",
+      "install": "uvx panda-research-tools",
       "url": "https://pandadad0214.github.io/panda-federation-tools/"
     },
     {
       "type": "mcp-server",
       "name": "Panda Public Funding Tools",
-      "install": "uvx --from panda-federation-tools panda-public-funding-tools",
+      "install": "uvx panda-public-funding-tools",
       "url": "https://pandadad0214.github.io/panda-federation-tools/"
     },
     {
       "type": "mcp-server",
       "name": "Panda Leads Tools",
-      "install": "uvx --from panda-federation-tools panda-leads-tools",
+      "install": "uvx panda-leads-tools",
       "url": "https://pandadad0214.github.io/panda-federation-tools/"
     },
     {
       "type": "mcp-server",
       "name": "Panda Web Security Tools",
-      "install": "uvx --from panda-federation-tools panda-web-security-tools",
+      "install": "uvx panda-web-security-tools",
       "url": "https://pandadad0214.github.io/panda-federation-tools/"
     },
     {

@@ -51,7 +51,10 @@ def _public_pages_with_meta(site: str) -> list[tuple[str, str, str]]:
     """Return (rel_path, canonical_url, raw_html) for every public indexable HTML page."""
     out: list[tuple[str, str, str]] = []
     seen_urls: set[str] = set()
-    for rel in site_guide.discover_public_html(site):
+    rels = list(site_guide.discover_public_html(site))
+    if os.path.isfile(os.path.join(site, "faq", "index.html")) and "faq/index.html" not in rels:
+        rels.append("faq/index.html")
+    for rel in rels:
         full = os.path.join(site, rel)
         try:
             raw = open(full, encoding="utf-8", errors="replace").read()

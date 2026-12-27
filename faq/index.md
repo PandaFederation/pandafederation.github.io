@@ -34,16 +34,11 @@ Eleven free tools that run right in your browser or read official public data: F
 Source: [Free Browser Tools: Tariffs, CSV, Recalls](/tools/)
 How much do Panda Federation tools cost?
 
-Apify list rates rebuilt from the Apify Store API when this site builds (2026-12-27). The same sentences appear on the Apify tool cards at [https://pandafederation.com/apify.html](/apify.html). The Store page is authoritative. For tiered events, the list rate is the Apify free-plan tier; paid Apify plans pay less. Every run also has Apify's small Actor-start event.
+**Free tools & installs:** all [free browser tools](/tools/), the [data broker removal guide](/data-broker-removal/), the [Quiet File Team](/quiet-file-team/) Bash core, and [Quiet File Team MCP](/quiet-file-team-mcp/) are 100% free with no signup or API key. Installing any Panda Federation [MCP server](/mcp.html) from PyPI is also free.
 
-Installing a Panda Federation MCP server from PyPI is free. The four focused domain servers call our Apify Actors, so they need your own `APIFY_TOKEN`; runs bill to your Apify account at the Actor rates above. Quiet File Team MCP is free, offline, and needs no token.
+**Pay-per-event Apify Actors:** our [Apify Actors](/apify.html) — and the public-data MCP servers that call them using your own `APIFY_TOKEN` — bill to your Apify account at pay-per-event list rates (plus Apify's small Actor-start event). Paid Apify plans pay lower tiered rates. See the [Pricing page](/pricing.html) for current list rates; the Apify Store page is authoritative.
 
-- Panda Research Tools: install with `uvx --from panda-federation-tools panda-research-tools`. Needs `APIFY_TOKEN`. [https://pandadad0214.github.io/panda-federation-tools/](https://pandadad0214.github.io/panda-federation-tools/)
-- Panda Public Funding Tools: install with `uvx --from panda-federation-tools panda-public-funding-tools`. Needs `APIFY_TOKEN`. [https://pandadad0214.github.io/panda-federation-tools/](https://pandadad0214.github.io/panda-federation-tools/)
-- Panda Leads Tools: install with `uvx --from panda-federation-tools panda-leads-tools`. Needs `APIFY_TOKEN`. [https://pandadad0214.github.io/panda-federation-tools/](https://pandadad0214.github.io/panda-federation-tools/)
-- Panda Web Security Tools: install with `uvx --from panda-federation-tools panda-web-security-tools`. Needs `APIFY_TOKEN`. [https://pandadad0214.github.io/panda-federation-tools/](https://pandadad0214.github.io/panda-federation-tools/)
-- Panda Federation Tools (umbrella): install with `uvx panda-federation-tools`. Needs `APIFY_TOKEN`. [https://pandadad0214.github.io/panda-federation-tools/](https://pandadad0214.github.io/panda-federation-tools/)
-- Quiet File Team MCP: install with `uvx quiet-file-team-mcp`. No token needed. [https://pandafederation.com/quiet-file-team-mcp/](/quiet-file-team-mcp/)
+**Optional paid kits & services:** optional pre-configured Quiet File Team setup kits are $29 one-time on Apify or Agensi. Paid [Agensi skills](/agensi.html) and [Fiverr or Upwork packages](/services.html) show their prices on those listings.
 
 Source: [Pricing](/pricing.html)
 How do I install a Panda Federation MCP server, and is it free?
@@ -64,6 +59,8 @@ Source: [MCP Servers](/mcp.html)
 How do I contact support?
 
 Panda Federation is a small workshop in Arizona that publishes public-data tools for AI agents. Email is the fastest way to reach us. We do not publish a phone number or a street address.
+
+Email: [support@pandafederation.com](mailto:support@pandafederation.com)
 
 We reply by email within 1 business day (Monday–Friday, Arizona time, not US holidays).
 
@@ -539,6 +536,8 @@ Quiet File Team · `/quiet-file-team/`
 
 ## MCP servers (5)
 
+The 5 public-data MCP servers below plus [Quiet File Team MCP](/quiet-file-team-mcp/) (listed under Quiet File Team above) make all 6 MCP servers shown on [MCP Servers](/mcp.html).
+
 - 
 
 ### [Panda Research Tools](/mcp.html#card-panda-research-tools)
@@ -581,15 +580,15 @@ Install: `uvx panda-federation-tools`
 
 ## Apify Actors (48)
 
+All 48 Apify Actors below are also listed on [Apify Tools](/apify.html) and the Apify Store. Rates shown are Apify free-tier pay-per-event list rates; the Store page is authoritative.
+
 - 
 
 ### [Reference Checker: Fake, AI-Hallucinated & Retracted Citations](https://apify.com/pandadad0214/reference-checker)
 
 Check a bibliography, DOIs or paper titles for fake (AI-hallucinated), miscited or retracted references.
 
-List rate: 0.01 USD per reference checked (down to 0.007 on paid Apify plans). The Apify Store page is authoritative.
-
-Apify Actor · listed on [Apify Tools](/apify.html)
+0.01 USD per reference checked (down to 0.007 on paid Apify plans). The Apify Store page is authoritative.
 
 - 
 
@@ -597,9 +596,7 @@ Apify Actor · listed on [Apify Tools](/apify.html)
 
 Turn DOIs, ISBNs, PMIDs, arXiv IDs, titles or messy references into APA, MLA, Chicago, Harvard and BibTeX citations.
 
-List rate: 0.003 USD per citation formatted (down to 0.0021 on paid Apify plans). The Apify Store page is authoritative.
-
-Apify Actor · listed on [Apify Tools](/apify.html)
+0.003 USD per citation formatted (down to 0.0021 on paid Apify plans). The Apify Store page is authoritative.
 
 - 
 
@@ -607,9 +604,7 @@ Apify Actor · listed on [Apify Tools](/apify.html)
 
 Find scholarly papers on a topic through OpenAlex, with filters and BibTeX/RIS export. A Google Scholar scraper alternative.
 
-List rate: 0.003 USD per paper found (down to 0.0021 on paid Apify plans); 0.0025 USD per expert found (down to 0.00175 on paid Apify plans). The Apify Store page is authoritative.
-
-Apify Actor · listed on [Apify Tools](/apify.html)
+0.003 USD per paper found (down to 0.0021 on paid Apify plans); 0.0025 USD per expert found (down to 0.00175 on paid Apify plans). The Apify Store page is authoritative.
 
 - 
 
@@ -617,9 +612,7 @@ Apify Actor · listed on [Apify Tools](/apify.html)
 
 Search PubMed and get a screening-ready evidence table with study fields and export files.
 
-List rate: 0.004 USD per article found (down to 0.0028 on paid Apify plans). The Apify Store page is authoritative.
-
-Apify Actor · listed on [Apify Tools](/apify.html)
+0.004 USD per article found (down to 0.0028 on paid Apify plans). The Apify Store page is authoritative.
 
 - 
 
@@ -627,9 +620,7 @@ Apify Actor · listed on [Apify Tools](/apify.html)
 
 Hosted MCP server that gives an AI agent citation checks, OpenAlex and PubMed search, and reference formatting.
 
-List rate: 0.01 USD per reference tool call (down to 0.007 on paid Apify plans); 0.02 USD per search tool call (down to 0.014 on paid Apify plans). The Apify Store page is authoritative.
-
-Apify Actor · listed on [Apify Tools](/apify.html)
+0.01 USD per reference tool call (down to 0.007 on paid Apify plans); 0.02 USD per search tool call (down to 0.014 on paid Apify plans). The Apify Store page is authoritative.
 
 - 
 
@@ -637,9 +628,7 @@ Apify Actor · listed on [Apify Tools](/apify.html)
 
 Find US federal funding: open and forecasted Grants.gov opportunities plus funded NIH and NSF awards.
 
-List rate: 0.003 USD per grant found (down to 0.0021 on paid Apify plans). The Apify Store page is authoritative.
-
-Apify Actor · listed on [Apify Tools](/apify.html)
+0.003 USD per grant found (down to 0.0021 on paid Apify plans). The Apify Store page is authoritative.
 
 - 
 
@@ -647,9 +636,7 @@ Apify Actor · listed on [Apify Tools](/apify.html)
 
 Extract tables from PDF files into Excel and CSV, with OCR for scans.
 
-List rate: 0.001 USD per page analysed (down to 0.0007 on paid Apify plans); 0.003 USD per table extracted (down to 0.0021 on paid Apify plans); 0.02 USD per scanned page ocr (down to 0.014 on paid Apify plans). The Apify Store page is authoritative.
-
-Apify Actor · listed on [Apify Tools](/apify.html)
+0.001 USD per page analysed (down to 0.0007 on paid Apify plans); 0.003 USD per table extracted (down to 0.0021 on paid Apify plans); 0.02 USD per scanned page ocr (down to 0.014 on paid Apify plans). The Apify Store page is authoritative.
 
 - 
 
@@ -657,9 +644,7 @@ Apify Actor · listed on [Apify Tools](/apify.html)
 
 Build lists of US healthcare providers from the official NPI Registry by specialty and place.
 
-List rate: 0.0015 USD per provider in list (down to 0.00105 on paid Apify plans). The Apify Store page is authoritative.
-
-Apify Actor · listed on [Apify Tools](/apify.html)
+0.0015 USD per provider in list (down to 0.00105 on paid Apify plans). The Apify Store page is authoritative.
 
 - 
 
@@ -667,9 +652,7 @@ Apify Actor · listed on [Apify Tools](/apify.html)
 
 Find academic experts and key opinion leaders on a research topic.
 
-List rate: 0.0025 USD per expert found (down to 0.00175 on paid Apify plans). The Apify Store page is authoritative.
-
-Apify Actor · listed on [Apify Tools](/apify.html)
+0.0025 USD per expert found (down to 0.00175 on paid Apify plans). The Apify Store page is authoritative.
 
 - 
 
@@ -677,9 +660,7 @@ Apify Actor · listed on [Apify Tools](/apify.html)
 
 Find US federal contract awards and contracts ending soon from USAspending.gov.
 
-List rate: 0.002 USD per contract found (down to 0.0014 on paid Apify plans). The Apify Store page is authoritative.
-
-Apify Actor · listed on [Apify Tools](/apify.html)
+0.002 USD per contract found (down to 0.0014 on paid Apify plans). The Apify Store page is authoritative.
 
 - 
 
@@ -687,9 +668,7 @@ Apify Actor · listed on [Apify Tools](/apify.html)
 
 List local businesses by category and city from OpenStreetMap, with address and public contact fields.
 
-List rate: 0.001 USD per business found (down to 0.0007 on paid Apify plans). The Apify Store page is authoritative.
-
-Apify Actor · listed on [Apify Tools](/apify.html)
+0.001 USD per business found (down to 0.0007 on paid Apify plans). The Apify Store page is authoritative.
 
 - 
 
@@ -697,9 +676,7 @@ Apify Actor · listed on [Apify Tools](/apify.html)
 
 Find podcasts to pitch by topic, including host contacts published in show RSS feeds.
 
-List rate: 0.004 USD per podcast found (down to 0.0028 on paid Apify plans). The Apify Store page is authoritative.
-
-Apify Actor · listed on [Apify Tools](/apify.html)
+0.004 USD per podcast found (down to 0.0028 on paid Apify plans). The Apify Store page is authoritative.
 
 - 
 
@@ -707,9 +684,7 @@ Apify Actor · listed on [Apify Tools](/apify.html)
 
 Audit pages for SEO and AI-search readiness: schema, crawler rules, scores and related checks.
 
-List rate: 0.004 USD per page audited (down to 0.0028 on paid Apify plans). The Apify Store page is authoritative.
-
-Apify Actor · listed on [Apify Tools](/apify.html)
+0.004 USD per page audited (down to 0.0028 on paid Apify plans). The Apify Store page is authoritative.
 
 - 
 
@@ -717,9 +692,7 @@ Apify Actor · listed on [Apify Tools](/apify.html)
 
 Check SPF, DKIM, DMARC and related email authentication for a list of domains.
 
-List rate: 0.002 USD per domain checked (down to 0.0014 on paid Apify plans). The Apify Store page is authoritative.
-
-Apify Actor · listed on [Apify Tools](/apify.html)
+0.002 USD per domain checked (down to 0.0014 on paid Apify plans). The Apify Store page is authoritative.
 
 - 
 
@@ -727,9 +700,7 @@ Apify Actor · listed on [Apify Tools](/apify.html)
 
 See which companies are hiring and for what, from company domains, names or job-board links.
 
-List rate: 0.003 USD per company analyzed (down to 0.0021 on paid Apify plans). The Apify Store page is authoritative.
-
-Apify Actor · listed on [Apify Tools](/apify.html)
+0.003 USD per company analyzed (down to 0.0021 on paid Apify plans). The Apify Store page is authoritative.
 
 - 
 
@@ -737,9 +708,7 @@ Apify Actor · listed on [Apify Tools](/apify.html)
 
 Enrich company domains with name, description, public contact fields, socials and tech stack.
 
-List rate: 0.003 USD per domain enriched (down to 0.0021 on paid Apify plans). The Apify Store page is authoritative.
-
-Apify Actor · listed on [Apify Tools](/apify.html)
+0.003 USD per domain enriched (down to 0.0021 on paid Apify plans). The Apify Store page is authoritative.
 
 - 
 
@@ -747,9 +716,7 @@ Apify Actor · listed on [Apify Tools](/apify.html)
 
 Compare public interest in topics over time using Wikipedia pageviews.
 
-List rate: 0.002 USD per topic tracked (down to 0.0014 on paid Apify plans). The Apify Store page is authoritative.
-
-Apify Actor · listed on [Apify Tools](/apify.html)
+0.002 USD per topic tracked (down to 0.0014 on paid Apify plans). The Apify Store page is authoritative.
 
 - 
 
@@ -757,9 +724,7 @@ Apify Actor · listed on [Apify Tools](/apify.html)
 
 Fresh trucking leads from official FMCSA data: new USDOT carriers, brokers and freight forwarders.
 
-List rate: 0.002 USD per carrier returned (down to 0.0014 on paid Apify plans). The Apify Store page is authoritative.
-
-Apify Actor · listed on [Apify Tools](/apify.html)
+0.002 USD per carrier returned (down to 0.0014 on paid Apify plans). The Apify Store page is authoritative.
 
 - 
 
@@ -767,9 +732,7 @@ Apify Actor · listed on [Apify Tools](/apify.html)
 
 Find people listed on a company's own website: names, titles, published emails and LinkedIn links.
 
-List rate: 0.002 USD per person found (down to 0.0014 on paid Apify plans). The Apify Store page is authoritative.
-
-Apify Actor · listed on [Apify Tools](/apify.html)
+0.002 USD per person found (down to 0.0014 on paid Apify plans). The Apify Store page is authoritative.
 
 - 
 
@@ -777,9 +740,7 @@ Apify Actor · listed on [Apify Tools](/apify.html)
 
 Watch pages for changes: added and removed text, change percent, price changes and keyword alerts.
 
-List rate: 0.0015 USD per page checked (down to 0.00105 on paid Apify plans). The Apify Store page is authoritative.
-
-Apify Actor · listed on [Apify Tools](/apify.html)
+0.0015 USD per page checked (down to 0.00105 on paid Apify plans). The Apify Store page is authoritative.
 
 - 
 
@@ -787,9 +748,7 @@ Apify Actor · listed on [Apify Tools](/apify.html)
 
 Watch many RSS, Atom or JSON feeds (or websites, with feed autodiscovery) and get only the items that are new since the last run.
 
-List rate: 0.0005 USD per feed item returned (down to 0.00035 on paid Apify plans). The Apify Store page is authoritative.
-
-Apify Actor · listed on [Apify Tools](/apify.html)
+0.0005 USD per feed item returned (down to 0.00035 on paid Apify plans). The Apify Store page is authoritative.
 
 - 
 
@@ -797,9 +756,7 @@ Apify Actor · listed on [Apify Tools](/apify.html)
 
 Find open SBIR and STTR topics from US agencies by keyword, with close dates and topic text.
 
-List rate: 0.003 USD per topic found (down to 0.0021 on paid Apify plans). The Apify Store page is authoritative.
-
-Apify Actor · listed on [Apify Tools](/apify.html)
+0.003 USD per topic found (down to 0.0021 on paid Apify plans). The Apify Store page is authoritative.
 
 - 
 
@@ -807,9 +764,7 @@ Apify Actor · listed on [Apify Tools](/apify.html)
 
 Standardized income statement, balance sheet and cash-flow lines for US-listed companies from SEC EDGAR XBRL.
 
-List rate: 0.002 USD per company-year of financials (down to 0.0014 on paid Apify plans). The Apify Store page is authoritative.
-
-Apify Actor · listed on [Apify Tools](/apify.html)
+0.002 USD per company-year of financials (down to 0.0014 on paid Apify plans). The Apify Store page is authoritative.
 
 - 
 
@@ -819,17 +774,13 @@ Free scanner for web pages that hide text from people but address AI agents.
 
 Free on the Apify Store.
 
-Apify Actor · listed on [Apify Tools](/apify.html)
-
 - 
 
 ### [Federal Register Monitor: New Rules & Comment Deadlines](https://apify.com/pandadad0214/federal-register-monitor)
 
 Track new US federal rules, proposed rules and notices, including comment deadlines.
 
-List rate: 0.001 USD per document returned (down to 0.0007 on paid Apify plans). The Apify Store page is authoritative.
-
-Apify Actor · listed on [Apify Tools](/apify.html)
+0.001 USD per document returned (down to 0.0007 on paid Apify plans). The Apify Store page is authoritative.
 
 - 
 
@@ -837,9 +788,7 @@ Apify Actor · listed on [Apify Tools](/apify.html)
 
 One feed of US product recalls from FDA and CPSC sources.
 
-List rate: 0.0015 USD per recall returned (down to 0.00105 on paid Apify plans). The Apify Store page is authoritative.
-
-Apify Actor · listed on [Apify Tools](/apify.html)
+0.0015 USD per recall returned (down to 0.00105 on paid Apify plans). The Apify Store page is authoritative.
 
 - 
 
@@ -847,9 +796,7 @@ Apify Actor · listed on [Apify Tools](/apify.html)
 
 Bulk-decode VINs with the official NHTSA vPIC API and list related recall campaigns.
 
-List rate: 0.001 USD per vin decoded (down to 0.0007 on paid Apify plans). The Apify Store page is authoritative.
-
-Apify Actor · listed on [Apify Tools](/apify.html)
+0.001 USD per vin decoded (down to 0.0007 on paid Apify plans). The Apify Store page is authoritative.
 
 - 
 
@@ -857,9 +804,7 @@ Apify Actor · listed on [Apify Tools](/apify.html)
 
 Nonprofit and foundation lists from the official IRS Exempt Organizations file.
 
-List rate: 0.001 USD per nonprofit returned (down to 0.0007 on paid Apify plans). The Apify Store page is authoritative.
-
-Apify Actor · listed on [Apify Tools](/apify.html)
+0.001 USD per nonprofit returned (down to 0.0007 on paid Apify plans). The Apify Store page is authoritative.
 
 - 
 
@@ -867,9 +812,7 @@ Apify Actor · listed on [Apify Tools](/apify.html)
 
 Find clinical trials from the official ClinicalTrials.gov API by condition, drug, sponsor and place.
 
-List rate: 0.002 USD per trial returned (down to 0.0014 on paid Apify plans). The Apify Store page is authoritative.
-
-Apify Actor · listed on [Apify Tools](/apify.html)
+0.002 USD per trial returned (down to 0.0014 on paid Apify plans). The Apify Store page is authoritative.
 
 - 
 
@@ -877,9 +820,7 @@ Apify Actor · listed on [Apify Tools](/apify.html)
 
 New Florida LLCs, corporations and nonprofits from official Sunbiz daily data.
 
-List rate: 0.0015 USD per business returned (down to 0.00105 on paid Apify plans). The Apify Store page is authoritative.
-
-Apify Actor · listed on [Apify Tools](/apify.html)
+0.0015 USD per business returned (down to 0.00105 on paid Apify plans). The Apify Store page is authoritative.
 
 - 
 
@@ -887,9 +828,7 @@ Apify Actor · listed on [Apify Tools](/apify.html)
 
 Check if domain names are available across many TLDs (names x TLDs, brandable variations) or bulk-check domains: registrar, expiry date, days left. Official RDAP. Excel/CSV.
 
-List rate: 0.001 USD per domain checked (down to 0.0007 on paid Apify plans). The Apify Store page is authoritative.
-
-Apify Actor · listed on [Apify Tools](/apify.html)
+0.001 USD per domain checked (down to 0.0007 on paid Apify plans). The Apify Store page is authoritative.
 
 - 
 
@@ -897,9 +836,7 @@ Apify Actor · listed on [Apify Tools](/apify.html)
 
 Newly issued building permits from eight US city open-data portals.
 
-List rate: 0.0015 USD per permit returned (down to 0.00105 on paid Apify plans). The Apify Store page is authoritative.
-
-Apify Actor · listed on [Apify Tools](/apify.html)
+0.0015 USD per permit returned (down to 0.00105 on paid Apify plans). The Apify Store page is authoritative.
 
 - 
 
@@ -907,9 +844,7 @@ Apify Actor · listed on [Apify Tools](/apify.html)
 
 Turn a confusing manual into a clear English print PDF. Free sample and paid Text-only and Standard remake editions are on the Store listing.
 
-List rate: 39 USD per standard remake; 9 USD per text-only remake. The Apify Store page is authoritative.
-
-Apify Actor · listed on [Apify Tools](/apify.html)
+39 USD per standard remake; 9 USD per text-only remake. The Apify Store page is authoritative.
 
 - 
 
@@ -917,9 +852,7 @@ Apify Actor · listed on [Apify Tools](/apify.html)
 
 New Texas LLCs and corporations from official Comptroller franchise taxpayer open data.
 
-List rate: 0.0015 USD per business returned (down to 0.00105 on paid Apify plans). The Apify Store page is authoritative.
-
-Apify Actor · listed on [Apify Tools](/apify.html)
+0.0015 USD per business returned (down to 0.00105 on paid Apify plans). The Apify Store page is authoritative.
 
 - 
 
@@ -927,9 +860,7 @@ Apify Actor · listed on [Apify Tools](/apify.html)
 
 H-1B LCA visa sponsor leads from official U.S. Department of Labor filings: employers, jobs and wages.
 
-List rate: 0.002 USD per lca case returned (down to 0.0014 on paid Apify plans). The Apify Store page is authoritative.
-
-Apify Actor · listed on [Apify Tools](/apify.html)
+0.002 USD per lca case returned (down to 0.0014 on paid Apify plans). The Apify Store page is authoritative.
 
 - 
 
@@ -937,9 +868,7 @@ Apify Actor · listed on [Apify Tools](/apify.html)
 
 Find Internet Archive Wayback Machine snapshots for pages or domains via the official CDX API.
 
-List rate: 0.001 USD per snapshot returned (down to 0.0007 on paid Apify plans). The Apify Store page is authoritative.
-
-Apify Actor · listed on [Apify Tools](/apify.html)
+0.001 USD per snapshot returned (down to 0.0007 on paid Apify plans). The Apify Store page is authoritative.
 
 - 
 
@@ -947,9 +876,7 @@ Apify Actor · listed on [Apify Tools](/apify.html)
 
 Generate a configured Quiet File Team starter ZIP so several bots can share one computer through files. Paid generator; the free kit lives on GitHub.
 
-List rate: 29 USD per complete setup kit. The Apify Store page is authoritative.
-
-Apify Actor · listed on [Apify Tools](/apify.html)
+29 USD per complete setup kit. The Apify Store page is authoritative.
 
 - 
 
@@ -957,9 +884,7 @@ Apify Actor · listed on [Apify Tools](/apify.html)
 
 New York LLCs, corporations and other DOS entities from official data.ny.gov Active Corporations data.
 
-List rate: 0.0015 USD per business returned (down to 0.00105 on paid Apify plans). The Apify Store page is authoritative.
-
-Apify Actor · listed on [Apify Tools](/apify.html)
+0.0015 USD per business returned (down to 0.00105 on paid Apify plans). The Apify Store page is authoritative.
 
 - 
 
@@ -967,9 +892,7 @@ Apify Actor · listed on [Apify Tools](/apify.html)
 
 New Colorado LLCs, corporations and nonprofits from official Secretary of State open data, with a likely-owner flag.
 
-List rate: 0.0015 USD per business returned (down to 0.00105 on paid Apify plans). The Apify Store page is authoritative.
-
-Apify Actor · listed on [Apify Tools](/apify.html)
+0.0015 USD per business returned (down to 0.00105 on paid Apify plans). The Apify Store page is authoritative.
 
 - 
 
@@ -977,9 +900,7 @@ Apify Actor · listed on [Apify Tools](/apify.html)
 
 French B2B lead lists from the official SIRENE and RNE company directory, including directors and revenue when published.
 
-List rate: 0.002 USD per company returned (down to 0.0014 on paid Apify plans). The Apify Store page is authoritative.
-
-Apify Actor · listed on [Apify Tools](/apify.html)
+0.002 USD per company returned (down to 0.0014 on paid Apify plans). The Apify Store page is authoritative.
 
 - 
 
@@ -987,9 +908,7 @@ Apify Actor · listed on [Apify Tools](/apify.html)
 
 Find open federal contract opportunities from the official SAM.gov public data extract: solicitations, sources sought and award notices, filtered by NAICS, PSC, set-aside, agency, state and deadline.
 
-List rate: 0.0015 USD per opportunity returned (down to 0.00105 on paid Apify plans). The Apify Store page is authoritative.
-
-Apify Actor · listed on [Apify Tools](/apify.html)
+0.0015 USD per opportunity returned (down to 0.00105 on paid Apify plans). The Apify Store page is authoritative.
 
 - 
 
@@ -997,9 +916,7 @@ Apify Actor · listed on [Apify Tools](/apify.html)
 
 Search official EU TED (Tenders Electronic Daily) public procurement notices.
 
-List rate: 0.002 USD per notice returned (down to 0.0014 on paid Apify plans). The Apify Store page is authoritative.
-
-Apify Actor · listed on [Apify Tools](/apify.html)
+0.002 USD per notice returned (down to 0.0014 on paid Apify plans). The Apify Store page is authoritative.
 
 - 
 
@@ -1007,9 +924,7 @@ Apify Actor · listed on [Apify Tools](/apify.html)
 
 Check a site migration redirect map or any URL list in bulk: every redirect hop, final status and a verdict per old URL (correct, works with issues, broken) with the reason. Sitemap check, only-changed monitoring, and crawl mode for broken links.
 
-List rate: 0.001 USD per link checked (down to 0.0007 on paid Apify plans). The Apify Store page is authoritative.
-
-Apify Actor · listed on [Apify Tools](/apify.html)
+0.001 USD per link checked (down to 0.0007 on paid Apify plans). The Apify Store page is authoritative.
 
 - 
 
@@ -1017,9 +932,7 @@ Apify Actor · listed on [Apify Tools](/apify.html)
 
 Get only the new Google News articles about your brand, competitors or topics, with syndicated copies folded into one row and real publisher URLs.
 
-List rate: 0.002 USD per new article returned (down to 0.0014 on paid Apify plans). The Apify Store page is authoritative.
-
-Apify Actor · listed on [Apify Tools](/apify.html)
+0.002 USD per new article returned (down to 0.0014 on paid Apify plans). The Apify Store page is authoritative.
 
 - 
 
@@ -1027,9 +940,7 @@ Apify Actor · listed on [Apify Tools](/apify.html)
 
 Get only the new Hacker News stories and comments that mention your brand, product, competitors or domain, each match checked in the item's own text.
 
-List rate: 0.0015 USD per mention returned (down to 0.00105 on paid Apify plans). The Apify Store page is authoritative.
-
-Apify Actor · listed on [Apify Tools](/apify.html)
+0.0015 USD per mention returned (down to 0.00105 on paid Apify plans). The Apify Store page is authoritative.
 
 - 
 
@@ -1037,9 +948,7 @@ Apify Actor · listed on [Apify Tools](/apify.html)
 
 Look up US Harmonized Tariff Schedule (HTS) codes, Column 1 General/Special and Column 2 duty rates, and units from the official USITC 2026 schedule by HTS code or product keywords.
 
-List rate: 0.0015 USD per hts result returned (down to 0.00105 on paid Apify plans). The Apify Store page is authoritative.
-
-Apify Actor · listed on [Apify Tools](/apify.html)
+0.0015 USD per hts result returned (down to 0.00105 on paid Apify plans). The Apify Store page is authoritative.
 
 - 
 
@@ -1047,9 +956,7 @@ Apify Actor · listed on [Apify Tools](/apify.html)
 
 Merge multiple Apify datasets, JSON/JSONL/CSV URLs, or inline items with email/domain/URL/phone normalization, exact and nested-key deduplication, field merging, and schema cleanup.
 
-List rate: 0.0001 USD per clean unique row returned (down to 0.00007 on paid Apify plans). The Apify Store page is authoritative.
-
-Apify Actor · listed on [Apify Tools](/apify.html)
+0.0001 USD per clean unique row returned (down to 0.00007 on paid Apify plans). The Apify Store page is authoritative.
 
 - 
 
@@ -1057,9 +964,7 @@ Apify Actor · listed on [Apify Tools](/apify.html)
 
 Track seen items across scheduled Apify runs using persistent Key-Value Store state, emit only genuinely new rows, build Markdown/JSON digests, and deliver optional Slack, Discord, or generic webhook alerts.
 
-List rate: 0.0002 USD per new item emitted (down to 0.00014 on paid Apify plans). The Apify Store page is authoritative.
-
-Apify Actor · listed on [Apify Tools](/apify.html)
+0.0002 USD per new item emitted (down to 0.00014 on paid Apify plans). The Apify Store page is authoritative.
 
 ## Apps and repos (6)
 
@@ -1101,77 +1006,103 @@ Sovereign local-first AI companion with identity, memory, and adaptive prosody.
 
 ## Agensi skills (39)
 
+All 39 Agensi skills below are also listed on [Agent skills](/agensi.html).
+
 - 
 
 ### [International Public Tenders Explorer (UK, AU, CA)](https://www.agensi.io/skills/international-public-tenders-explorer-uk-au-ca)
 
-Free skill · on [Agent skills](/agensi.html#card-international-public-tenders-explorer-uk-au-ca)
+Search 305 live official government tenders & contract notices from UK Find a Tender, UK Contracts Finder, Australia AusTender, and CanadaBuys. Free JSON/CSV.
+
+Free skill
 
 - 
 
 ### [CSV & JSON Dataset Merge, Dedupe & Clean](https://www.agensi.io/skills/csv-json-dataset-merge-dedupe-clean)
 
-Free skill · on [Agent skills](/agensi.html#card-csv-and-json-dataset-merge-dedupe-and-clean)
+Merge multiple Apify datasets, JSON/JSONL/CSV URLs, or inline items with email/domain/URL/phone normalization, exact and nested-key deduplication, field merging, and schema cleanup.
+
+Free skill
 
 - 
 
 ### [US HTS Tariff & Duty Rate Lookup (USITC)](https://www.agensi.io/skills/us-hts-tariff-duty-rate-lookup-usitc)
 
-Free skill · on [Agent skills](/agensi.html#card-us-hts-tariff-and-duty-rate-lookup-usitc)
+Look up US Harmonized Tariff Schedule (HTS) codes, Column 1 General/Special and Column 2 duty rates, and units from the official USITC 2026 schedule by HTS code or product keywords.
+
+Free skill
 
 - 
 
 ### [Broken Link Checker: 404s & Redirects to Excel](https://www.agensi.io/skills/broken-link-checker-404s-redirects-to-excel)
 
-Free skill · on [Agent skills](/agensi.html#card-broken-link-checker-404s-and-redirects-to-excel)
+security
+
+Free skill
 
 - 
 
 ### [EU TED Tenders: Public Procurement Notices](https://www.agensi.io/skills/eu-ted-tenders-public-procurement-notices)
 
-Free skill · on [Agent skills](/agensi.html#card-eu-ted-tenders-public-procurement-notices)
+Search official EU TED (Tenders Electronic Daily) public procurement notices.
+
+Free skill
 
 - 
 
 ### [New York New Business Leads: New LLCs & Corps](https://www.agensi.io/skills/new-york-new-business-leads-new-llcs-corps)
 
-Free skill · on [Agent skills](/agensi.html#card-new-york-new-business-leads-new-llcs-and-corps)
+New York LLCs, corporations and other DOS entities from official data.ny.gov Active Corporations data.
+
+Free skill
 
 - 
 
 ### [H-1B LCA Sponsor Leads: Employers, Jobs & Wages](https://www.agensi.io/skills/h-1b-lca-sponsor-leads-employers-jobs-wages)
 
-Free skill · on [Agent skills](/agensi.html#card-h-1b-lca-sponsor-leads-employers-jobs-and-wages)
+H-1B LCA visa sponsor leads from official U.S. Department of Labor filings: employers, jobs and wages.
+
+Free skill
 
 - 
 
 ### [Wayback Machine Snapshot Finder: Archive Dates & URLs](https://www.agensi.io/skills/wayback-machine-snapshot-finder-archive-dates-urls)
 
-Free skill · on [Agent skills](/agensi.html#card-wayback-machine-snapshot-finder-archive-dates-and-urls)
+Find Internet Archive Wayback Machine snapshots for pages or domains via the official CDX API.
+
+Free skill
 
 - 
 
 ### [Bulk Domain WHOIS & Expiry Check (RDAP) to Excel](https://www.agensi.io/skills/bulk-domain-whois-expiry-check-rdap-to-excel)
 
-Free skill · on [Agent skills](/agensi.html#card-bulk-domain-whois-and-expiry-check-rdap-to-excel)
+security
+
+Free skill
 
 - 
 
 ### [Texas New Business Leads: New Franchise Taxpayers](https://www.agensi.io/skills/texas-new-business-leads-new-franchise-taxpayers)
 
-Free skill · on [Agent skills](/agensi.html#card-texas-new-business-leads-new-franchise-taxpayers)
+New Texas LLCs and corporations from official Comptroller franchise taxpayer open data.
+
+Free skill
 
 - 
 
 ### [Florida New Business Leads: New LLCs & Corps Daily](https://www.agensi.io/skills/florida-new-business-leads-new-llcs-corps-daily)
 
-Free skill · on [Agent skills](/agensi.html#card-florida-new-business-leads-new-llcs-and-corps-daily)
+New Florida LLCs, corporations and nonprofits from official Sunbiz daily data.
+
+Free skill
 
 - 
 
 ### [Building Permit Leads: New Permits, Contractors & Job Values](https://www.agensi.io/skills/building-permit-leads-new-permits-contractors-job-values)
 
-Free skill · on [Agent skills](/agensi.html#card-building-permit-leads-new-permits-contractors-and-job-va)
+Newly issued building permits from eight US city open-data portals.
+
+Free skill
 
 - 
 
@@ -1179,31 +1110,39 @@ Free skill · on [Agent skills](/agensi.html#card-building-permit-leads-new-perm
 
 Paid guided install for the free Quiet File Team core. Free editions: the free Bash core and the free MCP companion. Free to paid: keep your core and load this skill for a guided setup. Paid to free: keep your scripts and drop the optional kit rules. A paid setup-kit generator is also on the Apify Store.
 
-Paid skill · on [Agent skills](/agensi.html#card-quiet-file-team-setup-kit)
+Paid skill
 
 - 
 
 ### [VIN Decoder + NHTSA Recalls (Bulk)](https://www.agensi.io/skills/vin-decoder-nhtsa-recalls-bulk)
 
-Free skill · on [Agent skills](/agensi.html#card-vin-decoder-nhtsa-recalls-bulk)
+Bulk-decode VINs with the official NHTSA vPIC API and list related recall campaigns.
+
+Free skill
 
 - 
 
 ### [Product Recall Monitor: FDA & CPSC Feed](https://www.agensi.io/skills/product-recall-monitor-fda-cpsc-feed)
 
-Free skill · on [Agent skills](/agensi.html#card-product-recall-monitor-fda-and-cpsc-feed)
+One feed of US product recalls from FDA and CPSC sources.
+
+Free skill
 
 - 
 
 ### [Federal Register Monitor: Rules & Deadlines](https://www.agensi.io/skills/federal-register-monitor-rules-deadlines)
 
-Free skill · on [Agent skills](/agensi.html#card-federal-register-monitor-rules-and-deadlines)
+Track new US federal rules, proposed rules and notices, including comment deadlines.
+
+Free skill
 
 - 
 
 ### [Nonprofit Leads: IRS Charities by State](https://www.agensi.io/skills/nonprofit-leads-irs-charities-by-state)
 
-Free skill · on [Agent skills](/agensi.html#card-nonprofit-leads-irs-charities-by-state)
+Nonprofit and foundation lists from the official IRS Exempt Organizations file.
+
+Free skill
 
 - 
 
@@ -1211,133 +1150,175 @@ Free skill · on [Agent skills](/agensi.html#card-nonprofit-leads-irs-charities-
 
 Free skill. The free sample and the paid Text-only and Standard remakes run on the related Apify Actor; steps to switch are under Switch editions on the Apps page.
 
-Free skill · on [Agent skills](/agensi.html#card-manual-remake-confusing-manual-to-clear-pdf)
+Free skill
 
 - 
 
 ### [Hidden AI Instructions Check: Vet Pages for Agents](https://www.agensi.io/skills/hidden-ai-instructions-check-vet-pages-for-agents)
 
-Free skill · on [Agent skills](/agensi.html#card-hidden-ai-instructions-check-vet-pages-for-agents)
+security
+
+Free skill
 
 - 
 
 ### [Clinical Trial Leads: Sponsors, Contacts & Sites](https://www.agensi.io/skills/clinical-trial-leads-sponsors-contacts-sites)
 
-Free skill · on [Agent skills](/agensi.html#card-clinical-trial-leads-sponsors-contacts-and-sites)
+Find clinical trials from the official ClinicalTrials.gov API by condition, drug, sponsor and place.
+
+Free skill
 
 - 
 
 ### [Website Change Monitor: Page Diffs, Prices & Alerts](https://www.agensi.io/skills/website-change-monitor-page-diffs-prices-alerts)
 
-Free skill · on [Agent skills](/agensi.html#card-website-change-monitor-page-diffs-prices-and-alerts)
+security
+
+Free skill
 
 - 
 
 ### [SEC Financials to Comps & DCF Excel: EDGAR XBRL, Cited](https://www.agensi.io/skills/sec-financials-to-comps-dcf-excel-edgar-xbrl-cited)
 
-Paid skill · on [Agent skills](/agensi.html#card-sec-financials-to-comps-and-dcf-excel-edgar-xbrl-cited)
+Paid skill
+
+Paid skill
 
 - 
 
 ### [SBIR/STTR Topic Radar: Live Open Topics, Fit Scores & Dates](https://www.agensi.io/skills/sbir-sttr-topic-radar-live-open-topics-fit-scores-dates)
 
-Paid skill · on [Agent skills](/agensi.html#card-sbir-sttr-topic-radar-live-open-topics-fit-scores-and-da)
+Paid skill
+
+Paid skill
 
 - 
 
 ### [RFP Compliance Matrix + Incumbent Intel (Federal Proposals)](https://www.agensi.io/skills/rfp-compliance-matrix-incumbent-intel-federal-proposals)
 
-Free skill · on [Agent skills](/agensi.html#card-rfp-compliance-matrix-incumbent-intel-federal-proposals)
+Shreds federal RFP Sections C, L, and M into a cited compliance matrix and pulls incumbent contract intel from public federal data.
+
+Free skill
 
 - 
 
 ### [Medical Writing Pack: Evidence Tables, Ref Checks & KOLs](https://www.agensi.io/skills/medical-writing-pack-evidence-tables-ref-checks-kols)
 
-Paid skill · on [Agent skills](/agensi.html#card-medical-writing-pack-evidence-tables-ref-checks-and-kols)
+Paid skill
+
+Paid skill
 
 - 
 
 ### [Topic Trends: Google Trends Alternative with Real Numbers](https://www.agensi.io/skills/topic-trends-google-trends-alternative-with-real-numbers)
 
-Free skill · on [Agent skills](/agensi.html#card-topic-trends-google-trends-alternative-with-real-numbers)
+Compare public interest in topics over time using Wikipedia pageviews.
+
+Free skill
 
 - 
 
 ### [Podcast Guest Booking: Active Shows, Host Contacts & Pitches](https://www.agensi.io/skills/podcast-guest-booking-active-shows-host-contacts-pitches)
 
-Free skill · on [Agent skills](/agensi.html#card-podcast-guest-booking-active-shows-host-contacts-and-pit)
+Find podcasts to pitch by topic, including host contacts published in show RSS feeds.
+
+Free skill
 
 - 
 
 ### [PDF Tables to Excel & CSV: Reports, Statements, Filings](https://www.agensi.io/skills/pdf-tables-to-excel-csv-reports-statements-filings)
 
-Free skill · on [Agent skills](/agensi.html#card-pdf-tables-to-excel-and-csv-reports-statements-filings)
+Extract tables from PDF files into Excel and CSV, with OCR for scans.
+
+Free skill
 
 - 
 
 ### [Email Deliverability Audit: Live SPF/DKIM/DMARC in Bulk](https://www.agensi.io/skills/email-deliverability-audit-live-spf-dkim-dmarc-in-bulk)
 
-Free skill · on [Agent skills](/agensi.html#card-email-deliverability-audit-live-spf-dkim-dmarc-in-bulk)
+security
+
+Free skill
 
 - 
 
 ### [GEO & SEO Site Audit: Real Crawl, 0-100 Score](https://www.agensi.io/skills/geo-seo-site-audit-real-crawl-0-100-score-0-004-page)
 
-Paid skill · on [Agent skills](/agensi.html#card-geo-and-seo-site-audit-real-crawl-0-100-score)
+Paid skill
+
+Paid skill
 
 - 
 
 ### [Local Business Prospecting: OSM Leads + Website Audit](https://www.agensi.io/skills/local-business-prospecting-osm-leads-website-audit)
 
-Free skill · on [Agent skills](/agensi.html#card-local-business-prospecting-osm-leads-website-audit)
+List local businesses by category and city from OpenStreetMap, with address and public contact fields.
+
+Free skill
 
 - 
 
 ### [Expert & KOL Finder: Ranked Academic Experts by Topic](https://www.agensi.io/skills/expert-kol-finder-ranked-academic-experts-by-topic)
 
-Free skill · on [Agent skills](/agensi.html#card-expert-and-kol-finder-ranked-academic-experts-by-topic)
+Find academic experts and key opinion leaders on a research topic.
+
+Free skill
 
 - 
 
 ### [Literature Review Starter: Papers, PubMed Table & Citations](https://www.agensi.io/skills/literature-review-starter-papers-pubmed-table-citations)
 
-Free skill · on [Agent skills](/agensi.html#card-literature-review-starter-papers-pubmed-table-and-citati)
+Find scholarly papers on a topic through OpenAlex, with filters and BibTeX/RIS export. A Google Scholar scraper alternative.
+
+Free skill
 
 - 
 
 ### [Healthcare Provider Lists: NPI by Specialty & Territory](https://www.agensi.io/skills/healthcare-provider-lists-npi-by-specialty-territory)
 
-Free skill · on [Agent skills](/agensi.html#card-healthcare-provider-lists-npi-by-specialty-and-territory)
+Build lists of US healthcare providers from the official NPI Registry by specialty and place.
+
+Free skill
 
 - 
 
 ### [Trucking & Logistics Leads: New FMCSA Carriers & Brokers](https://www.agensi.io/skills/trucking-logistics-leads-new-fmcsa-carriers-brokers)
 
-Free skill · on [Agent skills](/agensi.html#card-trucking-and-logistics-leads-new-fmcsa-carriers-and-brok)
+Fresh trucking leads from official FMCSA data: new USDOT carriers, brokers and freight forwarders.
+
+Free skill
 
 - 
 
 ### [Panda Federation MCP: 4 Focused Public-Data Servers](https://www.agensi.io/skills/panda-federation-mcp-4-focused-public-data-servers)
 
-Free skill · on [Agent skills](/agensi.html#card-panda-federation-mcp-4-focused-public-data-servers)
+Four focused MCP servers (research, public-funding, leads, web-security), not one mega-server.
+
+Free skill
 
 - 
 
 ### [B2B Lead Generation & Enrichment](https://www.agensi.io/skills/b2b-lead-generation-enrichment)
 
-Free skill · on [Agent skills](/agensi.html#card-b2b-lead-generation-and-enrichment)
+Enrich company domains with name, description, public contact fields, socials and tech stack.
+
+Free skill
 
 - 
 
 ### [Federal Funding Radar: Grants & Contract Recompetes](https://www.agensi.io/skills/federal-funding-radar-grants-contract-recompetes)
 
-Free skill · on [Agent skills](/agensi.html#card-federal-funding-radar-grants-and-contract-recompetes)
+Find US federal funding: open and forecasted Grants.gov opportunities plus funded NIH and NSF awards.
+
+Free skill
 
 - 
 
 ### [Citation Check: Fake, Miscited & Retracted References](https://www.agensi.io/skills/citation-check-fake-miscited-retracted-references)
 
-Free skill · on [Agent skills](/agensi.html#card-citation-check-fake-miscited-and-retracted-references)
+Check a bibliography, DOIs or paper titles for fake (AI-hallucinated), miscited or retracted references.
+
+Free skill
 
 ## Free guides (1)
 
@@ -1349,7 +1330,15 @@ Free people-search opt-out links checked December 1, 2026, step-by-step removal 
 
 Free guide · `/data-broker-removal/`
 
-## Site pages (14)
+## Site pages (15)
+
+- 
+
+### [Panda Federation home](/)
+
+Public-data tools for AI agents, free to install and pay per result on Apify: check references, find grants and bids, pull lead lists and audit domains.
+
+Site page · `/`
 
 - 
 
@@ -1401,11 +1390,19 @@ Site page · `/contact.html`
 
 - 
 
-### [Panda Federation home](/)
+### [F.A.Q. & Site Directory](/faq/)
 
-Public-data tools for AI agents, free to install and pay per result on Apify: check references, find grants and bids, pull lead lists and audit domains.
+This page — compiled F.A.Q. and directory of every public Panda Federation page, tool, and listing.
 
-Site page · `/`
+F.A.Q. · `/faq/`
+
+- 
+
+### [Free Browser Tools: Tariffs, CSV, Recalls](/tools/)
+
+Eleven free browser tools: Federal Register rules, academic citations, HTS tariffs, CSV/JSON merge, hidden AI scanner, public tenders, recalls, grants, VIN decoder, H-1B sponsors, and email security.
+
+Free tools · `/tools/`
 
 - 
 
@@ -1454,14 +1451,6 @@ Site page · `/services.html`
 Terms for using pandafederation.com and for Panda Federation tools and services. Platform terms apply where that platform takes payment.
 
 Site page · `/terms.html`
-
-- 
-
-### [Free Browser Tools: Tariffs, CSV, Recalls](/tools/)
-
-Eleven free browser tools: Federal Register rules, academic citations, HTS tariffs, CSV/JSON merge, hidden AI scanner, public tenders, recalls, grants, VIN decoder, H-1B sponsors, and email security.
-
-Free tools · `/tools/`
 
 ## Updates and digests (3)
 

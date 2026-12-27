@@ -611,10 +611,22 @@ def build_faq_html(root: str, actors: list[dict] | None = None) -> tuple[str, di
         b = first_paragraph(raw, "/tools/", r"What these are")
         add_common("what-is-free", "Which tools are free?", a + b, "/tools/")
     if "/pricing.html" in by_url:
-        raw = by_url["/pricing.html"][1]
-        a = first_paragraph(raw, "/pricing.html", r"Apify list rates rebuilt")
-        b = section_html(raw, "/pricing.html", r"^MCP servers$")
-        add_common("pricing", "How much do Panda Federation tools cost?", a + b, "/pricing.html")
+        pricing_ans = (
+            '<p><strong>Free tools &amp; installs:</strong> all <a href="/tools/">free browser tools</a>, the '
+            '<a href="/data-broker-removal/">data broker removal guide</a>, the '
+            '<a href="/quiet-file-team/">Quiet File Team</a> Bash core, and '
+            '<a href="/quiet-file-team-mcp/">Quiet File Team MCP</a> are 100% free with no signup or API key. '
+            'Installing any Panda Federation <a href="/mcp.html">MCP server</a> from PyPI is also free.</p>'
+            '<p><strong>Pay-per-event Apify Actors:</strong> our <a href="/apify.html">Apify Actors</a> — and the '
+            'public-data MCP servers that call them using your own <code>APIFY_TOKEN</code> — bill to your Apify '
+            'account at pay-per-event list rates (plus Apify&#x27;s small Actor-start event). Paid Apify plans pay '
+            'lower tiered rates. See the <a href="/pricing.html">Pricing page</a> for current list rates; the '
+            'Apify Store page is authoritative.</p>'
+            '<p><strong>Optional paid kits &amp; services:</strong> optional pre-configured Quiet File Team setup '
+            'kits are $29 one-time on Apify or Agensi. Paid <a href="/agensi.html">Agensi skills</a> and '
+            '<a href="/services.html">Fiverr or Upwork packages</a> show their prices on those listings.</p>'
+        )
+        add_common("pricing", "How much do Panda Federation tools cost?", pricing_ans, "/pricing.html")
     if "/mcp.html" in by_url:
         raw = by_url["/mcp.html"][1]
         mcp_faq = [f for f in extract_faqs(raw, "/mcp.html")]
@@ -624,8 +636,9 @@ def build_faq_html(root: str, actors: list[dict] | None = None) -> tuple[str, di
     if "/contact.html" in by_url:
         raw = by_url["/contact.html"][1]
         a = first_paragraph(raw, "/contact.html", r"Email is the fastest way")
+        email_p = first_paragraph(raw, "/contact.html", r"^Email:")
         b = first_paragraph(raw, "/contact.html", r"^We reply by email")
-        add_common("support", "How do I contact support?", a + b, "/contact.html")
+        add_common("support", "How do I contact support?", a + email_p + b, "/contact.html")
     if "/refunds.html" in by_url:
         raw = by_url["/refunds.html"][1]
         a = first_paragraph(raw, "/refunds.html", r"^Who issued the charge")
@@ -654,6 +667,14 @@ def build_faq_html(root: str, actors: list[dict] | None = None) -> tuple[str, di
     updates = pick(lambda d: d["url"].startswith(("/digest", "/whats-new")))
     used = {d["url"] for d in free_tools + qft + guides + updates}
     site_pages = [d for d in page_docs if d["url"] not in used]
+    site_pages.append({
+        "title": "F.A.Q. & Site Directory",
+        "url": FAQ_URL,
+        "kind": "F.A.Q.",
+        "desc": "This page — compiled F.A.Q. and directory of every public Panda Federation page, tool, and listing.",
+        "passages": [],
+    })
+    site_pages.sort(key=lambda d: (d["url"] != "/", d["title"].lower()))
     mcp = [d for d in docs if d.get("kind") == "MCP server"]
     apify = [d for d in docs if d.get("kind") == "Apify Actor"]
     apps = [d for d in docs if d.get("kind") == "App or repo"]
@@ -706,12 +727,14 @@ def build_faq_html(root: str, actors: list[dict] | None = None) -> tuple[str, di
 
     toc.append(("directory", "Directory of pages, tools, and listings"))
 
-    def dir_section(sid: str, heading: str, items: list[dict], render) -> None:
+    def dir_section(sid: str, heading: str, items: list[dict], render, intro: str = "") -> None:
         if not items:
             return
         toc.append((sid, f"{heading} ({len(items)})"))
         body.append(f'<section id="{sid}" class="faq-block faq-dir" aria-labelledby="{sid}-h">')
         body.append(f'<h2 id="{sid}-h">{e(heading)} <span class="faq-count">({len(items)})</span></h2>')
+        if intro:
+            body.append(f'<p class="note">{intro}</p>')
         body.append('<ul class="faq-list">')
         for d in items:
             body.append(render(d))
@@ -737,11 +760,11 @@ def build_faq_html(root: str, actors: list[dict] | None = None) -> tuple[str, di
         ps = d.get("passages") or []
         desc = card.get("desc") or next((p for p in ps if not p.startswith("List rate")), d.get("desc") or "")
         price = card.get("price") or next((p for p in ps if p.startswith("List rate")), "")
-        listed = d.get("listedOn") or "/apify.html"
+        price = re.sub(r"^List rate:s*", "", price).strip()
         return (f'<li><h3>{link(d["url"], d["title"])}</h3>'
                 + (f"<p>{e(desc)}</p>" if desc else "")
                 + (f'<p class="price">{e(price)}</p>' if price else "")
-                + f'<p class="faq-meta">Apify Actor · listed on {link(listed, page_title(listed))}</p></li>')
+                + "</li>")
 
     def render_app(d: dict) -> str:
         desc = next((p for p in d.get("passages") or [] if p), d.get("desc") or "")
@@ -750,7 +773,8 @@ def build_faq_html(root: str, actors: list[dict] | None = None) -> tuple[str, di
     def render_skill(d: dict) -> str:
         card = skill_cards.get(d["title"]) or {}
         pill = card.get("pill") or ""
-        desc = card.get("desc") or ""
+        ps = [p for p in (d.get("passages") or []) if not p.startswith("An Agensi skill from Panda Federation")]
+        desc = card.get("desc") or d.get("desc") or (ps[0] if ps else "")
         if desc.startswith("An Agensi skill from Panda Federation"):
             desc = ""
         ext = next((h for h, _ in card.get("links", []) if "agensi.io/" in h), "")
@@ -758,7 +782,8 @@ def build_faq_html(root: str, actors: list[dict] | None = None) -> tuple[str, di
         title_html = link(ext, d["title"]) if ext else link(d["url"], d["title"])
         return (f'<li><h3>{title_html}</h3>'
                 + (f"<p>{e(desc)}</p>" if desc else "")
-                + f'<p class="faq-meta">{e(pill) + " · " if pill else ""}on {link(d["url"], "Agent skills")}</p></li>')
+                + (f'<p class="faq-meta">{e(pill)}</p>' if pill else "")
+                + "</li>")
 
     body.append('<section id="directory" class="faq-block" aria-labelledby="directory-h">')
     body.append('<h2 id="directory-h">Directory of pages, tools, and listings</h2>')
@@ -766,10 +791,34 @@ def build_faq_html(root: str, actors: list[dict] | None = None) -> tuple[str, di
     body.append("</section>")
     dir_section("free-tools", "Free browser tools", free_tools, render_page)
     dir_section("quiet-file-team", "Quiet File Team", qft, render_page)
-    dir_section("mcp-servers", "MCP servers", mcp, render_mcp)
-    dir_section("apify-actors", "Apify Actors", apify, render_apify)
+    dir_section(
+        "mcp-servers",
+        "MCP servers",
+        mcp,
+        render_mcp,
+        intro=(
+            f'The {len(mcp)} public-data MCP servers below plus {link("/quiet-file-team-mcp/", "Quiet File Team MCP")} '
+            f'(listed under Quiet File Team above) make all {len(mcp) + 1} MCP servers shown on {link("/mcp.html", "MCP Servers")}.'
+        ),
+    )
+    dir_section(
+        "apify-actors",
+        "Apify Actors",
+        apify,
+        render_apify,
+        intro=(
+            f'All {len(apify)} Apify Actors below are also listed on {link("/apify.html", "Apify Tools")} and the Apify Store. '
+            'Rates shown are Apify free-tier pay-per-event list rates; the Store page is authoritative.'
+        ),
+    )
     dir_section("apps", "Apps and repos", apps, render_app)
-    dir_section("agensi-skills", "Agensi skills", skills, render_skill)
+    dir_section(
+        "agensi-skills",
+        "Agensi skills",
+        skills,
+        render_skill,
+        intro=f'All {len(skills)} Agensi skills below are also listed on {link("/agensi.html", "Agent skills")}.',
+    )
     dir_section("guides", "Free guides", guides, render_page)
     dir_section("site-pages", "Site pages", site_pages, render_page)
     dir_section("updates", "Updates and digests", updates, render_page)
@@ -814,17 +863,20 @@ def build_faq_html(root: str, actors: list[dict] | None = None) -> tuple[str, di
 .faq-toc h2 { font-size: 1.05rem; margin: 0 0 8px; }
 .faq-toc ol { margin: 0; padding-left: 22px; columns: 2; column-gap: 28px; }
 .faq-toc li { margin: 3px 0; break-inside: avoid; }
-.faq-block { margin-top: 30px; scroll-margin-top: 84px; }
-.faq-block h3 { scroll-margin-top: 84px; margin-top: 22px; }
-.faq-count { font-weight: 400; opacity: .7; font-size: .85em; }
+html { scroll-behavior: auto; }
+.faq-block { margin-top: 30px; scroll-margin-top: 124px; }
+.faq-block h2 { scroll-margin-top: 124px; }
+.faq-block h3 { scroll-margin-top: 124px; margin-top: 22px; }
+.faq-count { font-weight: 400; opacity: .7; font-size: .85em; margin-left: .25em; }
 .faq-list { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 12px; }
 .faq-list li { border: 1px solid var(--border, #263042); border-radius: 10px; padding: 12px 14px; background: var(--surface, rgba(255,255,255,0.02)); min-width: 0; overflow-wrap: anywhere; }
 .faq-list h3 { margin: 0 0 6px; font-size: 1rem; }
 .faq-list p { margin: 4px 0; }
 .faq-meta, .faq-source { font-size: .85rem; opacity: .75; }
-.faq-item { scroll-margin-top: 84px; }
+.faq-item { scroll-margin-top: 124px; }
 .faq-answer > p:first-child { margin-top: 10px; }
 .faq-top { font-size: .85rem; }
+@media (max-width: 960px) { .faq-block, .faq-block h2, .faq-block h3, .faq-item { scroll-margin-top: 96px; } }
 @media (max-width: 640px) { .faq-toc ol { columns: 1; } }
 </style>
 <!-- /faq-style -->

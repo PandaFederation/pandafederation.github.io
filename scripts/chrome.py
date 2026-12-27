@@ -20,6 +20,7 @@ NAV = [
     ("agensi.html", "Agensi Skills"),
     ("digest/", "Weekly Digest"),
     ("whats-new/", "What&#39;s New"),
+    ("faq/", "F.A.Q."),
     ("about.html", "About"),
 ]
 SECTION = {
@@ -31,6 +32,7 @@ SECTION = {
     "tools/us-product-recalls/index.html": "apify.html", "tools/us-federal-grants/index.html": "apify.html", "tools/vin-recall-lookup/index.html": "apify.html", "tools/h1b-visa-sponsors/index.html": "apify.html", "apps.html": "apps.html", "quiet-file-team/index.html": "apps.html",
     "services.html": "services.html", "agensi.html": "services.html",
     "data-broker-removal/index.html": "data-broker-removal/", "whats-new/index.html": "whats-new/",
+    "faq/index.html": "faq/",
     "about.html": "about.html",
 }
 FOOT_LINKS = [

@@ -13,6 +13,7 @@
   var STARTERS = [
     "How much does it cost?",
     "Which tools are free?",
+    "F.A.Q.",
     "How do refunds work?",
     "How do I contact support?",
     "How do I install the MCP servers?",
@@ -33,22 +34,26 @@
   // Concept groups: any trigger expands the query with the group's search terms.
   var CONCEPTS = [
     { name: "pricing", triggers: ["cost", "costs", "price", "prices", "pricing", "priced", "fee", "fees", "charge", "charges", "charged",
-        "billing", "billed", "bill", "expensive", "rate", "rates", "pay", "payment", "payments", "subscription", "how much", "per result", "usd"],
+        "billing", "billed", "bill", "expensive", "rate", "rates", "pay", "payment", "payments", "subscription", "how much", "per result", "usd",
+        "precio", "precios", "costo", "costos", "cuanto cuesta", "tarifa", "tarifas", "pagar"],
       terms: ["pricing", "price", "rate", "cost"], pages: { "/pricing.html": 28 } },
-    { name: "free", triggers: ["free", "no cost", "without paying", "gratis", "no charge", "zero cost", "$0"],
+    { name: "free", triggers: ["free", "no cost", "without paying", "gratis", "gratuito", "gratuita", "sin costo", "no charge", "zero cost", "$0"],
       terms: ["free"], pages: { "/tools/": 10, "/pricing.html": 3 } },
     { name: "refund", triggers: ["refund", "refunds", "refunded", "money back", "money-back", "reimburse", "reimbursement", "chargeback",
-        "return policy", "cancel", "cancellation", "dispute"],
+        "return policy", "cancel", "cancellation", "dispute", "reembolso", "reembolsos", "devolucion", "devoluciones", "cancelar"],
       terms: ["refund", "refunds"], pages: { "/refunds.html": 16 } },
     { name: "support", triggers: ["support", "contact", "help", "email", "e-mail", "reach", "customer service", "talk to", "question",
-        "questions", "human", "reply", "respond", "response time"],
-      terms: ["contact", "support", "email"], pages: { "/contact.html": 16 } },
+        "questions", "human", "reply", "respond", "response time", "contacto", "soporte", "ayuda", "correo"],
+      terms: ["contact", "support", "email"], pages: { "/contact.html": 16, "/faq/": 20 } },
+    { name: "faq", triggers: ["faq", "faqs", "f.a.q.", "f.a.q", "frequently asked", "frequently asked questions", "common questions",
+        "site directory", "directory", "preguntas frecuentes"],
+      terms: ["faq", "directory", "frequently"], pages: { "/faq/": 32 } },
     { name: "install", triggers: ["install", "installs", "installing", "installation", "setup", "set up", "configure", "configuration",
-        "uvx", "add to claude", "claude desktop", "cursor", "get started", "getting started"],
+        "uvx", "add to claude", "claude desktop", "cursor", "get started", "getting started", "instalar", "instalacion", "configurar"],
       terms: ["install", "uvx"], pages: { "/mcp.html": 10 } },
-    { name: "privacy", triggers: ["privacy", "personal data", "cookies", "cookie", "my data", "delete my", "gdpr", "stored"],
+    { name: "privacy", triggers: ["privacy", "personal data", "cookies", "cookie", "my data", "delete my", "gdpr", "stored", "privacidad", "datos personales"],
       terms: ["privacy"], pages: { "/privacy.html": 10 } },
-    { name: "terms", triggers: ["terms", "terms of use", "license", "licence", "legal"],
+    { name: "terms", triggers: ["terms", "terms of use", "license", "licence", "legal", "terminos", "condiciones", "licencia"],
       terms: ["terms"], pages: { "/terms.html": 10 } }
   ];
 
@@ -69,14 +74,34 @@
     invoice: ["billing", "pricing"], receipt: ["billing"],
     company: ["about"], who: ["about"],
     book: ["books", "spiral saga"], books: ["spiral saga"],
-    kit: ["quiet file team"], quiet: ["quiet file team"], qft: ["quiet", "file", "team"]
+    kit: ["quiet file team"], quiet: ["quiet file team"], qft: ["quiet", "file", "team"],
+    faq: ["f.a.q", "directory", "frequently"], faqs: ["faq", "directory"],
+    citacion: ["citation", "reference"], citas: ["citation", "reference"],
+    arancel: ["hts", "tariff"], aranceles: ["hts", "tariff"],
+    becas: ["grants"], subvenciones: ["grants"], retiros: ["recalls"],
+    licitaciones: ["tenders"], herramientas: ["tools"], libros: ["books"]
   };
 
-  function normalize(s) {
+  var MARKUP_QUERY_RE = /<\/?[a-z][a-z0-9-]*(?:\s[^>]*)?>|javascript:|on(?:error|load|click|mouseover)\s*=/i;
+
+  function stripMarkupForSearch(s) {
     return String(s || "")
+      .replace(/<\/?[a-z][a-z0-9-]*(?:\s[^>]*)?>/gi, " ")
+      .replace(/javascript:/gi, " ")
+      .replace(/\bon(?:error|load|click|mouseover)\s*=\s*[^\s>]+/gi, " ")
+      .replace(/\b(?:alert|prompt|confirm|eval|document|window|onerror|onload)\s*\([^)]*\)/gi, " ");
+  }
+
+  function normalize(s) {
+    var out = String(s || "");
+    if (typeof out.normalize === "function") {
+      out = out.normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+    }
+    return out
       .toLowerCase()
       .replace(/[‘’ʼ]/g, "'")
       .replace(/[“”]/g, '"')
+      .replace(/\bf\.?\s*a\.?\s*q\.?s?\b/g, "faq")
       .replace(/h[\s-]?1[\s-]?b/g, "h-1b")
       .replace(/e-?mail/g, "email")
       .replace(/opt[\s-]?out/g, "opt-out");
@@ -176,7 +201,7 @@
     var s = 0, matched = false, typoTo = null;
     if (p.titleWords.indexOf(st) >= 0) { s += 9; matched = true; }
     else if (term.length >= 5 && p.titleWords.some(function (t) { return t.indexOf(st) === 0; })) { s += 5; matched = true; }
-    if (p.urlWords.split(" ").indexOf(st) >= 0) { s += 4; matched = true; }
+    if (p.urlWords.split(" ").indexOf(st) >= 0) { s += (p.doc.kind === "Free browser tool" ? 6 : 4); matched = true; }
     var n = countWord(p.bodyWords, st);
     if (!n && term.length >= 5) {
       for (var i = 0; i < p.bodyWords.length; i++) if (p.bodyWords[i].length > st.length && p.bodyWords[i].indexOf(st) === 0) { n++; if (n > 3) break; }
@@ -210,8 +235,20 @@
 
   function search(index, query, limit) {
     limit = limit || 6;
-    var a = analyze(query);
-    if (!a.raw.length) return { state: "empty", hits: [], allHits: [], totalHits: 0, corrections: [], missingTerms: [], analysis: a };
+    var rawQuery = String(query || "");
+    var trimmedQuery = rawQuery.trim();
+    if (!trimmedQuery) {
+      return { state: "empty", hits: [], allHits: [], totalHits: 0, corrections: [], missingTerms: [], analysis: analyze("") };
+    }
+    var hasMarkup = MARKUP_QUERY_RE.test(rawQuery);
+    var effectiveQuery = hasMarkup ? stripMarkupForSearch(rawQuery) : rawQuery;
+    var a = analyze(effectiveQuery);
+    if (hasMarkup && !a.terms.length && !a.concepts.length) {
+      return { state: "markup", hits: [], allHits: [], totalHits: 0, corrections: [], missingTerms: [], analysis: a };
+    }
+    if (!a.raw.length) {
+      return { state: "symbols", hits: [], allHits: [], totalHits: 0, corrections: [], missingTerms: [], analysis: a };
+    }
     if (!a.terms.length && !a.concepts.length) {
       var rawTerms = a.raw.filter(function (w) { return w.length >= 3 && !STOP.has(w); });
       if (!rawTerms.length) return { state: "none", hits: [], allHits: [], totalHits: 0, corrections: [], missingTerms: [], analysis: a };
@@ -229,7 +266,7 @@
         corrections.push({ from: t, to: st.typoTo });
       } else if (!st.any) {
         var hasSyn = Object.prototype.hasOwnProperty.call(SYNONYMS, t) || Object.prototype.hasOwnProperty.call(SYNONYMS, stem(t));
-        var isConcept = a.concepts.some(function (c) { return c.triggers.indexOf(t) >= 0 || c.terms.indexOf(t) >= 0; });
+        var isConcept = a.concepts.some(function (c) { return c.triggers.indexOf(t) >= 0 || c.terms.indexOf(t) >= 0 || c.triggers.some(function (tr) { return tr.indexOf(" ") >= 0 && a.q.indexOf(tr) >= 0 && tr.split(" ").indexOf(t) >= 0; }); });
         if (!hasSyn && !isConcept && t.length >= 4 && !GENERIC_WORDS.has(t)) {
           missingTerms.push(t);
         }
@@ -249,6 +286,7 @@
     var wantsNew = /what.?s new|whats new|changelog|recent updates|latest updates/.test(a.q);
     var wantsMcp = /\bmcp\b/.test(a.q);
     var wantsQft = /\b(quiet file team|qft)\b/.test(a.q);
+    var wantsPaid = /\b(apify|actor|actors|paid|bulk|scraper|api|price|pricing|cost|costs|rate|rates|fee|fees|how much)\b/.test(a.q);
     var isFreeList = a.concepts.some(function (c) { return c.name === "free"; }) &&
       a.terms.every(function (t) { return t === "free" || t === "tool" || t === "tools" || t === "cost" || t === "charge" || t === "$0" || GENERIC_Q.has(t); });
 
@@ -281,13 +319,20 @@
       if (wantsNew && p.doc.url === "/whats-new/") s += 30;
       if (generalPricing(a) && p.doc.url === "/") s += 18;
       if (isFreeList && p.doc.kind === "Free browser tool") s += 6;
+      // Prefer free browser tools over paid Apify Actors unless the visitor explicitly asked for Apify/paid/bulk/API/pricing.
+      if (!wantsPaid && p.doc.kind === "Free browser tool" && effectiveMatched > 0) {
+        s += (coverage >= 0.9 || effectiveMatched >= 2) ? 14 : 6;
+      }
       // Prefer the main page itself over a section anchor or external card when scores tie.
       if (!p.hasFragment && !p.doc.external) s += 0.4;
       return { p: p, s: s, matchedTerms: matchedTerms, matchedNonGeneric: matchedNonGeneric, effectiveMatched: effectiveMatched, coverage: coverage };
     });
 
     var contentTerms = a.terms.filter(function (t) {
-      return !a.concepts.some(function (c) { return c.triggers.indexOf(t) >= 0 || c.terms.indexOf(t) >= 0; });
+      return !a.concepts.some(function (c) {
+        return c.triggers.indexOf(t) >= 0 || c.terms.indexOf(t) >= 0 ||
+          c.triggers.some(function (tr) { return tr.indexOf(" ") >= 0 && a.q.indexOf(tr) >= 0 && tr.split(" ").indexOf(t) >= 0; });
+      });
     });
 
     scored = scored.filter(function (x) {
@@ -457,6 +502,7 @@
       // For free browser tools, never lead with paid Apify upsell copy unless the user asked about pricing/Apify.
       if (isFreeTool && !wantsPaid && isPaidUpsell(psg)) sc -= 9;
       if (/rebuilt from the Apify Store API when this site builds/.test(psg)) sc -= 5;
+      if (/\brates above\b|^An Agensi skill from Panda Federation/i.test(psg)) sc -= 8;
       if (/^[^:]{0,140}: List rate:/.test(psg) && !a.terms.some(function (t) { return t.length >= 5 && normalize(psg).indexOf(t) >= 0 && !/^(price|pricing|costs?)$/.test(t); })) sc -= 3;
       if (/for reference only and is not/.test(psg) && !/reference only/.test(a.q)) sc -= 3;
       if (/welcome to link directly/.test(psg)) sc -= 3;
@@ -744,6 +790,14 @@
       var res = search(index, q, showAll ? 100 : 6);
       if (res.state === "empty") {
         results.appendChild(el("p", null, "Type a question or a tool name, or pick an example above."));
+        return;
+      }
+      if (res.state === "markup") {
+        contactFallback(results, "No matching page — enter plain search words rather than HTML or code markup.");
+        return;
+      }
+      if (res.state === "symbols") {
+        contactFallback(results, "No matching page for symbols or emoji alone. Try plain keywords such as pricing, free tools, F.A.Q., or refunds.");
         return;
       }
       if (res.state === "none") {

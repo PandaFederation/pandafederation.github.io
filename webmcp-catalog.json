@@ -47,7 +47,7 @@
         "mcprepository": "https://mcprepository.com/pandadad0214/panda-research-tools"
       },
       "install": {
-        "uvx": "uvx --from panda-federation-tools panda-research-tools",
+        "uvx": "uvx panda-research-tools",
         "args": [
           "--from",
           "panda-federation-tools",
@@ -132,7 +132,7 @@
         "cursor_directory": "https://cursor.directory/plugins/panda-public-funding-tools"
       },
       "install": {
-        "uvx": "uvx --from panda-federation-tools panda-public-funding-tools",
+        "uvx": "uvx panda-public-funding-tools",
         "args": [
           "--from",
           "panda-federation-tools",
@@ -230,7 +230,7 @@
         "mcprepository": "https://mcprepository.com/pandadad0214/panda-leads-tools"
       },
       "install": {
-        "uvx": "uvx --from panda-federation-tools panda-leads-tools",
+        "uvx": "uvx panda-leads-tools",
         "args": [
           "--from",
           "panda-federation-tools",
@@ -363,7 +363,7 @@
         "mcprepository": "https://mcprepository.com/pandadad0214/panda-web-security-tools"
       },
       "install": {
-        "uvx": "uvx --from panda-federation-tools panda-web-security-tools",
+        "uvx": "uvx panda-web-security-tools",
         "args": [
           "--from",
           "panda-federation-tools",
