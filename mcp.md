@@ -6,7 +6,7 @@ New · Zero Install · Zero API Key
 
 ## Free Keyless Remote MCP Server (Streamable HTTP)
 
-Connect Claude, Cursor, or VS Code directly to `https://mcp.pandafederation.com/mcp` for 8 free official-API public-data tools — zero signup, zero Apify token, $0 forever.
+Connect Claude, Cursor, or VS Code directly to `https://mcp.pandafederation.com/mcp` for 9 free official-API public-data tools — zero signup, zero Apify token, $0 forever.
 [Remote MCP setup & tool list](mcp/remote/)[Source on GitHub (MIT)](https://github.com/pandadad0214/panda-public-mcp)
 
 ## All servers
