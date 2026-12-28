@@ -890,6 +890,7 @@ async function requestInner(host, url, signal, format) {
       }
       const rel = cr.relation || {};
       for (const [key, kind, label] of [
+        ['retraction','retraction','Retraction'],
         ['is-retracted-by','retraction','Retraction'],
         ['is-corrected-by','correction','Correction'],
         ['is-withdrawn-by','retraction','Withdrawal']
