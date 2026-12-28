@@ -45,4 +45,4 @@ Free and paid skills that wrap our tools for Claude, Cursor and other agents, ea
 
 [Product Hunt — Panda Federation Tools](https://www.producthunt.com/products/panda-federation-tools). Launched on Product Hunt in November 2026.
 
-[Follow on X: @PandaFedHQ](https://x.com/PandaFedHQ).
+[Follow on X: @PandaFedHQ](https://x.com/PandaFedHQ) · [LinkedIn](https://www.linkedin.com/company/pandafederation/)

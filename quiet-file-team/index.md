@@ -95,6 +95,6 @@ No. The bus is plain files on one trusted machine, with no encryption or access 
 No. [Quiet File Team MCP](../quiet-file-team-mcp/) explains, configures and checks a team from supplied inputs. Install the Bash core from this page or GitHub, then add the MCP companion if you want setup guidance.
 
 ## Links
-[GitHub repo](https://github.com/pandadad0214/quiet-file-team)[Quiet File Team MCP](../quiet-file-team-mcp/)[Apify setup kit ($29 one-time)](https://apify.com/pandadad0214/quiet-file-team-setup)[Agensi setup kit ($29 one-time)](https://www.agensi.io/skills/quiet-file-team-setup-kit)[All apps & repos](../apps.html)[Follow on X: @PandaFedHQ](https://x.com/PandaFedHQ)
+[GitHub repo](https://github.com/pandadad0214/quiet-file-team)[Quiet File Team MCP](../quiet-file-team-mcp/)[Apify setup kit ($29 one-time)](https://apify.com/pandadad0214/quiet-file-team-setup)[Agensi setup kit ($29 one-time)](https://www.agensi.io/skills/quiet-file-team-setup-kit)[All apps & repos](../apps.html)[Follow on X: @PandaFedHQ](https://x.com/PandaFedHQ)[LinkedIn](https://www.linkedin.com/company/pandafederation/)
 
 Built by Panda Federation · MIT License · Product page for Quiet File Team · Updated December 20, 2026.

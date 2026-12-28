@@ -13,3 +13,4 @@ The official opt-out links are on this page. You fill and submit every form your
 
 Read-only WebMCP tools on this page: get_state_rights(state), list_optout_sites(query, category), list_states_with_rights(include_upcoming), get_removal_steps(), get_links(). Catalog: https://pandafederation.com/data-broker-removal/webmcp-catalog.json
 - X: https://x.com/PandaFedHQ  (Follow on X: @PandaFedHQ)
+- LinkedIn: https://www.linkedin.com/company/pandafederation/

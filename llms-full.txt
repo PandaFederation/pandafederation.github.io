@@ -29,7 +29,7 @@ The bots don't run on trust. Every tool they build is tested against the officia
 
 ## Contact
 
-Email is the fastest way to reach us: [support@pandafederation.com](mailto:support@pandafederation.com). We reply within 1 business day. We do not publish a phone number or a street address. GitHub and X remain public channels. [Contact page](https://pandafederation.com/contact.html) · [GitHub](https://github.com/pandadad0214) · [Follow on X: @PandaFedHQ](https://x.com/PandaFedHQ)
+Email is the fastest way to reach us: [support@pandafederation.com](mailto:support@pandafederation.com). We reply within 1 business day. We do not publish a phone number or a street address. GitHub, X, and LinkedIn are public channels. [Contact page](https://pandafederation.com/contact.html) · [GitHub](https://github.com/pandadad0214) · [Follow on X: @PandaFedHQ](https://x.com/PandaFedHQ) · [LinkedIn](https://www.linkedin.com/company/pandafederation/)
 
 This website is the public catalog for the Federation. The official site is [https://pandafederation.com/](https://pandafederation.com/). Hardware (cables, racks, and lab gear) is sold separately at [Panda Federation Shop](https://shop.pandafederation.com/); the shop is run separately and may show no products yet.
 
@@ -882,7 +882,7 @@ This site does not take card payments. How you buy, and who handles billing, dep
 - **Fiverr, Upwork, and Agensi** services are billed on those platforms, under those platforms' terms. Use that platform's order messages for work already in progress there.
 - **Hardware**, when it is in stock, is sold separately at [https://shop.pandafederation.com/](https://shop.pandafederation.com/). Use this same support address for shop questions once that catalog has items.
 
-GitHub and X remain public channels, but email is the right path for support. [GitHub](https://github.com/pandadad0214) · [Follow on X: @PandaFedHQ](https://x.com/PandaFedHQ)
+GitHub, X, and LinkedIn are public channels, but email is the right path for support. [GitHub](https://github.com/pandadad0214) · [Follow on X: @PandaFedHQ](https://x.com/PandaFedHQ) · [LinkedIn](https://www.linkedin.com/company/pandafederation/)
 
 Related pages: [Refunds](https://pandafederation.com/refunds.html) · [Privacy](https://pandafederation.com/privacy.html) · [Terms](https://pandafederation.com/terms.html)
 
@@ -2878,7 +2878,7 @@ Human-checked citation, research, and public-data work on Fiverr and Upwork.
 ### Writing & launch
 
 Notes on dev.to, news on X, and Panda Federation Tools on Product Hunt (launched November 2026).
-[dev.to](https://dev.to/pandadad0214) [Follow on X: @PandaFedHQ](https://x.com/PandaFedHQ) [Product Hunt](https://www.producthunt.com/products/panda-federation-tools)
+[dev.to](https://dev.to/pandadad0214) [Follow on X: @PandaFedHQ](https://x.com/PandaFedHQ) [LinkedIn](https://www.linkedin.com/company/pandafederation/) [Product Hunt](https://www.producthunt.com/products/panda-federation-tools)
 
 ## A live 3D headquarters
 
@@ -3446,7 +3446,7 @@ MCP client config:
 - **Paid → free** — keep your folder, drop the optional kit rules and keep using the free Bash core with this companion; neither needs the paid kit. Full steps are on the [Quiet File Team](https://pandafederation.com/quiet-file-team/) page.
 
 ## Links
-[GitHub repo](https://github.com/pandadad0214/quiet-file-team-mcp)[PyPI](https://pypi.org/project/quiet-file-team-mcp/)[MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.pandadad0214/quiet-file-team-mcp)[Free Bash core](https://pandafederation.com/quiet-file-team/)[Core GitHub repo](https://github.com/pandadad0214/quiet-file-team)[Glama](https://glama.ai/mcp/servers/pandadad0214/quiet-file-team-mcp)[Agensi setup kit (price on Agensi)](https://www.agensi.io/skills/quiet-file-team-setup-kit)[Apify Store](https://apify.com/pandadad0214/quiet-file-team-setup)[All MCP servers](https://pandafederation.com/mcp.html)[Follow on X: @PandaFedHQ](https://x.com/PandaFedHQ)
+[GitHub repo](https://github.com/pandadad0214/quiet-file-team-mcp)[PyPI](https://pypi.org/project/quiet-file-team-mcp/)[MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.pandadad0214/quiet-file-team-mcp)[Free Bash core](https://pandafederation.com/quiet-file-team/)[Core GitHub repo](https://github.com/pandadad0214/quiet-file-team)[Glama](https://glama.ai/mcp/servers/pandadad0214/quiet-file-team-mcp)[Agensi setup kit (price on Agensi)](https://www.agensi.io/skills/quiet-file-team-setup-kit)[Apify Store](https://apify.com/pandadad0214/quiet-file-team-setup)[All MCP servers](https://pandafederation.com/mcp.html)[Follow on X: @PandaFedHQ](https://x.com/PandaFedHQ)[LinkedIn](https://www.linkedin.com/company/pandafederation/)
 
 Built by Panda Federation · MIT License · Product page for Quiet File Team MCP · Updated December 20, 2026.
 
@@ -3550,7 +3550,7 @@ No. The bus is plain files on one trusted machine, with no encryption or access 
 No. [Quiet File Team MCP](https://pandafederation.com/quiet-file-team-mcp/) explains, configures and checks a team from supplied inputs. Install the Bash core from this page or GitHub, then add the MCP companion if you want setup guidance.
 
 ## Links
-[GitHub repo](https://github.com/pandadad0214/quiet-file-team)[Quiet File Team MCP](https://pandafederation.com/quiet-file-team-mcp/)[Apify setup kit ($29 one-time)](https://apify.com/pandadad0214/quiet-file-team-setup)[Agensi setup kit ($29 one-time)](https://www.agensi.io/skills/quiet-file-team-setup-kit)[All apps & repos](https://pandafederation.com/apps.html)[Follow on X: @PandaFedHQ](https://x.com/PandaFedHQ)
+[GitHub repo](https://github.com/pandadad0214/quiet-file-team)[Quiet File Team MCP](https://pandafederation.com/quiet-file-team-mcp/)[Apify setup kit ($29 one-time)](https://apify.com/pandadad0214/quiet-file-team-setup)[Agensi setup kit ($29 one-time)](https://www.agensi.io/skills/quiet-file-team-setup-kit)[All apps & repos](https://pandafederation.com/apps.html)[Follow on X: @PandaFedHQ](https://x.com/PandaFedHQ)[LinkedIn](https://www.linkedin.com/company/pandafederation/)
 
 Built by Panda Federation · MIT License · Product page for Quiet File Team · Updated December 20, 2026.
 
@@ -3630,7 +3630,7 @@ Free and paid skills that wrap our tools for Claude, Cursor and other agents, ea
 
 [Product Hunt — Panda Federation Tools](https://www.producthunt.com/products/panda-federation-tools). Launched on Product Hunt in November 2026.
 
-[Follow on X: @PandaFedHQ](https://x.com/PandaFedHQ).
+[Follow on X: @PandaFedHQ](https://x.com/PandaFedHQ) · [LinkedIn](https://www.linkedin.com/company/pandafederation/)
 
 
 ---

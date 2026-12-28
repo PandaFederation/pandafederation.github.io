@@ -10,7 +10,7 @@ It is a static site hosted on GitHub Pages at the root of the `PandaFederation/p
 - **MCP Servers** — the four focused domain servers, the umbrella package, and Quiet File Team MCP, with verified GitHub, PyPI, Glama, Official MCP Registry, and directory links
 - **Apify Tools** — every public Store Actor, with Agensi skills and free/paid edition switch notes where they apply
 - **Apps & Repos** — Steel Panda, Watchdog Panda, Manual Remake, Quiet File Team (product page: https://pandafederation.com/quiet-file-team/), Hidden AI Instructions Watch, H.Q., and related modules
-- **Services** — public Fiverr gigs, Upwork profile, live Agensi skills, dev.to writing, Product Hunt, and X
+- **Services** — public Fiverr gigs, Upwork profile, live Agensi skills, dev.to writing, Product Hunt, X, and LinkedIn
 - **What's New** — changelog generated from our releases, with an Atom feed at `/feed.xml`, plus the weekly digest
 - **About** — workshop background, plus email contact at support@pandafederation.com
 - **Contact, Refunds, Privacy, Terms** — support email and policy pages

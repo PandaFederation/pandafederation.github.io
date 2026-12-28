@@ -159,7 +159,7 @@ Human-checked citation, research, and public-data work on Fiverr and Upwork.
 ### Writing & launch
 
 Notes on dev.to, news on X, and Panda Federation Tools on Product Hunt (launched November 2026).
-[dev.to](https://dev.to/pandadad0214) [Follow on X: @PandaFedHQ](https://x.com/PandaFedHQ) [Product Hunt](https://www.producthunt.com/products/panda-federation-tools)
+[dev.to](https://dev.to/pandadad0214) [Follow on X: @PandaFedHQ](https://x.com/PandaFedHQ) [LinkedIn](https://www.linkedin.com/company/pandafederation/) [Product Hunt](https://www.producthunt.com/products/panda-federation-tools)
 
 ## A live 3D headquarters
 

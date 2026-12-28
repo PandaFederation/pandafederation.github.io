@@ -51,6 +51,7 @@ SECTION = {
 FOOT_LINKS = [
     ("https://github.com/pandadad0214", "GitHub"),
     ("https://x.com/PandaFedHQ", "Follow on X: @PandaFedHQ"),
+    ("https://www.linkedin.com/company/pandafederation/", "LinkedIn"),
     ("https://apify.com/pandadad0214", "Apify Store"),
     ("https://shop.pandafederation.com/", "Shop"),
     ("whats-new/", "What&#39;s New"),

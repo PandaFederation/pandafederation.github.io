@@ -34,7 +34,7 @@ REG = "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.%s/"
 FAMILY = [("research", "Research"), ("funding", "Public funding"), ("leads", "Leads"),
           ("security", "Web and email security"), ("apps", "Apps and kits")]
 SAME_AS = [
-    "https://github.com/PandaFederation", "https://github.com/pandadad0214", "https://pypi.org/user/pandadad0214/", "https://x.com/PandaFedHQ", "https://apify.com/pandadad0214",
+    "https://github.com/PandaFederation", "https://github.com/pandadad0214", "https://pypi.org/user/pandadad0214/", "https://x.com/PandaFedHQ", "https://www.linkedin.com/company/pandafederation/", "https://apify.com/pandadad0214",
     "https://www.agensi.io/creators/panda-federation", "https://dev.to/pandadad0214",
     "https://www.producthunt.com/products/panda-federation-tools", "https://www.fiverr.com/pandafederation",
     "https://www.upwork.com/freelancers/~010efd521970a9d3e1",
@@ -271,7 +271,7 @@ def run(get, read, write, warn, values, actors):
           "We reply within 1 business day. We do not publish a phone number or a street address. "
           f"Contact: {SITE}/contact.html. Refunds: {SITE}/refunds.html. "
           f"Privacy: {SITE}/privacy.html. Terms: {SITE}/terms.html. "
-          "GitHub and X remain public channels.",
+          "GitHub, X, and LinkedIn are public channels.",
           "",
           "This site does not take card payments. Apify Actors and the Quiet File Team setup kit "
           "on the Apify Store are billed by Apify; Apify's terms apply. MCP server installs from "
@@ -287,6 +287,7 @@ def run(get, read, write, warn, values, actors):
           f"- Official MCP Registry: https://registry.modelcontextprotocol.io/v0/servers?search=io.github.{OWNER}",
           f"- GitHub: https://github.com/{OWNER}",
           "- X: https://x.com/PandaFedHQ  (Follow on X: @PandaFedHQ)",
+          "- LinkedIn: https://www.linkedin.com/company/pandafederation/",
           "- Product Hunt: https://www.producthunt.com/products/panda-federation-tools",
           "- SaaSHub: https://www.saashub.com/panda-federation-tools",
           "- Submit AI Tools: https://submitaitools.org/pandadad0214-github-io-panda-federation-tools/",

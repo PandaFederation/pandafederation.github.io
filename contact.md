@@ -24,7 +24,7 @@ This site does not take card payments. How you buy, and who handles billing, dep
 - **Fiverr, Upwork, and Agensi** services are billed on those platforms, under those platforms' terms. Use that platform's order messages for work already in progress there.
 - **Hardware**, when it is in stock, is sold separately at [https://shop.pandafederation.com/](https://shop.pandafederation.com/). Use this same support address for shop questions once that catalog has items.
 
-GitHub and X remain public channels, but email is the right path for support. [GitHub](https://github.com/pandadad0214) · [Follow on X: @PandaFedHQ](https://x.com/PandaFedHQ)
+GitHub, X, and LinkedIn are public channels, but email is the right path for support. [GitHub](https://github.com/pandadad0214) · [Follow on X: @PandaFedHQ](https://x.com/PandaFedHQ) · [LinkedIn](https://www.linkedin.com/company/pandafederation/)
 
 Related pages: [Refunds](refunds.html) · [Privacy](privacy.html) · [Terms](terms.html)
 

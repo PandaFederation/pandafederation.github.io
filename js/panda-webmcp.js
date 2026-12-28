@@ -212,6 +212,7 @@
       official_site: links.official_site || "https://pandafederation.com/",
       tools_docs: links.tools_docs || "https://pandafederation.com/mcp.html",
       x: links.x || "https://x.com/PandaFedHQ",
+      linkedin: links.linkedin || "https://www.linkedin.com/company/pandafederation/",
       llms_txt: links.llms_txt || null,
       catalog: links.catalog || null,
       more: links.more || {}
