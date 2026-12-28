@@ -15,7 +15,7 @@
   position: absolute; right: 0; bottom: calc(100% + 10px);
   width: min(430px, calc(100vw - 32px)); max-height: min(76vh, 700px);
   display: flex; flex-direction: column;
-  overflow: hidden; overscroll-behavior: contain;
+  overflow: hidden; overflow-x: hidden; overscroll-behavior: contain;
   background: #1a2233; color: #e6ecf5; border: 1px solid #2a3550; border-radius: 14px;
   padding: 16px; box-shadow: 0 18px 50px rgba(0,0,0,.5);
 }
@@ -27,7 +27,7 @@
 #pf-guide .pf-guide-note { margin: 8px 0 10px; color: #c9d4e5; font-size: 13px; line-height: 1.45; }
 #pf-guide .pf-guide-form label { display: block; font-weight: 600; margin-bottom: 4px; font-size: 14px; }
 #pf-guide .pf-guide-row { display: flex; gap: 8px; }
-#pf-guide input[type="search"] { flex: 1; min-width: 0; background: #0f1420; color: #e6ecf5; border: 1px solid #3a4a6b; border-radius: 10px; padding: 9px 11px; font: inherit; }
+#pf-guide input[type="search"] { flex: 1; min-width: 0; background: #0f1420; color: #e6ecf5; border: 1px solid #3a4a6b; border-radius: 10px; padding: 9px 12px 9px 14px; font: inherit; }
 #pf-guide input[type="search"]::placeholder { color: #8a97ad; }
 #pf-guide .pf-guide-submit { background: #7dd3a8; color: #0b1a12; border: 0; border-radius: 10px; padding: 9px 14px; font: inherit; font-weight: 700; cursor: pointer; flex: none; }
 #pf-guide .pf-guide-starters { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0 4px; }
@@ -35,17 +35,18 @@
 #pf-guide .pf-guide-starters button:hover { border-color: #7dd3a8; color: #fff; }
 /* Keep header, form, examples, and footer pinned; results scroll cleanly in the middle. */
 #pf-guide .pf-guide-panel > * { flex-shrink: 0; }
-#pf-guide .pf-guide-results { flex: 1 1 auto; min-height: 0; overflow-y: auto; overscroll-behavior: contain; margin-top: 6px; padding-right: 4px; scrollbar-width: thin; }
+#pf-guide .pf-guide-results { flex: 1 1 auto; min-height: 0; overflow-y: auto; overflow-x: hidden; overscroll-behavior: contain; margin-top: 6px; padding-right: 4px; scrollbar-width: thin; overflow-wrap: anywhere; word-break: break-word; }
 #pf-guide .pf-guide-results p { margin: 8px 0; }
-#pf-guide .pf-guide-count { color: #9aa7bd; font-size: 13px; }
-#pf-guide .pf-guide-notice { margin: 6px 0 8px !important; padding: 7px 10px; border-radius: 8px; background: #121a2a; border: 1px solid #334263; color: #d5e0f2; font-size: 13px; line-height: 1.4; }
+#pf-guide .pf-guide-count { color: #9aa7bd; font-size: 13px; overflow-wrap: anywhere; word-break: break-word; }
+#pf-guide .pf-guide-subhead { margin: 10px 0 4px !important; font-size: 13px; font-weight: 700; color: #c9d4e5; overflow-wrap: anywhere; word-break: break-word; }
+#pf-guide .pf-guide-notice { margin: 6px 0 8px !important; padding: 7px 10px; border-radius: 8px; background: #121a2a; border: 1px solid #334263; color: #d5e0f2; font-size: 13px; line-height: 1.4; overflow-wrap: anywhere; word-break: break-word; }
 #pf-guide .pf-guide-list { list-style: none; margin: 0; padding: 0; }
 #pf-guide .pf-guide-list li { border-top: 1px solid #2a3550; padding: 10px 0 6px; }
 #pf-guide .pf-guide-kind { margin: 0 !important; font-size: 12px; text-transform: uppercase; letter-spacing: .04em; color: #8a97ad; }
-#pf-guide h3 { margin: 2px 0 4px; font-size: 16px; line-height: 1.35; }
+#pf-guide h3 { margin: 2px 0 4px; font-size: 16px; line-height: 1.35; overflow-wrap: anywhere; word-break: break-word; }
 #pf-guide a { color: #7dd3a8; }
 #pf-guide h3 a { color: #9be3bf; text-decoration: underline; text-underline-offset: 2px; }
-#pf-guide .pf-guide-excerpt { margin: 0 0 4px !important; color: #e6ecf5; font-size: 14px; line-height: 1.45; }
+#pf-guide .pf-guide-excerpt { margin: 0 0 4px !important; color: #e6ecf5; font-size: 14px; line-height: 1.45; overflow-wrap: anywhere; word-break: break-word; }
 #pf-guide .pf-guide-url { margin: 0 !important; color: #8a97ad; font-size: 12px; overflow-wrap: anywhere; }
 #pf-guide mark { background: rgba(125, 211, 168, .25); color: #fff; border-radius: 3px; padding: 0 1px; }
 #pf-guide .pf-guide-more { display: inline-flex; align-items: center; justify-content: center; margin: 10px 0 4px; padding: 7px 12px; background: #0f1420; color: #9be3bf; border: 1px solid #3d7a5e; border-radius: 8px; font: inherit; font-size: 13px; font-weight: 600; cursor: pointer; }

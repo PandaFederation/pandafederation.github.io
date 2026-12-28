@@ -695,6 +695,9 @@ def build_faq_html(root: str, actors: list[dict] | None = None) -> tuple[str, di
         ext = url.startswith(("http://", "https://"))
         return f'<a href="{e(url)}"' + (' rel="noopener"' if ext else "") + f">{e(label)}</a>"
 
+    def tidy_title(s: str) -> str:
+        return re.sub(r"([^0-9]):([A-Za-z])", r"\1: \2", re.sub(r"\s+:", ":", s or ""))
+
     def page_title(url: str) -> str:
         for d in page_docs:
             if d["url"] == url:
@@ -732,7 +735,7 @@ def build_faq_html(root: str, actors: list[dict] | None = None) -> tuple[str, di
             return
         toc.append((sid, f"{heading} ({len(items)})"))
         body.append(f'<section id="{sid}" class="faq-block faq-dir" aria-labelledby="{sid}-h">')
-        body.append(f'<h2 id="{sid}-h">{e(heading)} <span class="faq-count">({len(items)})</span></h2>')
+        body.append(f'<h2 id="{sid}-h">{e(heading)}<span class="faq-count"> ({len(items)})</span></h2>')
         if intro:
             body.append(f'<p class="note">{intro}</p>')
         body.append('<ul class="faq-list">')
@@ -742,7 +745,7 @@ def build_faq_html(root: str, actors: list[dict] | None = None) -> tuple[str, di
 
     def render_page(d: dict) -> str:
         desc = d.get("desc") or ""
-        return (f'<li><h3>{link(d["url"], d["title"])}</h3>'
+        return (f'<li><h3>{link(d["url"], tidy_title(d["title"]))}</h3>'
                 + (f"<p>{e(desc)}</p>" if desc else "")
                 + f'<p class="faq-meta">{e(d.get("kind") or "Site page")} · <code>{e(d["url"])}</code></p></li>')
 
@@ -750,7 +753,7 @@ def build_faq_html(root: str, actors: list[dict] | None = None) -> tuple[str, di
         ps = [p for p in d.get("passages") or [] if p not in ("Install", "MCP client config", "Ask your agent")]
         desc = next((p for p in ps if not p.startswith(("uvx", "{", "“"))), d.get("desc") or "")
         install = next((p for p in ps if p.startswith("uvx")), "")
-        return (f'<li><h3>{link(d["url"], d["title"])}</h3>'
+        return (f'<li><h3>{link(d["url"], tidy_title(d["title"]))}</h3>'
                 + (f"<p>{e(desc)}</p>" if desc else "")
                 + (f'<p class="faq-meta">Install: <code>{e(install)}</code></p>' if install else "")
                 + "</li>")
@@ -761,14 +764,14 @@ def build_faq_html(root: str, actors: list[dict] | None = None) -> tuple[str, di
         desc = card.get("desc") or next((p for p in ps if not p.startswith("List rate")), d.get("desc") or "")
         price = card.get("price") or next((p for p in ps if p.startswith("List rate")), "")
         price = re.sub(r"^List rate:s*", "", price).strip()
-        return (f'<li><h3>{link(d["url"], d["title"])}</h3>'
+        return (f'<li><h3>{link(d["url"], tidy_title(d["title"]))}</h3>'
                 + (f"<p>{e(desc)}</p>" if desc else "")
                 + (f'<p class="price">{e(price)}</p>' if price else "")
                 + "</li>")
 
     def render_app(d: dict) -> str:
         desc = next((p for p in d.get("passages") or [] if p), d.get("desc") or "")
-        return f'<li><h3>{link(d["url"], d["title"])}</h3>' + (f"<p>{e(desc)}</p>" if desc else "") + "</li>"
+        return f'<li><h3>{link(d["url"], tidy_title(d["title"]))}</h3>' + (f"<p>{e(desc)}</p>" if desc else "") + "</li>"
 
     def render_skill(d: dict) -> str:
         card = skill_cards.get(d["title"]) or {}
@@ -779,7 +782,7 @@ def build_faq_html(root: str, actors: list[dict] | None = None) -> tuple[str, di
             desc = ""
         ext = next((h for h, _ in card.get("links", []) if "agensi.io/" in h), "")
         ext = sg.sanitize_url(ext, allow_external=True) if ext else None
-        title_html = link(ext, d["title"]) if ext else link(d["url"], d["title"])
+        title_html = link(ext, tidy_title(d["title"])) if ext else link(d["url"], tidy_title(d["title"]))
         return (f'<li><h3>{title_html}</h3>'
                 + (f"<p>{e(desc)}</p>" if desc else "")
                 + (f'<p class="faq-meta">{e(pill)}</p>' if pill else "")
@@ -867,16 +870,16 @@ html { scroll-behavior: auto; }
 .faq-block { margin-top: 30px; scroll-margin-top: 124px; }
 .faq-block h2 { scroll-margin-top: 124px; }
 .faq-block h3 { scroll-margin-top: 124px; margin-top: 22px; }
-.faq-count { font-weight: 400; opacity: .7; font-size: .85em; margin-left: .25em; }
+.faq-count { display: inline; font-weight: 400; opacity: .7; font-size: .85em; }
 .faq-list { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 12px; }
 .faq-list li { border: 1px solid var(--border, #263042); border-radius: 10px; padding: 12px 14px; background: var(--surface, rgba(255,255,255,0.02)); min-width: 0; overflow-wrap: anywhere; }
 .faq-list h3 { margin: 0 0 6px; font-size: 1rem; }
 .faq-list p { margin: 4px 0; }
 .faq-meta, .faq-source { font-size: .85rem; opacity: .75; }
-.faq-item { scroll-margin-top: 124px; }
+.faq-page [id], .faq-item { scroll-margin-top: 124px; }
 .faq-answer > p:first-child { margin-top: 10px; }
 .faq-top { font-size: .85rem; }
-@media (max-width: 960px) { .faq-block, .faq-block h2, .faq-block h3, .faq-item { scroll-margin-top: 96px; } }
+@media (max-width: 960px) { .faq-page [id], .faq-block, .faq-block h2, .faq-block h3, .faq-item { scroll-margin-top: 96px; } }
 @media (max-width: 640px) { .faq-toc ol { columns: 1; } }
 </style>
 <!-- /faq-style -->

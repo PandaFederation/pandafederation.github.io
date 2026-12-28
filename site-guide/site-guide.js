@@ -23,7 +23,8 @@
   var STOP = new Set(("a an the and or of to in on for is are was were be been am do does did how what where when why who whom which " +
     "much can could would should will shall may might i me my we our us you your it its this that these those with from into at by as " +
     "if then than so there here any some all please tell show find get want need have has had just also very really thing things " +
-    "something someone use using used panda federation site website page pages").split(" "));
+    "something someone use using used panda federation site website page pages " +
+    "de del la el los las un una unos unas en y o para por con al mi su que como cual cuales es son hay tiene tienen").split(" "));
 
   // Generic/ambiguous words that should not produce confident results on their own
   // when paired with an uncovered topic (e.g. "book a flight", "order a pizza").
@@ -37,10 +38,10 @@
         "billing", "billed", "bill", "expensive", "rate", "rates", "pay", "payment", "payments", "subscription", "how much", "per result", "usd",
         "precio", "precios", "costo", "costos", "cuanto cuesta", "tarifa", "tarifas", "pagar"],
       terms: ["pricing", "price", "rate", "cost"], pages: { "/pricing.html": 28 } },
-    { name: "free", triggers: ["free", "no cost", "without paying", "gratis", "gratuito", "gratuita", "sin costo", "no charge", "zero cost", "$0"],
+    { name: "free", triggers: ["free", "no cost", "without paying", "gratis", "gratuito", "gratuita", "gratuitas", "gratuitos", "sin costo", "no charge", "zero cost", "$0"],
       terms: ["free"], pages: { "/tools/": 10, "/pricing.html": 3 } },
     { name: "refund", triggers: ["refund", "refunds", "refunded", "money back", "money-back", "reimburse", "reimbursement", "chargeback",
-        "return policy", "cancel", "cancellation", "dispute", "reembolso", "reembolsos", "devolucion", "devoluciones", "cancelar"],
+        "return policy", "refund policy", "politica de devoluciones", "politica de reembolso", "cancel", "cancellation", "dispute", "reembolso", "reembolsos", "devolucion", "devoluciones", "cancelar"],
       terms: ["refund", "refunds"], pages: { "/refunds.html": 16 } },
     { name: "support", triggers: ["support", "contact", "help", "email", "e-mail", "reach", "customer service", "talk to", "question",
         "questions", "human", "reply", "respond", "response time", "contacto", "soporte", "ayuda", "correo"],
@@ -79,10 +80,108 @@
     citacion: ["citation", "reference"], citas: ["citation", "reference"],
     arancel: ["hts", "tariff"], aranceles: ["hts", "tariff"],
     becas: ["grants"], subvenciones: ["grants"], retiros: ["recalls"],
-    licitaciones: ["tenders"], herramientas: ["tools"], libros: ["books"]
+    licitaciones: ["tenders"], herramientas: ["tools", "tool"], herramienta: ["tools", "tool"], libros: ["books"],
+    policy: ["refunds", "privacy"], politica: ["policy", "refunds", "privacy"], politicas: ["policy", "refunds", "privacy"],
+    gratuito: ["free"], gratuita: ["free"], gratuitas: ["free"], gratuitos: ["free"],
+    servidor: ["server", "mcp"], servidores: ["server", "mcp"],
+    seguridad: ["security", "spf", "dmarc"], correo: ["email", "contact"],
+    vehiculo: ["vin", "vehicle", "recall"], auto: ["vin", "vehicle", "recall"], coche: ["vin", "vehicle", "recall"],
+    datos: ["data", "privacy"], privacidad: ["privacy"],
+    reembolso: ["refund", "refunds"], reembolsos: ["refund", "refunds"],
+    devolucion: ["refund", "refunds"], devoluciones: ["refund", "refunds"],
+    contacto: ["contact", "support"], ayuda: ["faq", "contact"],
+    precio: ["pricing", "price"], precios: ["pricing", "price"],
+    instalar: ["install", "mcp"]
   };
 
   var MARKUP_QUERY_RE = /<\/?[a-z][a-z0-9-]*(?:\s[^>]*)?>|javascript:|on(?:error|load|click|mouseover)\s*=/i;
+
+  var TYPO_MAP = {
+    polcy: "policy", ploicy: "policy", policie: "policy",
+    refnud: "refund", refudn: "refund", refnd: "refund",
+    retrun: "return", retun: "return",
+    prcing: "pricing", pricng: "pricing", priceing: "pricing",
+    isntall: "install", intall: "install", instal: "install", instll: "install",
+    citaiton: "citation", citaton: "citation", citatoin: "citation",
+    tarrif: "tariff", tarif: "tariff", tarriff: "tariff",
+    recal: "recall", recll: "recall", reclls: "recall",
+    grnat: "grant", grnats: "grant",
+    securty: "security", secuirty: "security",
+    supprot: "support", suport: "support",
+    contcat: "contact", conact: "contact",
+    prviacy: "privacy", privcy: "privacy",
+    quitet: "quiet", apfiy: "apify",
+    servr: "server", sevrer: "server",
+    toosl: "tools", tolls: "tools"
+  };
+
+  var KNOWN_TOPICS = new Set((
+    "citation citations retraction tariff tariffs duty recall recalls grant grants sponsor sponsors " +
+    "federal register tender tenders broker removal dataset merge dedupe hidden scanner prompt injection " +
+    "email security checker domain whois pubmed scholar apify actor actors agensi skill skills quiet " +
+    "pricing price refund refunds return returns support contact privacy terms install server servers " +
+    "policy directory digest books spiral tools tool free mcp vin vehicle h1b h-1b spf dkim dmarc faq"
+  ).split(" "));
+
+  var OUT_OF_SCOPE_RE = /\b(flights?|weather|forecast|hotels?|motels?|recipes?|restaurants?|pizza|burger|shoes?|sneakers?|airlines?|airfare|uber|lyft|showtimes?)\b/i;
+  var PANDA_ANCHOR_RE = /\b(mcp|apify|agensi|citation|tariff|hts|grant|sbir|recall|spf|dkim|dmarc|vin|h-?1b|edgar|pubmed|quiet file|panda|refund|pricing|privacy|faq)\b/i;
+
+  function mapEmojiQuery(q) {
+    var map = {
+      "\uD83D\uDD0D": " search tools ",
+      "\uD83D\uDD0E": " search tools ",
+      "\uD83D\uDCE7": " email spf dmarc contact ",
+      "\u2709\uFE0F": " email contact ",
+      "\u2709": " email contact ",
+      "\uD83D\uDCEC": " email contact ",
+      "\uD83D\uDE97": " vin vehicle recall ",
+      "\uD83D\uDE99": " vin vehicle recall ",
+      "\uD83D\uDCDA": " citation reference books ",
+      "\uD83D\uDCD6": " citation reference books ",
+      "\uD83D\uDCB0": " pricing cost free ",
+      "\uD83D\uDCB5": " pricing cost free ",
+      "\uD83D\uDCB3": " pricing billing ",
+      "\uD83D\uDD12": " security privacy data broker ",
+      "\uD83D\uDEE1\uFE0F": " security privacy ",
+      "\uD83D\uDEE1": " security privacy ",
+      "\uD83C\uDFDB\uFE0F": " federal grants register ",
+      "\uD83C\uDFDB": " federal grants register ",
+      "\uD83D\uDCDC": " federal register terms ",
+      "\uD83E\uDD16": " mcp server agent ",
+      "\uD83D\uDD0C": " mcp server install ",
+      "\u2753": " faq help ",
+      "\u2754": " faq help ",
+      "\uD83D\uDCCA": " csv dataset excel ",
+      "\uD83D\uDCC8": " dataset trends ",
+      "\uD83D\uDCE6": " tariff hts recall "
+    };
+    var out = String(q || "");
+    Object.keys(map).forEach(function (emo) {
+      if (out.indexOf(emo) >= 0) out = out.split(emo).join(map[emo]);
+    });
+    return out;
+  }
+
+  function phraseNorm(s) {
+    return normalize(s).replace(/[-\u2013\u2014_/]+/g, " ").replace(/[^a-z0-9$ ]+/g, " ").replace(/\s+/g, " ").trim();
+  }
+
+  function docHay(doc) {
+    return phraseNorm([doc.title, doc.desc || "", (doc.passages || []).join(" ")].join(" "));
+  }
+
+  function tidyTitle(s) {
+    return String(s || "").replace(/\s+:/g, ":").replace(/([^0-9]):([A-Za-z])/g, "$1: $2");
+  }
+
+  function isKnownTopicWord(w) {
+    var s = stem(normalize(w));
+    if (KNOWN_TOPICS.has(w) || KNOWN_TOPICS.has(s)) return true;
+    if (Object.prototype.hasOwnProperty.call(SYNONYMS, w) || Object.prototype.hasOwnProperty.call(SYNONYMS, s)) return true;
+    return CONCEPTS.some(function (c) {
+      return c.triggers.indexOf(w) >= 0 || c.triggers.indexOf(s) >= 0 || c.terms.indexOf(w) >= 0 || c.terms.indexOf(s) >= 0;
+    });
+  }
 
   function stripMarkupForSearch(s) {
     return String(s || "")
@@ -233,6 +332,13 @@
     return { direct: direct, typoTo: direct ? null : typoTo, any: direct || !!typoTo };
   }
 
+  function unquotedNear(index, query) {
+    var plain = String(query || "").replace(/["“”]/g, " ").replace(/\s+/g, " ").trim();
+    if (!plain) return [];
+    var r = search(index, plain, 8);
+    return (r.allHits || []).slice(0, 6);
+  }
+
   function search(index, query, limit) {
     limit = limit || 6;
     var rawQuery = String(query || "");
@@ -240,38 +346,86 @@
     if (!trimmedQuery) {
       return { state: "empty", hits: [], allHits: [], totalHits: 0, corrections: [], missingTerms: [], analysis: analyze("") };
     }
+    rawQuery = mapEmojiQuery(rawQuery);
     var hasMarkup = MARKUP_QUERY_RE.test(rawQuery);
     var effectiveQuery = hasMarkup ? stripMarkupForSearch(rawQuery) : rawQuery;
+    var quoted = [];
+    var qm, qre = /["“]([^"“”]{2,80})["”]/g;
+    while ((qm = qre.exec(normalize(effectiveQuery)))) {
+      var ph = qm[1].replace(/\s+/g, " ").trim();
+      if (ph) quoted.push(ph);
+    }
     var a = analyze(effectiveQuery);
+    a.quoted = quoted;
     if (hasMarkup && !a.terms.length && !a.concepts.length) {
       return { state: "markup", hits: [], allHits: [], totalHits: 0, corrections: [], missingTerms: [], analysis: a };
     }
     if (!a.raw.length) {
       return { state: "symbols", hits: [], allHits: [], totalHits: 0, corrections: [], missingTerms: [], analysis: a };
     }
+    if (!quoted.length && OUT_OF_SCOPE_RE.test(effectiveQuery) && !PANDA_ANCHOR_RE.test(effectiveQuery)) {
+      return { state: "out_of_scope", hits: [], allHits: [], totalHits: 0, corrections: [], missingTerms: [], analysis: a };
+    }
     if (!a.terms.length && !a.concepts.length) {
       var rawTerms = a.raw.filter(function (w) { return w.length >= 3 && !STOP.has(w); });
-      if (!rawTerms.length) return { state: "none", hits: [], allHits: [], totalHits: 0, corrections: [], missingTerms: [], analysis: a };
+      if (!rawTerms.length && !quoted.length) return { state: "none", hits: [], allHits: [], totalHits: 0, corrections: [], missingTerms: [], analysis: a };
       a.terms = rawTerms;
     }
 
-    // Check which query terms exist in the index, and detect typo corrections / uncovered terms.
+    // Apply explicit typo map first, then guarded fuzzy typo correction, and re-analyze so corrected terms rank properly.
     var corrections = [];
+    var seenCorr = Object.create(null);
+    function addCorrection(from, to) {
+      if (!from || !to || from === to || seenCorr[from]) return;
+      seenCorr[from] = to;
+      corrections.push({ from: from, to: to });
+    }
+    var mappedQuery = effectiveQuery;
+    var changedQuery = false;
+    a.terms = a.terms.map(function (t) {
+      if (Object.prototype.hasOwnProperty.call(TYPO_MAP, t)) {
+        addCorrection(t, TYPO_MAP[t]);
+        mappedQuery = mappedQuery.replace(new RegExp("\\b" + t.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "\\b", "gi"), TYPO_MAP[t]);
+        changedQuery = true;
+        return TYPO_MAP[t];
+      }
+      return t;
+    });
+    if (changedQuery) {
+      a = analyze(mappedQuery);
+      a.quoted = quoted;
+    }
+
     var missingTerms = [];
     var termStatuses = Object.create(null);
-    a.terms.forEach(function (t) {
+    var fuzzyChanged = false;
+    a.terms = a.terms.map(function (t) {
       var st = indexTermStatus(index, t);
       termStatuses[t] = st;
       if (st.typoTo) {
-        corrections.push({ from: t, to: st.typoTo });
-      } else if (!st.any) {
+        if (isKnownTopicWord(st.typoTo)) {
+          addCorrection(t, st.typoTo);
+          mappedQuery = mappedQuery.replace(new RegExp("\\b" + t.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "\\b", "gi"), st.typoTo);
+          fuzzyChanged = true;
+          return st.typoTo;
+        }
+        // Drop non-topic fuzzy correction so unknown words don't hijack results.
+        st = { direct: false, typoTo: null, any: false };
+        termStatuses[t] = st;
+      }
+      if (!st.any) {
         var hasSyn = Object.prototype.hasOwnProperty.call(SYNONYMS, t) || Object.prototype.hasOwnProperty.call(SYNONYMS, stem(t));
         var isConcept = a.concepts.some(function (c) { return c.triggers.indexOf(t) >= 0 || c.terms.indexOf(t) >= 0 || c.triggers.some(function (tr) { return tr.indexOf(" ") >= 0 && a.q.indexOf(tr) >= 0 && tr.split(" ").indexOf(t) >= 0; }); });
         if (!hasSyn && !isConcept && t.length >= 4 && !GENERIC_WORDS.has(t)) {
           missingTerms.push(t);
         }
       }
+      return t;
     });
+    if (fuzzyChanged) {
+      a = analyze(mappedQuery);
+      a.quoted = quoted;
+    }
 
     var expanded = [];
     a.terms.forEach(function (t) {
@@ -360,6 +514,61 @@
       return true;
     }).sort(function (x, y) { return y.s - x.s; });
 
+    // Quoted phrase exact matching (hyphen/space-insensitive).
+    if (a.quoted && a.quoted.length) {
+      var normQuotes = a.quoted.map(phraseNorm).filter(Boolean);
+      if (normQuotes.length) {
+        var scoreByUrl = Object.create(null);
+        scored.forEach(function (x) { scoreByUrl[x.p.doc.url] = x; });
+        var qScored = [];
+        index.forEach(function (p) {
+          var hay = docHay(p.doc);
+          var ok = normQuotes.every(function (nq) {
+            return (" " + hay + " ").indexOf(" " + nq + " ") >= 0 || hay.indexOf(nq) >= 0;
+          });
+          if (!ok) return;
+          var existing = scoreByUrl[p.doc.url];
+          var titleHay = phraseNorm(p.doc.title);
+          var titleBoost = normQuotes.some(function (nq) { return titleHay.indexOf(nq) >= 0; }) ? 20 : 0;
+          qScored.push(existing
+            ? { p: existing.p, s: existing.s + titleBoost, matchedTerms: existing.matchedTerms, matchedNonGeneric: existing.matchedNonGeneric, effectiveMatched: existing.effectiveMatched, coverage: 1 }
+            : { p: p, s: 10 + titleBoost, matchedTerms: 1, matchedNonGeneric: 1, effectiveMatched: 1, coverage: 1 });
+        });
+        qScored.sort(function (x, y) { return y.s - x.s; });
+        scored = qScored;
+        missingTerms = [];
+        if (!scored.length) {
+          var nearHits = unquotedNear(index, rawQuery);
+          return {
+            state: "quoted_none",
+            hits: [],
+            allHits: [],
+            totalHits: 0,
+            nearHits: nearHits,
+            corrections: corrections,
+            missingTerms: [],
+            analysis: a
+          };
+        }
+      }
+    }
+
+    // Policy intent filtering: "refund/return policy" or "política de devoluciones" prioritizes /refunds.html cleanly.
+    var isRefundPolicy = /\b(refund|refunds|return|returns|devolucion|devoluciones|reembolso|reembolsos)\b/.test(a.q) &&
+      /\b(policy|policies|politica|politicas)\b/.test(a.q);
+    if (isRefundPolicy && scored.length) {
+      var refOnly = scored.filter(function (x) { return x.p.doc.url === "/refunds.html" || x.p.doc.url === "/faq/" || x.p.doc.url === "/pricing.html"; });
+      if (refOnly.length) {
+        refOnly.sort(function (x, y) {
+          if (x.p.doc.url === "/refunds.html") return -1;
+          if (y.p.doc.url === "/refunds.html") return 1;
+          return y.s - x.s;
+        });
+        scored = refOnly;
+        missingTerms = [];
+      }
+    }
+
     // Uncovered / low-confidence topic detection:
     // If the query has 2+ terms and at least one substantive term is completely absent from the site,
     // check whether any hit actually matched a domain-specific (non-generic) term.
@@ -373,6 +582,20 @@
       lowConfidence = true;
     }
 
+    // Exact / near-exact long title queries drop the noisy low-relevance tail.
+    if (!isFreeList && scored.length > 1 && a.terms.length >= 4) {
+      var topTitleWords = scored[0].p.titleWords;
+      var topTitleCov = a.terms.filter(function (t) { return topTitleWords.indexOf(stem(t)) >= 0; }).length / a.terms.length;
+      if (topTitleCov >= 0.7) {
+        var topS = scored[0].s;
+        scored = scored.filter(function (x, idx) {
+          if (idx === 0) return true;
+          var cov = a.terms.filter(function (t) { return x.p.titleWords.indexOf(stem(t)) >= 0; }).length / a.terms.length;
+          return x.s >= topS * 0.72 && cov >= 0.5;
+        });
+      }
+    }
+
     var allHits = [], perBase = Object.create(null);
     var topScore = scored.length ? scored[0].s : 0;
     var topFullCoverage = scored.length && a.terms.length >= 2 && scored[0].coverage >= 0.9;
@@ -380,9 +603,9 @@
 
     for (var i = 0; i < scored.length; i++) {
       var x = scored[i];
-      if (allHits.length && x.s < topScore * minRatio) break;
+      if (allHits.length && x.s < topScore * minRatio && !(a.quoted && a.quoted.length)) break;
       // When the top hit covers all terms of a multi-term query, drop weak single-term noise (e.g. SEC on "data broker removal").
-      if (topFullCoverage && allHits.length && x.effectiveMatched <= 1 && x.s < topScore * 0.48) continue;
+      if (topFullCoverage && allHits.length && x.effectiveMatched <= 1 && x.s < topScore * 0.48 && !(a.quoted && a.quoted.length)) continue;
       // Dedupe canonical URLs (a page and a section on that same page share the same base).
       var b = x.p.doc.external ? x.p.doc.url : x.p.base;
       perBase[b] = (perBase[b] || 0) + 1;
@@ -400,8 +623,9 @@
       hits: allHits.slice(0, limit),
       allHits: allHits,
       totalHits: allHits.length,
+      quotedMatch: !!(a.quoted && a.quoted.length && allHits.length),
       corrections: corrections,
-      missingTerms: missingTerms,
+      missingTerms: state === "hits" ? [] : missingTerms,
       analysis: a
     };
   }
@@ -458,6 +682,17 @@
 
   function excerpt(doc, a, expanded) {
     var needles = excerptNeedles(a, expanded);
+    if (a.quoted && a.quoted.length) {
+      var nq = phraseNorm(a.quoted[0]);
+      if (nq) {
+        var pool = (doc.passages || []).concat(doc.desc ? [doc.desc] : []);
+        for (var qi = 0; qi < pool.length; qi++) {
+          if (pool[qi] && phraseNorm(pool[qi]).indexOf(nq) >= 0) {
+            return trimPassage(pool[qi], [nq].concat(needles), 240);
+          }
+        }
+      }
+    }
     var wantsPaid = a.concepts.some(function (c) { return c.name === "pricing"; }) || /\b(apify|paid|price|pricing|cost|actor|bulk|api)\b/.test(a.q);
     var isFreeTool = doc.kind === "Free browser tool";
 
@@ -707,7 +942,7 @@
     var label = el("label", { "for": id + "-q" }, "Search the site");
     var row = el("div", { "class": "pf-guide-row" });
     var input = el("input", { id: id + "-q", name: "q", type: "search", autocomplete: "off", spellcheck: "false", maxlength: "200",
-      "data-clarity-mask": "true", placeholder: "Search tools, pricing, MCP", "aria-controls": id + "-results" });
+      "data-clarity-mask": "true", placeholder: "Search the site", "aria-controls": id + "-results" });
     var submit = el("button", { type: "submit", "class": "pf-guide-submit" }, "Search");
     row.appendChild(input); row.appendChild(submit);
     form.appendChild(label); form.appendChild(row);
@@ -768,7 +1003,7 @@
         var h3 = el("h3");
         var a = el("a", { href: siteHref(h.doc.url) });
         if (h.doc.external) { a.setAttribute("rel", "noopener noreferrer"); }
-        appendHighlighted(a, h.doc.title, hset);
+        appendHighlighted(a, tidyTitle(h.doc.title), hset);
         h3.appendChild(a);
         var p = el("p", { "class": "pf-guide-excerpt" });
         appendHighlighted(p, h.excerpt, hset);
@@ -800,6 +1035,24 @@
         contactFallback(results, "No matching page for symbols or emoji alone. Try plain keywords such as pricing, free tools, F.A.Q., or refunds.");
         return;
       }
+      if (res.state === "out_of_scope") {
+        contactFallback(results, "This search only covers Panda Federation tools, MCP servers, Apify Actors, and site pages. That question looks outside this site, so there are no matching results.");
+        return;
+      }
+      if (res.state === "quoted_none") {
+        var qLabel = (res.analysis && res.analysis.quoted ? res.analysis.quoted : []).join("”, “");
+        results.appendChild(el("p", { "class": "pf-guide-notice" }, "No exact matches for “" + qLabel + "”."));
+        if (res.nearHits && res.nearHits.length) {
+          results.appendChild(el("p", { "class": "pf-guide-subhead" }, "Closest unquoted matches"));
+          var nearList = el("ol", { "class": "pf-guide-list" });
+          renderHits(nearList, res.nearHits, highlightTerms(res.analysis));
+          results.appendChild(nearList);
+        } else {
+          contactFallback(results, "Try searching without quotation marks, or browse our tools and F.A.Q.");
+        }
+        results.scrollTop = 0;
+        return;
+      }
       if (res.state === "none") {
         var cleanQ = String(q).trim().slice(0, 80);
         var lead = "No matching page was found for “" + cleanQ + "”.";
@@ -810,6 +1063,9 @@
         }
         contactFallback(results, lead);
         return;
+      }
+      if (res.quotedMatch && res.analysis && res.analysis.quoted && res.analysis.quoted.length) {
+        results.appendChild(el("p", { "class": "pf-guide-notice" }, "Exact phrase matches for “" + res.analysis.quoted.join("”, “") + "”."));
       }
       if (res.state === "low" && res.missingTerms && res.missingTerms.length) {
         results.appendChild(el("p", { "class": "pf-guide-notice" },
@@ -840,14 +1096,18 @@
     }
 
     function setOpen(show) {
-      panel.hidden = !show;
-      open.hidden = show;
-      if (show) root.setAttribute("data-open", ""); else root.removeAttribute("data-open");
-      open.setAttribute("aria-expanded", String(show));
       if (show) {
+        panel.hidden = false;
+        open.hidden = true;
+        root.setAttribute("data-open", "");
+        open.setAttribute("aria-expanded", "true");
         if (loadError || !docs.length) run("", false);
         input.focus();
       } else {
+        panel.hidden = true;
+        open.hidden = false;
+        root.removeAttribute("data-open");
+        open.setAttribute("aria-expanded", "false");
         open.focus();
       }
     }
@@ -871,6 +1131,18 @@
     window.PandaSiteGuide.search = function (q, limit) { return search(index, q, limit); };
     window.PandaSiteGuide.docs = docs;
     window.PandaSiteGuide.open = function () { setOpen(true); };
+    window.PandaSiteGuide.run = function (q) { setOpen(true); input.value = String(q || ""); run(input.value, false); };
+    var pageForms = document.querySelectorAll("form[data-pf-guide-form]");
+    for (var fi = 0; fi < pageForms.length; fi++) {
+      pageForms[fi].addEventListener("submit", function (e) {
+        var field = e.currentTarget.querySelector('input[type="search"], input[name="q"]');
+        if (!field) return;
+        e.preventDefault();
+        setOpen(true);
+        input.value = field.value;
+        run(field.value, false);
+      });
+    }
     window.PandaSiteGuide.source = source || (loadError ? "unavailable" : "primary");
   }
 
@@ -965,9 +1237,36 @@
       });
   }
 
+  function scrollFaqHash() {
+    if (typeof location === "undefined" || typeof document === "undefined") return;
+    var rawHash = (location.hash || "").slice(1);
+    if (!rawHash) return;
+    var id = "";
+    try { id = decodeURIComponent(rawHash); } catch (e) { id = rawHash; }
+    if (!id) return;
+    var target = document.getElementById(id);
+    if (!target) return;
+    var d = target.closest ? target.closest("details") : null;
+    if (d) d.open = true;
+    if (target.tagName === "DETAILS") target.open = true;
+    var next = target.nextElementSibling;
+    if (target.classList && target.classList.contains("faq-anchor") && next && next.tagName === "DETAILS") next.open = true;
+    if (typeof target.scrollIntoView === "function") {
+      target.scrollIntoView({ block: "start" });
+      setTimeout(function () { target.scrollIntoView({ block: "start" }); }, 400);
+      setTimeout(function () { target.scrollIntoView({ block: "start" }); }, 1200);
+    }
+  }
+  if (typeof window !== "undefined") {
+    window.addEventListener("hashchange", scrollFaqHash);
+    window.addEventListener("load", function () { setTimeout(scrollFaqHash, 0); });
+    if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", scrollFaqHash);
+    else scrollFaqHash();
+  }
+
   if (typeof document === "undefined") { /* node tests */ }
   else if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start);
   else start();
 
-  if (typeof module !== "undefined" && module.exports) module.exports = { search: search, prepare: prepare, analyze: analyze, safeUrl: safeUrl, validateIndexData: validateIndexData };
+  if (typeof module !== "undefined" && module.exports) module.exports = { search: search, prepare: prepare, analyze: analyze, safeUrl: safeUrl, validateIndexData: validateIndexData, phraseNorm: phraseNorm, tidyTitle: tidyTitle, mapEmojiQuery: mapEmojiQuery };
 })();
