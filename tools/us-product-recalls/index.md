@@ -14,7 +14,7 @@ All classificationsFDA Class I (Highest Risk)FDA Class IIFDA Class IIICPSC Consu
 ## Need automated supplier/brand recall alerts or full historical queries?
 
 Run our **Product Recall Monitor** Actor on Apify to filter live openFDA & CPSC feeds by keyword, firm, US state, class, and date range with ready-to-share Excel/CSV exports.
-[Run on Apify Store](https://apify.com/pandadad0214/product-recall-monitor)[Browse all 48 Apify Tools](../../apify.html)
+[Run on Apify Store](https://apify.com/pandadad0214/product-recall-monitor)[Public Funding MCP on GitHub](https://github.com/pandadad0214/panda-public-funding-tools)[Browse all 48 Apify Tools](../../apify.html)
 
 ## Cite this open US recalls snapshot
 

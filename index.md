@@ -71,6 +71,13 @@ Free tool · Official DOL OFLC
 Search the 1,500 employers with the most certified H-1B, H-1B1, and E-3 Labor Condition Applications in the official DOL FY2026 Q4 disclosure file by employer, worksite state, occupation, visa class, or median offered wage.
 [Open H-1B explorer](tools/h1b-visa-sponsors/) [H-1B JSON](tools/h1b-visa-sponsors/h1b-data.json)
 
+Free tool · Official SAM.gov & EU TED
+
+### US & EU Government Tenders Search
+
+Search 4,000 recent official US federal contract opportunities from SAM.gov and European public tenders from TED. Filter by industry code, location, small-business set-aside, or deadline, and export CSV, JSON, or calendar dates.
+[Open US & EU tender search](tools/us-eu-public-tenders/) [SAM.gov Apify Actor](https://apify.com/pandadad0214/sam-gov-opportunities) [EU TED Apify Actor](https://apify.com/pandadad0214/eu-ted-tenders)
+
 Free tool · Official FederalRegister.gov
 
 ### Federal Register Rules & Comment Deadlines Tracker

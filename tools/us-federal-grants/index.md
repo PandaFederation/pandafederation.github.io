@@ -17,7 +17,7 @@ All OpenSBIR / STTR OnlyClosing ≤ 30 DaysClosing ≤ 60 DaysNIHNSFDOEDODAgency
 ## Need bulk grant searches, API access, or scheduled deadline monitoring?
 
 This page is a free snapshot. For keyword and agency queries on demand, Excel/CSV exports, and scheduled runs, use Panda Federation's pay-per-event Apify Actors: **Grants Finder** (federal grants and awards) and **SBIR/STTR Topic Radar** (open SBIR/STTR topics, deadlines, and DoD Q&A). Pay-per-event on the Apify Store; the free Apify tier covers small runs.
-[Grants Finder on Apify](https://apify.com/pandadad0214/grants-finder)[SBIR/STTR Topic Radar on Apify](https://apify.com/pandadad0214/sbir-sttr-topic-radar)[Browse all Apify Tools](../../apify.html)
+[Grants Finder on Apify](https://apify.com/pandadad0214/grants-finder)[SBIR/STTR Topic Radar on Apify](https://apify.com/pandadad0214/sbir-sttr-topic-radar)[Public Funding MCP on GitHub](https://github.com/pandadad0214/panda-public-funding-tools)[Browse all Apify Tools](../../apify.html)
 
 ```
 curl -X POST "https://api.apify.com/v2/acts/pandadad0214~grants-finder/run-sync-get-dataset-items?token=YOUR_APIFY_TOKEN" \

@@ -40,3 +40,5 @@ Clone or install our open-source [international-public-tenders](https://github.c
 **More free Panda Federation tools:** [All free tools](../) · [US HTS Tariff Lookup](../hts-tariff-lookup/) · [CSV & JSON Merge/Dedupe](../dataset-merge-dedupe/) · [Hidden AI Injection Scanner](../hidden-ai-scanner/) · [International Public Tenders](../intl-public-tenders/) · [US Product Recall Lookup](../us-product-recalls/) · [US Federal Grants & SBIR/STTR Tracker](../us-federal-grants/)
 
 Built by Panda Federation · Official public procurement data: UK Find a Tender, UK Contracts Finder, Australia AusTender & CanadaBuys · Updated December 21, 2026.
+
+Looking for US federal or European Union procurement? Use the free [US & EU Government Tenders Search](../us-eu-public-tenders/) for SAM.gov and TED notices.

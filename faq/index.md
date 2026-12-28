@@ -27,7 +27,7 @@ Panda Federation is one dad's workshop. I build public-data tools with a small t
 Source: [About](/about.html)
 Which tools are free?
 
-Eleven free tools that run right in your browser or read official public data: Federal Register rules and comment deadlines, academic citation and retraction checks, US tariff and duty rates, CSV and JSON cleanup, hidden AI text checks, international public tenders, US product recalls, US federal grants & SBIR/STTR deadlines, VIN decoding with NHTSA vehicle safety recalls, H-1B LCA visa sponsors and wages, and live SPF, DKIM & DMARC email security checks. Pick a tool below to open it.
+Twelve free tools that run right in your browser or read official public data: US and EU government tenders, Federal Register rules and comment deadlines, academic citation and retraction checks, US tariff and duty rates, CSV and JSON cleanup, hidden AI text checks, international public tenders, US product recalls, US federal grants & SBIR/STTR deadlines, VIN decoding with NHTSA vehicle safety recalls, H-1B LCA visa sponsors and wages, and live SPF, DKIM & DMARC email security checks. Pick a tool below to open it.
 
 **What these are (and are not):** 100% free browser utilities and official public-data snapshots with no ads or signup. Client-side tools never upload your files; public-data explorers are not legal, customs, or medical advice. For bulk or scheduled API runs, each page links its pay-per-event Apify Actor with live rates.
 
@@ -356,6 +356,48 @@ Clone or install our open-source [international-public-tenders](https://github.c
 
 Source: [UK, Australia & Canada Public Tenders Explorer](/tools/intl-public-tenders/)
 
+### [Free US & EU Government Tenders Search: SAM.gov & TED](/tools/us-eu-public-tenders/)
+How do I find open US government contracts for small businesses?
+
+Choose US federal opportunities and select Any small-business or other set-aside in the US set-aside filter. You can also narrow the list to total small-business, 8(a), HUBZone, veteran-owned, or women-owned set-asides. Check the official SAM.gov notice for eligibility and registration requirements before bidding.
+
+Source: [Free US & EU Government Tenders Search: SAM.gov & TED](/tools/us-eu-public-tenders/)
+What is the difference between NAICS and CPV codes?
+
+US federal agencies classify contract opportunities with NAICS industry codes and Product Service Codes (PSC). European buyers use the Common Procurement Vocabulary (CPV). Enter the beginning of a code in the industry code filter, for example 5415 for US computer-related NAICS codes or 72 for European IT services. The two systems are separate, so combine a code filter with a source filter.
+
+Source: [Free US & EU Government Tenders Search: SAM.gov & TED](/tools/us-eu-public-tenders/)
+Can I submit a bid through this page?
+
+No. This is an independent search tool. Open the official SAM.gov or TED notice to read amendments, download procurement documents, check eligibility, and follow the buyer's submission instructions.
+
+Source: [Free US & EU Government Tenders Search: SAM.gov & TED](/tools/us-eu-public-tenders/)
+Does this include every open government tender?
+
+No. Each weekly snapshot keeps up to 2,000 of the newest eligible notices from SAM.gov and up to 2,000 from TED. It includes only notices with a recorded future response deadline. Award notices are excluded, and older opportunities that are still open may not appear. Search the official sites for the complete lists.
+
+Source: [Free US & EU Government Tenders Search: SAM.gov & TED](/tools/us-eu-public-tenders/)
+Why are some European tender titles partly in another language?
+
+TED provides an English category label for many notices, while the buyer's own title and description often remain in the original language. Search in either English or the original language, and open the TED notice for the full text.
+
+Source: [Free US & EU Government Tenders Search: SAM.gov & TED](/tools/us-eu-public-tenders/)
+What happens when a deadline passes?
+
+The page checks deadlines in your browser and hides notices whose deadlines have passed by default. You can turn on Show closed notices to see them. A buyer can extend, cancel, or amend a tender after the snapshot was taken, so the official notice is authoritative.
+
+Source: [Free US & EU Government Tenders Search: SAM.gov & TED](/tools/us-eu-public-tenders/)
+How is this different from the International Public Tenders Explorer?
+
+This page covers US federal opportunities from SAM.gov and European procurement from TED. The separate International Public Tenders Explorer covers notices from the United Kingdom, Australia, and Canada.
+
+Source: [Free US & EU Government Tenders Search: SAM.gov & TED](/tools/us-eu-public-tenders/)
+Are my searches and saved notices private?
+
+Searching and filtering happen in your browser. Saved notices are stored only in your browser's local storage, and you can remove them at any time. Filters are written into the page address so you can share a search.
+
+Source: [Free US & EU Government Tenders Search: SAM.gov & TED](/tools/us-eu-public-tenders/)
+
 ### [US Federal Grants & SBIR/STTR Tracker](/tools/us-federal-grants/)
 Where do these federal grant records come from?
 
@@ -426,7 +468,7 @@ Source: [VIN Decoder & NHTSA Recall Lookup](/tools/vin-recall-lookup/)
 
 Every public page and catalog listing the site search knows about, rebuilt with the site. Pages marked private, draft, or noindex are left out.
 
-## Free browser tools (11)
+## Free browser tools (12)
 
 - 
 
@@ -491,6 +533,14 @@ Free browser tool · `/tools/hts-tariff-lookup/`
 Search 305 live official government tenders & contract notices from UK Find a Tender, UK Contracts Finder, Australia AusTender, and CanadaBuys. Free JSON/CSV.
 
 Free browser tool · `/tools/intl-public-tenders/`
+
+- 
+
+### [Free US & EU Government Tenders Search: SAM.gov & TED](/tools/us-eu-public-tenders/)
+
+Search open US federal contract opportunities from SAM.gov and European public tenders from TED. Filter by deadline, industry, and location; export free.
+
+Free browser tool · `/tools/us-eu-public-tenders/`
 
 - 
 
@@ -1422,7 +1472,7 @@ Site page · `/guides/citation-verification-methodology/`
 
 ### [Free Browser Tools: Tariffs, CSV, Recalls](/tools/)
 
-11 free browser tools from Panda Federation: citations, Federal Register, grants, recalls, tariffs, H-1B sponsors, VIN lookup, email security, and more.
+12 free browser tools from Panda Federation: citations, Federal Register, grants, recalls, tariffs, H-1B sponsors, VIN lookup, email security, and more.
 
 Free tools · `/tools/`
 

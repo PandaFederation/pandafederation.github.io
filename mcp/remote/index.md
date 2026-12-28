@@ -9,7 +9,7 @@ Source: https://pandafederation.com/mcp/remote/
 **What it is not:** Not a paid SaaS, not an OAuth-gated proxy, and not a wrapper around private paid accounts. It does not require an Apify token or signup. For bulk Excel/CSV exports across all 48 tools, use our [four focused local MCP servers](../../mcp.html) or [Apify Actors](../../apify.html).
 
 **Pricing:** **$0 free** (MIT-licensed open source, no API key, no credit card; self-hostable on your own Cloudflare Workers account for dedicated upstream rate limits).
-[Machine-readable metadata (/metadata.json)](https://mcp.pandafederation.com/metadata.json)[Live endpoint health check](https://mcp.pandafederation.com/health)[Try the 11 free browser tools](../../tools/)[GitHub source (MIT)](https://github.com/pandadad0214/panda-public-mcp)
+[Machine-readable metadata (/metadata.json)](https://mcp.pandafederation.com/metadata.json)[Live endpoint health check](https://mcp.pandafederation.com/health)[Try the 12 free browser tools](../../tools/)[GitHub source (MIT)](https://github.com/pandadad0214/panda-public-mcp)
 
 Directory listing: [Panda Federation Public MCP on Glama ](https://glama.ai/mcp/connectors/com.pandafederation.mcp/panda-federation-public-mcp)
 
