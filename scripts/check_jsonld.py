@@ -32,6 +32,10 @@ OWN_LD = (
     "apify/grants-finder/index.html",
     "apify/npi-provider-lists/index.html",
     "apify/email-domain-security-checker/index.html",
+    "mcp/remote/index.html",
+    "guides/citation-verification-methodology/index.html",
+    "guides/us-federal-grant-data-sources/index.html",
+    "guides/email-security-spf-dkim-dmarc-checklist/index.html",
 )
 # Pages that must always carry ItemList or SoftwareApplication schema.
 CATALOG_PAGES = {

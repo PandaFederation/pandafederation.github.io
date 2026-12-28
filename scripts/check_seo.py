@@ -41,6 +41,9 @@ ARTICLE_PAGES = {
     "quiet-file-team-mcp/index.html",
     "digest/index.html",
     "digest/001-2026-11-12/index.html",
+    "guides/citation-verification-methodology/index.html",
+    "guides/us-federal-grant-data-sources/index.html",
+    "guides/email-security-spf-dkim-dmarc-checklist/index.html",
 }
 
 

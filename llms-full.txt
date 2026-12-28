@@ -1566,9 +1566,15 @@ Free MIT-licensed local Bash kit for AI agent teams sharing one Linux machine vi
 
 Quiet File Team · `/quiet-file-team/`
 
-## MCP servers (5)
+## MCP servers (6)
 
-The 5 public-data MCP servers below plus [Quiet File Team MCP](https://pandafederation.com/quiet-file-team-mcp/) (listed under Quiet File Team above) make all 6 MCP servers shown on [MCP Servers](https://pandafederation.com/mcp.html).
+The 6 public-data MCP servers below plus [Quiet File Team MCP](https://pandafederation.com/quiet-file-team-mcp/) (listed under Quiet File Team above) make all 7 MCP servers shown on [MCP Servers](https://pandafederation.com/mcp.html).
+
+- 
+
+### [Free Keyless Remote MCP Server (Streamable HTTP)](https://pandafederation.com/mcp.html#card-free-keyless-remote-mcp-server-streamable-http)
+
+New · Zero Install · Zero API Key
 
 - 
 
@@ -2362,7 +2368,7 @@ Free people-search opt-out links checked December 1, 2026, step-by-step removal 
 
 Free guide · `/data-broker-removal/`
 
-## Site pages (24)
+## Site pages (28)
 
 - 
 
@@ -2438,6 +2444,14 @@ Site page · `/apify/grants-finder/`
 
 - 
 
+### [Free Academic Citation Verification Methodology (2026)](https://pandafederation.com/guides/citation-verification-methodology/)
+
+Factual methodology for verifying academic citations against Crossref, OpenAlex, and PubMed to catch AI-hallucinated DOIs, miscited authors, and retractions.
+
+Site page · `/guides/citation-verification-methodology/`
+
+- 
+
 ### [Free Browser Tools: Tariffs, CSV, Recalls](https://pandafederation.com/tools/)
 
 11 free browser tools from Panda Federation: citations, Federal Register, grants, recalls, tariffs, H-1B sponsors, VIN lookup, email security, and more.
@@ -2459,6 +2473,14 @@ Site page · `/mcp.html`
 Scrape the official CMS NPPES NPI Registry for US doctors and clinics by specialty, state, city, or ZIP. Deduplicated Excel output with no 1,200 cap.
 
 Site page · `/apify/npi-provider-lists/`
+
+- 
+
+### [Panda Federation Public Remote MCP Server (Free, Keyless)](https://pandafederation.com/mcp/remote/)
+
+Free, keyless remote MCP server (Streamable HTTP) with 8 public-data tools for citation checks, federal grants, DNS security, and US recalls.
+
+Site page · `/mcp/remote/`
 
 - 
 
@@ -2550,11 +2572,27 @@ Site page · `/apify/email-domain-security-checker/`
 
 - 
 
+### [SPF, DKIM, and DMARC Audit Checklist (2026)](https://pandafederation.com/guides/email-security-spf-dkim-dmarc-checklist/)
+
+RFC-grounded SPF, DKIM, and DMARC audit checklist covering DNS lookup limits, alignment, spoofing risk, and free DNS-over-HTTPS domain verification.
+
+Site page · `/guides/email-security-spf-dkim-dmarc-checklist/`
+
+- 
+
 ### [Terms](https://pandafederation.com/terms.html)
 
 Terms for using pandafederation.com and for Panda Federation tools and services. Platform terms apply where that platform takes payment.
 
 Site page · `/terms.html`
+
+- 
+
+### [US Federal Grant & Public Funding Data Sources Compared (2026)](https://pandafederation.com/guides/us-federal-grant-data-sources/)
+
+Factual comparison of official US federal grant and public funding data sources: Grants.gov, USAspending, SAM.gov, Federal Register, SBIR.gov, and OCDS.
+
+Site page · `/guides/us-federal-grant-data-sources/`
 
 ## Updates and digests (3)
 
@@ -2587,6 +2625,94 @@ Updates · `/whats-new/`
 Use the free site search button at the bottom right of any page, or see [Contact support](https://pandafederation.com/contact.html), [Pricing](https://pandafederation.com/pricing.html), and [Refunds](https://pandafederation.com/refunds.html).
 
 [Back to top](#main)
+
+
+---
+
+# Free Academic Citation Verification Methodology (2026) · Panda Federation
+
+Source: https://pandafederation.com/guides/citation-verification-methodology/
+
+## Quick summary: what this guide covers
+
+**What it is:** A reproducible, $0 verification protocol for checking academic bibliographies against authoritative metadata registries (Crossref, OpenAlex, and NCBI PubMed). **Try it free right now:** [Free Browser Citation & Retraction Checker](https://pandafederation.com/tools/citation-checker/) (no signup) or via our free keyless [Remote MCP Server](https://pandafederation.com/mcp/remote/) (`check_citation`).
+
+**Why LLM self-checking fails:** Asking a language model whether a citation is real relies on parametric memory, not live registry resolution. Models routinely confirm plausible-looking DOIs whose prefix belongs to a real publisher (such as `10.1038/` or `10.1016/`) while the suffix resolves to a completely different paper or HTTP 404.
+
+## Official free bibliographic APIs compared
+**Crossref REST API (`api.crossref.org/works`)** — Authoritative DOI registration agency for most scholarly journals. Best for exact DOI resolution, official title/author/year metadata, and publisher `update-to` retraction notices. Free, no API key required (polite pool uses a `mailto` parameter).**OpenAlex API (`api.openalex.org/works`)** — Open index of 250M+ scholarly works with citation counts, open-access PDF links, and a dedicated boolean `is_retracted` flag. Best for fuzzy title search when a draft omits DOIs or mis-transcribes them.**NCBI PubMed E-utilities (`eutils.ncbi.nlm.nih.gov`)** — Official US National Library of Medicine index for biomedical and clinical literature. Best for PMID verification, MeSH terms, and clinical publication types (RCT, meta-analysis, retracted publication).
+
+## The 4-step deterministic check (OK / CHECK / FIX)
+
+- **Resolve the DOI first:** Query Crossref directly by normalized DOI. If it returns HTTP 404, the DOI is either fabricated or mistyped — never assume the paper exists until step 2 confirms it.
+- **Cross-check title, first author, and year:** A common AI hallucination attaches a real DOI from a real journal to a completely different title. Compare normalized title overlap, publication year (±1 year tolerance for online-first vs. print), and lead author surname.
+- **Fall back to title search when DOI is absent or broken:** Query OpenAlex and Crossref by title. If a real paper matches the title, flag as `FIX` with the true DOI and metadata; if no close match exists across registries, flag as likely hallucinated.
+- **Check retraction status explicitly:** Inspect Crossref `update-to` records, OpenAlex `is_retracted`, and PubMed publication types so retracted studies are never cited as valid evidence.
+
+## Free vs. bulk citation verification tools
+
+**Single draft or up to ~25 references (free, in browser):** Use our [Free Citation & Retraction Checker](https://pandafederation.com/tools/citation-checker/) — runs directly in your browser against Crossref, OpenAlex, and PubMed with zero signup.
+
+**Inside Claude, Cursor, or VS Code (free, keyless):** Connect to our [Public Remote MCP Server](https://pandafederation.com/mcp/remote/) (`https://mcp.pandafederation.com/mcp`) and call `check_citation` or `search_academic_papers`.
+
+**Large bibliographies (100+ references, Excel/BibTeX export):** Use [Fake Citation Checker on Apify](https://pandafederation.com/apify/reference-checker/) or our local [Panda Research Tools MCP Server](https://pandafederation.com/mcp/panda-research-tools/) (MIT-licensed Python package, pay-per-result on your own Apify account — see [transparent pricing](https://pandafederation.com/pricing.html)).
+
+
+---
+
+# SPF, DKIM, and DMARC Audit Checklist (2026) · Panda Federation
+
+Source: https://pandafederation.com/guides/email-security-spf-dkim-dmarc-checklist/
+
+## Run a free check before reading
+
+**Try it free in 5 seconds:** [Free SPF, DKIM & DMARC Checker](https://pandafederation.com/tools/email-security-checker/) (runs in your browser via DNS-over-HTTPS, no signup) or call `audit_email_security` on our free keyless [Public Remote MCP Server](https://pandafederation.com/mcp/remote/).
+
+## 1. SPF (RFC 7208) — Allowed sending servers
+
+- **Exactly one `v=spf1` TXT record** on the root domain. Two SPF records cause a permanent error (`permerror`) and fail authentication.
+- **Stay at or under 10 DNS lookups:** Each `include:`, `a`, `mx`, `ptr`, and `redirect=` counts toward the strict 10-lookup cap. Exceeding 10 causes silent SPF failures for legitimate mail.
+- **End with `~all` or `-all`:** Never use `+all` (allows anyone on the internet to spoof your domain) or `?all` (neutral).
+
+## 2. DKIM (RFC 6376) — Cryptographic signing
+
+- **Publish a selector TXT/CNAME record** at `<selector>._domainkey.<domain>` for every mail provider that sends as your domain (Google Workspace, Microsoft 365, transactional ESPs, CRM).
+- **Use 2048-bit RSA or Ed25519 keys** where supported; rotate keys periodically and remove retired third-party selectors.
+- **Verify alignment:** The `d=` signing domain should match your organizational `From:` domain so DMARC alignment passes.
+
+## 3. DMARC (RFC 7489) — Policy & reporting
+
+- **Publish `_dmarc.<domain>` TXT record:** Start at `v=DMARC1; p=none; rua=mailto:dmarc@yourdomain.com` to collect aggregate XML reports without blocking legitimate mail.
+- **Move to enforcement:** Once all legitimate senders pass aligned SPF or DKIM, upgrade to `p=quarantine` and then `p=reject` so spoofed mail is blocked.
+- **Check parked/non-sending domains:** Set `v=spf1 -all` and `v=DMARC1; p=reject; sp=reject;` so attackers cannot spoof unused domains.
+
+## Single-domain vs. bulk domain audits
+
+**Single domain (free, instant):** [Free Browser SPF, DKIM & DMARC Checker](https://pandafederation.com/tools/email-security-checker/) or [Public Remote MCP Server](https://pandafederation.com/mcp/remote/) (`audit_email_security`).
+
+**Bulk audits (50–10,000 domains in Excel/CSV, plus BIMI & MTA-STS):** [Bulk Email Domain Security Checker on Apify](https://pandafederation.com/apify/email-domain-security-checker/) or [Panda Web Security Tools MCP Server](https://pandafederation.com/mcp/panda-web-security-tools/) ([transparent pricing](https://pandafederation.com/pricing.html)).
+
+
+---
+
+# US Federal Grant & Public Funding Data Sources Compared (2026) · Panda Federation
+
+Source: https://pandafederation.com/guides/us-federal-grant-data-sources/
+
+## Quick summary: why one portal is never enough
+
+**What it is:** A plain-English reference comparing the six primary official public-funding APIs so nonprofits, grant writers, researchers, and GovCon teams know which source answers which question. **Try free right now:** [US Federal Grants & SBIR/STTR Tracker](https://pandafederation.com/tools/us-federal-grants/) · [Federal Register Explorer](https://pandafederation.com/tools/federal-register/) · [International Public Tenders (UK/AU/CA)](https://pandafederation.com/tools/intl-public-tenders/).
+
+## Official public funding sources side by side
+**Grants.gov (`api.grants.gov/v1/api/search2`)** — Covers open and forecasted US federal discretionary grant opportunities across 26+ agencies. Free, keyless REST API; updated daily. Does *not* include past award recipients or procurement contracts.**USAspending.gov API** — Covers historical federal contract and grant awards, obligating agencies, recipient organizations, and award ceilings. Best for spotting expiring contracts (recompetes) and seeing which nonprofits or firms an agency already funds.**SAM.gov Contract Opportunities** — Official US federal procurement solicitations, RFPs, sources-sought notices, and awards over $25,000. Requires a free SAM.gov API key for automated pulls.**FederalRegister.gov API (`federalregister.gov/api/v1`)** — Official daily journal of proposed rules, final rules, funding notices, and open public-comment deadlines. Free, keyless JSON API; often reveals upcoming grant priorities weeks before a NOFO posts on Grants.gov.**SBIR.gov & NIH RePORTER / NSF Awards** — Essential for R&D small businesses and universities: SBIR/STTR solicitation topics plus exact past NIH and NSF principal investigators and grant abstracts.**International OCDS Portals (UK Find a Tender, UK Contracts Finder, Australia AusTender, Canada CanadaBuys, EU TED)** — Official open procurement feeds outside the US, normalized to the Open Contracting Data Standard (OCDS) with zero API keys required.
+
+## Free browser tools, keyless Remote MCP, and bulk automation
+
+**Free in your browser (no signup):** [US Federal Grants Tracker](https://pandafederation.com/tools/us-federal-grants/), [Federal Register Search](https://pandafederation.com/tools/federal-register/), and [International Public Tenders Explorer](https://pandafederation.com/tools/intl-public-tenders/).
+
+**Inside Claude, Cursor, or VS Code (free, keyless):** Use our [Public Remote MCP Server](https://pandafederation.com/mcp/remote/) (`search_federal_grants` and `search_federal_register`).
+
+**Scheduled alerts & Excel/CSV exports (12 tools):** Use [Panda Public Funding Tools MCP](https://pandafederation.com/mcp/panda-public-funding-tools/) or [Federal Grant Finder on Apify](https://pandafederation.com/apify/grants-finder/) ([transparent per-result pricing](https://pandafederation.com/pricing.html)).
 
 
 ---
@@ -2770,8 +2896,15 @@ When a tool has a free sample or kit and a paid edition, both are named on the t
 
 Source: https://pandafederation.com/mcp.html
 
+New · Zero Install · Zero API Key
+
+## Free Keyless Remote MCP Server (Streamable HTTP)
+
+Connect Claude, Cursor, or VS Code directly to `https://mcp.pandafederation.com/mcp` for 8 free official-API public-data tools — zero signup, zero Apify token, $0 forever.
+[Remote MCP setup & tool list](https://pandafederation.com/mcp/remote/)[Source on GitHub (MIT)](https://github.com/pandadad0214/panda-public-mcp)
+
 ## All servers
-MCPFreePyPI 0.2.2Official Registry
+MCPFreePyPI 0.2.3Official Registry
 
 ### Panda Research Tools
 
@@ -2792,10 +2925,10 @@ Ask your agent
 
 - “Check these 12 references for fake, miscited or retracted papers and tell me which to replace.”
 - “Find recent PubMed studies on intermittent fasting and build an evidence table I can open in Excel.”
-[Full guide & tool list](https://pandafederation.com/mcp/panda-research-tools/) [Free Citation Checker](https://pandafederation.com/tools/citation-checker/) [GitHub](https://github.com/pandadad0214/panda-research-tools) [PyPI 0.2.2](https://pypi.org/project/panda-research-tools/) [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.pandadad0214/panda-research-tools) [Glama](https://glama.ai/mcp/servers/pandadad0214/panda-research-tools) [MCP Repository](https://mcprepository.com/pandadad0214/panda-research-tools)
+[Full guide & tool list](https://pandafederation.com/mcp/panda-research-tools/) [Free Citation Checker](https://pandafederation.com/tools/citation-checker/) [GitHub](https://github.com/pandadad0214/panda-research-tools) [PyPI 0.2.3](https://pypi.org/project/panda-research-tools/) [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.pandadad0214/panda-research-tools) [Glama](https://glama.ai/mcp/servers/pandadad0214/panda-research-tools) [MCP Repository](https://mcprepository.com/pandadad0214/panda-research-tools)
 
 [](https://trustedmcp.io/servers/panda-research-tools?utm_source=readme-badge&utm_medium=badge) [](https://m8ven.ai/mcp/pandadad0214/panda-research-tools?s=readme) [](https://glama.ai/mcp/servers/pandadad0214/panda-research-tools)
-MCPFreePyPI 0.2.2Official Registry
+MCPFreePyPI 0.2.3Official Registry
 
 ### Panda Public Funding Tools
 
@@ -2816,10 +2949,10 @@ Ask your agent
 
 - “Find open SAM.gov bids for NAICS 541511 with a small-business set-aside.”
 - “List open Grants.gov opportunities about rural broadband and their close dates.”
-[Full guide & tool list](https://pandafederation.com/mcp/panda-public-funding-tools/) [Free Grants Tracker](https://pandafederation.com/tools/us-federal-grants/) [GitHub](https://github.com/pandadad0214/panda-public-funding-tools) [PyPI 0.2.2](https://pypi.org/project/panda-public-funding-tools/) [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.pandadad0214/panda-public-funding-tools) [Glama](https://glama.ai/mcp/servers/pandadad0214/panda-public-funding-tools) [MCP Repository](https://mcprepository.com/pandadad0214/panda-public-funding-tools) [cursor.directory](https://cursor.directory/plugins/panda-public-funding-tools)
+[Full guide & tool list](https://pandafederation.com/mcp/panda-public-funding-tools/) [Free Grants Tracker](https://pandafederation.com/tools/us-federal-grants/) [GitHub](https://github.com/pandadad0214/panda-public-funding-tools) [PyPI 0.2.3](https://pypi.org/project/panda-public-funding-tools/) [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.pandadad0214/panda-public-funding-tools) [Glama](https://glama.ai/mcp/servers/pandadad0214/panda-public-funding-tools) [MCP Repository](https://mcprepository.com/pandadad0214/panda-public-funding-tools) [cursor.directory](https://cursor.directory/plugins/panda-public-funding-tools)
 
 [](https://m8ven.ai/mcp/pandadad0214/panda-public-funding-tools?s=readme) [](https://glama.ai/mcp/servers/pandadad0214/panda-public-funding-tools)
-MCPFreePyPI 0.2.2Official Registry
+MCPFreePyPI 0.2.3Official Registry
 
 ### Panda Leads Tools
 
@@ -2840,10 +2973,10 @@ Ask your agent
 
 - “Find cardiologists in Phoenix, Arizona from the official NPI Registry.”
 - “Pull new Florida LLC and corporation filings from the last few days.”
-[Full guide & tool list](https://pandafederation.com/mcp/panda-leads-tools/) [Free H-1B Explorer](https://pandafederation.com/tools/h1b-visa-sponsors/) [GitHub](https://github.com/pandadad0214/panda-leads-tools) [PyPI 0.2.2](https://pypi.org/project/panda-leads-tools/) [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.pandadad0214/panda-leads-tools) [Glama](https://glama.ai/mcp/servers/pandadad0214/panda-leads-tools) [MCP Repository](https://mcprepository.com/pandadad0214/panda-leads-tools)
+[Full guide & tool list](https://pandafederation.com/mcp/panda-leads-tools/) [Free H-1B Explorer](https://pandafederation.com/tools/h1b-visa-sponsors/) [GitHub](https://github.com/pandadad0214/panda-leads-tools) [PyPI 0.2.3](https://pypi.org/project/panda-leads-tools/) [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.pandadad0214/panda-leads-tools) [Glama](https://glama.ai/mcp/servers/pandadad0214/panda-leads-tools) [MCP Repository](https://mcprepository.com/pandadad0214/panda-leads-tools)
 
 [](https://m8ven.ai/mcp/pandadad0214/panda-leads-tools?s=readme) [](https://glama.ai/mcp/servers/pandadad0214/panda-leads-tools)
-MCPFreePyPI 0.2.2Official Registry
+MCPFreePyPI 0.2.3Official Registry
 
 ### Panda Web Security Tools
 
@@ -2864,7 +2997,7 @@ Ask your agent
 
 - “Check SPF, DKIM and DMARC for these 10 domains and list the fixes.”
 - “Which of these domains expire in the next 90 days, and who is the registrar?”
-[Full guide & tool list](https://pandafederation.com/mcp/panda-web-security-tools/) [Free Email Security Checker](https://pandafederation.com/tools/email-security-checker/) [GitHub](https://github.com/pandadad0214/panda-web-security-tools) [PyPI 0.2.2](https://pypi.org/project/panda-web-security-tools/) [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.pandadad0214/panda-web-security-tools) [Glama](https://glama.ai/mcp/servers/pandadad0214/panda-web-security-tools) [MCP Repository](https://mcprepository.com/pandadad0214/panda-web-security-tools)
+[Full guide & tool list](https://pandafederation.com/mcp/panda-web-security-tools/) [Free Email Security Checker](https://pandafederation.com/tools/email-security-checker/) [GitHub](https://github.com/pandadad0214/panda-web-security-tools) [PyPI 0.2.3](https://pypi.org/project/panda-web-security-tools/) [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.pandadad0214/panda-web-security-tools) [Glama](https://glama.ai/mcp/servers/pandadad0214/panda-web-security-tools) [MCP Repository](https://mcprepository.com/pandadad0214/panda-web-security-tools)
 
 [](https://glama.ai/mcp/servers/pandadad0214/panda-web-security-tools) [](https://m8ven.ai/mcp/pandadad0214/panda-web-security-tools?s=readme)
 MCPFreePyPI 1.9.3Official Registry
@@ -3096,6 +3229,48 @@ Example prompts to ask your agent
 
 ## Registry, source & related pages
 [GitHub repo](https://github.com/pandadad0214/panda-web-security-tools)[PyPI package](https://pypi.org/project/panda-web-security-tools/)[Official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.pandadad0214/panda-web-security-tools)[Glama](https://glama.ai/mcp/servers/pandadad0214/panda-web-security-tools)[MCP Repository](https://mcprepository.com/pandadad0214/panda-web-security-tools)[Free SPF, DKIM & DMARC Checker](https://pandafederation.com/tools/email-security-checker/)[Free Hidden AI Instructions Scanner](https://pandafederation.com/tools/hidden-ai-scanner/)[Email Domain Security Checker Actor Guide](https://pandafederation.com/apify/email-domain-security-checker/)[All MCP Servers](https://pandafederation.com/mcp.html)[Pricing](https://pandafederation.com/pricing.html)[F.A.Q.](https://pandafederation.com/faq/)
+
+
+---
+
+# Panda Federation Public Remote MCP Server (Free, Keyless) · Panda Federation
+
+Source: https://pandafederation.com/mcp/remote/
+
+## What it is — and what it is not
+
+**What it is:** A free, public, read-only Streamable HTTP Model Context Protocol (MCP) endpoint hosted on Cloudflare Workers at `https://mcp.pandafederation.com/mcp`. It wraps 8 official, unauthenticated public-data APIs (Crossref, OpenAlex, Grants.gov, FederalRegister.gov, Cloudflare DNS-over-HTTPS, CPSC, NHTSA) plus a pure-JavaScript hidden AI instruction scanner.
+
+**What it is not:** Not a paid SaaS, not an OAuth-gated proxy, and not a wrapper around private paid accounts. It does not require an Apify token or signup. For bulk Excel/CSV exports across all 48 tools, use our [four focused local MCP servers](https://pandafederation.com/mcp/) or [Apify Actors](https://pandafederation.com/apify.html).
+
+**Pricing:** **$0 free** (MIT-licensed open source, no API key, no credit card).
+[Live endpoint health check](https://mcp.pandafederation.com/health)[Try the 11 free browser tools](https://pandafederation.com/tools/)[GitHub source (MIT)](https://github.com/pandadad0214/panda-public-mcp)
+
+## Fast setup (paste one URL)
+
+Add this to your `mcp.json` in Cursor, VS Code, or any Streamable HTTP MCP client:
+
+```
+`{
+ "mcpServers": {
+ "panda-public-mcp": {
+ "url": "https://mcp.pandafederation.com/mcp"
+ }
+ }
+}`
+```
+
+Or with Claude Code CLI:
+
+```
+`claude mcp add --transport http panda-public-mcp https://mcp.pandafederation.com/mcp`
+```
+
+## Included tools (8 free, keyless tools)
+**check_citation** — Verify a DOI or paper title against official Crossref and OpenAlex APIs to flag hallucinated, miscited, or retracted references. [Browser tool](https://pandafederation.com/tools/citation-checker/) · [Methodology guide](https://pandafederation.com/guides/citation-verification-methodology/)**search_academic_papers** — Search peer-reviewed literature via the official Crossref API with DOIs, authors, citation counts, and retraction flags. [Browser tool](https://pandafederation.com/tools/citation-checker/)**search_federal_grants** — Search open and forecasted US federal grant opportunities from the official Grants.gov API. [Browser tool](https://pandafederation.com/tools/us-federal-grants/) · [Grant sources guide](https://pandafederation.com/guides/us-federal-grant-data-sources/)**search_federal_register** — Search US federal rules, proposed rules, and agency notices from FederalRegister.gov. [Browser tool](https://pandafederation.com/tools/federal-register/)**audit_email_security** — Audit any domain's SPF, DMARC, MX, and common DKIM selectors via Cloudflare DNS-over-HTTPS with an A–F grade and plain-English fixes. [Browser tool](https://pandafederation.com/tools/email-security-checker/) · [Audit checklist](https://pandafederation.com/guides/email-security-spf-dkim-dmarc-checklist/)**scan_hidden_ai_instructions** — Pure-JS scanner for zero-width characters, Unicode tag characters, CSS-hidden text, HTML comments, and prompt-injection override phrases. [Browser tool](https://pandafederation.com/tools/hidden-ai-scanner/)**search_us_product_recalls** — Search official US CPSC consumer product recalls (saferproducts.gov) by keyword. [Browser tool](https://pandafederation.com/tools/us-product-recalls/)**decode_vin_recalls** — Decode a 17-character US VIN via NHTSA vPIC and fetch open safety recall campaigns from NHTSA Recalls API. [Browser tool](https://pandafederation.com/tools/vin-recall-lookup/)
+
+## Related Panda Federation pages
+[All MCP Servers (48 local + 8 remote + QFT)](https://pandafederation.com/mcp.html)[Panda Research Tools MCP](https://pandafederation.com/mcp/panda-research-tools/)[Panda Public Funding Tools MCP](https://pandafederation.com/mcp/panda-public-funding-tools/)[Panda Web Security Tools MCP](https://pandafederation.com/mcp/panda-web-security-tools/)[Transparent Pricing](https://pandafederation.com/pricing.html)[F.A.Q.](https://pandafederation.com/faq/)
 
 
 ---
@@ -4072,6 +4247,13 @@ Need bulk lookups, scheduled runs, or API access? See our [Apify tools](https://
 Every free browser tool above pairs with a local MIT-licensed MCP server and pay-per-event Apify Actors for larger batches:
 [Panda Research Tools MCP](https://pandafederation.com/mcp/panda-research-tools/)[Panda Public Funding Tools MCP](https://pandafederation.com/mcp/panda-public-funding-tools/)[Panda Leads Tools MCP](https://pandafederation.com/mcp/panda-leads-tools/)[Panda Web Security Tools MCP](https://pandafederation.com/mcp/panda-web-security-tools/)[Reference Checker Actor](https://pandafederation.com/apify/reference-checker/)[PubMed Evidence Table Actor](https://pandafederation.com/apify/pubmed-evidence-table/)[Grants Finder Actor](https://pandafederation.com/apify/grants-finder/)[NPI Provider Lists Actor](https://pandafederation.com/apify/npi-provider-lists/)[Email Security Checker Actor](https://pandafederation.com/apify/email-domain-security-checker/)[Pricing](https://pandafederation.com/pricing.html)[F.A.Q.](https://pandafederation.com/faq/)
 
+Methodology & Data Guides
+
+## Factual Explainers & Free Remote MCP
+
+Reproducible checklists and official-API comparisons behind our free tools:
+[Citation Verification Methodology](https://pandafederation.com/guides/citation-verification-methodology/)[US Federal Grant Data Sources Compared](https://pandafederation.com/guides/us-federal-grant-data-sources/)[SPF, DKIM & DMARC Audit Checklist](https://pandafederation.com/guides/email-security-spf-dkim-dmarc-checklist/)[Free Keyless Remote MCP Server](https://pandafederation.com/mcp/remote/)
+
 
 ---
 
@@ -4315,6 +4497,11 @@ Built by Panda Federation · Official US federal data: NHTSA recalls flat file (
 
 Source: https://pandafederation.com/whats-new/
 
+- 2026-12-27 Release [panda-web-security-tools v0.2.3](https://github.com/pandadad0214/panda-web-security-tools/releases/tag/v0.2.3) — Focused MCP server (10 tools) for site/email/agent safety & monitors (SPF/DKIM, SEO, RSS/HN/News, delta digests, hidden-AI, WHOIS)
+- 2026-12-27 Release [panda-leads-tools v0.2.3](https://github.com/pandadad0214/panda-leads-tools/releases/tag/v0.2.3) — Focused MCP server (16 tools) for public B2B leads (NPI, local, hiring, trucking, IRS, permits, new firms, France) & dataset merge/dedupe
+- 2026-12-27 Release [panda-public-funding-tools v0.2.3](https://github.com/pandadad0214/panda-public-funding-tools/releases/tag/v0.2.3) — Focused MCP server (12 tools) for US grants, federal contracts, SAM/EU/UK/AU/CA tenders, SBIR, SEC & US HTS tariffs
+- 2026-12-27 Release [panda-research-tools v0.2.3](https://github.com/pandadad0214/panda-research-tools/releases/tag/v0.2.3) — Focused MCP server (10 tools) for scholarly integrity, PubMed/OpenAlex, PDF tables, manual remake & bulk file downloads
+- 2026-12-27 MCP Registry [Panda Research MCP (compatibility alias; hosted subset) 1.9.4 on the Official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.pandadad0214/panda-research-mcp) — Compatibility alias; new installs: panda-research-tools + funding/leads/web-security domain servers.
 - 2026-12-25 Release [panda-federation-tools v1.9.3](https://github.com/pandadad0214/panda-federation-tools/releases/tag/v1.9.3) — 48 public-data MCP tools for Claude, Cursor & AI agents — research, federal funding, tariffs, B2B leads & web security (4 focused domain servers)
 - 2026-12-25 MCP Registry [Panda Research MCP (compatibility alias; hosted subset) 1.9.3 on the Official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.pandadad0214/panda-research-mcp) — Compatibility alias; new installs: panda-research-tools + funding/leads/web-security domain servers.
 - 2026-12-24 Release [panda-public-funding-tools v0.2.2](https://github.com/pandadad0214/panda-public-funding-tools/releases/tag/v0.2.2) — Focused MCP server (12 tools) for US grants, federal contracts, SAM/EU/UK/AU/CA tenders, SBIR, SEC & US HTS tariffs
@@ -4394,12 +4581,12 @@ Source: https://pandafederation.com/whats-new/
 - 2026-11-04 Apify [New Apify Actor: Nonprofit Leads: IRS Charities & Foundations by State](https://apify.com/pandadad0214/nonprofit-leads-irs) — Build nonprofit and foundation lead lists from the official IRS Exempt Organizations file. EIN, name, address, in-care-of contact, NTEE cause, 501(c) type…
 - 2026-11-04 Apify [New Apify Actor: VIN Decoder + Recalls: Bulk NHTSA Specs & Safety Recalls](https://apify.com/pandadad0214/vin-decoder-recalls) — Bulk-decode VINs with the official NHTSA vPIC API and add safety recalls in the same run. Year, make, model, trim, body, engine, fuel, drivetrain, GVWR, plant…
 - 2026-11-04 Apify [New Apify Actor: Product Recall Monitor: FDA Food, Drug, Device & CPSC Recalls](https://apify.com/pandadad0214/product-recall-monitor) — Get one feed of US product recalls from FDA (food, drugs, medical devices) and CPSC (consumer products). Product, reason or hazard, firm, class, status…
-- 2026-11-04 Apify [New Apify Actor: Federal Register Monitor: New Rules & Comment Deadlines](https://apify.com/pandadad0214/federal-register-monitor) — Track new US federal rules, proposed rules and notices from the official FederalRegister.gov API. Agency, comment deadline and days left, effective date…
+- 2026-11-04 Apify [New Apify Actor: Federal Register Monitor: New Rules & Comment Deadlines](https://apify.com/pandadad0214/federal-register-monitor) — Track new US federal rules, proposed rules, and notices from the official FederalRegister.gov API. Agency, comment deadline, days left, effective date…
 - 2026-11-04 Release [Watchdog_Panda v0.1.0](https://github.com/pandadad0214/Watchdog_Panda/releases/tag/v0.1.0) — Restart a local process when it disappears, with backoff, a restart cap and a failure hook. Bash only.
 - 2026-11-04 Release [Steel_Panda v0.2.0](https://github.com/pandadad0214/Steel_Panda/releases/tag/v0.2.0) — Run every shell script in a folder, log each exit code, fail if any task fails. Local Bash, no network.
 - 2026-11-04 Release [panda-federation-tools v1.2.0](https://github.com/pandadad0214/panda-federation-tools/releases/tag/v1.2.0) — 48 public-data MCP tools for Claude, Cursor & AI agents — research, federal funding, tariffs, B2B leads & web security (4 focused domain servers)
 - 2026-11-04 MCP Registry [Panda Research MCP 1.2.0 on the Official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.pandadad0214/panda-research-mcp) — Check citations, catch fake/retracted papers, search OpenAlex & PubMed, format references.
-- 2026-11-04 Apify [New Apify Actor: Hidden AI Instructions Scanner: Prompt Injection Detector](https://apify.com/pandadad0214/hidden-ai-instructions-scanner) — Free: check web pages for text hidden from people but read by AI agents, and flag prompt injection. Finds display:none, off-screen, tiny or same-color text…
+- 2026-11-04 Apify [New Apify Actor: Hidden AI Instructions Scanner: Prompt Injection Detector](https://apify.com/pandadad0214/hidden-ai-instructions-scanner) — Free: scan web pages for text hidden from people but read by AI agents, and flag prompt injection. Finds display:none, off-screen, tiny/same-color text…
 - 2026-11-03 Apify [New Apify Actor: SEC Financials to Excel: EDGAR XBRL Comps & Model Data](https://apify.com/pandadad0214/sec-financials-excel) — Get standardized annual income statement, balance sheet and cash-flow lines for US-listed companies from SEC EDGAR XBRL. EBITDA, FCF, net debt, margins and a…
 - 2026-11-03 Apify [New Apify Actor: SBIR/STTR Topic Radar: Open Topics, Deadlines & DoD Q&A](https://apify.com/pandadad0214/sbir-sttr-topic-radar) — Find open SBIR and STTR topics from every agency (DoD branches, NIH, NASA, NSF, DOE, USDA, DHS...) by keyword. Full topic text, close dates, days left, topic…
 - 2026-11-03 MCP Registry [Panda Research MCP 1.1.1 on the Official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.pandadad0214/panda-research-mcp) — Check citations, catch fake/retracted papers, search OpenAlex & PubMed, format references.
@@ -4412,7 +4599,7 @@ Source: https://pandafederation.com/whats-new/
 - 2026-11-02 Apify [New Apify Actor: Topic Trends Tracker: Google Trends Alternative, Real Numbers](https://apify.com/pandadad0214/topic-trends-tracker) — Compare public interest in topics, brands, products or people with real view counts (Wikipedia pageviews), a Google Trends alternative. Daily and monthly…
 - 2026-11-02 Apify [New Apify Actor: Website Contact Extractor & Tech Stack Enricher: Emails & Tech](https://apify.com/pandadad0214/company-website-enricher) — Use this to extract verified public emails (including Cloudflare-protected & obfuscated addresses), phones, WhatsApp/booking links, contact forms, 11 socials…
 - 2026-11-02 Apify [New Apify Actor: Company Hiring Signals: Job Openings & Hiring Intent by Company](https://apify.com/pandadad0214/company-hiring-signals) — See which companies are hiring, for which teams and how fast. Give domains, names or job-board links; get open jobs, new jobs in 7/30 days, teams hiring…
-- 2026-11-01 Apify [New Apify Actor: SPF, DKIM & DMARC Checker: Bulk Email Domain Security Audit](https://apify.com/pandadad0214/email-domain-security-checker) — Check SPF, DKIM, DMARC, MX provider, BIMI and MTA-STS for a list of domains or emails in bulk. One row per domain with an A-F grade, spoofing risk, mail…
+- 2026-11-01 Apify [New Apify Actor: SPF, DKIM & DMARC Checker: Bulk Email Domain Security Audit](https://apify.com/pandadad0214/email-domain-security-checker) — Check SPF, DKIM, DMARC, MX provider, BIMI, and MTA-STS for domains or emails in bulk. One row per domain with A-F grade, spoofing risk, allowed senders, and…
 - 2026-11-01 Apify [New Apify Actor: AI Search & SEO Audit: GEO, AI Crawlers, llms.txt & Schema](https://apify.com/pandadad0214/ai-search-seo-audit) — Use this to audit web pages for SEO, GEO/AEO, live AI crawler access (GPTBot, ClaudeBot, PerplexityBot), Product/Article/LocalBusiness schema validation, and…
 - 2026-11-01 Apify [New Apify Actor: Podcast Directory Scraper: Host Contacts & Guest Booking List](https://apify.com/pandadad0214/podcast-leads-finder) — Podcast directory scraper for Apple Podcasts: active shows to pitch by topic and country, with host, the contact email published in its RSS feed, website…
 - 2026-11-01 Apify [New Apify Actor: Local Business Leads: Google Maps Alternative (OpenStreetMap)](https://apify.com/pandadad0214/local-business-leads) — List local businesses by category and city, e.g. dentists in Tempe AZ, from OpenStreetMap (open license), a Google Maps alternative. One row per business with…
@@ -4426,9 +4613,9 @@ Source: https://pandafederation.com/whats-new/
 - 2026-10-29 Apify [New Apify Actor: PubMed Evidence Table for Systematic Reviews & Medical Writers](https://apify.com/pandadad0214/pubmed-evidence-table) — Turn PubMed searches into a screening-ready Excel evidence table for systematic reviews and medical writing: one row per study with design, sample size…
 - 2026-10-29 Apify [New Apify Actor: Google Scholar Scraper Alternative: Papers, Authors & Experts](https://apify.com/pandadad0214/literature-search) — Find real scholarly papers on any topic across 250M+ OpenAlex works, or switch to experts mode to find the researchers and KOLs behind it. Output: ranked…
 - 2026-10-29 Apify [New Apify Actor: Citation Generator API: DOI to APA, MLA, Chicago & BibTeX](https://apify.com/pandadad0214/citation-formatter) — Turn DOIs, ISBNs, PMIDs, arXiv IDs, titles or messy references into APA 7, MLA 9, Chicago, Harvard, IEEE, Vancouver, BibTeX and RIS. Still live for…
-- 2026-10-28 Apify [New Apify Actor: Fake Citation Checker: AI-Hallucinated Refs + APA, MLA, BibTeX](https://apify.com/pandadad0214/reference-checker) — Check a bibliography, DOIs or titles from ChatGPT or any draft for fake (AI-hallucinated), miscited and retracted citations, then format the real ones.…
+- 2026-10-28 Apify [New Apify Actor: Fake Citation Checker: AI-Hallucinated Refs + APA, MLA, BibTeX](https://apify.com/pandadad0214/reference-checker) — Check a bibliography, DOIs, or titles from ChatGPT or any draft for AI-hallucinated, miscited, and retracted citations, then format real ones…
 
-112 entries. Rebuilt 2026-12-27 (Arizona time).
+117 entries. Rebuilt 2026-12-27 (Arizona time).
 
 
 ---

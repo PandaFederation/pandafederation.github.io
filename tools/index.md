@@ -93,3 +93,10 @@ Need bulk lookups, scheduled runs, or API access? See our [Apify tools](../apify
 
 Every free browser tool above pairs with a local MIT-licensed MCP server and pay-per-event Apify Actors for larger batches:
 [Panda Research Tools MCP](../mcp/panda-research-tools/)[Panda Public Funding Tools MCP](../mcp/panda-public-funding-tools/)[Panda Leads Tools MCP](../mcp/panda-leads-tools/)[Panda Web Security Tools MCP](../mcp/panda-web-security-tools/)[Reference Checker Actor](../apify/reference-checker/)[PubMed Evidence Table Actor](../apify/pubmed-evidence-table/)[Grants Finder Actor](../apify/grants-finder/)[NPI Provider Lists Actor](../apify/npi-provider-lists/)[Email Security Checker Actor](../apify/email-domain-security-checker/)[Pricing](../pricing.html)[F.A.Q.](../faq/)
+
+Methodology & Data Guides
+
+## Factual Explainers & Free Remote MCP
+
+Reproducible checklists and official-API comparisons behind our free tools:
+[Citation Verification Methodology](../guides/citation-verification-methodology/)[US Federal Grant Data Sources Compared](../guides/us-federal-grant-data-sources/)[SPF, DKIM & DMARC Audit Checklist](../guides/email-security-spf-dkim-dmarc-checklist/)[Free Keyless Remote MCP Server](../mcp/remote/)

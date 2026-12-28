@@ -5,8 +5,43 @@
   <link href="https://pandafederation.com/feed.xml" rel="self"/>
   <link href="https://pandafederation.com/whats-new/"/>
   <id>https://pandafederation.com/whats-new/</id>
-  <updated>2026-12-25T22:40:26Z</updated>
+  <updated>2026-12-28T02:48:52Z</updated>
   <author><name>Panda Federation</name><uri>https://pandafederation.com/</uri></author>
+  <entry>
+    <title>panda-web-security-tools v0.2.3</title>
+    <link href="https://github.com/pandadad0214/panda-web-security-tools/releases/tag/v0.2.3"/>
+    <id>tag:pandafederation.com,2026:95046a2f7df1f1dbce4c6b07512e10d1942c9d05</id>
+    <updated>2026-12-28T02:48:52Z</updated>
+    <summary>Focused MCP server (10 tools) for site/email/agent safety &amp; monitors (SPF/DKIM, SEO, RSS/HN/News, delta digests, hidden-AI, WHOIS)</summary>
+  </entry>
+  <entry>
+    <title>panda-leads-tools v0.2.3</title>
+    <link href="https://github.com/pandadad0214/panda-leads-tools/releases/tag/v0.2.3"/>
+    <id>tag:pandafederation.com,2026:0cf01e0ecd4aa3e0a9fdefd74705295499e7bc80</id>
+    <updated>2026-12-28T02:48:33Z</updated>
+    <summary>Focused MCP server (16 tools) for public B2B leads (NPI, local, hiring, trucking, IRS, permits, new firms, France) &amp; dataset merge/dedupe</summary>
+  </entry>
+  <entry>
+    <title>panda-public-funding-tools v0.2.3</title>
+    <link href="https://github.com/pandadad0214/panda-public-funding-tools/releases/tag/v0.2.3"/>
+    <id>tag:pandafederation.com,2026:169a65b5757fb0832bd0d516213f894d2d9f6d42</id>
+    <updated>2026-12-28T02:48:28Z</updated>
+    <summary>Focused MCP server (12 tools) for US grants, federal contracts, SAM/EU/UK/AU/CA tenders, SBIR, SEC &amp; US HTS tariffs</summary>
+  </entry>
+  <entry>
+    <title>panda-research-tools v0.2.3</title>
+    <link href="https://github.com/pandadad0214/panda-research-tools/releases/tag/v0.2.3"/>
+    <id>tag:pandafederation.com,2026:d6be82365f04227242d4f4ecb842b0f23069de3e</id>
+    <updated>2026-12-28T02:48:24Z</updated>
+    <summary>Focused MCP server (10 tools) for scholarly integrity, PubMed/OpenAlex, PDF tables, manual remake &amp; bulk file downloads</summary>
+  </entry>
+  <entry>
+    <title>Panda Research MCP (compatibility alias; hosted subset) 1.9.4 on the Official MCP Registry</title>
+    <link href="https://registry.modelcontextprotocol.io/v0/servers?search=io.github.pandadad0214/panda-research-mcp"/>
+    <id>tag:pandafederation.com,2026:b0e7a3f37f988517924ce254752b7ed7636af118</id>
+    <updated>2026-12-28T02:47:30Z</updated>
+    <summary>Compatibility alias; new installs: panda-research-tools + funding/leads/web-security domain servers.</summary>
+  </entry>
   <entry>
     <title>panda-federation-tools v1.9.3</title>
     <link href="https://github.com/pandadad0214/panda-federation-tools/releases/tag/v1.9.3"/>
@@ -321,40 +356,5 @@
     <id>tag:pandafederation.com,2026:655995efcff9408cd85516949e263e5d92fe9117</id>
     <updated>2026-11-09T19:00:00Z</updated>
     <summary>Official catalog site for the MCP servers, Apify Actors and apps.</summary>
-  </entry>
-  <entry>
-    <title>quiet-file-team v0.1.0</title>
-    <link href="https://github.com/pandadad0214/quiet-file-team/releases/tag/v0.1.0"/>
-    <id>tag:pandafederation.com,2026:7008519aa129c38c599f2efbbb49b035ad6f3e9f</id>
-    <updated>2026-11-09T16:54:04Z</updated>
-    <summary>Free Bash kit that lets several AI bots share one computer through files: task queue, pair notes, early exit.</summary>
-  </entry>
-  <entry>
-    <title>New Apify Actor: Colorado New Business Leads: New SOS Filings Daily</title>
-    <link href="https://apify.com/pandadad0214/colorado-new-business-leads"/>
-    <id>tag:pandafederation.com,2026:880f5c8f6e716d87c97bec9a1966c7d1d81e2a97</id>
-    <updated>2026-11-09T15:27:04Z</updated>
-    <summary>Get new Colorado LLCs, corporations and nonprofits from official Secretary of State open data. Name, type, formation date, address, registered agent and a…</summary>
-  </entry>
-  <entry>
-    <title>New Apify Actor: France Company Leads: SIREN, Directors, Revenue</title>
-    <link href="https://apify.com/pandadad0214/france-company-leads"/>
-    <id>tag:pandafederation.com,2026:bc388e870cc51d2883fb22e4859625da7b4d40dd</id>
-    <updated>2026-11-09T15:27:04Z</updated>
-    <summary>Build French B2B lead lists from the official company directory (SIRENE + RNE). SIREN, SIRET, VAT, NAF activity, size, address, revenue and directors; filter…</summary>
-  </entry>
-  <entry>
-    <title>New Apify Actor: RSS &amp; Atom Feed Monitor: Only New Items</title>
-    <link href="https://apify.com/pandadad0214/rss-feed-monitor"/>
-    <id>tag:pandafederation.com,2026:88e6a546175ddb44a6f4d3720fb0dd8a07c1200a</id>
-    <updated>2026-11-09T15:27:04Z</updated>
-    <summary>Watch many RSS, Atom or JSON feeds — or just website URLs, with feed autodiscovery — and get only items that are new since your last run. Keyword and age…</summary>
-  </entry>
-  <entry>
-    <title>panda-federation-tools v1.7.0</title>
-    <link href="https://github.com/pandadad0214/panda-federation-tools/releases/tag/v1.7.0"/>
-    <id>tag:pandafederation.com,2026:e0eb594228b8033cf8c6a6873fc8d976d1a9423f</id>
-    <updated>2026-11-09T01:27:55Z</updated>
-    <summary>48 public-data MCP tools for Claude, Cursor &amp; AI agents — research, federal funding, tariffs, B2B leads &amp; web security (4 focused domain servers)</summary>
   </entry>
 </feed>

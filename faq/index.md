@@ -534,9 +534,15 @@ Free MIT-licensed local Bash kit for AI agent teams sharing one Linux machine vi
 
 Quiet File Team · `/quiet-file-team/`
 
-## MCP servers (5)
+## MCP servers (6)
 
-The 5 public-data MCP servers below plus [Quiet File Team MCP](/quiet-file-team-mcp/) (listed under Quiet File Team above) make all 6 MCP servers shown on [MCP Servers](/mcp.html).
+The 6 public-data MCP servers below plus [Quiet File Team MCP](/quiet-file-team-mcp/) (listed under Quiet File Team above) make all 7 MCP servers shown on [MCP Servers](/mcp.html).
+
+- 
+
+### [Free Keyless Remote MCP Server (Streamable HTTP)](/mcp.html#card-free-keyless-remote-mcp-server-streamable-http)
+
+New · Zero Install · Zero API Key
 
 - 
 
@@ -1330,7 +1336,7 @@ Free people-search opt-out links checked December 1, 2026, step-by-step removal 
 
 Free guide · `/data-broker-removal/`
 
-## Site pages (24)
+## Site pages (28)
 
 - 
 
@@ -1406,6 +1412,14 @@ Site page · `/apify/grants-finder/`
 
 - 
 
+### [Free Academic Citation Verification Methodology (2026)](/guides/citation-verification-methodology/)
+
+Factual methodology for verifying academic citations against Crossref, OpenAlex, and PubMed to catch AI-hallucinated DOIs, miscited authors, and retractions.
+
+Site page · `/guides/citation-verification-methodology/`
+
+- 
+
 ### [Free Browser Tools: Tariffs, CSV, Recalls](/tools/)
 
 11 free browser tools from Panda Federation: citations, Federal Register, grants, recalls, tariffs, H-1B sponsors, VIN lookup, email security, and more.
@@ -1427,6 +1441,14 @@ Site page · `/mcp.html`
 Scrape the official CMS NPPES NPI Registry for US doctors and clinics by specialty, state, city, or ZIP. Deduplicated Excel output with no 1,200 cap.
 
 Site page · `/apify/npi-provider-lists/`
+
+- 
+
+### [Panda Federation Public Remote MCP Server (Free, Keyless)](/mcp/remote/)
+
+Free, keyless remote MCP server (Streamable HTTP) with 8 public-data tools for citation checks, federal grants, DNS security, and US recalls.
+
+Site page · `/mcp/remote/`
 
 - 
 
@@ -1518,11 +1540,27 @@ Site page · `/apify/email-domain-security-checker/`
 
 - 
 
+### [SPF, DKIM, and DMARC Audit Checklist (2026)](/guides/email-security-spf-dkim-dmarc-checklist/)
+
+RFC-grounded SPF, DKIM, and DMARC audit checklist covering DNS lookup limits, alignment, spoofing risk, and free DNS-over-HTTPS domain verification.
+
+Site page · `/guides/email-security-spf-dkim-dmarc-checklist/`
+
+- 
+
 ### [Terms](/terms.html)
 
 Terms for using pandafederation.com and for Panda Federation tools and services. Platform terms apply where that platform takes payment.
 
 Site page · `/terms.html`
+
+- 
+
+### [US Federal Grant & Public Funding Data Sources Compared (2026)](/guides/us-federal-grant-data-sources/)
+
+Factual comparison of official US federal grant and public funding data sources: Grants.gov, USAspending, SAM.gov, Federal Register, SBIR.gov, and OCDS.
+
+Site page · `/guides/us-federal-grant-data-sources/`
 
 ## Updates and digests (3)
 
