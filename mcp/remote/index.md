@@ -6,7 +6,7 @@ Source: https://pandafederation.com/mcp/remote/
 
 **What it is:** A free, public, read-only Streamable HTTP Model Context Protocol (MCP) endpoint hosted on Cloudflare Workers at `https://mcp.pandafederation.com/mcp`. It wraps 8 official, unauthenticated public-data APIs (Crossref, OpenAlex, Grants.gov, FederalRegister.gov, Cloudflare DNS-over-HTTPS, CPSC, NHTSA) plus a pure-JavaScript hidden AI instruction scanner.
 
-**What it is not:** Not a paid SaaS, not an OAuth-gated proxy, and not a wrapper around private paid accounts. It does not require an Apify token or signup. For bulk Excel/CSV exports across all 48 tools, use our [four focused local MCP servers](../) or [Apify Actors](../../apify.html).
+**What it is not:** Not a paid SaaS, not an OAuth-gated proxy, and not a wrapper around private paid accounts. It does not require an Apify token or signup. For bulk Excel/CSV exports across all 48 tools, use our [four focused local MCP servers](../../mcp.html) or [Apify Actors](../../apify.html).
 
 **Pricing:** **$0 free** (MIT-licensed open source, no API key, no credit card).
 [Live endpoint health check](https://mcp.pandafederation.com/health)[Try the 11 free browser tools](../../tools/)[GitHub source (MIT)](https://github.com/pandadad0214/panda-public-mcp)
