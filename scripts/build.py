@@ -17,6 +17,8 @@ import json
 import os
 import re
 import sys
+import time
+import urllib.error
 import urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -34,9 +36,26 @@ def get(url: str, *, raw: bool = False, headers: dict | None = None):
     if tok and "api.github.com" in url:
         h["Authorization"] = f"Bearer {tok}"
     req = urllib.request.Request(url, headers=h)
-    with urllib.request.urlopen(req, timeout=60) as r:
-        data = r.read().decode("utf-8")
-    return data if raw else json.loads(data)
+    # raw.githubusercontent.com and the public APIs sometimes return a transient
+    # 503 (Backend.max_conn reached) or another retryable status. Retry those
+    # instead of failing the generated-site rebuild on the first blip.
+    transient = {429, 500, 502, 503, 504}
+    last_err: Exception | None = None
+    for attempt in range(4):
+        try:
+            with urllib.request.urlopen(req, timeout=60) as r:
+                data = r.read().decode("utf-8")
+            return data if raw else json.loads(data)
+        except urllib.error.HTTPError as e:
+            last_err = e
+            if e.code not in transient or attempt == 3:
+                raise
+        except urllib.error.URLError as e:
+            last_err = e
+            if attempt == 3:
+                raise
+        time.sleep(2 ** attempt)
+    raise last_err  # pragma: no cover
 
 
 def read(p: str) -> str:
