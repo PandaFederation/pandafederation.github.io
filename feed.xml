@@ -5,8 +5,36 @@
   <link href="https://pandafederation.com/feed.xml" rel="self"/>
   <link href="https://pandafederation.com/whats-new/"/>
   <id>https://pandafederation.com/whats-new/</id>
-  <updated>2026-12-28T02:48:52Z</updated>
+  <updated>2026-12-28T03:18:45Z</updated>
   <author><name>Panda Federation</name><uri>https://pandafederation.com/</uri></author>
+  <entry>
+    <title>Panda Federation Public Remote MCP 0.1.0 on the Official MCP Registry</title>
+    <link href="https://registry.modelcontextprotocol.io/v0/servers?search=io.github.pandadad0214/panda-public-mcp"/>
+    <id>tag:pandafederation.com,2026:13e1fbd4acd630387c2bec67176746de89913375</id>
+    <updated>2026-12-28T03:18:45Z</updated>
+    <summary>Free, keyless remote MCP: check citations, search grants, rules, papers and recalls, audit email DNS</summary>
+  </entry>
+  <entry>
+    <title>panda-federation-tools v1.9.5</title>
+    <link href="https://github.com/pandadad0214/panda-federation-tools/releases/tag/v1.9.5"/>
+    <id>tag:pandafederation.com,2026:afaa2105e5cf0ab283500e0a4d146d4003a39264</id>
+    <updated>2026-12-28T02:54:44Z</updated>
+    <summary>48 public-data MCP tools for Claude, Cursor &amp; AI agents — research, federal funding, tariffs, B2B leads &amp; web security (4 focused domain servers)</summary>
+  </entry>
+  <entry>
+    <title>panda-federation-tools v1.9.4</title>
+    <link href="https://github.com/pandadad0214/panda-federation-tools/releases/tag/v1.9.4"/>
+    <id>tag:pandafederation.com,2026:113270a0210a714bf37df0b452c3cbfc4bf98b56</id>
+    <updated>2026-12-28T02:54:23Z</updated>
+    <summary>48 public-data MCP tools for Claude, Cursor &amp; AI agents — research, federal funding, tariffs, B2B leads &amp; web security (4 focused domain servers)</summary>
+  </entry>
+  <entry>
+    <title>Panda Research MCP (compatibility alias; hosted subset) 1.9.5 on the Official MCP Registry</title>
+    <link href="https://registry.modelcontextprotocol.io/v0/servers?search=io.github.pandadad0214/panda-research-mcp"/>
+    <id>tag:pandafederation.com,2026:22f28f8ef92b1f7124af48ffeb3a788f8b4546bd</id>
+    <updated>2026-12-28T02:54:15Z</updated>
+    <summary>Compatibility alias; new installs: panda-research-tools + funding/leads/web-security domain servers.</summary>
+  </entry>
   <entry>
     <title>panda-web-security-tools v0.2.3</title>
     <link href="https://github.com/pandadad0214/panda-web-security-tools/releases/tag/v0.2.3"/>
@@ -328,33 +356,5 @@
     <id>tag:pandafederation.com,2026:b0841f0c4a9cc7d65e466e251e27b511b9702ac1</id>
     <updated>2026-11-09T21:14:39Z</updated>
     <summary>Focused MCP server (10 tools) for site/email/agent safety &amp; monitors (SPF/DKIM, SEO, RSS/HN/News, delta digests, hidden-AI, WHOIS)</summary>
-  </entry>
-  <entry>
-    <title>panda-leads-tools v0.1.0</title>
-    <link href="https://github.com/pandadad0214/panda-leads-tools/releases/tag/v0.1.0"/>
-    <id>tag:pandafederation.com,2026:eba5feb0e6a73b03375fd29c92445b8698ecfe98</id>
-    <updated>2026-11-09T21:12:15Z</updated>
-    <summary>Focused MCP server (16 tools) for public B2B leads (NPI, local, hiring, trucking, IRS, permits, new firms, France) &amp; dataset merge/dedupe</summary>
-  </entry>
-  <entry>
-    <title>panda-public-funding-tools v0.1.0</title>
-    <link href="https://github.com/pandadad0214/panda-public-funding-tools/releases/tag/v0.1.0"/>
-    <id>tag:pandafederation.com,2026:79045bb8f3d4495723241267ca83c2923b785988</id>
-    <updated>2026-11-09T21:12:10Z</updated>
-    <summary>Focused MCP server (12 tools) for US grants, federal contracts, SAM/EU/UK/AU/CA tenders, SBIR, SEC &amp; US HTS tariffs</summary>
-  </entry>
-  <entry>
-    <title>panda-research-tools v0.1.0</title>
-    <link href="https://github.com/pandadad0214/panda-research-tools/releases/tag/v0.1.0"/>
-    <id>tag:pandafederation.com,2026:a4e5de08b4467c7fba21767ffd16f7e71e6ac894</id>
-    <updated>2026-11-09T21:12:04Z</updated>
-    <summary>Focused MCP server (10 tools) for scholarly integrity, PubMed/OpenAlex, PDF tables, manual remake &amp; bulk file downloads</summary>
-  </entry>
-  <entry>
-    <title>pandafederation.com goes live</title>
-    <link href="https://pandafederation.com/"/>
-    <id>tag:pandafederation.com,2026:655995efcff9408cd85516949e263e5d92fe9117</id>
-    <updated>2026-11-09T19:00:00Z</updated>
-    <summary>Official catalog site for the MCP servers, Apify Actors and apps.</summary>
   </entry>
 </feed>

@@ -11,6 +11,8 @@ Source: https://pandafederation.com/mcp/remote/
 **Pricing:** **$0 free** (MIT-licensed open source, no API key, no credit card).
 [Live endpoint health check](https://mcp.pandafederation.com/health)[Try the 11 free browser tools](../../tools/)[GitHub source (MIT)](https://github.com/pandadad0214/panda-public-mcp)
 
+Directory listing: [Panda Federation Public MCP on Glama ](https://glama.ai/mcp/connectors/com.pandafederation.mcp/panda-federation-public-mcp)
+
 ## Fast setup (paste one URL)
 
 Add this to your `mcp.json` in Cursor, VS Code, or any Streamable HTTP MCP client:

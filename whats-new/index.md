@@ -2,6 +2,10 @@
 
 Source: https://pandafederation.com/whats-new/
 
+- 2026-12-27 MCP Registry [Panda Federation Public Remote MCP 0.1.0 on the Official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.pandadad0214/panda-public-mcp) — Free, keyless remote MCP: check citations, search grants, rules, papers and recalls, audit email DNS
+- 2026-12-27 Release [panda-federation-tools v1.9.5](https://github.com/pandadad0214/panda-federation-tools/releases/tag/v1.9.5) — 48 public-data MCP tools for Claude, Cursor & AI agents — research, federal funding, tariffs, B2B leads & web security (4 focused domain servers)
+- 2026-12-27 Release [panda-federation-tools v1.9.4](https://github.com/pandadad0214/panda-federation-tools/releases/tag/v1.9.4) — 48 public-data MCP tools for Claude, Cursor & AI agents — research, federal funding, tariffs, B2B leads & web security (4 focused domain servers)
+- 2026-12-27 MCP Registry [Panda Research MCP (compatibility alias; hosted subset) 1.9.5 on the Official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.pandadad0214/panda-research-mcp) — Compatibility alias; new installs: panda-research-tools + funding/leads/web-security domain servers.
 - 2026-12-27 Release [panda-web-security-tools v0.2.3](https://github.com/pandadad0214/panda-web-security-tools/releases/tag/v0.2.3) — Focused MCP server (10 tools) for site/email/agent safety & monitors (SPF/DKIM, SEO, RSS/HN/News, delta digests, hidden-AI, WHOIS)
 - 2026-12-27 Release [panda-leads-tools v0.2.3](https://github.com/pandadad0214/panda-leads-tools/releases/tag/v0.2.3) — Focused MCP server (16 tools) for public B2B leads (NPI, local, hiring, trucking, IRS, permits, new firms, France) & dataset merge/dedupe
 - 2026-12-27 Release [panda-public-funding-tools v0.2.3](https://github.com/pandadad0214/panda-public-funding-tools/releases/tag/v0.2.3) — Focused MCP server (12 tools) for US grants, federal contracts, SAM/EU/UK/AU/CA tenders, SBIR, SEC & US HTS tariffs
@@ -120,4 +124,4 @@ Source: https://pandafederation.com/whats-new/
 - 2026-10-29 Apify [New Apify Actor: Citation Generator API: DOI to APA, MLA, Chicago & BibTeX](https://apify.com/pandadad0214/citation-formatter) — Turn DOIs, ISBNs, PMIDs, arXiv IDs, titles or messy references into APA 7, MLA 9, Chicago, Harvard, IEEE, Vancouver, BibTeX and RIS. Still live for…
 - 2026-10-28 Apify [New Apify Actor: Fake Citation Checker: AI-Hallucinated Refs + APA, MLA, BibTeX](https://apify.com/pandadad0214/reference-checker) — Check a bibliography, DOIs, or titles from ChatGPT or any draft for AI-hallucinated, miscited, and retracted citations, then format real ones…
 
-117 entries. Rebuilt 2026-12-27 (Arizona time).
+121 entries. Rebuilt 2026-12-27 (Arizona time).
