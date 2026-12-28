@@ -2,6 +2,7 @@
   'use strict';
 
   const CR = 'https://api.crossref.org/works';
+  const POLITE_MAILTO = 'support@pandafederation.com';
   const OA = 'https://api.openalex.org/works';
   const PM = 'https://eutils.ncbi.nlm.nih.gov/entrez/eutils/';
   const OA_SELECT = 'id,doi,title,display_name,publication_year,publication_date,type,is_retracted,cited_by_count,ids,authorships,primary_location,open_access,best_oa_location';
@@ -200,7 +201,7 @@ async function requestInner(host, url, signal, format) {
             retry = true;
           }
           if (!retry) {
-            const e = new Error(hostName(host) + ' rate limit reached');
+            const e = new Error(hostName(host) + ' rate limit reached' + (ra > 0 ? ' (retry after ' + Math.round(ra) + 's)' : ''));
             e.status = 429;
             throw e;
           }
@@ -691,25 +692,25 @@ async function requestInner(host, url, signal, format) {
   }
 
   const getCrossref = (ctx, doi) => settle(ctx, 'Crossref', async () => {
-    const d = await request('crossref', CR + '/' + encodeURIComponent(doi), ctx.signal);
+    const d = await request('crossref', CR + '/' + encodeURIComponent(doi) + '?' + qs({ mailto: POLITE_MAILTO }), ctx.signal);
     return d && d.message ? d.message : null;
   });
   const getOpenAlex = (ctx, id) => settle(ctx, 'OpenAlex', () =>
-    request('openalex', OA + '/' + id + '?' + qs({ select: OA_SELECT }), ctx.signal));
+    request('openalex', OA + '/' + id + '?' + qs({ select: OA_SELECT, mailto: POLITE_MAILTO }), ctx.signal));
 
   function oaDoi(doi) {
     return 'doi:' + doi.split('/').map(encodeURIComponent).join('/');
   }
 
   const getPubmed = (ctx, pmid) => settle(ctx, 'PubMed', async () => {
-    const d = await request('pubmed', PM + 'esummary.fcgi?' + qs({ db: 'pubmed', id: pmid, retmode: 'json', tool: 'panda_federation_citation_checker' }), ctx.signal);
+    const d = await request('pubmed', PM + 'esummary.fcgi?' + qs({ db: 'pubmed', id: pmid, retmode: 'json', tool: 'panda_federation_citation_checker', email: POLITE_MAILTO }), ctx.signal);
     const s = d && d.result && d.result[String(pmid)];
     return s && !s.error && s.title ? s : null;
   });
 
   async function searchPubmed(ctx, term, max) {
     return settle(ctx, 'PubMed', async () => {
-      const d = await request('pubmed', PM + 'esearch.fcgi?' + qs({ db: 'pubmed', term, retmode: 'json', retmax: String(max || 5), tool: 'panda_federation_citation_checker' }), ctx.signal);
+      const d = await request('pubmed', PM + 'esearch.fcgi?' + qs({ db: 'pubmed', term, retmode: 'json', retmax: String(max || 5), tool: 'panda_federation_citation_checker', email: POLITE_MAILTO }), ctx.signal);
       const ids = d && d.esearchresult && d.esearchresult.idlist || [];
       return ids.length ? ids : null;
     }) || [];
@@ -717,7 +718,7 @@ async function requestInner(host, url, signal, format) {
 
   async function getPubmedMany(ctx, ids) {
     if (!ids || !ids.length) return [];
-    const d = await settle(ctx, 'PubMed', () => request('pubmed', PM + 'esummary.fcgi?' + qs({ db: 'pubmed', id: ids.join(','), retmode: 'json', tool: 'panda_federation_citation_checker' }), ctx.signal));
+    const d = await settle(ctx, 'PubMed', () => request('pubmed', PM + 'esummary.fcgi?' + qs({ db: 'pubmed', id: ids.join(','), retmode: 'json', tool: 'panda_federation_citation_checker', email: POLITE_MAILTO }), ctx.signal));
     if (!d || !d.result) return [];
     return (d.result.uids || []).map(id => d.result[id]).filter(s => s && !s.error && s.title);
   }
@@ -730,7 +731,7 @@ async function requestInner(host, url, signal, format) {
     const q = searchQuery(p);
     if (!q) return [];
     const cr = await settle(ctx, 'Crossref', async () => {
-      const d = await request('crossref', CR + '?' + qs({ 'query.bibliographic': q, rows: '8' }), ctx.signal);
+      const d = await request('crossref', CR + '?' + qs({ 'query.bibliographic': q, rows: '8', mailto: POLITE_MAILTO }), ctx.signal);
       const items = d && d.message && d.message.items || [];
       return items.length ? items : null;
     });
@@ -742,7 +743,7 @@ async function requestInner(host, url, signal, format) {
       const st = structure(p, null);
       const oq = (st.title || q).slice(0, 300);
       const oa = await settle(ctx, 'OpenAlex', async () => {
-        const d = await request('openalex', OA + '?' + qs({ search: oq, 'per-page': '5', select: OA_SELECT }), ctx.signal);
+        const d = await request('openalex', OA + '?' + qs({ search: oq, 'per-page': '5', select: OA_SELECT, mailto: POLITE_MAILTO }), ctx.signal);
         return d && d.results && d.results.length ? d.results : null;
       });
       candidates = candidates.concat((oa || []).map(fromOpenAlex));
@@ -821,7 +822,7 @@ async function requestInner(host, url, signal, format) {
         }
       }
       if (pm) {
-        pmXml = await settle(ctx, 'PubMed', () => request('pubmed', PM + 'efetch.fcgi?' + qs({ db: 'pubmed', id: pmid, retmode: 'xml', tool: 'panda_federation_citation_checker' }), ctx.signal, 'xml'));
+        pmXml = await settle(ctx, 'PubMed', () => request('pubmed', PM + 'efetch.fcgi?' + qs({ db: 'pubmed', id: pmid, retmode: 'xml', tool: 'panda_federation_citation_checker', email: POLITE_MAILTO }), ctx.signal, 'xml'));
       }
     }
 
@@ -830,7 +831,7 @@ async function requestInner(host, url, signal, format) {
     // slower reverse-search endpoint only when that record is unavailable.
     if (doi && !cr) {
       updates = await settle(ctx, 'Crossref', async () => {
-        const d = await request('crossref', CR + '?' + qs({ filter: 'updates:' + doi, rows: '20', select: 'DOI,title,update-to' }), ctx.signal);
+        const d = await request('crossref', CR + '?' + qs({ filter: 'updates:' + doi, rows: '20', select: 'DOI,title,update-to', mailto: POLITE_MAILTO }), ctx.signal);
         return d && d.message && d.message.items && d.message.items.length ? d.message.items : null;
       }) || [];
     }

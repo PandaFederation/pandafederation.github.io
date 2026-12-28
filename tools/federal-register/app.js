@@ -407,6 +407,7 @@
   let data = null, prepared = [], filtered = [], shown = 0;
   let state = readState(root.location.search);
   let timer = null;
+  const liveCache = new Map();
 
   function el(tag, cls, text) {
     const n = document.createElement(tag);
@@ -777,12 +778,30 @@
     $('fr-live-status').textContent = 'Searching FederalRegister.gov…';
     $('fr-live-prev').disabled = true;
     $('fr-live-next').disabled = true;
+    const reqUrl = liveURL(live.query, live.type, live.order, page);
     try {
-      const r = await fetch(liveURL(live.query, live.type, live.order, page), { signal: controller.signal, credentials: 'omit' });
-      if (!r.ok) throw new Error('HTTP ' + r.status);
-      const d = await r.json();
+      const now = Date.now();
+      const cached = liveCache.get(reqUrl);
+      let d;
+      if (cached && cached.expires > now) {
+        d = cached.data;
+      } else {
+        const r = await fetch(reqUrl, { signal: controller.signal, credentials: 'omit' });
+        if (r.status === 429 || r.status === 503) {
+          const ra = Number(r.headers.get('Retry-After') || 0);
+          const err = new Error(
+            'FederalRegister.gov rate limit reached' + (ra > 0 ? ' (retry after ' + Math.round(ra) + 's)' : '')
+          );
+          err.status = r.status;
+          throw err;
+        }
+        if (!r.ok) throw new Error('HTTP ' + r.status);
+        d = await r.json();
+        if (!d || typeof d.count !== 'number') throw new Error('Unexpected response');
+        if (liveCache.size >= 100) liveCache.delete(liveCache.keys().next().value);
+        liveCache.set(reqUrl, { data: d, expires: now + 300000 });
+      }
       if (seq !== liveSeq) return;
-      if (!d || typeof d.count !== 'number') throw new Error('Unexpected response');
       const items = (d.results || []).map(normalizeLive);
       const frag = document.createDocumentFragment();
       for (const it of items) frag.appendChild(card(it));
@@ -800,8 +819,10 @@
       if (seq !== liveSeq) return;
       $('fr-live-results').replaceChildren();
       $('fr-live-pager').hidden = true;
-      $('fr-live-status').textContent = 'FederalRegister.gov did not respond' +
-        (e && e.name === 'AbortError' ? ' in time' : '') + '. Try again, or open the official search link below.';
+      $('fr-live-status').textContent = (e && (e.status === 429 || e.status === 503))
+        ? e.message + '. Try again shortly, or open the official search link below.'
+        : 'FederalRegister.gov did not respond' +
+          (e && e.name === 'AbortError' ? ' in time' : '') + '. Try again, or open the official search link below.';
     } finally {
       clearTimeout(timeout);
     }

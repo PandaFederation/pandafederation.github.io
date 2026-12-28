@@ -65,11 +65,19 @@
     return s;
   }
 
+  var dnsCache = new Map();
+  var DNS_CACHE_TTL_MS = 60000;
+
   async function queryDns(name, type, fetchImpl) {
     var fetcher = fetchImpl || (typeof fetch === "function" ? fetch.bind(root) : null);
     if (!fetcher) throw new Error("No fetch implementation available");
     var typeUpper = String(type).toUpperCase();
     var expectedTypeNum = RR_TYPES[typeUpper] || 0;
+    var cacheKey = !fetchImpl ? (String(name).toLowerCase() + "|" + typeUpper) : null;
+    if (cacheKey) {
+      var hit = dnsCache.get(cacheKey);
+      if (hit && hit.expires > Date.now()) return hit.value;
+    }
 
     var endpoints = [
       {
@@ -90,7 +98,10 @@
       try {
         var res = await fetcher(ep.url, { headers: ep.headers });
         if (!res.ok) {
-          lastErr = new Error(ep.provider + " HTTP " + res.status);
+          var ra = (res.status === 429 || res.status === 503) && res.headers ? Number(res.headers.get("Retry-After") || 0) : 0;
+          lastErr = new Error(
+            ep.provider + " HTTP " + res.status + (ra > 0 ? " (retry after " + Math.round(ra) + "s)" : "")
+          );
           continue;
         }
         var json = await res.json();
@@ -105,12 +116,17 @@
               data: typeUpper === "TXT" ? parseTxtData(a.data) : String(a.data || "")
             };
           });
-        return {
+        var resultObj = {
           status: typeof json.Status === "number" ? json.Status : 0,
           answers: filtered,
           provider: ep.provider,
           error: null
         };
+        if (cacheKey) {
+          if (dnsCache.size >= 250) dnsCache.delete(dnsCache.keys().next().value);
+          dnsCache.set(cacheKey, { value: resultObj, expires: Date.now() + DNS_CACHE_TTL_MS });
+        }
+        return resultObj;
       } catch (err) {
         lastErr = err;
       }
