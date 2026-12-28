@@ -5,8 +5,29 @@
   <link href="https://pandafederation.com/feed.xml" rel="self"/>
   <link href="https://pandafederation.com/whats-new/"/>
   <id>https://pandafederation.com/whats-new/</id>
-  <updated>2026-12-28T03:18:45Z</updated>
+  <updated>2026-12-28T08:53:06Z</updated>
   <author><name>Panda Federation</name><uri>https://pandafederation.com/</uri></author>
+  <entry>
+    <title>panda-federation-tools v1.9.6</title>
+    <link href="https://github.com/pandadad0214/panda-federation-tools/releases/tag/v1.9.6"/>
+    <id>tag:pandafederation.com,2026:867968bd0ae0021da448ab87b7d0d47a9210eb0c</id>
+    <updated>2026-12-28T08:53:06Z</updated>
+    <summary>48 public-data MCP tools for Claude, Cursor &amp; AI agents — research, federal funding, tariffs, B2B leads &amp; web security (4 focused domain servers)</summary>
+  </entry>
+  <entry>
+    <title>Panda Research MCP (compatibility alias; hosted subset) 1.9.6 on the Official MCP Registry</title>
+    <link href="https://registry.modelcontextprotocol.io/v0/servers?search=io.github.pandadad0214/panda-research-mcp"/>
+    <id>tag:pandafederation.com,2026:e40db4a098c07df83d78bd2116c0b3a38d875d82</id>
+    <updated>2026-12-28T08:52:27Z</updated>
+    <summary>Compatibility alias; new installs: panda-research-tools + funding/leads/web-security domain servers.</summary>
+  </entry>
+  <entry>
+    <title>Panda Federation Public Remote MCP 0.2.0 on the Official MCP Registry</title>
+    <link href="https://registry.modelcontextprotocol.io/v0/servers?search=io.github.pandadad0214/panda-public-mcp"/>
+    <id>tag:pandafederation.com,2026:8ab08720788c26618a82c5c70fe03922de4d0de3</id>
+    <updated>2026-12-28T08:52:25Z</updated>
+    <summary>Free, keyless remote MCP: citations, grants, rules, papers, recalls, USGS earthquakes &amp; email DNS</summary>
+  </entry>
   <entry>
     <title>Panda Federation Public Remote MCP 0.1.0 on the Official MCP Registry</title>
     <link href="https://registry.modelcontextprotocol.io/v0/servers?search=io.github.pandadad0214/panda-public-mcp"/>
@@ -335,26 +356,5 @@
     <id>tag:pandafederation.com,2026:08f0c08e4944f1f4f4ac899deafe41f3e1a0ccc3</id>
     <updated>2026-11-10T15:51:33Z</updated>
     <summary>48 public-data MCP tools for Claude, Cursor &amp; AI agents — research, federal funding, tariffs, B2B leads &amp; web security (4 focused domain servers)</summary>
-  </entry>
-  <entry>
-    <title>Panda Research MCP (hosted subset) 1.8.0 on the Official MCP Registry</title>
-    <link href="https://registry.modelcontextprotocol.io/v0/servers?search=io.github.pandadad0214/panda-research-mcp"/>
-    <id>tag:pandafederation.com,2026:90d9c9d7a92dfb53c42268866487bd52211e61ae</id>
-    <updated>2026-11-10T15:51:06Z</updated>
-    <summary>Hosted research subset: check citations, catch fake/retracted papers, search OpenAlex &amp; PubMed.</summary>
-  </entry>
-  <entry>
-    <title>New Apify Actor: SAM.gov Contract Opportunities: Open Federal Bids, No API Key</title>
-    <link href="https://apify.com/pandadad0214/sam-gov-opportunities"/>
-    <id>tag:pandafederation.com,2026:68ea90d0df618a52bda2faef61da914a4b6d4113</id>
-    <updated>2026-11-10T15:27:50Z</updated>
-    <summary>Find open federal contract opportunities from the official SAM.gov public data extract, no API key: solicitations, sources sought, award notices. Filter by…</summary>
-  </entry>
-  <entry>
-    <title>panda-web-security-tools v0.1.0</title>
-    <link href="https://github.com/pandadad0214/panda-web-security-tools/releases/tag/v0.1.0"/>
-    <id>tag:pandafederation.com,2026:b0841f0c4a9cc7d65e466e251e27b511b9702ac1</id>
-    <updated>2026-11-09T21:14:39Z</updated>
-    <summary>Focused MCP server (10 tools) for site/email/agent safety &amp; monitors (SPF/DKIM, SEO, RSS/HN/News, delta digests, hidden-AI, WHOIS)</summary>
   </entry>
 </feed>
