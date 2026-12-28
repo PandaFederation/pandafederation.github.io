@@ -25,6 +25,15 @@ NAV = [
 ]
 SECTION = {
     "index.html": "/", "mcp.html": "mcp.html", "quiet-file-team-mcp/index.html": "mcp.html",
+    "mcp/panda-research-tools/index.html": "mcp.html",
+    "mcp/panda-public-funding-tools/index.html": "mcp.html",
+    "mcp/panda-leads-tools/index.html": "mcp.html",
+    "mcp/panda-web-security-tools/index.html": "mcp.html",
+    "apify/reference-checker/index.html": "apify.html",
+    "apify/pubmed-evidence-table/index.html": "apify.html",
+    "apify/grants-finder/index.html": "apify.html",
+    "apify/npi-provider-lists/index.html": "apify.html",
+    "apify/email-domain-security-checker/index.html": "apify.html",
     "apify.html": "apify.html", "tools/hts-tariff-lookup/index.html": "apify.html",
     "tools/dataset-merge-dedupe/index.html": "apify.html",
     "tools/hidden-ai-scanner/index.html": "apify.html",

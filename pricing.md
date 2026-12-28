@@ -78,11 +78,11 @@ Apify list rates rebuilt from the Apify Store API when this site builds (2026-12
 
 Installing a Panda Federation MCP server from PyPI is free. The four focused domain servers call our Apify Actors, so they need your own `APIFY_TOKEN`; runs bill to your Apify account at the Actor rates above. Quiet File Team MCP is free, offline, and needs no token.
 
-- Panda Research Tools: install with `uvx panda-research-tools`. Needs `APIFY_TOKEN`. [https://pandadad0214.github.io/panda-federation-tools/](https://pandadad0214.github.io/panda-federation-tools/)
-- Panda Public Funding Tools: install with `uvx panda-public-funding-tools`. Needs `APIFY_TOKEN`. [https://pandadad0214.github.io/panda-federation-tools/](https://pandadad0214.github.io/panda-federation-tools/)
-- Panda Leads Tools: install with `uvx panda-leads-tools`. Needs `APIFY_TOKEN`. [https://pandadad0214.github.io/panda-federation-tools/](https://pandadad0214.github.io/panda-federation-tools/)
-- Panda Web Security Tools: install with `uvx panda-web-security-tools`. Needs `APIFY_TOKEN`. [https://pandadad0214.github.io/panda-federation-tools/](https://pandadad0214.github.io/panda-federation-tools/)
-- Panda Federation Tools (umbrella): install with `uvx panda-federation-tools`. Needs `APIFY_TOKEN`. [https://pandadad0214.github.io/panda-federation-tools/](https://pandadad0214.github.io/panda-federation-tools/)
+- Panda Research Tools: install with `uvx panda-research-tools`. Needs `APIFY_TOKEN`. [https://pandafederation.com/mcp/panda-research-tools/](https://pandafederation.com/mcp/panda-research-tools/)
+- Panda Public Funding Tools: install with `uvx panda-public-funding-tools`. Needs `APIFY_TOKEN`. [https://pandafederation.com/mcp/panda-public-funding-tools/](https://pandafederation.com/mcp/panda-public-funding-tools/)
+- Panda Leads Tools: install with `uvx panda-leads-tools`. Needs `APIFY_TOKEN`. [https://pandafederation.com/mcp/panda-leads-tools/](https://pandafederation.com/mcp/panda-leads-tools/)
+- Panda Web Security Tools: install with `uvx panda-web-security-tools`. Needs `APIFY_TOKEN`. [https://pandafederation.com/mcp/panda-web-security-tools/](https://pandafederation.com/mcp/panda-web-security-tools/)
+- Panda Federation Tools (umbrella): install with `uvx panda-federation-tools`. Needs `APIFY_TOKEN`. [https://pandafederation.com/mcp.html](https://pandafederation.com/mcp.html)
 - Quiet File Team MCP: install with `uvx quiet-file-team-mcp`. No token needed. [https://pandafederation.com/quiet-file-team-mcp/](https://pandafederation.com/quiet-file-team-mcp/)
 
 ## Other listings

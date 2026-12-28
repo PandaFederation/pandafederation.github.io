@@ -10,7 +10,7 @@
       "displayName": "Panda Research Tools",
       "type": "application/json",
       "url": "https://registry.modelcontextprotocol.io/v0/servers/io.github.pandadad0214%2Fpanda-research-tools/versions/latest",
-      "description": "8 research-integrity tools: citation checks, OpenAlex and literature search, PubMed evidence tables, experts, PDF tables, Wayback snapshots and topic trends.",
+      "description": "10 research-integrity and document tools: citation checks, OpenAlex and literature search, PubMed evidence tables, experts, PDF tables, Wayback snapshots, topic trends, bulk file/image downloads, and manual remake PDFs.",
       "tags": [
         "mcp",
         "local",
@@ -36,7 +36,7 @@
       "metadata": {
         "publisher": "pandafederation.com",
         "install": "uvx panda-research-tools",
-        "homepage": "https://pandadad0214.github.io/panda-federation-tools/"
+        "homepage": "https://pandafederation.com/mcp/panda-research-tools/"
       }
     },
     {
@@ -44,7 +44,7 @@
       "displayName": "Panda Public Funding Tools",
       "type": "application/json",
       "url": "https://registry.modelcontextprotocol.io/v0/servers/io.github.pandadad0214%2Fpanda-public-funding-tools/versions/latest",
-      "description": "10 public-funding tools: grants, contracts, SAM.gov bids, SBIR/STTR, SEC financials, clinical trials, Federal Register, recalls, VIN decode and EU tenders.",
+      "description": "12 public-funding and compliance tools: grants, federal contracts, SAM.gov bids, SBIR/STTR, SEC financials, clinical trials, Federal Register, recalls, VIN decode, EU and UK/AU/CA tenders, and US HTS tariffs.",
       "tags": [
         "mcp",
         "local",
@@ -72,7 +72,7 @@
       "metadata": {
         "publisher": "pandafederation.com",
         "install": "uvx panda-public-funding-tools",
-        "homepage": "https://pandadad0214.github.io/panda-federation-tools/"
+        "homepage": "https://pandafederation.com/mcp/panda-public-funding-tools/"
       }
     },
     {
@@ -80,7 +80,7 @@
       "displayName": "Panda Leads Tools",
       "type": "application/json",
       "url": "https://registry.modelcontextprotocol.io/v0/servers/io.github.pandadad0214%2Fpanda-leads-tools/versions/latest",
-      "description": "15 public lead tools: NPI, podcasts, local businesses, hiring, enrichment, teams, trucking, IRS nonprofits, building permits, new Florida, Texas, New York and Colorado businesses, H-1B sponsors and French companies.",
+      "description": "16 public lead and cleanup tools: NPI, podcasts, local businesses, hiring, enrichment, teams, trucking, IRS nonprofits, building permits, new Florida, Texas, New York and Colorado businesses, H-1B sponsors, French companies, and dataset merge/dedupe.",
       "tags": [
         "mcp",
         "local",
@@ -113,7 +113,7 @@
       "metadata": {
         "publisher": "pandafederation.com",
         "install": "uvx panda-leads-tools",
-        "homepage": "https://pandadad0214.github.io/panda-federation-tools/"
+        "homepage": "https://pandafederation.com/mcp/panda-leads-tools/"
       }
     },
     {
@@ -121,7 +121,7 @@
       "displayName": "Panda Web Security Tools",
       "type": "application/json",
       "url": "https://registry.modelcontextprotocol.io/v0/servers/io.github.pandadad0214%2Fpanda-web-security-tools/versions/latest",
-      "description": "8 site and email safety tools: SPF/DKIM/DMARC, AI/SEO audit, hidden-AI scanner, domain WHOIS/expiry, broken links, website change monitor, RSS feed monitor and Hacker News mention monitor.",
+      "description": "10 site, email and agent safety tools: SPF/DKIM/DMARC, AI/SEO audit, hidden-AI scanner, domain WHOIS/expiry, broken links, website change monitor, RSS, Hacker News and Google News monitors, and only-new delta digests.",
       "tags": [
         "mcp",
         "local",
@@ -147,7 +147,7 @@
       "metadata": {
         "publisher": "pandafederation.com",
         "install": "uvx panda-web-security-tools",
-        "homepage": "https://pandadad0214.github.io/panda-federation-tools/"
+        "homepage": "https://pandafederation.com/mcp/panda-web-security-tools/"
       }
     },
     {
@@ -169,7 +169,7 @@
       "metadata": {
         "publisher": "pandafederation.com",
         "install": "uvx panda-federation-tools",
-        "homepage": "https://pandadad0214.github.io/panda-federation-tools/"
+        "homepage": "https://pandafederation.com/mcp.html"
       }
     },
     {

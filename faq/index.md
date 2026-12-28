@@ -1330,7 +1330,7 @@ Free people-search opt-out links checked December 1, 2026, step-by-step removal 
 
 Free guide · `/data-broker-removal/`
 
-## Site pages (15)
+## Site pages (24)
 
 - 
 
@@ -1398,9 +1398,17 @@ F.A.Q. · `/faq/`
 
 - 
 
+### [Federal Grant Finder Apify Actor](/apify/grants-finder/)
+
+Search open Grants.gov federal grants plus NIH and NSF funded awards in one Apify run. Export deadlines, ceilings, eligibility, and links to Excel.
+
+Site page · `/apify/grants-finder/`
+
+- 
+
 ### [Free Browser Tools: Tariffs, CSV, Recalls](/tools/)
 
-Eleven free browser tools: Federal Register rules, academic citations, HTS tariffs, CSV/JSON merge, hidden AI scanner, public tenders, recalls, grants, VIN decoder, H-1B sponsors, and email security.
+11 free browser tools from Panda Federation: citations, Federal Register, grants, recalls, tariffs, H-1B sponsors, VIN lookup, email security, and more.
 
 Free tools · `/tools/`
 
@@ -1411,6 +1419,46 @@ Free tools · `/tools/`
 Six free Python MCP servers from Panda Federation for Cursor, Claude, and AI agents: academic research, public funding, B2B leads, and web security.
 
 Site page · `/mcp.html`
+
+- 
+
+### [NPI Registry Scraper Apify Actor](/apify/npi-provider-lists/)
+
+Scrape the official CMS NPPES NPI Registry for US doctors and clinics by specialty, state, city, or ZIP. Deduplicated Excel output with no 1,200 cap.
+
+Site page · `/apify/npi-provider-lists/`
+
+- 
+
+### [Panda Leads Tools MCP Server](/mcp/panda-leads-tools/)
+
+Free MIT Python MCP server with 16 public lead tools: NPI providers, FL/TX/NY/CO new LLCs, H-1B sponsors, IRS nonprofits, trucking, and dataset dedupe.
+
+Site page · `/mcp/panda-leads-tools/`
+
+- 
+
+### [Panda Public Funding Tools MCP Server](/mcp/panda-public-funding-tools/)
+
+Free MIT Python MCP server with 12 public-funding tools: Grants.gov, SAM.gov bids, USAspending, SBIR/STTR, SEC filings, Federal Register, and HTS tariffs.
+
+Site page · `/mcp/panda-public-funding-tools/`
+
+- 
+
+### [Panda Research Tools MCP Server](/mcp/panda-research-tools/)
+
+Free MIT-licensed Python MCP server with 10 scholarly tools: fake citation checks, PubMed evidence tables, OpenAlex search, PDF tables, and Wayback snapshots.
+
+Site page · `/mcp/panda-research-tools/`
+
+- 
+
+### [Panda Web Security Tools MCP Server](/mcp/panda-web-security-tools/)
+
+Free MIT Python MCP server with 10 site & email safety tools: SPF/DKIM/DMARC, AI/SEO audit, hidden AI scanner, WHOIS expiry, broken links, and monitors.
+
+Site page · `/mcp/panda-web-security-tools/`
 
 - 
 
@@ -1430,6 +1478,22 @@ Site page · `/privacy.html`
 
 - 
 
+### [PubMed Evidence Table Apify Actor](/apify/pubmed-evidence-table/)
+
+Turn PubMed searches into screening-ready Excel evidence tables with study design, sample size, retraction status, PRISMA counts, and Rayyan exports.
+
+Site page · `/apify/pubmed-evidence-table/`
+
+- 
+
+### [Reference Checker Apify Actor](/apify/reference-checker/)
+
+Bulk-verify bibliographies and DOIs for fake, AI-hallucinated, miscited, and retracted papers via Crossref, OpenAlex, and PubMed. Pay per ref on Apify.
+
+Site page · `/apify/reference-checker/`
+
+- 
+
 ### [Refunds](/refunds.html)
 
 Refund policy for Panda Federation: whoever processed your payment issues refunds. Contact Apify, Agensi, Fiverr, or Upwork directly for platform charges.
@@ -1443,6 +1507,14 @@ Site page · `/refunds.html`
 Hire Panda Federation on Fiverr and Upwork for website and PDF data to Excel, federal grant and bid reports, public-data lead lists and custom MCP servers.
 
 Site page · `/services.html`
+
+- 
+
+### [SPF, DKIM & DMARC Bulk Checker Apify Actor](/apify/email-domain-security-checker/)
+
+Bulk-audit SPF, DKIM, DMARC, MX provider, BIMI, and MTA-STS for lists of domains or emails. One row per domain with A–F grades and plain-English fixes.
+
+Site page · `/apify/email-domain-security-checker/`
 
 - 
 

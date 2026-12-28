@@ -88,3 +88,8 @@ Audit any domain's live SPF (recursive RFC 7208 lookup count), DMARC, DKIM selec
 [Open email checker](email-security-checker/) [Bulk Apify Actor](https://apify.com/pandadad0214/email-domain-security-checker)
 
 Need bulk lookups, scheduled runs, or API access? See our [Apify tools](../apify.html) and [MCP servers](../mcp.html). Built by Panda Federation · Updated December 21, 2026.
+
+## Need bulk runs or AI-agent access?
+
+Every free browser tool above pairs with a local MIT-licensed MCP server and pay-per-event Apify Actors for larger batches:
+[Panda Research Tools MCP](../mcp/panda-research-tools/)[Panda Public Funding Tools MCP](../mcp/panda-public-funding-tools/)[Panda Leads Tools MCP](../mcp/panda-leads-tools/)[Panda Web Security Tools MCP](../mcp/panda-web-security-tools/)[Reference Checker Actor](../apify/reference-checker/)[PubMed Evidence Table Actor](../apify/pubmed-evidence-table/)[Grants Finder Actor](../apify/grants-finder/)[NPI Provider Lists Actor](../apify/npi-provider-lists/)[Email Security Checker Actor](../apify/email-domain-security-checker/)[Pricing](../pricing.html)[F.A.Q.](../faq/)

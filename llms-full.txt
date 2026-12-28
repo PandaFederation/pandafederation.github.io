@@ -183,7 +183,7 @@ research
 Check a bibliography, DOIs or paper titles for fake (AI-hallucinated), miscited or retracted references.
 
 List rate: 0.01 USD per reference checked (down to 0.007 on paid Apify plans). The Apify Store page is authoritative.
-[Apify Store](https://apify.com/pandadad0214/reference-checker) [Agensi (free)](https://www.agensi.io/skills/citation-check-fake-miscited-retracted-references)research
+[Apify Store](https://apify.com/pandadad0214/reference-checker) [Guide](https://pandafederation.com/apify/reference-checker/) [Research MCP](https://pandafederation.com/mcp/panda-research-tools/) [Agensi (free)](https://www.agensi.io/skills/citation-check-fake-miscited-retracted-references)research
 
 ### Citation Generator API: DOI to APA, MLA, Chicago & BibTeX
 
@@ -204,7 +204,7 @@ List rate: 0.003 USD per paper found (down to 0.0021 on paid Apify plans); 0.002
 Search PubMed and get a screening-ready evidence table with study fields and export files.
 
 List rate: 0.004 USD per article found (down to 0.0028 on paid Apify plans). The Apify Store page is authoritative.
-[Apify Store](https://apify.com/pandadad0214/pubmed-evidence-table)research
+[Apify Store](https://apify.com/pandadad0214/pubmed-evidence-table) [Guide](https://pandafederation.com/apify/pubmed-evidence-table/) [Research MCP](https://pandafederation.com/mcp/panda-research-tools/)research
 
 ### Academic Research MCP Server: OpenAlex, PubMed & Citation Check
 
@@ -218,7 +218,7 @@ List rate: 0.01 USD per reference tool call (down to 0.007 on paid Apify plans);
 Find US federal funding: open and forecasted Grants.gov opportunities plus funded NIH and NSF awards.
 
 List rate: 0.003 USD per grant found (down to 0.0021 on paid Apify plans). The Apify Store page is authoritative.
-[Apify Store](https://apify.com/pandadad0214/grants-finder) [Agensi (free)](https://www.agensi.io/skills/federal-funding-radar-grants-contract-recompetes)research
+[Apify Store](https://apify.com/pandadad0214/grants-finder) [Guide](https://pandafederation.com/apify/grants-finder/) [Public Funding MCP](https://pandafederation.com/mcp/panda-public-funding-tools/) [Agensi (free)](https://www.agensi.io/skills/federal-funding-radar-grants-contract-recompetes)research
 
 ### PDF Table Extractor: PDF to Excel & CSV Converter with OCR
 
@@ -232,7 +232,7 @@ List rate: 0.001 USD per page analysed (down to 0.0007 on paid Apify plans); 0.0
 Build lists of US healthcare providers from the official NPI Registry by specialty and place.
 
 List rate: 0.0015 USD per provider in list (down to 0.00105 on paid Apify plans). The Apify Store page is authoritative.
-[Apify Store](https://apify.com/pandadad0214/npi-provider-lists) [Agensi (free)](https://www.agensi.io/skills/healthcare-provider-lists-npi-by-specialty-territory)research
+[Apify Store](https://apify.com/pandadad0214/npi-provider-lists) [Guide](https://pandafederation.com/apify/npi-provider-lists/) [Leads MCP](https://pandafederation.com/mcp/panda-leads-tools/) [Agensi (free)](https://www.agensi.io/skills/healthcare-provider-lists-npi-by-specialty-territory)research
 
 ### Google Scholar Author Alternative: Find Experts & KOLs by Topic
 
@@ -274,7 +274,7 @@ List rate: 0.004 USD per page audited (down to 0.0028 on paid Apify plans). The 
 Check SPF, DKIM, DMARC and related email authentication for a list of domains.
 
 List rate: 0.002 USD per domain checked (down to 0.0014 on paid Apify plans). The Apify Store page is authoritative.
-[Apify Store](https://apify.com/pandadad0214/email-domain-security-checker) [Agensi (free)](https://www.agensi.io/skills/email-deliverability-audit-live-spf-dkim-dmarc-in-bulk)leads
+[Apify Store](https://apify.com/pandadad0214/email-domain-security-checker) [Guide](https://pandafederation.com/apify/email-domain-security-checker/) [Web Security MCP](https://pandafederation.com/mcp/panda-web-security-tools/) [Agensi (free)](https://www.agensi.io/skills/email-deliverability-audit-live-spf-dkim-dmarc-in-bulk)leads
 
 ### Company Hiring Signals: Job Openings & Hiring Intent by Company
 
@@ -538,6 +538,219 @@ Yes. Every Actor returns structured JSON and CSV/Excel datasets via the Apify AP
 Where does the data come from?
 
 All Panda Federation Actors query official public registries, government databases, academic indexes (OpenAlex, PubMed, SEC EDGAR, Grants.gov, SAM.gov), and live public web endpoints with cited source URLs.
+
+
+---
+
+# SPF, DKIM & DMARC Bulk Checker Apify Actor · Panda Federation
+
+Source: https://pandafederation.com/apify/email-domain-security-checker/
+
+## What it is & what it is not
+
+**What it is:** A pay-per-event Apify Actor for agencies, IT teams, and deliverability consultants auditing dozens or thousands of domains at once. Returns A–F security grades, spoofing risk, mail provider detection, allowed senders, and copy-paste DNS remediation.
+
+**What it is not:** Not an email sender or invasive security scanner. It performs read-only public DNS lookups and bills only per resolvable domain checked.
+
+**Transparent pricing:** $0.002 USD per domain checked on Apify's free plan (down to $0.0014 on paid Apify plans), plus Apify's small Actor-start event. Unresolvable domains are listed free. The [Apify Store page](https://apify.com/pandadad0214/email-domain-security-checker) is authoritative; see all list rates on [Pricing](https://pandafederation.com/pricing.html).
+[Run on Apify Store](https://apify.com/pandadad0214/email-domain-security-checker)[Try Free Browser SPF, DKIM & DMARC Checker (no account)](https://pandafederation.com/tools/email-security-checker/)[Use via Panda Web Security Tools MCP Server](https://pandafederation.com/mcp/panda-web-security-tools/)
+
+## Official data sources
+
+- Live public DNS TXT, MX, and HTTPS policy records (SPF, DKIM selectors, DMARC, BIMI, MTA-STS)
+
+## Inputs & outputs
+
+### Inputs
+
+- List of domains or email addresses (single or bulk batch)
+- Optional custom DKIM selectors
+
+### Outputs
+
+- Excel, CSV, and JSON report with one row per domain
+- A–F security grade, spoofing risk level, detected mail provider, allowed SPF senders, and plain-English DNS fix instructions
+
+## Run from an AI agent (MCP)
+
+This Actor is exposed as a native tool inside [Panda Web Security Tools MCP Server](https://pandafederation.com/mcp/panda-web-security-tools/). Install once with:
+
+```
+uvx panda-web-security-tools
+```
+[Open Apify Store listing](https://apify.com/pandadad0214/email-domain-security-checker)[Free Browser Email Security Checker](https://pandafederation.com/tools/email-security-checker/)[Free Hidden AI Instructions Scanner](https://pandafederation.com/tools/hidden-ai-scanner/)[Panda Web Security Tools MCP](https://pandafederation.com/mcp/panda-web-security-tools/)[All Apify Tools](https://pandafederation.com/apify.html)[Pricing](https://pandafederation.com/pricing.html)[F.A.Q.](https://pandafederation.com/faq/)
+
+
+---
+
+# Federal Grant Finder Apify Actor · Panda Federation
+
+Source: https://pandafederation.com/apify/grants-finder/
+
+## What it is & what it is not
+
+**What it is:** A pay-per-event Apify Actor for grant writers, nonprofits, schools, cities, and small businesses. It pulls open US federal opportunities from Grants.gov alongside historical NIH and NSF awards into one structured spreadsheet.
+
+**What it is not:** Not a grant-writing agency and not a pricey annual grant portal subscription. Every record comes from official federal APIs and bills only per grant returned.
+
+**Transparent pricing:** $0.003 USD per grant found on Apify's free plan (down to $0.0021 on paid Apify plans), plus Apify's small Actor-start event. No monthly subscription. The [Apify Store page](https://apify.com/pandadad0214/grants-finder) is authoritative; see all list rates on [Pricing](https://pandafederation.com/pricing.html).
+[Run on Apify Store](https://apify.com/pandadad0214/grants-finder)[Try Free Browser US Federal Grants Tracker (no account)](https://pandafederation.com/tools/us-federal-grants/)[Use via Panda Public Funding Tools MCP Server](https://pandafederation.com/mcp/panda-public-funding-tools/)
+
+## Official data sources
+
+- Grants.gov official federal opportunities feed
+- NIH RePORTER public award data
+- NSF Awards public API
+
+## Inputs & outputs
+
+### Inputs
+
+- Keywords, agency codes, applicant eligibility (nonprofit, small business, municipality, higher ed)
+- Open/forecasted status and deadline filters
+
+### Outputs
+
+- Excel, CSV, and JSON dataset with one row per grant
+- Deadline, award ceiling/floor, CFDA/assistance listing, eligibility summary, and official Grants.gov URL
+
+## Run from an AI agent (MCP)
+
+This Actor is exposed as a native tool inside [Panda Public Funding Tools MCP Server](https://pandafederation.com/mcp/panda-public-funding-tools/). Install once with:
+
+```
+uvx panda-public-funding-tools
+```
+[Open Apify Store listing](https://apify.com/pandadad0214/grants-finder)[Free Browser US Federal Grants Tracker](https://pandafederation.com/tools/us-federal-grants/)[Free Federal Register Tracker](https://pandafederation.com/tools/federal-register/)[Panda Public Funding Tools MCP](https://pandafederation.com/mcp/panda-public-funding-tools/)[All Apify Tools](https://pandafederation.com/apify.html)[Pricing](https://pandafederation.com/pricing.html)[F.A.Q.](https://pandafederation.com/faq/)
+
+
+---
+
+# NPI Registry Scraper Apify Actor · Panda Federation
+
+Source: https://pandafederation.com/apify/npi-provider-lists/
+
+## What it is & what it is not
+
+**What it is:** A pay-per-event Apify Actor that queries the official CMS NPPES NPI Registry and paginates around the 1,200-result API cap to deliver clean, deduplicated Excel and CSV lists of US healthcare providers and organizations.
+
+**What it is not:** Not a private patient database and not a cold-email list broker. It only returns official public provider registry records published by CMS.
+
+**Transparent pricing:** $0.0015 USD per unique provider returned on Apify's free plan (down to $0.00105 on paid Apify plans), plus Apify's small Actor-start event. Searches with zero results cost nothing. The [Apify Store page](https://apify.com/pandadad0214/npi-provider-lists) is authoritative; see all list rates on [Pricing](https://pandafederation.com/pricing.html).
+[Run on Apify Store](https://apify.com/pandadad0214/npi-provider-lists)[Use via Panda Leads Tools MCP Server](https://pandafederation.com/mcp/panda-leads-tools/)
+
+## Official data sources
+
+- CMS NPPES NPI Registry official public API
+
+## Inputs & outputs
+
+### Inputs
+
+- Specialty / taxonomy description or code
+- State, city, ZIP code, provider name, or NPI number
+- Individual (Type 1) or Organization (Type 2) filter
+
+### Outputs
+
+- Deduplicated Excel, CSV, and JSON dataset
+- NPI number, provider/organization name, primary taxonomy, state license, practice address, and official phone
+
+## Run from an AI agent (MCP)
+
+This Actor is exposed as a native tool inside [Panda Leads Tools MCP Server](https://pandafederation.com/mcp/panda-leads-tools/). Install once with:
+
+```
+uvx panda-leads-tools
+```
+[Open Apify Store listing](https://apify.com/pandadad0214/npi-provider-lists)[Panda Leads Tools MCP](https://pandafederation.com/mcp/panda-leads-tools/)[Free CSV/JSON Dataset Merge & Dedupe](https://pandafederation.com/tools/dataset-merge-dedupe/)[Free H-1B Visa Sponsor Explorer](https://pandafederation.com/tools/h1b-visa-sponsors/)[All Apify Tools](https://pandafederation.com/apify.html)[Pricing](https://pandafederation.com/pricing.html)[F.A.Q.](https://pandafederation.com/faq/)
+
+
+---
+
+# PubMed Evidence Table Apify Actor · Panda Federation
+
+Source: https://pandafederation.com/apify/pubmed-evidence-table/
+
+## What it is & what it is not
+
+**What it is:** A pay-per-event Apify Actor built for systematic reviews, scoping reviews, and medical writers. It queries NCBI PubMed directly and outputs one structured row per study alongside PRISMA counts and Rayyan, Covidence, and EndNote import files.
+
+**What it is not:** Not a clinical diagnosis tool and not a subscription database. It structures official PubMed bibliographic records so human reviewers can screen studies faster.
+
+**Transparent pricing:** $0.004 USD per article found on Apify's free plan (down to $0.0028 on paid Apify plans), plus Apify's small Actor-start event. No monthly subscription. The [Apify Store page](https://apify.com/pandadad0214/pubmed-evidence-table) is authoritative; see all list rates on [Pricing](https://pandafederation.com/pricing.html).
+[Run on Apify Store](https://apify.com/pandadad0214/pubmed-evidence-table)[Try Free Browser Citation & PubMed Checker (no account)](https://pandafederation.com/tools/citation-checker/)[Use via Panda Research Tools MCP Server](https://pandafederation.com/mcp/panda-research-tools/)
+
+## Official data sources
+
+- NCBI PubMed E-utilities (official NIH biomedical literature database)
+- Crossref / PubMed retraction metadata
+
+## Inputs & outputs
+
+### Inputs
+
+- PubMed search query or MeSH terms
+- Date range, publication type filters, and maximum article count
+
+### Outputs
+
+- Screening-ready Excel and CSV evidence table (study design, sample size, population, retraction status)
+- PRISMA screening counts summary
+- Rayyan, Covidence, and EndNote (RIS) compatible import files
+
+## Run from an AI agent (MCP)
+
+This Actor is exposed as a native tool inside [Panda Research Tools MCP Server](https://pandafederation.com/mcp/panda-research-tools/). Install once with:
+
+```
+uvx panda-research-tools
+```
+[Open Apify Store listing](https://apify.com/pandadad0214/pubmed-evidence-table)[Free Browser Citation Checker](https://pandafederation.com/tools/citation-checker/)[Panda Research Tools MCP](https://pandafederation.com/mcp/panda-research-tools/)[Reference Checker Actor](https://pandafederation.com/apify/reference-checker/)[All Apify Tools](https://pandafederation.com/apify.html)[Pricing](https://pandafederation.com/pricing.html)[F.A.Q.](https://pandafederation.com/faq/)
+
+
+---
+
+# Reference Checker Apify Actor · Panda Federation
+
+Source: https://pandafederation.com/apify/reference-checker/
+
+## What it is & what it is not
+
+**What it is:** A pay-per-event Apify Actor for bulk bibliography auditing. Paste raw references, DOIs, or titles and receive one verified row per reference with OK/CHECK/FIX status, matched DOI, retraction flags, discrepancy details, and ready-to-paste APA, MLA, or BibTeX.
+
+**What it is not:** Not an LLM guesser and not a recurring subscription. Every check queries official bibliographic APIs (Crossref, OpenAlex, and PubMed) directly and bills only per reference checked.
+
+**Transparent pricing:** $0.01 USD per reference checked on Apify's free plan (down to $0.007 on paid Apify plans), plus Apify's small Actor-start event. No monthly subscription. The [Apify Store page](https://apify.com/pandadad0214/reference-checker) is authoritative; see all list rates on [Pricing](https://pandafederation.com/pricing.html).
+[Run on Apify Store](https://apify.com/pandadad0214/reference-checker)[Try Free Browser Citation Checker (no account needed)](https://pandafederation.com/tools/citation-checker/)[Use via Panda Research Tools MCP Server](https://pandafederation.com/mcp/panda-research-tools/)
+
+## Official data sources
+
+- Crossref REST API (official DOI registration metadata)
+- OpenAlex API (open scholarly catalog and citation graph)
+- NCBI PubMed E-utilities (biomedical abstracts and retraction notices)
+
+## Inputs & outputs
+
+### Inputs
+
+- Plain-text bibliography, list of DOIs, PMIDs, or paper titles
+- Target output citation format (APA, MLA, Chicago, or BibTeX)
+
+### Outputs
+
+- Structured dataset (Excel, CSV, JSON) with one row per reference
+- Status flag (OK, CHECK, or FIX), verified DOI, retraction status, and discrepancy notes
+- Clean formatted reference ready to paste
+
+## Run from an AI agent (MCP)
+
+This Actor is exposed as a native tool inside [Panda Research Tools MCP Server](https://pandafederation.com/mcp/panda-research-tools/). Install once with:
+
+```
+uvx panda-research-tools
+```
+[Open Apify Store listing](https://apify.com/pandadad0214/reference-checker)[Free Browser Citation Checker](https://pandafederation.com/tools/citation-checker/)[Panda Research Tools MCP](https://pandafederation.com/mcp/panda-research-tools/)[PubMed Evidence Table Actor](https://pandafederation.com/apify/pubmed-evidence-table/)[All Apify Tools](https://pandafederation.com/apify.html)[Pricing](https://pandafederation.com/pricing.html)[F.A.Q.](https://pandafederation.com/faq/)
 
 
 ---
@@ -2149,7 +2362,7 @@ Free people-search opt-out links checked December 1, 2026, step-by-step removal 
 
 Free guide · `/data-broker-removal/`
 
-## Site pages (15)
+## Site pages (24)
 
 - 
 
@@ -2217,9 +2430,17 @@ F.A.Q. · `/faq/`
 
 - 
 
+### [Federal Grant Finder Apify Actor](https://pandafederation.com/apify/grants-finder/)
+
+Search open Grants.gov federal grants plus NIH and NSF funded awards in one Apify run. Export deadlines, ceilings, eligibility, and links to Excel.
+
+Site page · `/apify/grants-finder/`
+
+- 
+
 ### [Free Browser Tools: Tariffs, CSV, Recalls](https://pandafederation.com/tools/)
 
-Eleven free browser tools: Federal Register rules, academic citations, HTS tariffs, CSV/JSON merge, hidden AI scanner, public tenders, recalls, grants, VIN decoder, H-1B sponsors, and email security.
+11 free browser tools from Panda Federation: citations, Federal Register, grants, recalls, tariffs, H-1B sponsors, VIN lookup, email security, and more.
 
 Free tools · `/tools/`
 
@@ -2230,6 +2451,46 @@ Free tools · `/tools/`
 Six free Python MCP servers from Panda Federation for Cursor, Claude, and AI agents: academic research, public funding, B2B leads, and web security.
 
 Site page · `/mcp.html`
+
+- 
+
+### [NPI Registry Scraper Apify Actor](https://pandafederation.com/apify/npi-provider-lists/)
+
+Scrape the official CMS NPPES NPI Registry for US doctors and clinics by specialty, state, city, or ZIP. Deduplicated Excel output with no 1,200 cap.
+
+Site page · `/apify/npi-provider-lists/`
+
+- 
+
+### [Panda Leads Tools MCP Server](https://pandafederation.com/mcp/panda-leads-tools/)
+
+Free MIT Python MCP server with 16 public lead tools: NPI providers, FL/TX/NY/CO new LLCs, H-1B sponsors, IRS nonprofits, trucking, and dataset dedupe.
+
+Site page · `/mcp/panda-leads-tools/`
+
+- 
+
+### [Panda Public Funding Tools MCP Server](https://pandafederation.com/mcp/panda-public-funding-tools/)
+
+Free MIT Python MCP server with 12 public-funding tools: Grants.gov, SAM.gov bids, USAspending, SBIR/STTR, SEC filings, Federal Register, and HTS tariffs.
+
+Site page · `/mcp/panda-public-funding-tools/`
+
+- 
+
+### [Panda Research Tools MCP Server](https://pandafederation.com/mcp/panda-research-tools/)
+
+Free MIT-licensed Python MCP server with 10 scholarly tools: fake citation checks, PubMed evidence tables, OpenAlex search, PDF tables, and Wayback snapshots.
+
+Site page · `/mcp/panda-research-tools/`
+
+- 
+
+### [Panda Web Security Tools MCP Server](https://pandafederation.com/mcp/panda-web-security-tools/)
+
+Free MIT Python MCP server with 10 site & email safety tools: SPF/DKIM/DMARC, AI/SEO audit, hidden AI scanner, WHOIS expiry, broken links, and monitors.
+
+Site page · `/mcp/panda-web-security-tools/`
 
 - 
 
@@ -2249,6 +2510,22 @@ Site page · `/privacy.html`
 
 - 
 
+### [PubMed Evidence Table Apify Actor](https://pandafederation.com/apify/pubmed-evidence-table/)
+
+Turn PubMed searches into screening-ready Excel evidence tables with study design, sample size, retraction status, PRISMA counts, and Rayyan exports.
+
+Site page · `/apify/pubmed-evidence-table/`
+
+- 
+
+### [Reference Checker Apify Actor](https://pandafederation.com/apify/reference-checker/)
+
+Bulk-verify bibliographies and DOIs for fake, AI-hallucinated, miscited, and retracted papers via Crossref, OpenAlex, and PubMed. Pay per ref on Apify.
+
+Site page · `/apify/reference-checker/`
+
+- 
+
 ### [Refunds](https://pandafederation.com/refunds.html)
 
 Refund policy for Panda Federation: whoever processed your payment issues refunds. Contact Apify, Agensi, Fiverr, or Upwork directly for platform charges.
@@ -2262,6 +2539,14 @@ Site page · `/refunds.html`
 Hire Panda Federation on Fiverr and Upwork for website and PDF data to Excel, federal grant and bid reports, public-data lead lists and custom MCP servers.
 
 Site page · `/services.html`
+
+- 
+
+### [SPF, DKIM & DMARC Bulk Checker Apify Actor](https://pandafederation.com/apify/email-domain-security-checker/)
+
+Bulk-audit SPF, DKIM, DMARC, MX provider, BIMI, and MTA-STS for lists of domains or emails. One row per domain with A–F grades and plain-English fixes.
+
+Site page · `/apify/email-domain-security-checker/`
 
 - 
 
@@ -2447,7 +2732,7 @@ Platform test run, build 0.1.1, checked 2026-11-05; 12 domains, 5 shown.
 ### MCP servers
 
 Four focused public-data servers, the umbrella package, and Quiet File Team MCP — on GitHub, PyPI, Glama, and the Official MCP Registry where listed.
-[Browse servers](https://pandafederation.com/mcp.html) [Quiet File Team MCP](https://pandafederation.com/quiet-file-team-mcp/)
+[Browse servers](https://pandafederation.com/mcp.html) [Research](https://pandafederation.com/mcp/panda-research-tools/) [Public Funding](https://pandafederation.com/mcp/panda-public-funding-tools/) [Leads](https://pandafederation.com/mcp/panda-leads-tools/) [Web Security](https://pandafederation.com/mcp/panda-web-security-tools/) [Quiet File Team MCP](https://pandafederation.com/quiet-file-team-mcp/)
 
 ### Apify tools
 
@@ -2507,7 +2792,7 @@ Ask your agent
 
 - “Check these 12 references for fake, miscited or retracted papers and tell me which to replace.”
 - “Find recent PubMed studies on intermittent fasting and build an evidence table I can open in Excel.”
-[GitHub](https://github.com/pandadad0214/panda-research-tools) [PyPI 0.2.2](https://pypi.org/project/panda-research-tools/) [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.pandadad0214/panda-research-tools) [Glama](https://glama.ai/mcp/servers/pandadad0214/panda-research-tools) [MCP Repository](https://mcprepository.com/pandadad0214/panda-research-tools)
+[Full guide & tool list](https://pandafederation.com/mcp/panda-research-tools/) [Free Citation Checker](https://pandafederation.com/tools/citation-checker/) [GitHub](https://github.com/pandadad0214/panda-research-tools) [PyPI 0.2.2](https://pypi.org/project/panda-research-tools/) [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.pandadad0214/panda-research-tools) [Glama](https://glama.ai/mcp/servers/pandadad0214/panda-research-tools) [MCP Repository](https://mcprepository.com/pandadad0214/panda-research-tools)
 
 [](https://trustedmcp.io/servers/panda-research-tools?utm_source=readme-badge&utm_medium=badge) [](https://m8ven.ai/mcp/pandadad0214/panda-research-tools?s=readme) [](https://glama.ai/mcp/servers/pandadad0214/panda-research-tools)
 MCPFreePyPI 0.2.2Official Registry
@@ -2531,7 +2816,7 @@ Ask your agent
 
 - “Find open SAM.gov bids for NAICS 541511 with a small-business set-aside.”
 - “List open Grants.gov opportunities about rural broadband and their close dates.”
-[GitHub](https://github.com/pandadad0214/panda-public-funding-tools) [PyPI 0.2.2](https://pypi.org/project/panda-public-funding-tools/) [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.pandadad0214/panda-public-funding-tools) [Glama](https://glama.ai/mcp/servers/pandadad0214/panda-public-funding-tools) [MCP Repository](https://mcprepository.com/pandadad0214/panda-public-funding-tools) [cursor.directory](https://cursor.directory/plugins/panda-public-funding-tools)
+[Full guide & tool list](https://pandafederation.com/mcp/panda-public-funding-tools/) [Free Grants Tracker](https://pandafederation.com/tools/us-federal-grants/) [GitHub](https://github.com/pandadad0214/panda-public-funding-tools) [PyPI 0.2.2](https://pypi.org/project/panda-public-funding-tools/) [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.pandadad0214/panda-public-funding-tools) [Glama](https://glama.ai/mcp/servers/pandadad0214/panda-public-funding-tools) [MCP Repository](https://mcprepository.com/pandadad0214/panda-public-funding-tools) [cursor.directory](https://cursor.directory/plugins/panda-public-funding-tools)
 
 [](https://m8ven.ai/mcp/pandadad0214/panda-public-funding-tools?s=readme) [](https://glama.ai/mcp/servers/pandadad0214/panda-public-funding-tools)
 MCPFreePyPI 0.2.2Official Registry
@@ -2555,7 +2840,7 @@ Ask your agent
 
 - “Find cardiologists in Phoenix, Arizona from the official NPI Registry.”
 - “Pull new Florida LLC and corporation filings from the last few days.”
-[GitHub](https://github.com/pandadad0214/panda-leads-tools) [PyPI 0.2.2](https://pypi.org/project/panda-leads-tools/) [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.pandadad0214/panda-leads-tools) [Glama](https://glama.ai/mcp/servers/pandadad0214/panda-leads-tools) [MCP Repository](https://mcprepository.com/pandadad0214/panda-leads-tools)
+[Full guide & tool list](https://pandafederation.com/mcp/panda-leads-tools/) [Free H-1B Explorer](https://pandafederation.com/tools/h1b-visa-sponsors/) [GitHub](https://github.com/pandadad0214/panda-leads-tools) [PyPI 0.2.2](https://pypi.org/project/panda-leads-tools/) [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.pandadad0214/panda-leads-tools) [Glama](https://glama.ai/mcp/servers/pandadad0214/panda-leads-tools) [MCP Repository](https://mcprepository.com/pandadad0214/panda-leads-tools)
 
 [](https://m8ven.ai/mcp/pandadad0214/panda-leads-tools?s=readme) [](https://glama.ai/mcp/servers/pandadad0214/panda-leads-tools)
 MCPFreePyPI 0.2.2Official Registry
@@ -2579,7 +2864,7 @@ Ask your agent
 
 - “Check SPF, DKIM and DMARC for these 10 domains and list the fixes.”
 - “Which of these domains expire in the next 90 days, and who is the registrar?”
-[GitHub](https://github.com/pandadad0214/panda-web-security-tools) [PyPI 0.2.2](https://pypi.org/project/panda-web-security-tools/) [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.pandadad0214/panda-web-security-tools) [Glama](https://glama.ai/mcp/servers/pandadad0214/panda-web-security-tools) [MCP Repository](https://mcprepository.com/pandadad0214/panda-web-security-tools)
+[Full guide & tool list](https://pandafederation.com/mcp/panda-web-security-tools/) [Free Email Security Checker](https://pandafederation.com/tools/email-security-checker/) [GitHub](https://github.com/pandadad0214/panda-web-security-tools) [PyPI 0.2.2](https://pypi.org/project/panda-web-security-tools/) [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.pandadad0214/panda-web-security-tools) [Glama](https://glama.ai/mcp/servers/pandadad0214/panda-web-security-tools) [MCP Repository](https://mcprepository.com/pandadad0214/panda-web-security-tools)
 
 [](https://glama.ai/mcp/servers/pandadad0214/panda-web-security-tools) [](https://m8ven.ai/mcp/pandadad0214/panda-web-security-tools?s=readme)
 MCPFreePyPI 1.9.3Official Registry
@@ -2603,7 +2888,7 @@ Ask your agent
 
 - “Which Panda tool should I use to find federal contract recompetes?”
 - “Search the full tool list for anything about product recalls.”
-[GitHub](https://github.com/pandadad0214/panda-federation-tools) [Docs](https://pandadad0214.github.io/panda-federation-tools/) [PyPI 1.9.3](https://pypi.org/project/panda-federation-tools/) [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.pandadad0214/panda-federation-tools) [Glama](https://glama.ai/mcp/servers/pandadad0214/panda-federation-tools) [MCP Repository](https://mcprepository.com/pandadad0214/panda-federation-tools)
+[GitHub](https://github.com/pandadad0214/panda-federation-tools) [PyPI 1.9.3](https://pypi.org/project/panda-federation-tools/) [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.pandadad0214/panda-federation-tools) [Glama](https://glama.ai/mcp/servers/pandadad0214/panda-federation-tools) [MCP Repository](https://mcprepository.com/pandadad0214/panda-federation-tools)
 
 All six servers, including this umbrella package, are on the Official MCP Registry.
 
@@ -2643,6 +2928,174 @@ Quiet File Team MCP runs 100% offline with zero API keys. The four public-data d
 Should I install a focused domain server or the umbrella server?
 
 Pick a focused server (Research, Public Funding, Leads, or Web Security) to keep your AI client's tool list small and token usage low. Use the umbrella panda-federation-tools server if you want every tool in one config entry.
+
+
+---
+
+# Panda Leads Tools MCP Server · Panda Federation
+
+Source: https://pandafederation.com/mcp/panda-leads-tools/
+
+## What it is & what it is not
+
+**What it is:** A focused, MIT-licensed local Python MCP server (installed via uvx) connecting AI agents to 16 public business, provider, nonprofit, and dataset-cleanup tools sourced from official registries (NPPES, FMCSA, IRS, DOL OFLC, state corporate filings, and OpenStreetMap).
+
+**What it is not:** Not a private data broker, not a hosted CRM, and not a paid subscription. It only reads public and official business records via your own Apify account (APIFY_TOKEN).
+
+**Pricing:** Installing the MCP server from PyPI is free (MIT license). Tool calls bill per event to your own Apify account at the live list rates on the Apify Store (for example, $0.0015 per provider on NPI Provider Lists; paid Apify plans pay less). Two companion tools also run free in your browser with no token. [View live pricing](https://pandafederation.com/pricing.html).
+[Try Free H-1B Visa Sponsor Explorer (no token)](https://pandafederation.com/tools/h1b-visa-sponsors/)[Try Free CSV/JSON Merge & Dedupe (no token)](https://pandafederation.com/tools/dataset-merge-dedupe/)[NPI Provider Lists Apify Guide](https://pandafederation.com/apify/npi-provider-lists/)
+
+## Fast install & client config
+
+Requires Python 3.11+, [uv](https://docs.astral.sh/uv/), and your own `APIFY_TOKEN` from [Apify](https://apify.com/).
+
+```
+uvx panda-leads-tools
+```
+
+Add to Claude Desktop, Cursor, or any stdio MCP client:
+
+```
+{"mcpServers":{"panda-leads-tools":{"command":"uvx","args":["panda-leads-tools"],"env":{"APIFY_TOKEN":"YOUR_APIFY_TOKEN"}}}}
+```
+
+Example prompts to ask your agent
+
+- “Build a deduplicated list of physical therapy clinics in Maricopa County, Arizona from the NPPES NPI Registry.”
+- “Find new LLCs registered in Florida and Texas this week and enrich their public website contact details.”
+- “List IRS 501(c)(3) nonprofits in Ohio focused on STEM education with public revenue figures.”
+
+## All 16 included tools
+**npi_provider_lists**Pull US doctors, clinics, and healthcare providers from the official NPPES NPI Registry by taxonomy, state, city, or ZIP. [Apify Store](https://apify.com/pandadad0214/npi-provider-lists)**podcast_leads_finder**Find podcasts, host contacts, and guest booking leads by niche and topic. [Apify Store](https://apify.com/pandadad0214/podcast-leads-finder)**local_business_leads**Find local businesses by category and area using OpenStreetMap public data. [Apify Store](https://apify.com/pandadad0214/local-business-leads)**company_hiring_signals**Detect active job openings and hiring intent signals across target companies. [Apify Store](https://apify.com/pandadad0214/company-hiring-signals)**company_website_enricher**Extract public contact emails, social links, and tech stacks from company websites. [Apify Store](https://apify.com/pandadad0214/company-website-enricher)**company_team_finder**Identify leadership, team pages, and decision-makers from public company websites. [Apify Store](https://apify.com/pandadad0214/company-team-finder)**trucking_company_leads**Query official FMCSA carrier and trucking company records by state, fleet size, and authority. [Apify Store](https://apify.com/pandadad0214/trucking-company-leads)**nonprofit_leads_irs**Search IRS 990 and exempt organization records for US nonprofits by NTEE code and state. [Apify Store](https://apify.com/pandadad0214/nonprofit-leads-irs)**building_permit_leads**Collect public municipal building permit filings for contractor and trade prospecting. [Apify Store](https://apify.com/pandadad0214/building-permit-leads)**florida_new_business_leads**Track newly registered Florida LLCs and corporations from official Sunbiz filings. [Apify Store](https://apify.com/pandadad0214/florida-new-business-leads)**texas_new_business_leads**Track newly formed Texas businesses from official state records. [Apify Store](https://apify.com/pandadad0214/texas-new-business-leads)**new_york_new_business_leads**Track newly registered New York businesses from official Department of State data. [Apify Store](https://apify.com/pandadad0214/new-york-new-business-leads)**colorado_new_business_leads**Track newly formed Colorado businesses from Secretary of State open data. [Apify Store](https://apify.com/pandadad0214/colorado-new-business-leads)**h1b_lca_sponsor_leads**Search US Department of Labor H-1B LCA visa sponsor filings by employer, job title, and wage. [Apify Store](https://apify.com/pandadad0214/h1b-lca-sponsor-leads)**france_company_leads**Query official French SIRENE public company registry records. [Apify Store](https://apify.com/pandadad0214/france-company-leads)**dataset_merge_dedupe**Merge, normalize, and deduplicate CSV and JSON lead lists cleanly. [Apify Store](https://apify.com/pandadad0214/dataset-merge-dedupe)
+
+## Registry, source & related pages
+[GitHub repo](https://github.com/pandadad0214/panda-leads-tools)[PyPI package](https://pypi.org/project/panda-leads-tools/)[Official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.pandadad0214/panda-leads-tools)[Glama](https://glama.ai/mcp/servers/pandadad0214/panda-leads-tools)[MCP Repository](https://mcprepository.com/pandadad0214/panda-leads-tools)[Free H-1B Visa Sponsor Explorer](https://pandafederation.com/tools/h1b-visa-sponsors/)[Free CSV/JSON Dataset Merge & Dedupe](https://pandafederation.com/tools/dataset-merge-dedupe/)[NPI Provider Lists Actor Guide](https://pandafederation.com/apify/npi-provider-lists/)[All MCP Servers](https://pandafederation.com/mcp.html)[Pricing](https://pandafederation.com/pricing.html)[F.A.Q.](https://pandafederation.com/faq/)
+
+
+---
+
+# Panda Public Funding Tools MCP Server · Panda Federation
+
+Source: https://pandafederation.com/mcp/panda-public-funding-tools/
+
+## What it is & what it is not
+
+**What it is:** A focused, MIT-licensed local Python MCP server (installed via uvx) giving AI agents direct access to 12 official US and international public-funding, procurement, regulatory, and product-safety tools.
+
+**What it is not:** Not a hosted SaaS, not legal or compliance advice, and not a paid subscription. It runs locally over stdio and calls Panda Federation's public Apify Actors using your own APIFY_TOKEN.
+
+**Pricing:** Installing the MCP server from PyPI is free (MIT license). Tool calls bill per event to your own Apify account at the live list rates on the Apify Store (for example, $0.003 per grant found on Grants Finder; paid Apify plans pay less). Six companion tools also run free in your browser with no token. [View live pricing](https://pandafederation.com/pricing.html).
+[Try Free US Federal Grants Tracker (no token)](https://pandafederation.com/tools/us-federal-grants/)[Try Free Federal Register Tracker (no token)](https://pandafederation.com/tools/federal-register/)[Grants Finder Apify Guide](https://pandafederation.com/apify/grants-finder/)
+
+## Fast install & client config
+
+Requires Python 3.11+, [uv](https://docs.astral.sh/uv/), and your own `APIFY_TOKEN` from [Apify](https://apify.com/).
+
+```
+uvx panda-public-funding-tools
+```
+
+Add to Claude Desktop, Cursor, or any stdio MCP client:
+
+```
+{"mcpServers":{"panda-public-funding-tools":{"command":"uvx","args":["panda-public-funding-tools"],"env":{"APIFY_TOKEN":"YOUR_APIFY_TOKEN"}}}}
+```
+
+Example prompts to ask your agent
+
+- “Find open federal grants on Grants.gov for a 501(c)(3) youth education nonprofit with deadlines in the next 60 days.”
+- “List open SAM.gov solicitations for NAICS 541511 and summarize upcoming federal contract recompetes.”
+- “Pull annual SEC financials for a US-listed company and check recent Federal Register rules affecting its sector.”
+
+## All 12 included tools
+**grants_finder**Search open Grants.gov opportunities plus NIH and NSF funded awards with deadlines, award ceilings, and eligibility. [Apify Store](https://apify.com/pandadad0214/grants-finder)**federal_contract_finder**Query USAspending.gov for federal contract awards, agencies, recipients, and upcoming recompete opportunities. [Apify Store](https://apify.com/pandadad0214/federal-contract-finder)**sam_gov_opportunities**Find open federal contracting solicitations and notices from SAM.gov by NAICS code, keyword, or agency. [Apify Store](https://apify.com/pandadad0214/sam-gov-opportunities)**sbir_sttr_topic_radar**Track open SBIR and STTR small-business R&D grant topics across US federal agencies. [Apify Store](https://apify.com/pandadad0214/sbir-sttr-topic-radar)**sec_financials_excel**Extract official SEC EDGAR company financials and XBRL statements into clean Excel tables. [Apify Store](https://apify.com/pandadad0214/sec-financials-excel)**clinical_trial_leads**Search ClinicalTrials.gov studies by condition, phase, sponsor, and recruiting status. [Apify Store](https://apify.com/pandadad0214/clinical-trial-leads)**federal_register_monitor**Monitor official US Federal Register final rules, proposed rules, executive orders, and public comment deadlines. [Apify Store](https://apify.com/pandadad0214/federal-register-monitor)**product_recall_monitor**Check official FDA and CPSC US product recalls by brand, category, or hazard. [Apify Store](https://apify.com/pandadad0214/product-recall-monitor)**vin_decoder_recalls**Decode vehicle VINs and check open NHTSA safety recalls from official federal data. [Apify Store](https://apify.com/pandadad0214/vin-decoder-recalls)**eu_ted_tenders**Search European Union Tenders Electronic Daily (TED) public procurement notices. [Apify Store](https://apify.com/pandadad0214/eu-ted-tenders)**international_public_tenders**Search public procurement tenders across the UK, Australia, and Canada. [Apify Store](https://apify.com/pandadad0214/international-public-tenders)**hts_tariff_lookup**Look up USITC Harmonized Tariff Schedule (HTS) duty rates and trade classifications. [Apify Store](https://apify.com/pandadad0214/hts-tariff-lookup)
+
+## Registry, source & related pages
+[GitHub repo](https://github.com/pandadad0214/panda-public-funding-tools)[PyPI package](https://pypi.org/project/panda-public-funding-tools/)[Official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.pandadad0214/panda-public-funding-tools)[Glama](https://glama.ai/mcp/servers/pandadad0214/panda-public-funding-tools)[MCP Repository](https://mcprepository.com/pandadad0214/panda-public-funding-tools)[Free US Federal Grants Tracker](https://pandafederation.com/tools/us-federal-grants/)[Free Federal Register Tracker](https://pandafederation.com/tools/federal-register/)[Free US HTS Tariff Lookup](https://pandafederation.com/tools/hts-tariff-lookup/)[Free International Tenders Explorer](https://pandafederation.com/tools/intl-public-tenders/)[Free US Product Recalls Lookup](https://pandafederation.com/tools/us-product-recalls/)[Free VIN & Recall Lookup](https://pandafederation.com/tools/vin-recall-lookup/)[Grants Finder Actor Guide](https://pandafederation.com/apify/grants-finder/)[All MCP Servers](https://pandafederation.com/mcp.html)[F.A.Q.](https://pandafederation.com/faq/)
+
+
+---
+
+# Panda Research Tools MCP Server · Panda Federation
+
+Source: https://pandafederation.com/mcp/panda-research-tools/
+
+## What it is & what it is not
+
+**What it is:** A focused, MIT-licensed local Python MCP server (installed via uvx) that connects Claude, Cursor, Windsurf, or any stdio MCP client to 10 scholarly research and document tools backed by Crossref, OpenAlex, PubMed, and the Wayback Machine.
+
+**What it is not:** Not a hosted SaaS, not an LLM wrapper, and not a paid subscription. It runs locally over stdio and calls Panda Federation's public Apify Actors using your own APIFY_TOKEN.
+
+**Pricing:** Installing the MCP server from PyPI is free (MIT license). Tool calls bill per event to your own Apify account at the live list rates on the Apify Store (for example, $0.01 per reference checked on Reference Checker, or $0.004 per article on PubMed Evidence Table; paid Apify plans pay less). See full live rates on /pricing.html. [View live pricing](https://pandafederation.com/pricing.html).
+[Try Free Browser Citation Checker (no token needed)](https://pandafederation.com/tools/citation-checker/)[Reference Checker Apify Guide](https://pandafederation.com/apify/reference-checker/)[PubMed Evidence Table Apify Guide](https://pandafederation.com/apify/pubmed-evidence-table/)
+
+## Fast install & client config
+
+Requires Python 3.11+, [uv](https://docs.astral.sh/uv/), and your own `APIFY_TOKEN` from [Apify](https://apify.com/).
+
+```
+uvx panda-research-tools
+```
+
+Add to Claude Desktop, Cursor, or any stdio MCP client:
+
+```
+{"mcpServers":{"panda-research-tools":{"command":"uvx","args":["panda-research-tools"],"env":{"APIFY_TOKEN":"YOUR_APIFY_TOKEN"}}}}
+```
+
+Example prompts to ask your agent
+
+- “Check these 12 references for fake, AI-hallucinated, miscited, or retracted papers and tell me which DOIs need fixing.”
+- “Find recent PubMed clinical studies on intermittent fasting and build a screening-ready evidence table.”
+- “Search OpenAlex for top-cited papers on retrieval-augmented generation with open-access PDF links and BibTeX.”
+
+## All 10 included tools
+**reference_checker**Verify DOIs, titles, and bibliographies against Crossref, OpenAlex, and PubMed for hallucinated, miscited, or retracted papers. [Apify Store](https://apify.com/pandadad0214/reference-checker)**citation_formatter**Convert DOIs, ISBNs, PMIDs, arXiv IDs, or raw citations into APA, MLA, Chicago, Harvard, IEEE, Vancouver, BibTeX, or RIS. [Apify Store](https://apify.com/pandadad0214/citation-formatter)**literature_search**Search scholarly papers across OpenAlex with citation counts, free PDF links, retraction flags, and BibTeX export. [Apify Store](https://apify.com/pandadad0214/literature-search)**pubmed_evidence_table**Build screening-ready systematic review evidence tables from PubMed with study design, sample size, PRISMA counts, and Rayyan/Covidence export. [Apify Store](https://apify.com/pandadad0214/pubmed-evidence-table)**researcher_expert_finder**Find subject-matter experts, principal investigators, and key opinion leaders by research topic and publication history. [Apify Store](https://apify.com/pandadad0214/researcher-expert-finder)**pdf_table_extractor**Extract structured tables from research and government PDFs into Excel and CSV with OCR support. [Apify Store](https://apify.com/pandadad0214/pdf-table-extractor)**wayback_snapshot_finder**Look up archived Wayback Machine snapshots and historical captures for cited URLs. [Apify Store](https://apify.com/pandadad0214/wayback-snapshot-finder)**topic_trends_tracker**Track publication volume and emerging research trends over time for a topic. [Apify Store](https://apify.com/pandadad0214/topic-trends-tracker)**bulk_file_image_downloader**Download batches of public documents, PDFs, or images cleanly into structured outputs. [Apify Store](https://apify.com/pandadad0214/bulk-file-image-downloader)**manual_remake**Rebuild messy or scanned product manuals into clean, searchable PDFs. [Apify Store](https://apify.com/pandadad0214/manual-remake)
+
+## Registry, source & related pages
+[GitHub repo](https://github.com/pandadad0214/panda-research-tools)[PyPI package](https://pypi.org/project/panda-research-tools/)[Official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.pandadad0214/panda-research-tools)[Glama](https://glama.ai/mcp/servers/pandadad0214/panda-research-tools)[MCP Repository](https://mcprepository.com/pandadad0214/panda-research-tools)[Free Citation & Retraction Checker](https://pandafederation.com/tools/citation-checker/)[Reference Checker Actor Guide](https://pandafederation.com/apify/reference-checker/)[PubMed Evidence Table Actor Guide](https://pandafederation.com/apify/pubmed-evidence-table/)[All MCP Servers](https://pandafederation.com/mcp.html)[Pricing](https://pandafederation.com/pricing.html)[F.A.Q.](https://pandafederation.com/faq/)
+
+
+---
+
+# Panda Web Security Tools MCP Server · Panda Federation
+
+Source: https://pandafederation.com/mcp/panda-web-security-tools/
+
+## What it is & what it is not
+
+**What it is:** A focused, MIT-licensed local Python MCP server (installed via uvx) giving AI agents 10 website, email-authentication, prompt-injection safety, and change-monitoring tools.
+
+**What it is not:** Not a hosted security appliance, not a penetration-testing suite, and not a paid subscription. It runs locally over stdio and calls Panda Federation's public Apify Actors using your own APIFY_TOKEN.
+
+**Pricing:** Installing the MCP server from PyPI is free (MIT license). Tool calls bill per event to your own Apify account at the live list rates on the Apify Store (for example, $0.002 per domain on Email Domain Security Checker; paid Apify plans pay less). Two companion tools also run free in your browser with no token. [View live pricing](https://pandafederation.com/pricing.html).
+[Try Free SPF/DKIM/DMARC Checker (no token)](https://pandafederation.com/tools/email-security-checker/)[Try Free Hidden AI Prompt-Injection Scanner (no token)](https://pandafederation.com/tools/hidden-ai-scanner/)[Email Domain Security Checker Apify Guide](https://pandafederation.com/apify/email-domain-security-checker/)
+
+## Fast install & client config
+
+Requires Python 3.11+, [uv](https://docs.astral.sh/uv/), and your own `APIFY_TOKEN` from [Apify](https://apify.com/).
+
+```
+uvx panda-web-security-tools
+```
+
+Add to Claude Desktop, Cursor, or any stdio MCP client:
+
+```
+{"mcpServers":{"panda-web-security-tools":{"command":"uvx","args":["panda-web-security-tools"],"env":{"APIFY_TOKEN":"YOUR_APIFY_TOKEN"}}}}
+```
+
+Example prompts to ask your agent
+
+- “Audit SPF, DKIM, DMARC, BIMI, and MTA-STS for these 20 customer domains and flag any spoofing risks.”
+- “Scan this web page for hidden prompt-injection text or invisible instructions aimed at AI agents.”
+- “Run an AI Search & SEO audit checking robots.txt, llms.txt, structured data, and broken links on my site.”
+
+## All 10 included tools
+**email_domain_security_checker**Audit SPF, DKIM, DMARC, MX provider, BIMI, and MTA-STS across bulk domains with A–F grades and plain-English fixes. [Apify Store](https://apify.com/pandadad0214/email-domain-security-checker)**ai_search_seo_audit**Audit AI crawler access, llms.txt, schema markup, and technical SEO readiness for any public URL. [Apify Store](https://apify.com/pandadad0214/ai-search-seo-audit)**hidden_ai_instructions_scanner**Detect hidden prompt-injection payloads, zero-width characters, and invisible instructions in web pages or pasted text. [Apify Store](https://apify.com/pandadad0214/hidden-ai-instructions-scanner)**bulk_domain_whois_expiry**Check domain registration, registrar, and upcoming expiry dates in bulk. [Apify Store](https://apify.com/pandadad0214/bulk-domain-whois-expiry)**broken_link_checker**Crawl pages to find 404s, broken internal/external links, and redirect chains. [Apify Store](https://apify.com/pandadad0214/broken-link-checker)**website_change_monitor**Detect visual or text changes on monitored web pages between scheduled runs. [Apify Store](https://apify.com/pandadad0214/website-change-monitor)**rss_feed_monitor**Poll RSS and Atom feeds and return structured updates. [Apify Store](https://apify.com/pandadad0214/rss-feed-monitor)**hacker_news_mention_monitor**Monitor Hacker News stories and comments for brand, product, or keyword mentions. [Apify Store](https://apify.com/pandadad0214/hacker-news-mention-monitor)**google_news_monitor**Track Google News articles matching your keywords or company names. [Apify Store](https://apify.com/pandadad0214/google-news-monitor)**only_new_digest_alerts**Deduplicate recurring monitor outputs so you only see genuinely new items. [Apify Store](https://apify.com/pandadad0214/only-new-digest-alerts)
+
+## Registry, source & related pages
+[GitHub repo](https://github.com/pandadad0214/panda-web-security-tools)[PyPI package](https://pypi.org/project/panda-web-security-tools/)[Official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.pandadad0214/panda-web-security-tools)[Glama](https://glama.ai/mcp/servers/pandadad0214/panda-web-security-tools)[MCP Repository](https://mcprepository.com/pandadad0214/panda-web-security-tools)[Free SPF, DKIM & DMARC Checker](https://pandafederation.com/tools/email-security-checker/)[Free Hidden AI Instructions Scanner](https://pandafederation.com/tools/hidden-ai-scanner/)[Email Domain Security Checker Actor Guide](https://pandafederation.com/apify/email-domain-security-checker/)[All MCP Servers](https://pandafederation.com/mcp.html)[Pricing](https://pandafederation.com/pricing.html)[F.A.Q.](https://pandafederation.com/faq/)
 
 
 ---
@@ -2727,11 +3180,11 @@ Apify list rates rebuilt from the Apify Store API when this site builds (2026-12
 
 Installing a Panda Federation MCP server from PyPI is free. The four focused domain servers call our Apify Actors, so they need your own `APIFY_TOKEN`; runs bill to your Apify account at the Actor rates above. Quiet File Team MCP is free, offline, and needs no token.
 
-- Panda Research Tools: install with `uvx panda-research-tools`. Needs `APIFY_TOKEN`. [https://pandadad0214.github.io/panda-federation-tools/](https://pandadad0214.github.io/panda-federation-tools/)
-- Panda Public Funding Tools: install with `uvx panda-public-funding-tools`. Needs `APIFY_TOKEN`. [https://pandadad0214.github.io/panda-federation-tools/](https://pandadad0214.github.io/panda-federation-tools/)
-- Panda Leads Tools: install with `uvx panda-leads-tools`. Needs `APIFY_TOKEN`. [https://pandadad0214.github.io/panda-federation-tools/](https://pandadad0214.github.io/panda-federation-tools/)
-- Panda Web Security Tools: install with `uvx panda-web-security-tools`. Needs `APIFY_TOKEN`. [https://pandadad0214.github.io/panda-federation-tools/](https://pandadad0214.github.io/panda-federation-tools/)
-- Panda Federation Tools (umbrella): install with `uvx panda-federation-tools`. Needs `APIFY_TOKEN`. [https://pandadad0214.github.io/panda-federation-tools/](https://pandadad0214.github.io/panda-federation-tools/)
+- Panda Research Tools: install with `uvx panda-research-tools`. Needs `APIFY_TOKEN`. [https://pandafederation.com/mcp/panda-research-tools/](https://pandafederation.com/mcp/panda-research-tools/)
+- Panda Public Funding Tools: install with `uvx panda-public-funding-tools`. Needs `APIFY_TOKEN`. [https://pandafederation.com/mcp/panda-public-funding-tools/](https://pandafederation.com/mcp/panda-public-funding-tools/)
+- Panda Leads Tools: install with `uvx panda-leads-tools`. Needs `APIFY_TOKEN`. [https://pandafederation.com/mcp/panda-leads-tools/](https://pandafederation.com/mcp/panda-leads-tools/)
+- Panda Web Security Tools: install with `uvx panda-web-security-tools`. Needs `APIFY_TOKEN`. [https://pandafederation.com/mcp/panda-web-security-tools/](https://pandafederation.com/mcp/panda-web-security-tools/)
+- Panda Federation Tools (umbrella): install with `uvx panda-federation-tools`. Needs `APIFY_TOKEN`. [https://pandafederation.com/mcp.html](https://pandafederation.com/mcp.html)
 - Quiet File Team MCP: install with `uvx quiet-file-team-mcp`. No token needed. [https://pandafederation.com/quiet-file-team-mcp/](https://pandafederation.com/quiet-file-team-mcp/)
 
 ## Other listings
@@ -3613,6 +4066,11 @@ Audit any domain's live SPF (recursive RFC 7208 lookup count), DMARC, DKIM selec
 [Open email checker](https://pandafederation.com/tools/email-security-checker/) [Bulk Apify Actor](https://apify.com/pandadad0214/email-domain-security-checker)
 
 Need bulk lookups, scheduled runs, or API access? See our [Apify tools](https://pandafederation.com/apify.html) and [MCP servers](https://pandafederation.com/mcp.html). Built by Panda Federation · Updated December 21, 2026.
+
+## Need bulk runs or AI-agent access?
+
+Every free browser tool above pairs with a local MIT-licensed MCP server and pay-per-event Apify Actors for larger batches:
+[Panda Research Tools MCP](https://pandafederation.com/mcp/panda-research-tools/)[Panda Public Funding Tools MCP](https://pandafederation.com/mcp/panda-public-funding-tools/)[Panda Leads Tools MCP](https://pandafederation.com/mcp/panda-leads-tools/)[Panda Web Security Tools MCP](https://pandafederation.com/mcp/panda-web-security-tools/)[Reference Checker Actor](https://pandafederation.com/apify/reference-checker/)[PubMed Evidence Table Actor](https://pandafederation.com/apify/pubmed-evidence-table/)[Grants Finder Actor](https://pandafederation.com/apify/grants-finder/)[NPI Provider Lists Actor](https://pandafederation.com/apify/npi-provider-lists/)[Email Security Checker Actor](https://pandafederation.com/apify/email-domain-security-checker/)[Pricing](https://pandafederation.com/pricing.html)[F.A.Q.](https://pandafederation.com/faq/)
 
 
 ---

@@ -34,7 +34,7 @@ REG = "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.%s/"
 FAMILY = [("research", "Research"), ("funding", "Public funding"), ("leads", "Leads"),
           ("security", "Web and email security"), ("apps", "Apps and kits")]
 SAME_AS = [
-    "https://github.com/pandadad0214", "https://x.com/PandaFedHQ", "https://apify.com/pandadad0214",
+    "https://github.com/PandaFederation", "https://github.com/pandadad0214", "https://pypi.org/user/pandadad0214/", "https://x.com/PandaFedHQ", "https://apify.com/pandadad0214",
     "https://www.agensi.io/creators/panda-federation", "https://dev.to/pandadad0214",
     "https://www.producthunt.com/products/panda-federation-tools", "https://www.fiverr.com/pandafederation",
     "https://www.upwork.com/freelancers/~010efd521970a9d3e1",
@@ -45,7 +45,7 @@ SAME_AS = [
 LD_RE = re.compile(r'\n?[ \t]*<script type="application/ld\+json">.*?</script>', re.S)
 SKIP = ("node_modules/", ".git/")
 # pages whose JSON-LD is hand-written for that product; only facts get patched
-OWN_LD = ("data-broker-removal/index.html", "quiet-file-team/index.html", "quiet-file-team-mcp/index.html", "tools/hts-tariff-lookup/index.html", "tools/dataset-merge-dedupe/index.html", "tools/hidden-ai-scanner/index.html", "tools/intl-public-tenders/index.html", "tools/us-product-recalls/index.html", "tools/us-federal-grants/index.html", "tools/vin-recall-lookup/index.html", "tools/h1b-visa-sponsors/index.html", "tools/email-security-checker/index.html", "tools/citation-checker/index.html", "tools/federal-register/index.html")
+OWN_LD = ("data-broker-removal/index.html", "quiet-file-team/index.html", "quiet-file-team-mcp/index.html", "tools/hts-tariff-lookup/index.html", "tools/dataset-merge-dedupe/index.html", "tools/hidden-ai-scanner/index.html", "tools/intl-public-tenders/index.html", "tools/us-product-recalls/index.html", "tools/us-federal-grants/index.html", "tools/vin-recall-lookup/index.html", "tools/h1b-visa-sponsors/index.html", "tools/email-security-checker/index.html", "tools/citation-checker/index.html", "tools/federal-register/index.html", "mcp/panda-research-tools/index.html", "mcp/panda-public-funding-tools/index.html", "mcp/panda-leads-tools/index.html", "mcp/panda-web-security-tools/index.html", "apify/reference-checker/index.html", "apify/pubmed-evidence-table/index.html", "apify/grants-finder/index.html", "apify/npi-provider-lists/index.html", "apify/email-domain-security-checker/index.html")
 
 
 def _text(s):
@@ -297,7 +297,7 @@ def run(get, read, write, warn, values, actors):
           f"- WebMCP manifest: {SITE}/.well-known/webmcp.json",
           f"- Inventory: {SITE}/inventory.json",
           f"- Sitemap: {SITE}/sitemap.xml",
-          f"- Full tool notes: https://{OWNER}.github.io/panda-federation-tools/llms.txt",
+          f"- Full plain-text catalog: {SITE}/llms-full.txt",
           f"- {shop_line}", ""]
     if write("llms.txt", "\n".join(L)):
         changed.append("llms.txt")
@@ -631,31 +631,10 @@ def run(get, read, write, warn, values, actors):
         if p == "404.html" or 'http-equiv="refresh"' in read(p):
             continue
         urls.append(f"{SITE}/" + (p[:-len("index.html")] if p.endswith("index.html") else p))
-    urls += [
-        f"{SITE}/feed.xml",
-        f"{SITE}/llms.txt",
-        f"{SITE}/llms-full.txt",
-        f"{SITE}/quiet-file-team/llms.txt",
-        f"{SITE}/quiet-file-team-mcp/llms.txt",
-        f"{SITE}/data-broker-removal/llms.txt",
-        f"{SITE}/webmcp-catalog.json",
-        f"{SITE}/data-broker-removal/webmcp-catalog.json",
-        f"{SITE}/quiet-file-team/webmcp-catalog.json",
-        f"{SITE}/quiet-file-team-mcp/webmcp-catalog.json",
-        f"{SITE}/data-broker-removal/optout-sites.json",
-        f"{SITE}/data-broker-removal/state-law-map.json",
-        f"{SITE}/pricing.md",
-        f"{SITE}/.well-known/ai-catalog.json",
-        f"{SITE}/.well-known/ard.json",
-        f"{SITE}/.well-known/webmcp.json",
-    ]
-    skip_md = ("README.md", "LICENSE")
-    for md in glob.glob("**/*.md", recursive=True):
-        if md.startswith(SKIP) or md.startswith("digest/issues/") or md.startswith("scripts/"):
-            continue
-        if os.path.basename(md) in skip_md:
-            continue
-        urls.append(f"{SITE}/{md}")
+    # Keep sitemap.xml HTML-only for clean search indexing.
+    # Machine-readable files (llms.txt, llms-full.txt, feed.xml, pricing.md,
+    # webmcp-catalog.json, .well-known/*, and *.md mirrors) remain live and
+    # discoverable via robots.txt, HTML <link> tags, and llms.txt.
     urls = sorted(set(urls), key=lambda u: (u.count("/"), u))
     lastmods = _git_lastmods(urls)
     sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']

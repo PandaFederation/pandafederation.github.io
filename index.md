@@ -139,7 +139,7 @@ Platform test run, build 0.1.1, checked 2026-11-05; 12 domains, 5 shown.
 ### MCP servers
 
 Four focused public-data servers, the umbrella package, and Quiet File Team MCP — on GitHub, PyPI, Glama, and the Official MCP Registry where listed.
-[Browse servers](mcp.html) [Quiet File Team MCP](quiet-file-team-mcp/)
+[Browse servers](mcp.html) [Research](mcp/panda-research-tools/) [Public Funding](mcp/panda-public-funding-tools/) [Leads](mcp/panda-leads-tools/) [Web Security](mcp/panda-web-security-tools/) [Quiet File Team MCP](quiet-file-team-mcp/)
 
 ### Apify tools
 

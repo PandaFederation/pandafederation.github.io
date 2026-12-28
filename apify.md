@@ -12,7 +12,7 @@ research
 Check a bibliography, DOIs or paper titles for fake (AI-hallucinated), miscited or retracted references.
 
 List rate: 0.01 USD per reference checked (down to 0.007 on paid Apify plans). The Apify Store page is authoritative.
-[Apify Store](https://apify.com/pandadad0214/reference-checker) [Agensi (free)](https://www.agensi.io/skills/citation-check-fake-miscited-retracted-references)research
+[Apify Store](https://apify.com/pandadad0214/reference-checker) [Guide](apify/reference-checker/) [Research MCP](mcp/panda-research-tools/) [Agensi (free)](https://www.agensi.io/skills/citation-check-fake-miscited-retracted-references)research
 
 ### Citation Generator API: DOI to APA, MLA, Chicago & BibTeX
 
@@ -33,7 +33,7 @@ List rate: 0.003 USD per paper found (down to 0.0021 on paid Apify plans); 0.002
 Search PubMed and get a screening-ready evidence table with study fields and export files.
 
 List rate: 0.004 USD per article found (down to 0.0028 on paid Apify plans). The Apify Store page is authoritative.
-[Apify Store](https://apify.com/pandadad0214/pubmed-evidence-table)research
+[Apify Store](https://apify.com/pandadad0214/pubmed-evidence-table) [Guide](apify/pubmed-evidence-table/) [Research MCP](mcp/panda-research-tools/)research
 
 ### Academic Research MCP Server: OpenAlex, PubMed & Citation Check
 
@@ -47,7 +47,7 @@ List rate: 0.01 USD per reference tool call (down to 0.007 on paid Apify plans);
 Find US federal funding: open and forecasted Grants.gov opportunities plus funded NIH and NSF awards.
 
 List rate: 0.003 USD per grant found (down to 0.0021 on paid Apify plans). The Apify Store page is authoritative.
-[Apify Store](https://apify.com/pandadad0214/grants-finder) [Agensi (free)](https://www.agensi.io/skills/federal-funding-radar-grants-contract-recompetes)research
+[Apify Store](https://apify.com/pandadad0214/grants-finder) [Guide](apify/grants-finder/) [Public Funding MCP](mcp/panda-public-funding-tools/) [Agensi (free)](https://www.agensi.io/skills/federal-funding-radar-grants-contract-recompetes)research
 
 ### PDF Table Extractor: PDF to Excel & CSV Converter with OCR
 
@@ -61,7 +61,7 @@ List rate: 0.001 USD per page analysed (down to 0.0007 on paid Apify plans); 0.0
 Build lists of US healthcare providers from the official NPI Registry by specialty and place.
 
 List rate: 0.0015 USD per provider in list (down to 0.00105 on paid Apify plans). The Apify Store page is authoritative.
-[Apify Store](https://apify.com/pandadad0214/npi-provider-lists) [Agensi (free)](https://www.agensi.io/skills/healthcare-provider-lists-npi-by-specialty-territory)research
+[Apify Store](https://apify.com/pandadad0214/npi-provider-lists) [Guide](apify/npi-provider-lists/) [Leads MCP](mcp/panda-leads-tools/) [Agensi (free)](https://www.agensi.io/skills/healthcare-provider-lists-npi-by-specialty-territory)research
 
 ### Google Scholar Author Alternative: Find Experts & KOLs by Topic
 
@@ -103,7 +103,7 @@ List rate: 0.004 USD per page audited (down to 0.0028 on paid Apify plans). The 
 Check SPF, DKIM, DMARC and related email authentication for a list of domains.
 
 List rate: 0.002 USD per domain checked (down to 0.0014 on paid Apify plans). The Apify Store page is authoritative.
-[Apify Store](https://apify.com/pandadad0214/email-domain-security-checker) [Agensi (free)](https://www.agensi.io/skills/email-deliverability-audit-live-spf-dkim-dmarc-in-bulk)leads
+[Apify Store](https://apify.com/pandadad0214/email-domain-security-checker) [Guide](apify/email-domain-security-checker/) [Web Security MCP](mcp/panda-web-security-tools/) [Agensi (free)](https://www.agensi.io/skills/email-deliverability-audit-live-spf-dkim-dmarc-in-bulk)leads
 
 ### Company Hiring Signals: Job Openings & Hiring Intent by Company
 

@@ -24,7 +24,7 @@ Ask your agent
 
 - “Check these 12 references for fake, miscited or retracted papers and tell me which to replace.”
 - “Find recent PubMed studies on intermittent fasting and build an evidence table I can open in Excel.”
-[GitHub](https://github.com/pandadad0214/panda-research-tools) [PyPI 0.2.2](https://pypi.org/project/panda-research-tools/) [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.pandadad0214/panda-research-tools) [Glama](https://glama.ai/mcp/servers/pandadad0214/panda-research-tools) [MCP Repository](https://mcprepository.com/pandadad0214/panda-research-tools)
+[Full guide & tool list](mcp/panda-research-tools/) [Free Citation Checker](tools/citation-checker/) [GitHub](https://github.com/pandadad0214/panda-research-tools) [PyPI 0.2.2](https://pypi.org/project/panda-research-tools/) [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.pandadad0214/panda-research-tools) [Glama](https://glama.ai/mcp/servers/pandadad0214/panda-research-tools) [MCP Repository](https://mcprepository.com/pandadad0214/panda-research-tools)
 
 [](https://trustedmcp.io/servers/panda-research-tools?utm_source=readme-badge&utm_medium=badge) [](https://m8ven.ai/mcp/pandadad0214/panda-research-tools?s=readme) [](https://glama.ai/mcp/servers/pandadad0214/panda-research-tools)
 MCPFreePyPI 0.2.2Official Registry
@@ -48,7 +48,7 @@ Ask your agent
 
 - “Find open SAM.gov bids for NAICS 541511 with a small-business set-aside.”
 - “List open Grants.gov opportunities about rural broadband and their close dates.”
-[GitHub](https://github.com/pandadad0214/panda-public-funding-tools) [PyPI 0.2.2](https://pypi.org/project/panda-public-funding-tools/) [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.pandadad0214/panda-public-funding-tools) [Glama](https://glama.ai/mcp/servers/pandadad0214/panda-public-funding-tools) [MCP Repository](https://mcprepository.com/pandadad0214/panda-public-funding-tools) [cursor.directory](https://cursor.directory/plugins/panda-public-funding-tools)
+[Full guide & tool list](mcp/panda-public-funding-tools/) [Free Grants Tracker](tools/us-federal-grants/) [GitHub](https://github.com/pandadad0214/panda-public-funding-tools) [PyPI 0.2.2](https://pypi.org/project/panda-public-funding-tools/) [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.pandadad0214/panda-public-funding-tools) [Glama](https://glama.ai/mcp/servers/pandadad0214/panda-public-funding-tools) [MCP Repository](https://mcprepository.com/pandadad0214/panda-public-funding-tools) [cursor.directory](https://cursor.directory/plugins/panda-public-funding-tools)
 
 [](https://m8ven.ai/mcp/pandadad0214/panda-public-funding-tools?s=readme) [](https://glama.ai/mcp/servers/pandadad0214/panda-public-funding-tools)
 MCPFreePyPI 0.2.2Official Registry
@@ -72,7 +72,7 @@ Ask your agent
 
 - “Find cardiologists in Phoenix, Arizona from the official NPI Registry.”
 - “Pull new Florida LLC and corporation filings from the last few days.”
-[GitHub](https://github.com/pandadad0214/panda-leads-tools) [PyPI 0.2.2](https://pypi.org/project/panda-leads-tools/) [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.pandadad0214/panda-leads-tools) [Glama](https://glama.ai/mcp/servers/pandadad0214/panda-leads-tools) [MCP Repository](https://mcprepository.com/pandadad0214/panda-leads-tools)
+[Full guide & tool list](mcp/panda-leads-tools/) [Free H-1B Explorer](tools/h1b-visa-sponsors/) [GitHub](https://github.com/pandadad0214/panda-leads-tools) [PyPI 0.2.2](https://pypi.org/project/panda-leads-tools/) [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.pandadad0214/panda-leads-tools) [Glama](https://glama.ai/mcp/servers/pandadad0214/panda-leads-tools) [MCP Repository](https://mcprepository.com/pandadad0214/panda-leads-tools)
 
 [](https://m8ven.ai/mcp/pandadad0214/panda-leads-tools?s=readme) [](https://glama.ai/mcp/servers/pandadad0214/panda-leads-tools)
 MCPFreePyPI 0.2.2Official Registry
@@ -96,7 +96,7 @@ Ask your agent
 
 - “Check SPF, DKIM and DMARC for these 10 domains and list the fixes.”
 - “Which of these domains expire in the next 90 days, and who is the registrar?”
-[GitHub](https://github.com/pandadad0214/panda-web-security-tools) [PyPI 0.2.2](https://pypi.org/project/panda-web-security-tools/) [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.pandadad0214/panda-web-security-tools) [Glama](https://glama.ai/mcp/servers/pandadad0214/panda-web-security-tools) [MCP Repository](https://mcprepository.com/pandadad0214/panda-web-security-tools)
+[Full guide & tool list](mcp/panda-web-security-tools/) [Free Email Security Checker](tools/email-security-checker/) [GitHub](https://github.com/pandadad0214/panda-web-security-tools) [PyPI 0.2.2](https://pypi.org/project/panda-web-security-tools/) [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.pandadad0214/panda-web-security-tools) [Glama](https://glama.ai/mcp/servers/pandadad0214/panda-web-security-tools) [MCP Repository](https://mcprepository.com/pandadad0214/panda-web-security-tools)
 
 [](https://glama.ai/mcp/servers/pandadad0214/panda-web-security-tools) [](https://m8ven.ai/mcp/pandadad0214/panda-web-security-tools?s=readme)
 MCPFreePyPI 1.9.3Official Registry
@@ -120,7 +120,7 @@ Ask your agent
 
 - “Which Panda tool should I use to find federal contract recompetes?”
 - “Search the full tool list for anything about product recalls.”
-[GitHub](https://github.com/pandadad0214/panda-federation-tools) [Docs](https://pandadad0214.github.io/panda-federation-tools/) [PyPI 1.9.3](https://pypi.org/project/panda-federation-tools/) [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.pandadad0214/panda-federation-tools) [Glama](https://glama.ai/mcp/servers/pandadad0214/panda-federation-tools) [MCP Repository](https://mcprepository.com/pandadad0214/panda-federation-tools)
+[GitHub](https://github.com/pandadad0214/panda-federation-tools) [PyPI 1.9.3](https://pypi.org/project/panda-federation-tools/) [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.pandadad0214/panda-federation-tools) [Glama](https://glama.ai/mcp/servers/pandadad0214/panda-federation-tools) [MCP Repository](https://mcprepository.com/pandadad0214/panda-federation-tools)
 
 All six servers, including this umbrella package, are on the Official MCP Registry.
 

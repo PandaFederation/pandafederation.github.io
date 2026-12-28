@@ -23,6 +23,15 @@ OWN_LD = (
     "data-broker-removal/index.html",
     "quiet-file-team/index.html",
     "quiet-file-team-mcp/index.html",
+    "mcp/panda-research-tools/index.html",
+    "mcp/panda-public-funding-tools/index.html",
+    "mcp/panda-leads-tools/index.html",
+    "mcp/panda-web-security-tools/index.html",
+    "apify/reference-checker/index.html",
+    "apify/pubmed-evidence-table/index.html",
+    "apify/grants-finder/index.html",
+    "apify/npi-provider-lists/index.html",
+    "apify/email-domain-security-checker/index.html",
 )
 # Pages that must always carry ItemList or SoftwareApplication schema.
 CATALOG_PAGES = {
