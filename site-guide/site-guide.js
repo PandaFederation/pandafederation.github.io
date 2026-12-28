@@ -9,6 +9,7 @@
 
   var scriptEl = typeof document !== "undefined" ? document.currentScript : null;
   var baseUrl = scriptEl && scriptEl.src ? scriptEl.src.replace(/[?#].*$/, "").replace(/[^/]*$/, "") : null;
+  var assetQuery = scriptEl && scriptEl.src && scriptEl.src.indexOf("?") >= 0 ? scriptEl.src.slice(scriptEl.src.indexOf("?")).replace(/#.*$/, "") : "";
 
   var STARTERS = [
     "How much does it cost?",
@@ -36,24 +37,25 @@
   var CONCEPTS = [
     { name: "pricing", triggers: ["cost", "costs", "price", "prices", "pricing", "priced", "fee", "fees", "charge", "charges", "charged",
         "billing", "billed", "bill", "expensive", "rate", "rates", "pay", "payment", "payments", "subscription", "how much", "per result", "usd",
-        "precio", "precios", "costo", "costos", "cuanto cuesta", "tarifa", "tarifas", "pagar"],
+        "precio", "precios", "costo", "costos", "cuanto", "cuanto cuesta", "tarifa", "tarifas", "pagar",
+        "factura", "facturas", "facturacion", "cobro", "cobros", "suscripcion", "guia de precios"],
       terms: ["pricing", "price", "rate", "cost"], pages: { "/pricing.html": 28 } },
-    { name: "free", triggers: ["free", "no cost", "without paying", "gratis", "gratuito", "gratuita", "gratuitas", "gratuitos", "sin costo", "no charge", "zero cost", "$0"],
+    { name: "free", triggers: ["free", "no cost", "without paying", "gratis", "gratuito", "gratuita", "gratuitas", "gratuitos", "sin costo", "sin pagar", "no charge", "zero cost", "$0", "herramientas gratis", "herramientas gratuitas"],
       terms: ["free"], pages: { "/tools/": 10, "/pricing.html": 3 } },
     { name: "refund", triggers: ["refund", "refunds", "refunded", "money back", "money-back", "reimburse", "reimbursement", "chargeback",
-        "return policy", "refund policy", "politica de devoluciones", "politica de reembolso", "cancel", "cancellation", "dispute", "reembolso", "reembolsos", "devolucion", "devoluciones", "cancelar"],
+        "return policy", "refund policy", "politica de devoluciones", "politica de reembolso", "cancel", "cancellation", "dispute", "reembolso", "reembolsos", "reembolsar", "devolucion", "devoluciones", "devolver", "cancelar"],
       terms: ["refund", "refunds"], pages: { "/refunds.html": 16 } },
     { name: "support", triggers: ["support", "contact", "help", "email", "e-mail", "reach", "customer service", "talk to", "question",
-        "questions", "human", "reply", "respond", "response time", "contacto", "soporte", "ayuda", "correo"],
+        "questions", "human", "reply", "respond", "response time", "contacto", "soporte", "ayuda", "correo", "asistencia", "atencion"],
       terms: ["contact", "support", "email"], pages: { "/contact.html": 16, "/faq/": 20 } },
     { name: "faq", triggers: ["faq", "faqs", "f.a.q.", "f.a.q", "frequently asked", "frequently asked questions", "common questions",
-        "site directory", "directory", "preguntas frecuentes"],
+        "site directory", "directory", "preguntas frecuentes", "preguntas", "directorio", "documentacion", "busqueda", "buscar"],
       terms: ["faq", "directory", "frequently"], pages: { "/faq/": 32 } },
     { name: "install", triggers: ["install", "installs", "installing", "installation", "setup", "set up", "configure", "configuration",
         "uvx", "add to claude", "claude desktop", "cursor", "get started", "getting started", "instalar", "instalacion", "configurar"],
       terms: ["install", "uvx"], pages: { "/mcp.html": 10 } },
-    { name: "privacy", triggers: ["privacy", "personal data", "cookies", "cookie", "my data", "delete my", "gdpr", "stored", "privacidad", "datos personales"],
-      terms: ["privacy"], pages: { "/privacy.html": 10 } },
+    { name: "privacy", triggers: ["privacy", "personal data", "cookies", "cookie", "my data", "delete my", "gdpr", "stored", "privacidad", "datos personales", "politica", "politicas", "politica de privacidad"],
+      terms: ["privacy"], pages: { "/privacy.html": 18, "/refunds.html": 6, "/terms.html": 6 } },
     { name: "terms", triggers: ["terms", "terms of use", "license", "licence", "legal", "terminos", "condiciones", "licencia"],
       terms: ["terms"], pages: { "/terms.html": 10 } }
   ];
@@ -91,7 +93,17 @@
     devolucion: ["refund", "refunds"], devoluciones: ["refund", "refunds"],
     contacto: ["contact", "support"], ayuda: ["faq", "contact"],
     precio: ["pricing", "price"], precios: ["pricing", "price"],
-    instalar: ["install", "mcp"]
+    cuanto: ["pricing", "price", "cost"],
+    factura: ["billing", "pricing"], facturas: ["billing", "pricing"], facturacion: ["billing", "pricing"],
+    suscripcion: ["subscription", "pricing"], cobro: ["billing", "pricing"], cobros: ["billing", "pricing"],
+    documentacion: ["guide", "guides", "faq", "mcp"], guia: ["guide", "guides"], guias: ["guide", "guides"],
+    busqueda: ["search", "tools", "faq"], buscar: ["search", "tools", "faq"],
+    soporte: ["support", "contact"], asistencia: ["support", "contact"],
+    publico: ["public"], publica: ["public"], publicos: ["public"], publicas: ["public"],
+    terminos: ["terms"], condiciones: ["terms"],
+    servicios: ["services"], servicio: ["services"],
+    acerca: ["about"], nosotros: ["about"],
+    instalar: ["install", "mcp"], instalacion: ["install", "mcp"]
   };
 
   var MARKUP_QUERY_RE = /<\/?[a-z][a-z0-9-]*(?:\s[^>]*)?>|javascript:|on(?:error|load|click|mouseover)\s*=/i;
@@ -163,7 +175,13 @@
   }
 
   function phraseNorm(s) {
-    return normalize(s).replace(/[-\u2013\u2014_/]+/g, " ").replace(/[^a-z0-9$ ]+/g, " ").replace(/\s+/g, " ").trim();
+    return normalize(s)
+      .replace(/(\d):(\d)/g, "$1\x01$2")
+      .replace(/[-\u2013\u2014_/]+/g, " ")
+      .replace(/[^a-z0-9$\x01 ]+/g, " ")
+      .replace(/\x01/g, ":")
+      .replace(/\s+/g, " ")
+      .trim();
   }
 
   function docHay(doc) {
@@ -214,7 +232,14 @@
   }
 
   function words(s) {
-    return normalize(s).match(/\$?\d+(?:\.\d+)?|[a-z0-9]+(?:[-.][a-z0-9]+)*/g) || [];
+    return normalize(s).match(/\d+:\d+|\$?\d+(?:\.\d+)?|[a-z0-9]+(?:[-.][a-z0-9]+)*/g) || [];
+  }
+
+  function isInactiveDoc(doc) {
+    if (!doc) return false;
+    if (doc.archived === true || doc.active === false) return true;
+    var st = String(doc.status || "").toLowerCase().trim();
+    return st === "archived" || st === "deprecated" || st === "queued" || st === "inactive" || st === "retired" || st === "sold_out" || st === "out_of_stock";
   }
 
   function canonicalBase(url) {
@@ -305,7 +330,7 @@
     if (!n && term.length >= 5) {
       for (var i = 0; i < p.bodyWords.length; i++) if (p.bodyWords[i].length > st.length && p.bodyWords[i].indexOf(st) === 0) { n++; if (n > 3) break; }
     }
-    if (n) { s += Math.min(n, 5) * 1.2; matched = true; }
+    if (n) { s += Math.min(n, 5) * 1.2 + (/^\d+:\d+$/.test(st) ? 4 : 0); matched = true; }
     if (!matched && st.length >= 5) {
       for (var ti = 0; ti < p.titleWords.length; ti++) {
         var tw = p.titleWords[ti];
@@ -472,6 +497,14 @@
       });
       if (wantsNew && p.doc.url === "/whats-new/") s += 30;
       if (generalPricing(a) && p.doc.url === "/") s += 18;
+      var isToolsHubQuery = a.terms.length > 0 && a.terms.every(function (t) {
+        return /^(free|gratis|gratuito|gratuita|gratuitos|gratuitas|tool|tools|herramienta|herramientas|browser|list|all|directory|guide)$/.test(t);
+      }) && a.terms.some(function (t) { return /^(tool|tools|herramienta|herramientas)$/.test(t); });
+      var isApifyHubQuery = a.terms.length > 0 && a.terms.every(function (t) {
+        return /^(apify|actor|actors|tool|tools|scraper|scrapers|list|all|guide|directory)$/.test(t);
+      }) && a.terms.indexOf("apify") >= 0;
+      if (isToolsHubQuery && p.doc.url === "/tools/") s += 32;
+      if (isApifyHubQuery && p.doc.url === "/apify.html") s += 26;
       if (isFreeList && p.doc.kind === "Free browser tool") s += 6;
       // Prefer free browser tools over paid Apify Actors unless the visitor explicitly asked for Apify/paid/bulk/API/pricing.
       if (!wantsPaid && p.doc.kind === "Free browser tool" && effectiveMatched > 0) {
@@ -512,7 +545,12 @@
         if (contentTerms.length >= 3 && m / contentTerms.length < 0.34 && !titleHit) return false;
       }
       return true;
-    }).sort(function (x, y) { return y.s - x.s; });
+    }).sort(function (x, y) {
+      var xi = isInactiveDoc(x.p.doc) ? 1 : 0;
+      var yi = isInactiveDoc(y.p.doc) ? 1 : 0;
+      if (xi !== yi) return xi - yi;
+      return y.s - x.s;
+    });
 
     // Quoted phrase exact matching (hyphen/space-insensitive).
     if (a.quoted && a.quoted.length) {
@@ -1150,7 +1188,7 @@
     if (!baseUrl || document.querySelector('link[data-pf-guide-css]')) return;
     var link = document.createElement("link");
     link.rel = "stylesheet";
-    link.href = baseUrl + "site-guide.css";
+    link.href = baseUrl + "site-guide.css" + assetQuery;
     link.setAttribute("data-pf-guide-css", "");
     document.head.appendChild(link);
   }
@@ -1237,29 +1275,63 @@
       });
   }
 
+  function stickyHeaderOffset() {
+    var minOffset = (typeof window !== "undefined" && typeof window.innerWidth === "number" && window.innerWidth <= 960) ? 96 : 124;
+    if (typeof document === "undefined") return minOffset;
+    var header = document.querySelector ? document.querySelector("header.nav") : null;
+    var headerH = header && typeof header.getBoundingClientRect === "function" ? Math.ceil(header.getBoundingClientRect().height) : 0;
+    return Math.max(headerH ? headerH + 16 : 0, minOffset);
+  }
+
+  function scrollTargetWithOffset(target) {
+    if (!target) return;
+    if (typeof window !== "undefined" && typeof window.scrollTo === "function" && typeof target.getBoundingClientRect === "function") {
+      var rect = target.getBoundingClientRect();
+      var scrollY = typeof window.scrollY === "number" ? window.scrollY : (window.pageYOffset || 0);
+      var top = Math.max(0, Math.round(rect.top + scrollY - stickyHeaderOffset()));
+      window.scrollTo({ top: top, behavior: "auto" });
+      return;
+    }
+    if (typeof target.scrollIntoView === "function") {
+      target.scrollIntoView({ block: "start" });
+    }
+  }
+
   function scrollFaqHash() {
-    if (typeof location === "undefined" || typeof document === "undefined") return;
+    if (typeof location === "undefined" || typeof document === "undefined") return false;
     var rawHash = (location.hash || "").slice(1);
-    if (!rawHash) return;
+    if (!rawHash) return false;
     var id = "";
     try { id = decodeURIComponent(rawHash); } catch (e) { id = rawHash; }
-    if (!id) return;
+    if (!id) return false;
     var target = document.getElementById(id);
-    if (!target) return;
+    if (!target) return false;
     var d = target.closest ? target.closest("details") : null;
     if (d) d.open = true;
     if (target.tagName === "DETAILS") target.open = true;
     var next = target.nextElementSibling;
     if (target.classList && target.classList.contains("faq-anchor") && next && next.tagName === "DETAILS") next.open = true;
-    if (typeof target.scrollIntoView === "function") {
-      target.scrollIntoView({ block: "start" });
-      setTimeout(function () { target.scrollIntoView({ block: "start" }); }, 400);
-      setTimeout(function () { target.scrollIntoView({ block: "start" }); }, 1200);
+    scrollTargetWithOffset(target);
+    if (typeof requestAnimationFrame === "function") {
+      requestAnimationFrame(function () { scrollTargetWithOffset(target); });
     }
+    setTimeout(function () { scrollTargetWithOffset(target); }, 400);
+    setTimeout(function () { scrollTargetWithOffset(target); }, 1200);
+    return true;
   }
   if (typeof window !== "undefined") {
     window.addEventListener("hashchange", scrollFaqHash);
     window.addEventListener("load", function () { setTimeout(scrollFaqHash, 0); });
+    if (typeof document !== "undefined" && document.addEventListener) {
+      document.addEventListener("click", function (e) {
+        var a = e.target && e.target.closest ? e.target.closest('a[href^="#"]') : null;
+        if (!a) return;
+        var href = a.getAttribute("href");
+        if (href && href.length > 1 && href === location.hash) {
+          setTimeout(scrollFaqHash, 0);
+        }
+      });
+    }
     if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", scrollFaqHash);
     else scrollFaqHash();
   }
@@ -1268,5 +1340,5 @@
   else if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start);
   else start();
 
-  if (typeof module !== "undefined" && module.exports) module.exports = { search: search, prepare: prepare, analyze: analyze, safeUrl: safeUrl, validateIndexData: validateIndexData, phraseNorm: phraseNorm, tidyTitle: tidyTitle, mapEmojiQuery: mapEmojiQuery };
+  if (typeof module !== "undefined" && module.exports) module.exports = { search: search, prepare: prepare, analyze: analyze, words: words, normalize: normalize, isInactiveDoc: isInactiveDoc, scrollFaqHash: scrollFaqHash, stickyHeaderOffset: stickyHeaderOffset, safeUrl: safeUrl, validateIndexData: validateIndexData, phraseNorm: phraseNorm, tidyTitle: tidyTitle, mapEmojiQuery: mapEmojiQuery };
 })();

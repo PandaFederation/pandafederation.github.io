@@ -2,6 +2,7 @@
 Microsoft Clarity tag and the Ahrefs Web Analytics tag,
 applied to every HTML page so they never drift apart."""
 import glob
+import hashlib
 import os
 import re
 import sys
@@ -94,6 +95,25 @@ ARTICLE_META_PAGES = {
     "digest/001-2026-11-12/index.html",
 }
 ARTICLE_TYPES = {"Article", "TechArticle", "BlogPosting", "Blog"}
+
+
+
+def site_guide_version(root="."):
+    h = hashlib.sha256()
+    found = False
+    for name in ("site-guide.js", "site-guide.css"):
+        fp = os.path.join(root, "site-guide", name)
+        if os.path.isfile(fp):
+            with open(fp, "rb") as f:
+                h.update(f.read())
+            found = True
+    return h.hexdigest()[:8] if found else ""
+
+
+def site_guide_tag(root="."):
+    v = site_guide_version(root)
+    qs = f"?v={v}" if v else ""
+    return f'<!-- site-guide --><script defer src="/site-guide/site-guide.js{qs}"></script><!-- /site-guide -->'
 
 
 def _article_dates(html_src):
@@ -276,7 +296,7 @@ def run(get, read, write, warn, values, actors):
         s2 = re.sub(r"\n?<!-- site-guide -->.*?<!-- /site-guide -->", "", s2, flags=re.S)
         is_noindex = bool(re.search(r'<meta\s+name=["\']robots["\'][^>]*noindex', s2, re.I))
         if not p.startswith("site-guide/") and (p == "404.html" or not is_noindex) and "</body>" in s2:
-            guide_tag = '<!-- site-guide --><script defer src="/site-guide/site-guide.js"></script><!-- /site-guide -->'
+            guide_tag = site_guide_tag()
             s2 = s2.replace("</body>", guide_tag + "\n</body>", 1)
         # llms.txt v2 discovery links. Markdown mirrors are written by agents.py.
         # A directory llms.txt (for example /quiet-file-team/llms.txt) covers that path.

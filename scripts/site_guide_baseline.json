@@ -3,8 +3,8 @@
   "note": "Pinned trusted widget hashes. Update only via explicit manual approval: python3 scripts/site_guide.py --site . --approve-widget-baseline",
   "assets": {
     "site-guide.js": {
-      "sha256": "e5ca544307b61d65e82f986979877f763e966e2a3279566d464c2d3fa47ad4f1",
-      "bytes": 60982
+      "sha256": "d20d13b3901474908db8c9da66265df01e1f90cb3e78b0a4e5b4623b7f1dabde",
+      "bytes": 65405
     },
     "site-guide.css": {
       "sha256": "8e6d820988d2d9a2df80c07b752151cdecf780da86fa72428b90d67678e23b2e",

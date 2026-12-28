@@ -32,7 +32,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import site_guide  # noqa: E402
 
 WIDGET_SNIPPET = '<!-- site-guide --><script defer src="/site-guide/site-guide.js"></script><!-- /site-guide -->\n'
-WIDGET_RE = re.compile(r'<script[^>]+src=["\']/site-guide/site-guide\.js["\'][^>]*>\s*</script>', re.I)
+WIDGET_RE = re.compile(r'<script[^>]+src=["\']/site-guide/site-guide\.js(?:\?[^"\']*)?["\'][^>]*>\s*</script>', re.I)
 REQUIRED_FILES = (
     "site-guide.js",
     "site-guide.css",
