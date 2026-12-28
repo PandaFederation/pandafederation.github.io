@@ -18,7 +18,7 @@ SOURCES = [
     ("style-src", "'self' 'unsafe-inline' https://fonts.googleapis.com"),
     ("font-src", "'self' https://fonts.gstatic.com"),
     ("img-src", "'self' data: https:"),
-    ("connect-src", "'self' https://forms.pandafederation.com https://cloudflareinsights.com "
+    ("connect-src", "'self' https://forms.pandafederation.com https://mcp.pandafederation.com https://cloudflareinsights.com "
                     "https://*.cloudflareinsights.com https://*.clarity.ms https://c.bing.com "
                     "https://analytics.ahrefs.com https://dns.google https://cloudflare-dns.com https://api.crossref.org https://api.openalex.org https://eutils.ncbi.nlm.nih.gov https://www.federalregister.gov"),
     ("frame-src", "'none'"),

@@ -3248,6 +3248,11 @@ Source: https://pandafederation.com/mcp/remote/
 
 Directory listing: [Panda Federation Public MCP on Glama ](https://glama.ai/mcp/connectors/com.pandafederation.mcp/panda-federation-public-mcp)
 
+## Live Endpoint Status Checking…
+Not checked yetRefreshMeasured Latency (/health)—Live Tool Count—Server Version—Transport & Protocol—
+
+Fetches `/health` and `/metadata.json` directly from your browser using `performance.now()`.
+
 ## Fast setup & live try-it (paste one URL)
 
 Add this to your `mcp.json` in Cursor, VS Code, or any Streamable HTTP MCP client:

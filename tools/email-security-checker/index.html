@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<!-- csp --><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-5gaZn2DaI0mB6fT8MvKq2aIiAEVS2qWKkRTekgP07Js=' 'sha256-rYft6buOAgxcAj3d3MBz1x0P39+DqI3/7J7obnK95Y0=' https://static.cloudflareinsights.com https://www.clarity.ms https://*.clarity.ms https://cdn.jsdelivr.net https://analytics.ahrefs.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://forms.pandafederation.com https://cloudflareinsights.com https://*.cloudflareinsights.com https://*.clarity.ms https://c.bing.com https://analytics.ahrefs.com https://dns.google https://cloudflare-dns.com https://api.crossref.org https://api.openalex.org https://eutils.ncbi.nlm.nih.gov https://www.federalregister.gov; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self' https://forms.pandafederation.com; upgrade-insecure-requests">
+<!-- csp --><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-5gaZn2DaI0mB6fT8MvKq2aIiAEVS2qWKkRTekgP07Js=' 'sha256-rYft6buOAgxcAj3d3MBz1x0P39+DqI3/7J7obnK95Y0=' https://static.cloudflareinsights.com https://www.clarity.ms https://*.clarity.ms https://cdn.jsdelivr.net https://analytics.ahrefs.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://forms.pandafederation.com https://mcp.pandafederation.com https://cloudflareinsights.com https://*.cloudflareinsights.com https://*.clarity.ms https://c.bing.com https://analytics.ahrefs.com https://dns.google https://cloudflare-dns.com https://api.crossref.org https://api.openalex.org https://eutils.ncbi.nlm.nih.gov https://www.federalregister.gov; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self' https://forms.pandafederation.com; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin"><!-- /csp -->
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <script type="text/javascript">
@@ -101,7 +101,15 @@
 .esc-transport-row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; font-size: 12.5px; word-break: break-all; }
 .esc-fixes { margin-top: 16px; }
 .esc-fix-item { background: var(--bg); border: 1px solid var(--line); border-radius: 10px; padding: 12px; display: grid; gap: 6px; }
+.esc-fix-section-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; flex-wrap: wrap; }
+.esc-fix-section-head h3 { margin: 0 0 4px; font-size: 18px; }
 .esc-fix-head { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; }
+.esc-fix-title { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.esc-fix-btns { display: flex; gap: 6px; flex-wrap: wrap; }
+.esc-btn-sm-primary { background: rgba(125,211,168,.16); border-color: var(--accent-dim); color: var(--accent); }
+.esc-fix-meta { font-size: 12.5px; color: var(--sub); display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.esc-rollout-box { background: rgba(125,211,168,.07); border: 1px solid var(--line); border-radius: 10px; padding: 11px 13px; font-size: 13px; color: var(--sub); line-height: 1.5; }
+.esc-sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
 .esc-muted { color: var(--muted); }
 .esc-sm { font-size: 12.5px; margin: 0; }
 .esc-textarea { width: 100%; min-height: 96px; background: var(--bg); border: 1px solid var(--line); color: var(--head); padding: 12px; border-radius: 10px; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13px; resize: vertical; }

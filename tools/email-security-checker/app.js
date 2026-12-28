@@ -898,9 +898,40 @@
     };
   }
 
+  function buildDmarcValue(existingParsed, domain, overrides) {
+    var tags = {};
+    if (existingParsed && existingParsed.tags) {
+      Object.keys(existingParsed.tags).forEach(function (k) {
+        if (k !== "v") tags[k] = existingParsed.tags[k];
+      });
+    }
+    if (overrides) {
+      Object.keys(overrides).forEach(function (k) {
+        if (overrides[k] === null) delete tags[k];
+        else tags[k] = String(overrides[k]);
+      });
+    }
+    if (!tags.rua) {
+      tags.rua = "mailto:dmarc@" + domain;
+    }
+    var order = ["p", "sp", "rua", "ruf", "adkim", "aspf", "pct", "fo", "ri"];
+    var out = ["v=DMARC1"];
+    order.forEach(function (k) {
+      if (tags[k] !== undefined && tags[k] !== "") {
+        out.push(k + "=" + tags[k]);
+      }
+    });
+    Object.keys(tags).forEach(function (k) {
+      if (order.indexOf(k) === -1 && tags[k] !== undefined && tags[k] !== "") {
+        out.push(k + "=" + tags[k]);
+      }
+    });
+    return out.join("; ");
+  }
+
   function generateDnsFixes(domain, report) {
     var fixes = [];
-    var mxProvider = report.transport.mx.provider || "";
+    var mxProvider = (report.transport && report.transport.mx && report.transport.mx.provider) || "";
     var suggestedInclude = "";
     if (mxProvider === "Google Workspace") suggestedInclude = "include:_spf.google.com ";
     else if (mxProvider === "Microsoft 365") suggestedInclude = "include:spf.protection.outlook.com ";
@@ -909,68 +940,257 @@
     else if (mxProvider === "Proton Mail") suggestedInclude = "include:_spf.protonmail.ch ";
     else if (mxProvider === "Zoho Mail") suggestedInclude = "include:zoho.com ";
 
-    if (!report.spf.found) {
+    var spf = report.spf || { found: false, records: [], parsed: null, totalLookups: 0 };
+    var dmarc = report.dmarc || { found: false, records: [], parsed: null };
+    var transport = report.transport || { mx: { found: false }, tlsRpt: { found: false } };
+
+    // --- SPF fixes ---
+    if (!spf.found) {
       fixes.push({
+        category: "spf",
+        priority: "action",
+        badge: "Action Needed",
         title: "Add an SPF TXT record",
-        host: domain + " (or @)",
+        host: "@",
+        fqdn: domain,
         type: "TXT",
         value: "v=spf1 " + suggestedInclude + "~all",
         note: suggestedInclude
-          ? "Pre-filled for " + mxProvider + ". Add any other mail senders (CRM, newsletter, transactional) before ~all."
-          : "Add include: entries for every mail service that sends for " + domain + " (or use 'v=spf1 -all' if the domain never sends email)."
+          ? "Pre-filled for " + mxProvider + ". Add any other authorized mail senders (CRM, newsletter, transactional) before ~all. Use 'v=spf1 -all' instead if " + domain + " never sends email."
+          : "Add include: entries for every mail service that sends for " + domain + " before ~all (or publish 'v=spf1 -all' if the domain never sends email)."
       });
-    } else if (report.spf.records.length > 1) {
+    } else if (spf.records.length > 1) {
+      var seenTok = {};
+      var mergedParts = [];
+      spf.records.forEach(function (r) {
+        var inner = r.replace(/^v=spf1\s*/i, "").replace(/\s*[+\-~?]all\b.*$/i, "").trim();
+        inner.split(/\s+/).filter(Boolean).forEach(function (tok) {
+          var key = tok.toLowerCase();
+          if (!seenTok[key]) {
+            seenTok[key] = true;
+            mergedParts.push(tok);
+          }
+        });
+      });
       fixes.push({
+        category: "spf",
+        priority: "action",
+        badge: "Action Needed",
         title: "Merge multiple SPF records into one",
-        host: domain + " (or @)",
+        host: "@",
+        fqdn: domain,
         type: "TXT",
-        value: "v=spf1 " + report.spf.records.map(function (r) {
-          return r.replace(/^v=spf1\s*/i, "").replace(/\s*[+\-~?]all$/i, "").trim();
-        }).filter(Boolean).join(" ") + " ~all",
-        note: "Delete the duplicate SPF TXT records and publish a single merged record to eliminate RFC 7208 permerror."
+        value: "v=spf1 " + (mergedParts.length ? mergedParts.join(" ") + " " : "") + "~all",
+        note: "RFC 7208 forbids more than one SPF TXT record at the root domain (causes permerror). Replace the " + spf.records.length + " existing SPF records with this single deduplicated record."
       });
-    } else if (report.spf.parsed && (report.spf.parsed.allQualifier === "+" || report.spf.parsed.allQualifier === "?")) {
-      fixes.push({
-        title: "Tighten SPF 'all' qualifier",
-        host: domain + " (or @)",
-        type: "TXT",
-        value: report.spf.records[0].replace(/[+?]all\b/i, "~all"),
-        note: "Replaces " + report.spf.parsed.allQualifier + "all with ~all (softfail). Use -all once all legitimate senders are confirmed."
-      });
+    } else if (spf.parsed) {
+      var spfRec = spf.records[0];
+      var hasPtr = spf.parsed.mechanisms.some(function (m) { return m.type === "ptr"; });
+      var cleanedRec = hasPtr
+        ? spfRec.replace(/(?:^|\s)[+\-~?]?ptr(?::[^\s]+)?(?=\s|$)/ig, "").replace(/\s+/g, " ").trim()
+        : spfRec;
+
+      if (hasPtr) {
+        fixes.push({
+          category: "spf",
+          priority: "action",
+          badge: "Action Needed",
+          title: "Remove deprecated 'ptr' mechanism from SPF",
+          host: "@",
+          fqdn: domain,
+          type: "TXT",
+          value: cleanedRec,
+          note: "RFC 7208 §5.5 deprecates 'ptr' because it is slow and unreliable. Publish this cleaned record and add explicit ip4:/ip6: or include: entries if needed."
+        });
+      }
+
+      if (!spf.parsed.allQualifier && !spf.parsed.redirect) {
+        fixes.push({
+          category: "spf",
+          priority: "action",
+          badge: "Action Needed",
+          title: "Add an explicit '~all' terminator to SPF",
+          host: "@",
+          fqdn: domain,
+          type: "TXT",
+          value: cleanedRec + " ~all",
+          note: "Without an 'all' mechanism (or redirect=), receivers default to ?all (neutral). Adding ~all marks unauthorized senders as softfail; switch to -all once all senders are confirmed."
+        });
+      } else if (spf.parsed.allQualifier === "+" || spf.parsed.allQualifier === "?") {
+        fixes.push({
+          category: "spf",
+          priority: "action",
+          badge: "Action Needed",
+          title: "Tighten permissive SPF '" + spf.parsed.allQualifier + "all' qualifier",
+          host: "@",
+          fqdn: domain,
+          type: "TXT",
+          value: cleanedRec.replace(/[+?]all\b/i, "~all"),
+          note: "Replaces " + spf.parsed.allQualifier + "all with ~all (softfail) so unauthorized servers no longer pass SPF. Move to -all once DMARC reports confirm all legitimate senders pass."
+        });
+      } else if (spf.parsed.allQualifier === "~") {
+        fixes.push({
+          category: "spf",
+          priority: "optional",
+          badge: "Optional Hardening",
+          title: "Tighten SPF from ~all (softfail) to -all (hardfail)",
+          host: "@",
+          fqdn: domain,
+          type: "TXT",
+          value: cleanedRec.replace(/~all\b/i, "-all"),
+          note: "Optional hardening: ~all works well alongside DMARC enforcement, while -all tells receivers to reject unauthorized senders outright. Only switch after confirming every legitimate sender is listed."
+        });
+      }
+
+      if (spf.totalLookups > 10) {
+        var dupMap = {};
+        var dedupTokens = [];
+        var removedCount = 0;
+        cleanedRec.split(/\s+/).filter(Boolean).forEach(function (tok, i) {
+          var key = tok.toLowerCase();
+          if (i === 0 || !dupMap[key]) {
+            dupMap[key] = true;
+            dedupTokens.push(tok);
+          } else {
+            removedCount += 1;
+          }
+        });
+        fixes.push({
+          category: "spf",
+          priority: "action",
+          badge: "Action Needed",
+          title: "Reduce SPF DNS lookups to 10 or fewer (currently " + spf.totalLookups + "/10)",
+          host: "@",
+          fqdn: domain,
+          type: "TXT",
+          value: dedupTokens.join(" "),
+          note: (removedCount > 0
+            ? "Removed " + removedCount + " duplicate mechanism(s) above. "
+            : "") + "SPF allows at most 10 recursive DNS lookups (RFC 7208 §4.6.4); exceeding 10 causes a permerror. Remove unused include:/a/mx mechanisms from the record above or move marketing/transactional mail to a subdomain."
+        });
+      }
     }
 
-    if (!report.dmarc.found) {
+    // --- DMARC fixes ---
+    if (!dmarc.found) {
       fixes.push({
-        title: "Publish a starter DMARC record",
-        host: "_dmarc." + domain,
+        category: "dmarc",
+        priority: "action",
+        badge: "Step 1 · Monitor",
+        title: "Publish a starter DMARC record (p=none, monitor first)",
+        host: "_dmarc",
+        fqdn: "_dmarc." + domain,
+        type: "TXT",
+        value: "v=DMARC1; p=none; rua=mailto:dmarc@" + domain + "; adkim=r; aspf=r; pct=100",
+        note: "Start here for 2–4 weeks so legitimate mail is never disrupted while you collect daily XML aggregate reports at dmarc@" + domain + " (replace with a real mailbox or DMARC reporting address)."
+      });
+      fixes.push({
+        category: "dmarc",
+        priority: "next",
+        badge: "Step 2 · Enforce",
+        title: "Upgrade DMARC to p=quarantine once reports are clean",
+        host: "_dmarc",
+        fqdn: "_dmarc." + domain,
         type: "TXT",
         value: "v=DMARC1; p=quarantine; rua=mailto:dmarc@" + domain + "; adkim=r; aspf=r; pct=100",
-        note: "If you want to monitor first without affecting delivery, start with p=none for 2 weeks, review rua reports, then move to p=quarantine or p=reject."
+        note: "After your Step 1 reports confirm all legitimate senders pass SPF or DKIM alignment, replace the TXT value with p=quarantine to send unauthenticated mail to spam. Final Step 3: change p=quarantine to p=reject."
       });
-    } else if (report.dmarc.parsed && report.dmarc.parsed.policy === "none") {
-      var hasRua = report.dmarc.parsed.rua.length > 0;
-      var ruaPart = hasRua ? "rua=" + report.dmarc.parsed.rua.join(",") : "rua=mailto:dmarc@" + domain;
+    } else if (dmarc.records.length > 1) {
+      var primaryParsed = dmarc.parsed;
       fixes.push({
-        title: "Upgrade DMARC from p=none to enforcement",
-        host: "_dmarc." + domain,
+        category: "dmarc",
+        priority: "action",
+        badge: "Action Needed",
+        title: "Keep only a single DMARC TXT record",
+        host: "_dmarc",
+        fqdn: "_dmarc." + domain,
         type: "TXT",
-        value: "v=DMARC1; p=quarantine; " + ruaPart + "; pct=100",
-        note: "Once your aggregate reports confirm legitimate senders pass SPF/DKIM, move from p=none to p=quarantine (and eventually p=reject)."
+        value: primaryParsed
+          ? buildDmarcValue(primaryParsed, domain, { p: primaryParsed.policy || "none" })
+          : "v=DMARC1; p=none; rua=mailto:dmarc@" + domain + "; adkim=r; aspf=r; pct=100",
+        note: "Multiple DMARC TXT records at _dmarc." + domain + " are invalid per RFC 7489 and cause receivers to ignore DMARC. Delete the duplicates and keep this single record."
       });
-    } else if (report.dmarc.parsed && report.dmarc.parsed.rua.length === 0) {
-      fixes.push({
-        title: "Add DMARC aggregate reporting (rua)",
-        host: "_dmarc." + domain,
-        type: "TXT",
-        value: report.dmarc.records[0].replace(/;?\s*$/, "") + "; rua=mailto:dmarc@" + domain,
-        note: "Receive daily XML summaries of authentication pass/fail results."
-      });
+    } else if (dmarc.parsed) {
+      var dp = dmarc.parsed;
+      if (!dp.policy) {
+        fixes.push({
+          category: "dmarc",
+          priority: "action",
+          badge: "Action Needed",
+          title: "Fix invalid/missing DMARC policy (p=)",
+          host: "_dmarc",
+          fqdn: "_dmarc." + domain,
+          type: "TXT",
+          value: buildDmarcValue(dp, domain, { p: "none", pct: 100 }),
+          note: "Your existing DMARC record is missing a valid p= tag. Publish this corrected record (starting at p=none) so receivers evaluate DMARC and send reports."
+        });
+      } else if (dp.policy === "none") {
+        fixes.push({
+          category: "dmarc",
+          priority: "action",
+          badge: "Next Stage · Enforce",
+          title: "Upgrade DMARC from p=none to p=quarantine",
+          host: "_dmarc",
+          fqdn: "_dmarc." + domain,
+          type: "TXT",
+          value: buildDmarcValue(dp, domain, { p: "quarantine", pct: 100 }),
+          note: "Preserves your existing tags" + (dp.rua.length ? "" : " and adds aggregate reporting (rua=)") + ". Once 2–4 weeks of reports confirm legitimate senders pass SPF/DKIM alignment, publish p=quarantine (then move to p=reject)."
+        });
+      } else if (dp.policy === "quarantine") {
+        if (dp.rua.length === 0) {
+          fixes.push({
+            category: "dmarc",
+            priority: "action",
+            badge: "Action Needed",
+            title: "Add DMARC aggregate reporting (rua=)",
+            host: "_dmarc",
+            fqdn: "_dmarc." + domain,
+            type: "TXT",
+            value: buildDmarcValue(dp, domain, { rua: "mailto:dmarc@" + domain }),
+            note: "Adds daily XML aggregate reporting without changing your current p=quarantine policy. Replace dmarc@" + domain + " with a monitored address."
+          });
+        }
+        fixes.push({
+          category: "dmarc",
+          priority: "next",
+          badge: "Final Stage · Reject",
+          title: "Advance DMARC from p=quarantine to p=reject" + (dp.pct < 100 ? " at pct=100" : ""),
+          host: "_dmarc",
+          fqdn: "_dmarc." + domain,
+          type: "TXT",
+          value: buildDmarcValue(dp, domain, { p: "reject", pct: 100 }),
+          note: "Moves to full spoofing protection (p=reject, pct=100) so receivers block unauthenticated mail outright once your quarantine reports show zero legitimate failures."
+        });
+      } else if (dp.policy === "reject") {
+        if (dp.rua.length === 0 || dp.pct < 100) {
+          var rejectTitle = dp.rua.length === 0 && dp.pct < 100
+            ? "Add DMARC aggregate reporting (rua=) and raise pct=100"
+            : (dp.rua.length === 0 ? "Add DMARC aggregate reporting (rua=)" : "Raise DMARC pct from " + dp.pct + "% to 100%");
+          fixes.push({
+            category: "dmarc",
+            priority: "action",
+            badge: "Action Needed",
+            title: rejectTitle,
+            host: "_dmarc",
+            fqdn: "_dmarc." + domain,
+            type: "TXT",
+            value: buildDmarcValue(dp, domain, { pct: 100 }),
+            note: dp.rua.length === 0
+              ? "Keeps p=reject while adding rua= aggregate reports" + (dp.pct < 100 ? " and applying enforcement to 100% of failing mail" : "") + "."
+              : "Applies your existing p=reject policy to 100% of failing messages instead of " + dp.pct + "%."
+          });
+        }
+      }
     }
 
-    if (!report.transport.tlsRpt.found && report.transport.mx.found) {
+    if (transport.tlsRpt && !transport.tlsRpt.found && transport.mx && transport.mx.found) {
       fixes.push({
-        title: "Optional: Enable SMTP TLS Reporting (TLS-RPT)",
-        host: "_smtp._tls." + domain,
+        category: "transport",
+        priority: "optional",
+        badge: "Optional",
+        title: "Enable SMTP TLS Reporting (TLS-RPT)",
+        host: "_smtp._tls",
+        fqdn: "_smtp._tls." + domain,
         type: "TXT",
         value: "v=TLSRPTv1; rua=mailto:tls-reports@" + domain,
         note: "Receives JSON reports when sending servers hit TLS encryption failures delivering mail to your domain."
@@ -1031,7 +1251,7 @@
     if (report.fixes.length > 0) {
       lines.push("", "Recommended DNS Fixes:");
       report.fixes.forEach(function (f) {
-        lines.push("- " + f.title + " | Host: " + f.host + " | TXT: " + f.value);
+        lines.push("- " + f.title + " | Host: " + (f.fqdn || f.host) + " (or " + f.host + ") | TXT: " + f.value);
       });
     }
     lines.push("", "Generated by https://pandafederation.com/tools/email-security-checker/");
@@ -1197,6 +1417,9 @@
       html += '<div class="esc-actions">';
       html += '<button type="button" class="esc-btn-sec" id="btn-copy-report">Copy Report</button>';
       html += '<button type="button" class="esc-btn-sec" id="btn-dl-json">Download JSON</button>';
+      if (r.fixes.length > 0) {
+        html += '<a class="esc-btn-sec" href="#esc-dns-fixes">Jump to DNS Fixes (' + r.fixes.length + ')</a>';
+      }
       html += "</div></div></div>";
 
       html += '<div class="esc-grid">';
@@ -1271,17 +1494,36 @@
 
       // DNS Fix Generator
       if (r.fixes.length > 0) {
-        html += '<section class="esc-card esc-fixes">';
-        html += "<h3>Copy-Paste DNS Fix Generator</h3>";
-        html += '<p class="esc-muted">Ready-to-publish TXT records to improve <strong>' + esc(r.domain) + "</strong>'s email authentication:</p>";
+        var hasDmarcFix = r.fixes.some(function (f) { return f.category === "dmarc"; });
+        html += '<section class="esc-card esc-fixes" id="esc-dns-fixes">';
+        html += '<div class="esc-fix-section-head">';
+        html += '<div><h3>Copy-Paste DNS TXT Fix Records</h3>';
+        html += '<p class="esc-muted esc-sm">Suggested DNS TXT records for <strong>' + esc(r.domain) + "</strong>. Publish at your DNS provider (nothing has been changed automatically).</p></div>";
+        html += '<button type="button" class="esc-btn-sec" id="btn-copy-all-fixes">Copy All Fixes</button>';
+        html += "</div>";
+        html += '<div id="esc-copy-live" class="esc-sr-only" aria-live="polite"></div>';
         r.fixes.forEach(function (f, idx) {
+          var badgeStatus = f.priority === "action" ? "warn" : (f.priority === "next" ? "info" : "pass");
+          var hostDisplay = f.fqdn || f.host;
+          var hostShort = f.host && f.host !== hostDisplay ? f.host : "";
           html += '<div class="esc-fix-item">';
-          html += '<div class="esc-fix-head"><strong>' + esc(f.title) + '</strong> <button type="button" class="esc-btn-sm" data-copy-fix="' + idx + '">Copy TXT Value</button></div>';
-          html += '<div class="esc-muted esc-sm">Host: <code>' + esc(f.host) + "</code> · Type: <code>" + esc(f.type) + "</code></div>";
+          html += '<div class="esc-fix-head">';
+          html += '<div class="esc-fix-title">' + badgeHtml(badgeStatus, f.badge || "Suggested") + " <strong>" + esc(f.title) + "</strong></div>";
+          html += '<div class="esc-fix-btns">';
+          html += '<button type="button" class="esc-btn-sm" data-copy-host="' + idx + '">Copy Host</button>';
+          html += '<button type="button" class="esc-btn-sm esc-btn-sm-primary" data-copy-fix="' + idx + '">Copy TXT Value</button>';
+          html += "</div></div>";
+          html += '<div class="esc-fix-meta"><span>Host / Name: <code>' + esc(hostDisplay) + "</code>" + (hostShort ? ' <span class="esc-muted">(or <code>' + esc(hostShort) + '</code> in zone editor)</span>' : "") + "</span> · <span>Type: <code>" + esc(f.type) + "</code></span></div>";
           html += '<pre class="esc-code">' + esc(f.value) + "</pre>";
           html += '<p class="esc-muted esc-sm">' + esc(f.note) + "</p>";
           html += "</div>";
         });
+        if (hasDmarcFix) {
+          html += '<div class="esc-rollout-box">';
+          html += '<strong>Safe DMARC rollout order:</strong> ';
+          html += '<span><code>p=none</code> (2–4 weeks: monitor daily <code>rua</code> reports without blocking mail) → <code>p=quarantine</code> (send unauthenticated mail to spam once legitimate senders pass) → <code>p=reject</code> (block spoofed mail outright).</span>';
+          html += "</div>";
+        }
         html += "</section>";
       }
 
@@ -1311,15 +1553,62 @@
         });
       }
 
+      function copyWithFeedback(text, btn, defaultLabel, announceText) {
+        var liveEl = document.getElementById("esc-copy-live");
+        function onSuccess() {
+          btn.textContent = "Copied!";
+          if (liveEl) liveEl.textContent = announceText || "Copied to clipboard.";
+          setTimeout(function () { btn.textContent = defaultLabel; }, 1800);
+        }
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(onSuccess).catch(function () {
+            fallbackCopy(text, onSuccess);
+          });
+        } else {
+          fallbackCopy(text, onSuccess);
+        }
+      }
+
+      function fallbackCopy(text, cb) {
+        try {
+          var ta = document.createElement("textarea");
+          ta.value = text;
+          ta.setAttribute("readonly", "");
+          ta.style.position = "fixed";
+          ta.style.opacity = "0";
+          document.body.appendChild(ta);
+          ta.select();
+          document.execCommand("copy");
+          document.body.removeChild(ta);
+          cb();
+        } catch (_) {}
+      }
+
+      var copyAllBtn = document.getElementById("btn-copy-all-fixes");
+      if (copyAllBtn) {
+        copyAllBtn.addEventListener("click", function () {
+          var allText = lastReport.fixes.map(function (f) {
+            return "# " + f.title + "\nHost: " + (f.fqdn || f.host) + " (or " + f.host + ")\nType: " + f.type + "\nValue: " + f.value;
+          }).join("\n\n");
+          copyWithFeedback(allText, copyAllBtn, "Copy All Fixes", "Copied all DNS fix records.");
+        });
+      }
+
+      resultsEl.querySelectorAll("[data-copy-host]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var idx = Number(btn.getAttribute("data-copy-host"));
+          var fix = lastReport.fixes[idx];
+          if (!fix) return;
+          copyWithFeedback(fix.fqdn || fix.host, btn, "Copy Host", "Copied DNS host " + (fix.fqdn || fix.host));
+        });
+      });
+
       resultsEl.querySelectorAll("[data-copy-fix]").forEach(function (btn) {
         btn.addEventListener("click", function () {
           var idx = Number(btn.getAttribute("data-copy-fix"));
           var fix = lastReport.fixes[idx];
           if (!fix) return;
-          navigator.clipboard.writeText(fix.value).then(function () {
-            btn.textContent = "Copied!";
-            setTimeout(function () { btn.textContent = "Copy TXT Value"; }, 1800);
-          });
+          copyWithFeedback(fix.value, btn, "Copy TXT Value", "Copied DNS TXT value for " + fix.title);
         });
       });
     }
