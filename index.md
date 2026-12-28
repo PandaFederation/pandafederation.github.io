@@ -75,7 +75,7 @@ Free tool · Official FederalRegister.gov
 
 ### Federal Register Rules & Comment Deadlines Tracker
 
-Search 1,551 official Federal Register documents for upcoming final rules, proposed rules, presidential documents, and public comment deadlines. Export CSV, JSON, or calendar dates.
+Search 1,540 official Federal Register documents for upcoming final rules, proposed rules, presidential documents, and public comment deadlines. Export CSV, JSON, or calendar dates.
 [Open Federal Register tracker](tools/federal-register/) [Bulk Apify Actor](https://apify.com/pandadad0214/federal-register-monitor)
 
 Free tool · Live scholarly metadata
