@@ -544,6 +544,35 @@ async function requestInner(host, url, signal, format) {
     return best;
   }
 
+
+  // Strict token-level title check (same rules as remote MCP check_citation v0.2.2).
+  const STRICT_STOP = new Set(['a','an','the','of','in','on','for','to','and','or','with','by','from','at','as','is','are','via']);
+  function strictTokens(s) { const n = norm(s || ''); return n ? n.split(' ') : []; }
+  function sameSeqJs(a, b) { return a.length === b.length && a.every((t, i) => t === b[i]); }
+  function interiorStop(toks) {
+    const idx = toks.map((t, i) => STRICT_STOP.has(t) ? -1 : i).filter(i => i >= 0);
+    if (!idx.length) return [];
+    return toks.slice(idx[0] + 1, idx[idx.length - 1]).filter(t => STRICT_STOP.has(t));
+  }
+  function mainBeforeSubtitle(raw) {
+    let t = decode(raw || '').replace(/^(?:\[?(?:retracted(?: article)?|withdrawn(?: article)?)\]?\s*[:.\-–—]\s*)+/i, '').trim();
+    const m = t.match(/^(.{3,}?)\s*(?::\s+|\s+[-–—]\s+|[–—]\s+)(\S.*)$/);
+    return m ? m[1].trim() : null;
+  }
+  function strictTitleMatch(supplied, official) {
+    const a = strictTokens(supplied), b = strictTokens(official);
+    if (!a.length || !b.length) return false;
+    if (sameSeqJs(a, b)) return true;
+    const ca = a.filter(t => !STRICT_STOP.has(t)), cb = b.filter(t => !STRICT_STOP.has(t));
+    const main = mainBeforeSubtitle(official);
+    if (main) {
+      const cm = strictTokens(main).filter(t => !STRICT_STOP.has(t));
+      if (cm.length && sameSeqJs(cm, ca)) return true;
+    }
+    return ca.length > 0 && sameSeqJs(ca, cb) && sameSeqJs(interiorStop(a), interiorStop(b));
+  }
+  function exactTitleMatch(q, c) { const a = strictTokens(q), b = strictTokens(c); return a.length > 0 && sameSeqJs(a, b); }
+
   function authorFamily(a) { return a.family || a.name || a.given || ''; }
 
   function compare(p, rec) {
@@ -580,6 +609,26 @@ async function requestInner(host, url, signal, format) {
           rank = Math.max(rank, 0.72);
         }
       }
+    }
+
+    // Token-level guard: when the user supplied a title (structured citation title, or a DOI/PMID
+    // followed by descriptive text), added, substituted or reordered content words are a mismatch
+    // even if character similarity is high.
+    let strictChecked = false;
+    let strictOk = true;
+    if (!p.identifierOnly && st.citation && st.title) {
+      strictChecked = true;
+      strictOk = [rec.title, rec.mainTitle].filter(Boolean).some(v => strictTitleMatch(st.title, v));
+    } else if (!p.identifierOnly && !st.citation && (p.doi || p.pmid) && p.rest && tokens(p.rest).length <= 40) {
+      strictChecked = true;
+      strictOk = [rec.title, rec.mainTitle].filter(Boolean).some(v => strictTitleMatch(p.rest, v));
+    }
+    if (strictChecked && !strictOk) {
+      titleScore = Math.min(titleScore, 0.6);
+      rank = Math.min(rank, 0.6);
+    } else if (strictChecked && strictOk && titleScore < 0.88) {
+      titleScore = Math.max(titleScore, 0.97);
+      rank = Math.max(rank, 0.97);
     }
 
     if (titleScore < 0.88) {
@@ -678,7 +727,20 @@ async function requestInner(host, url, signal, format) {
       seen.add(key);
       ranked.push({ rec: c, cmp: compare(p, c) });
     }
-    ranked.sort((a, b) => b.cmp.score - a.cmp.score);
+    // An exact normalized title (same words, same order) always ranks ahead of look-alikes;
+    // popularity or other bonuses never beat a closer title.
+    const q = norm(p.rest || '');
+    ranked.sort((a, b) => {
+      const ax = q && [a.rec.title, a.rec.mainTitle].some(t => t && norm(t) === q) ? 1 : 0;
+      const bx = q && [b.rec.title, b.rec.mainTitle].some(t => t && norm(t) === q) ? 1 : 0;
+      if (ax !== bx) return bx - ax;
+      if (Math.abs(b.cmp.titleScore - a.cmp.titleScore) > 0.0001 && (ax === bx)) {
+        // keep score ordering, but a clearly closer title wins over bonuses
+        if (b.cmp.titleScore - a.cmp.titleScore >= 0.05) return 1;
+        if (a.cmp.titleScore - b.cmp.titleScore >= 0.05) return -1;
+      }
+      return b.cmp.score - a.cmp.score;
+    });
     return ranked;
   }
 

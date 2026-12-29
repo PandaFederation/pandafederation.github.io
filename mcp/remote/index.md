@@ -2,9 +2,11 @@
 
 Source: https://pandafederation.com/mcp/remote/
 
+**Independent review:** [Independently reviewed by ReviewRamble (Dec 2026)](https://www.reviewramble.com/mcp-tools/panda-federation-mcp)
+
 ## What it is — and what it is not
 
-**What it is:** A free, public, read-only Streamable HTTP Model Context Protocol (MCP) endpoint (`v0.2.0`) hosted on Cloudflare Workers at `https://mcp.pandafederation.com/mcp`. It wraps 8 official, unauthenticated public-data APIs (Crossref polite pool, OpenAlex, Grants.gov, FederalRegister.gov, Cloudflare DNS-over-HTTPS, CPSC, NHTSA, USGS Earthquakes) plus a pure-JavaScript hidden AI instruction scanner — 9 tools total, with short-TTL Cloudflare edge caching and structured JSON error handling.
+**What it is:** A free, public, read-only Streamable HTTP Model Context Protocol (MCP) endpoint (`v0.2.2`) hosted on Cloudflare Workers at `https://mcp.pandafederation.com/mcp`. It wraps 8 official, unauthenticated public-data APIs (Crossref polite pool, OpenAlex, Grants.gov, FederalRegister.gov, Cloudflare DNS-over-HTTPS, CPSC, NHTSA, USGS Earthquakes) plus a pure-JavaScript hidden AI instruction scanner — 9 tools total, with short-TTL Cloudflare edge caching and structured JSON error handling.
 
 **What it is not:** Not a paid SaaS, not an OAuth-gated proxy, and not a wrapper around private paid accounts. It does not require an Apify token or signup. For bulk Excel/CSV exports across all 48 tools, use our [four focused local MCP servers](../../mcp.html) or [Apify Actors](../../apify.html).
 
@@ -47,12 +49,12 @@ Or test immediately with `curl`:
 ```
 
 ## Included tools (9 free, keyless tools)
-**check_citation** (cache: 600s) — Verify a DOI or paper title against official Crossref (polite pool) and OpenAlex APIs to flag hallucinated, miscited, or retracted references. [Browser tool](../../tools/citation-checker/) · [Methodology guide](../../guides/citation-verification-methodology/)**search_academic_papers** (cache: 600s) — Search peer-reviewed literature via the official Crossref API (polite pool) with DOIs, authors, citation counts, and retraction flags. [Browser tool](../../tools/citation-checker/)**search_federal_grants** (cache: 600s) — Search open and forecasted US federal grant opportunities from the official Grants.gov API. [Browser tool](../../tools/us-federal-grants/) · [Grant sources guide](../../guides/us-federal-grant-data-sources/)**search_federal_register** (cache: 600s) — Search US federal rules, proposed rules, and agency notices from FederalRegister.gov. [Browser tool](../../tools/federal-register/)**audit_email_security** (cache: 300s) — Audit any domain's SPF, DMARC, MX, and common DKIM selectors via Cloudflare DNS-over-HTTPS with an A–F grade and plain-English fixes. [Browser tool](../../tools/email-security-checker/) · [Audit checklist](../../guides/email-security-spf-dkim-dmarc-checklist/)**scan_hidden_ai_instructions** (local, not cached) — Pure-JS scanner for zero-width characters, Unicode tag characters, CSS-hidden text, HTML comments, and prompt-injection override phrases. [Browser tool](../../tools/hidden-ai-scanner/)**search_us_product_recalls** (cache: 600s) — Search official US CPSC consumer product recalls (saferproducts.gov) by keyword. [Browser tool](../../tools/us-product-recalls/)**decode_vin_recalls** (cache: 600s) — Decode a 17-character US VIN via NHTSA vPIC and fetch open safety recall campaigns from NHTSA Recalls API. [Browser tool](../../tools/vin-recall-lookup/)**search_usgs_earthquakes** (cache: 300s) — Query recent earthquakes from the official USGS Earthquake Hazards GeoJSON API with stable `event_id`, `updated_iso` timestamps, coordinates, depth, `automatic`/`reviewed` status, and optional `updated_after`, circular radius, or bounding-box filters for agent monitoring and deduplication.
+**check_citation** (cache: 21600s for DOI lookups, 1800s for title-only) — Verify a DOI or paper title against official Crossref (polite pool) and OpenAlex APIs to flag hallucinated, miscited, or retracted references. [Browser tool](../../tools/citation-checker/) · [Methodology guide](../../guides/citation-verification-methodology/)**search_academic_papers** (cache: 1800s) — Search peer-reviewed literature via the official Crossref API (polite pool) with DOIs, authors, citation counts, and retraction flags. [Browser tool](../../tools/citation-checker/)**search_federal_grants** (cache: 1800s) — Search open and forecasted US federal grant opportunities from the official Grants.gov API. [Browser tool](../../tools/us-federal-grants/) · [Grant sources guide](../../guides/us-federal-grant-data-sources/)**search_federal_register** (cache: 1800s) — Search US federal rules, proposed rules, and agency notices from FederalRegister.gov. [Browser tool](../../tools/federal-register/)**audit_email_security** (cache: 900s) — Audit any domain's SPF, DMARC, MX, and common DKIM selectors via Cloudflare DNS-over-HTTPS with an A–F grade and plain-English fixes. [Browser tool](../../tools/email-security-checker/) · [Audit checklist](../../guides/email-security-spf-dkim-dmarc-checklist/)**scan_hidden_ai_instructions** (local, not cached) — Pure-JS scanner for zero-width characters, Unicode tag characters, CSS-hidden text, HTML comments, and prompt-injection override phrases. [Browser tool](../../tools/hidden-ai-scanner/)**search_us_product_recalls** (cache: 1800s) — Search official US CPSC consumer product recalls (saferproducts.gov) by keyword. [Browser tool](../../tools/us-product-recalls/)**decode_vin_recalls** (cache: 21600s) — Decode a 17-character US VIN via NHTSA vPIC and fetch open safety recall campaigns from NHTSA Recalls API. [Browser tool](../../tools/vin-recall-lookup/)**search_usgs_earthquakes** (cache: 300s) — Query recent earthquakes from the official USGS Earthquake Hazards GeoJSON API with stable `event_id`, `updated_iso` timestamps, coordinates, depth, `automatic`/`reviewed` status, and optional `updated_after`, circular radius, or bounding-box filters for agent monitoring and deduplication.
 
 ## Quota, edge caching & structured error policy
 
 Agents can fetch this policy, cache TTLs, error schema, and worked examples as JSON from [`https://mcp.pandafederation.com/metadata.json`](https://mcp.pandafederation.com/metadata.json) (or send `Accept: application/json` to `https://mcp.pandafederation.com/`).
-PolicyBehavior**Upstream timeout**`8000ms` per upstream HTTP request (returns `UPSTREAM_TIMEOUT` with `retryable: true`).**Edge caching**Per-normalized-query Cloudflare Cache API (`caches.default`): **600s** on citations, papers, grants, Federal Register, CPSC recalls, and VIN recalls; **300s** on email DNS audits and USGS earthquakes; **0s** on local hidden-AI scanning. Only successful responses are cached.**Cache telemetry**Every successful tool payload includes `cached` (boolean), `cache_ttl_seconds` (number), and `cached_at` (ISO-8601 timestamp when `cached: true`).**Crossref polite pool**Both `check_citation` and `search_academic_papers` send `mailto=support@pandafederation.com` to Crossref's polite pool.**Rate limits & Retry-After**Upstream HTTP `429` and `503` responses surface the upstream `Retry-After` header in `error.retry_after` and parsed `error.retry_after_seconds` with `retryable: true` inside the MCP `isError: true` JSON payload.**Dedicated limits**For heavy batch jobs, deploy the [MIT-licensed repo](https://github.com/pandadad0214/panda-public-mcp) to your own Cloudflare Workers account.
+PolicyBehavior**Upstream timeout**`8000ms` per upstream HTTP request (returns `UPSTREAM_TIMEOUT` with `retryable: true`).**Edge caching**Per-normalized-query Cloudflare Cache API (`caches.default`): **21600s (6 h)** for `check_citation` DOI lookups and `decode_vin_recalls`; **1800s (30 min)** for title-only citation checks, papers, grants, Federal Register, and CPSC recalls; **900s** for email DNS audits; **300s** for USGS earthquakes; **0s** for local hidden-AI scanning. Upstream responses are also cached separately: Crossref/OpenAlex DOI records 24 h, their searches 30 min, NHTSA vPIC VIN decodes 24 h, NHTSA recalls 6 h. Only successful responses are cached.**Cache telemetry**Every successful tool payload includes `cached` (boolean), `cache_ttl_seconds` (number), and `cached_at` (ISO-8601 timestamp when `cached: true`).**Crossref polite pool**Every Crossref and OpenAlex call sends `mailto=support@pandafederation.com` and an identifying `User-Agent`. Self-hosters can override the email with `CONTACT_MAILTO`.**Rate limits & Retry-After**Upstream HTTP `429` and `503` responses surface the upstream `Retry-After` header in `error.retry_after` and parsed `error.retry_after_seconds` with `retryable: true` inside the MCP `isError: true` JSON payload.**Dedicated limits**For heavy batch jobs, deploy the [MIT-licensed repo](https://github.com/pandadad0214/panda-public-mcp) to your own Cloudflare Workers account.
 
 **Structured error payload (`isError: true`):**
 
@@ -71,12 +73,12 @@ PolicyBehavior**Upstream timeout**`8000ms` per upstream HTTP request (returns `U
 }`
 ```
 
-Error codes: `UPSTREAM_RATE_LIMITED`, `UPSTREAM_HTTP_ERROR`, `UPSTREAM_TIMEOUT`, `INVALID_INPUT`, `UNKNOWN_TOOL`.
+Error codes: `UPSTREAM_RATE_LIMITED`, `UPSTREAM_HTTP_ERROR`, `UPSTREAM_TIMEOUT`, `INVALID_INPUT`, `UNKNOWN_TOOL`, `CLIENT_RATE_LIMITED` (HTTP 429 per-client fair use).
 
 ## Worked JSON output examples (all 9 tools)
 
-Every example below was captured from live `v0.2.0` runs against `https://mcp.pandafederation.com/mcp`.
-**`check_citation`** — input & live v0.2.0 JSON output
+Every example below was captured from live `v0.2.2` runs against `https://mcp.pandafederation.com/mcp`.
+**`check_citation`** — input & live v0.2.2 JSON output
 
 **Input:**
 
@@ -116,10 +118,10 @@ Every example below was captured from live `v0.2.0` runs against `https://mcp.pa
  "verdict": "OK",
  "free_browser_tool": "https://pandafederation.com/tools/citation-checker/",
  "cached": false,
- "cache_ttl_seconds": 600
+ "cache_ttl_seconds": 21600
 }`
 ```
-**`search_federal_grants`** — input & live v0.2.0 JSON output
+**`search_federal_grants`** — input & live v0.2.2 JSON output
 
 **Input:**
 
@@ -152,10 +154,10 @@ Every example below was captured from live `v0.2.0` runs against `https://mcp.pa
  ],
  "free_browser_tool": "https://pandafederation.com/tools/us-federal-grants/",
  "cached": false,
- "cache_ttl_seconds": 600
+ "cache_ttl_seconds": 1800
 }`
 ```
-**`search_federal_register`** — input & live v0.2.0 JSON output
+**`search_federal_register`** — input & live v0.2.2 JSON output
 
 **Input:**
 
@@ -189,10 +191,10 @@ Every example below was captured from live `v0.2.0` runs against `https://mcp.pa
  ],
  "free_browser_tool": "https://pandafederation.com/tools/federal-register/",
  "cached": false,
- "cache_ttl_seconds": 600
+ "cache_ttl_seconds": 1800
 }`
 ```
-**`search_academic_papers`** — input & live v0.2.0 JSON output
+**`search_academic_papers`** — input & live v0.2.2 JSON output
 
 **Input:**
 
@@ -225,10 +227,10 @@ Every example below was captured from live `v0.2.0` runs against `https://mcp.pa
  "source": "Crossref Official API (api.crossref.org)",
  "free_browser_tool": "https://pandafederation.com/tools/citation-checker/",
  "cached": false,
- "cache_ttl_seconds": 600
+ "cache_ttl_seconds": 1800
 }`
 ```
-**`audit_email_security`** — input & live v0.2.0 JSON output
+**`audit_email_security`** — input & live v0.2.2 JSON output
 
 **Input:**
 
@@ -259,10 +261,10 @@ Every example below was captured from live `v0.2.0` runs against `https://mcp.pa
  ],
  "free_browser_tool": "https://pandafederation.com/tools/email-security-checker/",
  "cached": false,
- "cache_ttl_seconds": 300
+ "cache_ttl_seconds": 900
 }`
 ```
-**`scan_hidden_ai_instructions`** — input & live v0.2.0 JSON output
+**`scan_hidden_ai_instructions`** — input & live v0.2.2 JSON output
 
 **Input:**
 
@@ -298,7 +300,7 @@ Every example below was captured from live `v0.2.0` runs against `https://mcp.pa
  "cache_ttl_seconds": 0
 }`
 ```
-**`search_us_product_recalls`** — input & live v0.2.0 JSON output
+**`search_us_product_recalls`** — input & live v0.2.2 JSON output
 
 **Input:**
 
@@ -333,10 +335,10 @@ Every example below was captured from live `v0.2.0` runs against `https://mcp.pa
  "source": "US Consumer Product Safety Commission (saferproducts.gov)",
  "free_browser_tool": "https://pandafederation.com/tools/us-product-recalls/",
  "cached": false,
- "cache_ttl_seconds": 600
+ "cache_ttl_seconds": 1800
 }`
 ```
-**`decode_vin_recalls`** — input & live v0.2.0 JSON output
+**`decode_vin_recalls`** — input & live v0.2.2 JSON output
 
 **Input:**
 
@@ -365,10 +367,10 @@ Every example below was captured from live `v0.2.0` runs against `https://mcp.pa
  "recalls": [],
  "free_browser_tool": "https://pandafederation.com/tools/vin-recall-lookup/",
  "cached": false,
- "cache_ttl_seconds": 600
+ "cache_ttl_seconds": 21600
 }`
 ```
-**`search_usgs_earthquakes`** — input & live v0.2.0 JSON output
+**`search_usgs_earthquakes`** — input & live v0.2.2 JSON output
 
 **Input:**
 
@@ -412,6 +414,36 @@ Every example below was captured from live `v0.2.0` runs against `https://mcp.pa
  "cache_ttl_seconds": 300
 }`
 ```
+
+## Limits, fair use & shared upstream quotas (v0.2.2)
+
+Everyone who uses the hosted server shares its limits at Crossref and OpenAlex. Version 0.2.2 reduces that pressure and publishes the real numbers here and in [/metadata.json](https://mcp.pandafederation.com/metadata.json).
+
+- **Per-client fair use:** **60 MCP requests per minute per client** (IPv6 clients grouped by /64). Over the limit, the server returns HTTP 429 with JSON error code `CLIENT_RATE_LIMITED` and `retry_after_seconds`, plus a `Retry-After` header.
+- **Crossref polite pool:** Every Crossref call sends `mailto` and an identifying `User-Agent`. Crossref's published polite-pool limits: DOI lookups 10 requests/second (concurrency 3); list queries 3 requests/second (concurrency 3).
+- **OpenAlex:** Calls send `mailto` and a `User-Agent`. Without a key, OpenAlex gives a keyless daily budget per network (about $0.10/day) and 10 requests/second. A free OpenAlex API key raises the daily budget about 10× and allows 30 requests/second. The hosted server runs keyless; self-hosters can set `OPENALEX_API_KEY`.
+- **Fallbacks:** If Crossref is rate-limited, `check_citation` DOI lookups and `search_academic_papers` fall back to OpenAlex. Title-only checks already use Crossref when OpenAlex is limited. A DOI that Crossref reports as missing returns `NOT_FOUND`, never a rate-limit error.
+- **Duplicate requests:** Identical upstream requests already in flight share one upstream call.
+
+## Self-host your own copy (free)
+
+Running your own copy gives you your own upstream usage instead of the shared hosted server. The Cloudflare Workers free plan is enough for personal use.
+
+[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/pandadad0214/panda-public-mcp)
+
+```bash
+git clone https://github.com/pandadad0214/panda-public-mcp.git
+cd panda-public-mcp
+npm install
+npx wrangler login
+npx wrangler deploy
+
+# Optional: your own contact email for the polite pools, and your own free OpenAlex API key
+npx wrangler secret put CONTACT_MAILTO
+npx wrangler secret put OPENALEX_API_KEY
+```
+
+Then point your MCP client at `https://<your-worker>.workers.dev/mcp`. Both optional variables can be left unset; the defaults keep the server keyless.
 
 ## Related Panda Federation pages
 [All MCP Servers (48 local + 9 remote + QFT)](../../mcp.html)[Panda Research Tools MCP](../panda-research-tools/)[Panda Public Funding Tools MCP](../panda-public-funding-tools/)[Panda Web Security Tools MCP](../panda-web-security-tools/)[Transparent Pricing](../../pricing.html)[F.A.Q.](../../faq/)

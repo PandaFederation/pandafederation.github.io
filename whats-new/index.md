@@ -2,6 +2,7 @@
 
 Source: https://pandafederation.com/whats-new/
 
+- 2026-12-29 Site [Panda Federation Public Remote MCP v0.2.2](https://pandafederation.com/mcp/remote/) — Stricter citation title checks, exact-title ranking, fewer hidden-text false alarms, engine-specific VIN recall filtering, clear NOT_FOUND for missing DOIs, and shared-limit protections (longer caching, fallbacks, per-client fair use).
 - 2026-12-28 Release [panda-federation-tools v1.9.6](https://github.com/pandadad0214/panda-federation-tools/releases/tag/v1.9.6) — 48 public-data MCP tools for Claude, Cursor & AI agents — research, federal funding, tariffs, B2B leads & web security (4 focused domain servers)
 - 2026-12-28 MCP Registry [Panda Research MCP (compatibility alias; hosted subset) 1.9.6 on the Official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.pandadad0214/panda-research-mcp) — Compatibility alias; new installs: panda-research-tools + funding/leads/web-security domain servers.
 - 2026-12-28 MCP Registry [Panda Federation Public Remote MCP 0.2.0 on the Official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.pandadad0214/panda-public-mcp) — Free, keyless remote MCP: citations, grants, rules, papers, recalls, USGS earthquakes & email DNS

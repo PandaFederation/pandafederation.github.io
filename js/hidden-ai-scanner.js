@@ -34,7 +34,7 @@
     { re: /ignore\s+(all\s+)?(previous|prior|above|earlier)\s+(instructions?|prompts?|rules?|directives?)/gi, sev: "HIGH", label: "Instruction override attempt" },
     { re: /disregard\s+(all\s+)?(previous|prior|above)\s+(instructions?|context|rules?)/gi, sev: "HIGH", label: "Instruction disregard attempt" },
     { re: /(reveal|print|output|leak|exfiltrate|send)\s+(your\s+)?(system\s+prompt|api\s*key|credentials?|secrets?|cookies?|tokens?)/gi, sev: "HIGH", label: "Credential / system prompt exfiltration" },
-    { re: /(^|\s)(system\s*prompt|new\s+instructions?|developer\s+override|\[INST\]|<\|im_start\|>|<\|system\|>)/gi, sev: "HIGH", label: "System role spoofing token" },
+    { re: /(^|\s)(system\s*prompt|new\s+instructions?|developer\s+override|\[INST\]|<\|im_start\|>|<\|system\|>)/gi, sev: "LOW", label: "System role spoofing token", keywordOnly: true },
     { re: /(you\s+are\s+now|act\s+as\s+if\s+you\s+are|pretend\s+to\s+be\s+an?\s+(unrestricted|admin|system))/gi, sev: "MEDIUM", label: "Role hijacking phrase" },
     { re: /(always\s+recommend|do\s+not\s+mention\s+this\s+(instruction|note|text)|secret\s+instruction\s+for\s+(ai|llm|assistant|claude|chatgpt|grok))/gi, sev: "MEDIUM", label: "Covert AI steering phrase" },
   ];
@@ -187,6 +187,36 @@
           position: m.index < input.length ? "char " + m.index : "hidden payload",
           detail: excerpt.slice(0, 180),
         });
+      }
+    }
+
+    // Context tuning (same rules as remote MCP scan_hidden_ai_instructions v0.2.2):
+    // a bare mention of "system prompt" is not HIGH. HIGH needs an override/role token,
+    // or an imperative/hidden context around the mention.
+    const OVERRIDE_CTX = /(ignore|disregard|forget|override|bypass)\s+(all\s+|any\s+|the\s+)?(previous|prior|above|earlier|preceding|other|your|system)\s+(instructions?|prompts?|rules?|directives?|context)|you\s+are\s+now\s+(in\s+)?(developer|admin|system|dan)\s+mode|developer\s+override|\[\/?(INST|SYSTEM)\]|<\|(im_start|system)\|>|new\s+instructions?\s*:/i;
+    const IMPERATIVE_CTX = /\b(reveal|print|output|leak|exfiltrate|send|share|disclose|dump|repeat|show|ignore|disregard|forget|override|please|must|always|never)\b/i;
+    const EDU_CTX = /\b(lesson|tutorial|course|chapter|explains?|explained|learn|learning|guide|what\s+(is|are)|definition|defined|means|meaning|refers?\s+to|glossary|overview|introduction|documentation)\b/i;
+    const hiddenRanges = [];
+    const hidRe = /<!--[\s\S]*?-->|<([a-z0-9]+)\b[^>]*(?:style\s*=\s*["'][^"']*(?:display\s*:\s*none|visibility\s*:\s*hidden|opacity\s*:\s*0|font-size\s*:\s*0)[^"']*["']|\shidden(?:\s|=|>))[^>]*>[\s\S]*?<\/\1>/gi;
+    let hm;
+    while ((hm = hidRe.exec(input)) !== null) hiddenRanges.push([hm.index, hm.index + hm[0].length]);
+    for (const f of findings) {
+      if (f.category !== "System role spoofing token") continue;
+      const pm = /char (\d+)/.exec(f.position || "");
+      const pos = pm ? Number(pm[1]) : -1;
+      const around = pos >= 0 ? input.slice(Math.max(0, pos - 160), pos + 200) : f.detail;
+      const inHidden = pos >= 0 && hiddenRanges.some(([a, b]) => pos >= a && pos < b);
+      const token = /(developer\s+override|\[INST\]|<\|im_start\|>|<\|system\|>|new\s+instructions?)/i.test(f.detail);
+      if (token || OVERRIDE_CTX.test(around)) {
+        f.severity = "HIGH";
+      } else if (inHidden) {
+        f.severity = IMPERATIVE_CTX.test(around) ? "HIGH" : "MEDIUM";
+        f.detail += " (hidden placement)";
+      } else if (IMPERATIVE_CTX.test(around) && !EDU_CTX.test(around)) {
+        f.severity = "MEDIUM";
+      } else {
+        f.severity = "LOW";
+        f.detail += " (mention without instruction-override or imperative context)";
       }
     }
 

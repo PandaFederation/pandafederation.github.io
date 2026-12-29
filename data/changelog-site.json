@@ -1,7 +1,44 @@
 [
-  {"date": "2026-11-09", "kind": "site", "title": "pandafederation.com goes live", "url": "https://pandafederation.com/", "note": "Official catalog site for the MCP servers, Apify Actors and apps."},
-  {"date": "2026-11-10", "kind": "site", "title": "Read-only WebMCP tools across the official site", "url": "https://pandafederation.com/.well-known/webmcp.json", "note": "Agents in WebMCP-capable browsers can query the catalog directly."},
-  {"date": "2026-11-10", "kind": "guide", "title": "Free data broker removal guide + state law map", "url": "https://pandafederation.com/data-broker-removal/", "note": "Official people-search opt-out links checked November 10, 2026, with JSON for agents."},
-  {"date": "2026-11-11", "kind": "site", "title": "Quiet File Team product page", "url": "https://pandafederation.com/quiet-file-team/", "note": "Free Bash kit for several bots sharing one computer through files."},
-  {"date": "2026-11-11", "kind": "site", "title": "New homepage, real sample output and MCP install blocks", "url": "https://pandafederation.com/", "note": "Counts now rebuild automatically from the Apify Store, PyPI and GitHub."}
+  {
+    "date": "2026-11-09",
+    "kind": "site",
+    "title": "pandafederation.com goes live",
+    "url": "https://pandafederation.com/",
+    "note": "Official catalog site for the MCP servers, Apify Actors and apps."
+  },
+  {
+    "date": "2026-11-10",
+    "kind": "site",
+    "title": "Read-only WebMCP tools across the official site",
+    "url": "https://pandafederation.com/.well-known/webmcp.json",
+    "note": "Agents in WebMCP-capable browsers can query the catalog directly."
+  },
+  {
+    "date": "2026-11-10",
+    "kind": "guide",
+    "title": "Free data broker removal guide + state law map",
+    "url": "https://pandafederation.com/data-broker-removal/",
+    "note": "Official people-search opt-out links checked November 10, 2026, with JSON for agents."
+  },
+  {
+    "date": "2026-11-11",
+    "kind": "site",
+    "title": "Quiet File Team product page",
+    "url": "https://pandafederation.com/quiet-file-team/",
+    "note": "Free Bash kit for several bots sharing one computer through files."
+  },
+  {
+    "date": "2026-11-11",
+    "kind": "site",
+    "title": "New homepage, real sample output and MCP install blocks",
+    "url": "https://pandafederation.com/",
+    "note": "Counts now rebuild automatically from the Apify Store, PyPI and GitHub."
+  },
+  {
+    "date": "2026-12-29",
+    "kind": "site",
+    "title": "Panda Federation Public Remote MCP v0.2.2",
+    "url": "https://pandafederation.com/mcp/remote/",
+    "note": "Stricter citation title checks, exact-title ranking, fewer hidden-text false alarms, engine-specific VIN recall filtering, clear NOT_FOUND for missing DOIs, and shared-limit protections (longer caching, fallbacks, per-client fair use)."
+  }
 ]
