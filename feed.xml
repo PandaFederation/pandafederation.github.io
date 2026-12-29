@@ -5,8 +5,15 @@
   <link href="https://pandafederation.com/feed.xml" rel="self"/>
   <link href="https://pandafederation.com/whats-new/"/>
   <id>https://pandafederation.com/whats-new/</id>
-  <updated>2026-12-28T08:53:06Z</updated>
+  <updated>2026-12-29T19:00:00Z</updated>
   <author><name>Panda Federation</name><uri>https://pandafederation.com/</uri></author>
+  <entry>
+    <title>Panda Federation Public Remote MCP v0.2.2</title>
+    <link href="https://pandafederation.com/mcp/remote/"/>
+    <id>tag:pandafederation.com,2026:d88e8e8a8ce19c1f807785ed4985ea61eb3c08ba</id>
+    <updated>2026-12-29T19:00:00Z</updated>
+    <summary>Stricter citation title checks, exact-title ranking, fewer hidden-text false alarms, engine-specific VIN recall filtering, clear NOT_FOUND for missing DOIs, and shared-limit protections (longer caching, fallbacks, per-client fair use).</summary>
+  </entry>
   <entry>
     <title>panda-federation-tools v1.9.6</title>
     <link href="https://github.com/pandadad0214/panda-federation-tools/releases/tag/v1.9.6"/>
@@ -349,12 +356,5 @@
     <id>tag:pandafederation.com,2026:de3cf26eeb7dc770aabe135d8471c5b4099659e8</id>
     <updated>2026-11-10T15:54:02Z</updated>
     <summary>Focused MCP server (16 tools) for public B2B leads (NPI, local, hiring, trucking, IRS, permits, new firms, France) &amp; dataset merge/dedupe</summary>
-  </entry>
-  <entry>
-    <title>panda-federation-tools v1.8.0</title>
-    <link href="https://github.com/pandadad0214/panda-federation-tools/releases/tag/v1.8.0"/>
-    <id>tag:pandafederation.com,2026:08f0c08e4944f1f4f4ac899deafe41f3e1a0ccc3</id>
-    <updated>2026-11-10T15:51:33Z</updated>
-    <summary>48 public-data MCP tools for Claude, Cursor &amp; AI agents — research, federal funding, tariffs, B2B leads &amp; web security (4 focused domain servers)</summary>
   </entry>
 </feed>

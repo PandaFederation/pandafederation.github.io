@@ -1496,7 +1496,7 @@ Site page · `/apify/npi-provider-lists/`
 
 ### [Panda Federation Public Remote MCP Server (Free, Keyless)](/mcp/remote/)
 
-Free, keyless remote MCP server (v0.2.0, Streamable HTTP) with 9 public-data tools: citations, grants, Federal Register, DNS, recalls & USGS earthquakes.
+Free, keyless remote MCP server (v0.2.2, Streamable HTTP) with 9 public-data tools: citations, grants, Federal Register, DNS, recalls & USGS earthquakes.
 
 Site page · `/mcp/remote/`
 
