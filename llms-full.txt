@@ -3294,6 +3294,8 @@ Example prompts to ask your agent
 
 Source: https://pandafederation.com/mcp/remote/
 
+**Independent review:** [Independently reviewed by ReviewRamble (Dec 2026)](https://www.reviewramble.com/mcp-tools/panda-federation-mcp)
+
 ## What it is — and what it is not
 
 **What it is:** A free, public, read-only Streamable HTTP Model Context Protocol (MCP) endpoint (`v0.2.2`) hosted on Cloudflare Workers at `https://mcp.pandafederation.com/mcp`. It wraps 8 official, unauthenticated public-data APIs (Crossref polite pool, OpenAlex, Grants.gov, FederalRegister.gov, Cloudflare DNS-over-HTTPS, CPSC, NHTSA, USGS Earthquakes) plus a pure-JavaScript hidden AI instruction scanner — 9 tools total, with short-TTL Cloudflare edge caching and structured JSON error handling.
@@ -3708,13 +3710,18 @@ Every example below was captured from live `v0.2.2` runs against `https://mcp.pa
 ## Limits, fair use & shared upstream quotas (v0.2.2)
 
 Everyone who uses the hosted server shares its limits at Crossref and OpenAlex. Version 0.2.2 reduces that pressure and publishes the real numbers here and in [`/metadata.json`](https://mcp.pandafederation.com/metadata.json).
-LimitValue**Per-client fair use****60 MCP requests per minute per client** (IPv6 clients grouped by /64). Over the limit, the server returns HTTP 429 with JSON error code `CLIENT_RATE_LIMITED` and `retry_after_seconds`, plus a `Retry-After` header.**Crossref polite pool**Every Crossref call sends `mailto` and an identifying `User-Agent`. Crossref's published polite-pool limits: DOI lookups 10 requests/second (concurrency 3); list queries 3 requests/second (concurrency 3). The server reads `x-rate-limit-limit`, `x-rate-limit-interval` and `x-concurrency-limit`.**OpenAlex**Calls send `mailto` and a `User-Agent`. Without a key, OpenAlex gives a keyless daily budget per network (about $0.10/day) and 10 requests/second. A free OpenAlex API key raises the daily budget about 10× and allows 30 requests/second. The hosted server runs keyless; self-hosters can set `OPENALEX_API_KEY`. The server reads OpenAlex `X-RateLimit-*` headers and backs off before retrying.**Fallbacks**If Crossref is rate-limited, `check_citation` DOI lookups and `search_academic_papers` fall back to OpenAlex. Title-only checks already use Crossref when OpenAlex is limited. A DOI that Crossref reports as missing returns `NOT_FOUND`, never a rate-limit error.**Duplicate requests**Identical upstream requests already in flight share one upstream call.
+
+- **Per-client fair use** — **60 MCP requests per minute per client** (IPv6 clients grouped by /64). Over the limit, the server returns HTTP 429 with JSON error code `CLIENT_RATE_LIMITED` and `retry_after_seconds`, plus a `Retry-After` header.
+- **Crossref polite pool** — Every Crossref call sends `mailto` and an identifying `User-Agent`. Crossref's published polite-pool limits: DOI lookups 10 requests/second (concurrency 3); list queries 3 requests/second (concurrency 3). The server reads `x-rate-limit-limit`, `x-rate-limit-interval` and `x-concurrency-limit`.
+- **OpenAlex** — Calls send `mailto` and a `User-Agent`. Without a key, OpenAlex gives a keyless daily budget per network (about $0.10/day) and 10 requests/second. A free OpenAlex API key raises the daily budget about 10× and allows 30 requests/second. The hosted server runs keyless; self-hosters can set `OPENALEX_API_KEY`. The server reads OpenAlex `X-RateLimit-*` headers and backs off before retrying.
+- **Fallbacks** — If Crossref is rate-limited, `check_citation` DOI lookups and `search_academic_papers` fall back to OpenAlex. Title-only checks already use Crossref when OpenAlex is limited. A DOI that Crossref reports as missing returns `NOT_FOUND`, never a rate-limit error.
+- **Duplicate requests** — Identical upstream requests already in flight share one upstream call.
 
 ## Self-host your own copy (free)
 
 Running your own copy gives you your own upstream usage instead of the shared hosted server. The Cloudflare Workers free plan is enough for personal use.
 
-[](https://deploy.workers.cloudflare.com/?url=https://github.com/pandadad0214/panda-public-mcp)
+[ Deploy to Cloudflare](https://deploy.workers.cloudflare.com/?url=https://github.com/pandadad0214/panda-public-mcp)
 
 ```
 `git clone https://github.com/pandadad0214/panda-public-mcp.git
