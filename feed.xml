@@ -8,6 +8,13 @@
   <updated>2026-12-29T19:00:00Z</updated>
   <author><name>Panda Federation</name><uri>https://pandafederation.com/</uri></author>
   <entry>
+    <title>Panda Federation Public Remote MCP v0.2.3</title>
+    <link href="https://pandafederation.com/mcp/remote/"/>
+    <id>tag:pandafederation.com,2026:c7420e45b13e04aa73992eb34fa9035dea961975</id>
+    <updated>2026-12-29T19:00:00Z</updated>
+    <summary>Headline results now show the most serious problem found, including retracted papers, expressions of concern, urgent vehicle recalls, and incomplete checks. Citation results include safeToCite.</summary>
+  </entry>
+  <entry>
     <title>Panda Federation Public Remote MCP v0.2.2</title>
     <link href="https://pandafederation.com/mcp/remote/"/>
     <id>tag:pandafederation.com,2026:d88e8e8a8ce19c1f807785ed4985ea61eb3c08ba</id>
@@ -349,12 +356,5 @@
     <id>tag:pandafederation.com,2026:d9202cf1fe7f2c518494bb2ea462bd5e1f424676</id>
     <updated>2026-11-10T15:54:13Z</updated>
     <summary>Focused MCP server (12 tools) for US grants, federal contracts, SAM/EU/UK/AU/CA tenders, SBIR, SEC &amp; US HTS tariffs</summary>
-  </entry>
-  <entry>
-    <title>panda-leads-tools v0.2.0</title>
-    <link href="https://github.com/pandadad0214/panda-leads-tools/releases/tag/v0.2.0"/>
-    <id>tag:pandafederation.com,2026:de3cf26eeb7dc770aabe135d8471c5b4099659e8</id>
-    <updated>2026-11-10T15:54:02Z</updated>
-    <summary>Focused MCP server (16 tools) for public B2B leads (NPI, local, hiring, trucking, IRS, permits, new firms, France) &amp; dataset merge/dedupe</summary>
   </entry>
 </feed>

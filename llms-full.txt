@@ -5085,6 +5085,7 @@ Built by Panda Federation · Official US federal data: NHTSA recalls flat file (
 
 Source: https://pandafederation.com/whats-new/
 
+- 2026-12-29 Site [Panda Federation Public Remote MCP v0.2.3](https://pandafederation.com/mcp/remote/) — Headline results now show the most serious problem found, including retracted papers, expressions of concern, urgent vehicle recalls, and incomplete checks. Citation results include safeToCite.
 - 2026-12-29 Site [Panda Federation Public Remote MCP v0.2.2](https://pandafederation.com/mcp/remote/) — Stricter citation title checks, exact-title ranking, fewer hidden-text false alarms, engine-specific VIN recall filtering, clear NOT_FOUND for missing DOIs, and shared-limit protections (longer caching, fallbacks, per-client fair use).
 - 2026-12-28 Release [panda-federation-tools v1.9.6](https://github.com/pandadad0214/panda-federation-tools/releases/tag/v1.9.6) — 48 public-data MCP tools for Claude, Cursor & AI agents — research, federal funding, tariffs, B2B leads & web security (4 focused domain servers)
 - 2026-12-28 MCP Registry [Panda Research MCP (compatibility alias; hosted subset) 1.9.6 on the Official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.pandadad0214/panda-research-mcp) — Compatibility alias; new installs: panda-research-tools + funding/leads/web-security domain servers.
@@ -5211,7 +5212,7 @@ Source: https://pandafederation.com/whats-new/
 - 2026-10-29 Apify [New Apify Actor: Citation Generator API: DOI to APA, MLA, Chicago & BibTeX](https://apify.com/pandadad0214/citation-formatter) — Turn DOIs, ISBNs, PMIDs, arXiv IDs, titles or messy references into APA 7, MLA 9, Chicago, Harvard, IEEE, Vancouver, BibTeX and RIS. Still live for…
 - 2026-10-28 Apify [New Apify Actor: Fake Citation Checker: AI-Hallucinated Refs + APA, MLA, BibTeX](https://apify.com/pandadad0214/reference-checker) — Check a bibliography, DOIs, or titles from ChatGPT or any draft for AI-hallucinated, miscited, and retracted citations, then format real ones…
 
-125 entries. Rebuilt 2026-12-29 (Arizona time).
+126 entries. Rebuilt 2026-12-29 (Arizona time).
 
 
 ---
