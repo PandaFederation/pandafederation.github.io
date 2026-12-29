@@ -68,11 +68,8 @@ Apify list rates rebuilt from the Apify Store API when this site builds (2026-12
 
 - [Dataset Merge, Dedupe & Clean — Apify, JSON, JSONL & CSV](https://apify.com/pandadad0214/dataset-merge-dedupe): List rate: 0.0001 USD per clean unique row returned (down to 0.00007 on paid Apify plans). The Apify Store page is authoritative.
 - [Manual Remake: Confusing Manual to Clear Printable PDF](https://apify.com/pandadad0214/manual-remake): List rate: 39 USD per standard remake; 9 USD per text-only remake. The Apify Store page is authoritative.
-- [Quiet File Team Setup Kit Generator](https://apify.com/pandadad0214/quiet-file-team-setup): List rate: 29 USD per complete setup kit. The Apify Store page is authoritative.
-
-### Other
-
 - [Only-New Digest & Webhook Alerts — Delta Tracker for Datasets](https://apify.com/pandadad0214/only-new-digest-alerts): List rate: 0.0002 USD per new item emitted (down to 0.00014 on paid Apify plans). The Apify Store page is authoritative.
+- [Quiet File Team Setup Kit Generator](https://apify.com/pandadad0214/quiet-file-team-setup): List rate: 29 USD per complete setup kit. The Apify Store page is authoritative.
 
 ## MCP servers
 
