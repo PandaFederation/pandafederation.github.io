@@ -34,6 +34,17 @@ jobs:
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: "3.12"
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: pandadad0214/panda-federation-tools
+          ref: main
+          path: .catalog-source
+          persist-credentials: false
+      - name: Sync tool cards from the shared catalog
+        run: |
+          set -euo pipefail
+          python3 .catalog-source/scripts/catalog_sync.py --site . --write-site
+          rm -rf .catalog-source
       - name: Rebuild generated content
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

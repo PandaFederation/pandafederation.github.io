@@ -570,6 +570,27 @@
       "github": "https://github.com/pandadad0214/dataset-merge-dedupe",
       "release": "https://github.com/pandadad0214/dataset-merge-dedupe/releases/tag/v1.0.0",
       "verified": "store_api_public_2026-12-20"
+    },
+    {
+      "id": "hacker-news-mention-monitor",
+      "title": "Hacker News Scraper & Keyword Monitor",
+      "blurb": "Only-new, verified Hacker News stories and comments that mention your brand, competitors or domain, with front-page flag and webhook digest",
+      "family": "security",
+      "url": "https://apify.com/pandadad0214/hacker-news-mention-monitor"
+    },
+    {
+      "id": "google-news-monitor",
+      "title": "Google News Monitor: Only-New Brand & Keyword Alerts",
+      "blurb": "Only-new Google News articles about your brand, competitors or topics: syndicated copies folded, real publisher URLs, mention checked in headline or article, webhook digest",
+      "family": "security",
+      "url": "https://apify.com/pandadad0214/google-news-monitor"
+    },
+    {
+      "id": "only-new-digest-alerts",
+      "title": "Only-New Digest & Webhook Alerts — Delta Tracker for Datasets",
+      "blurb": "Delta tracker for scheduled datasets: emit only new rows, generate DIGEST.md and alert Slack/Discord/JSON webhooks",
+      "family": "apps",
+      "url": "https://apify.com/pandadad0214/only-new-digest-alerts"
     }
   ],
   "apps_and_repos": [

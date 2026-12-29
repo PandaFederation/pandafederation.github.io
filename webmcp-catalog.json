@@ -863,6 +863,13 @@
       "description": "Merge multiple Apify datasets, JSON/JSONL/CSV URLs, or inline items with email/domain/URL/phone normalization, exact and nested-key deduplication, field merging, and schema cleanup.",
       "family": "apps",
       "url": "https://apify.com/pandadad0214/dataset-merge-dedupe"
+    },
+    {
+      "id": "only-new-digest-alerts",
+      "title": "Only-New Digest & Webhook Alerts — Delta Tracker for Datasets",
+      "description": "Delta tracker for scheduled datasets: emit only new rows, generate DIGEST.md and alert Slack/Discord/JSON webhooks",
+      "family": "apps",
+      "url": "https://apify.com/pandadad0214/only-new-digest-alerts"
     }
   ],
   "apps": [
