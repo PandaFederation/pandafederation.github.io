@@ -6,6 +6,8 @@ Free browser tools · No ads, no sign-up
 
 # Free Panda Federation Browser Tools
 
+**What these tools are:** free, no-signup browser utilities and official public-data explorers. **What they are not:** paid SaaS dashboards, legal/customs advice, or bulk scraping pipelines (for automated API/MCP bulk runs, use our Apify Actors or MCP servers).
+
 Twelve free tools that run right in your browser or read official public data: US and EU government tenders, Federal Register rules and comment deadlines, academic citation and retraction checks, US tariff and duty rates, CSV and JSON cleanup, hidden AI text checks, international public tenders, US product recalls, US federal grants & SBIR/STTR deadlines, VIN decoding with NHTSA vehicle safety recalls, H-1B LCA visa sponsors and wages, and live SPF, DKIM & DMARC email security checks. Pick a tool below to open it.
 
 **What these are (and are not):** 100% free browser utilities and official public-data snapshots with no ads or signup. Client-side tools never upload your files; public-data explorers are not legal, customs, or medical advice. For bulk or scheduled API runs, each page links its pay-per-event Apify Actor with live rates.
