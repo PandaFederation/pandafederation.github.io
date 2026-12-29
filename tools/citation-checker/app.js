@@ -12,6 +12,7 @@
     notice: 'Retracted / Notice',
     mismatch: 'Partial / Mismatch',
     notfound: 'Not Found / Possible Hallucination',
+    incomplete: 'Incomplete Check — Retry',
     error: 'Lookup Error — Retry'
   };
 
@@ -1125,7 +1126,37 @@ async function requestInner(host, url, signal, format) {
     return '@' + type + '{' + key + ',\n' + fields.join(',\n') + '\n}';
   }
 
+  function resultLabel(r) {
+    if (r.retracted) return 'Retracted — Do Not Cite';
+    if (r.status === 'notice') {
+      if ((r.notices || []).some(n => n.kind === 'concern')) return 'Expression of Concern';
+      return 'Publication Notice — Review';
+    }
+    return LABELS[r.status];
+  }
+
+  function addDecision(r) {
+    const metadata = r.paper ? ((r.issues || []).length ? 'mismatch' : 'verified') : r.status;
+    let verdict;
+    if (r.retracted) verdict = 'retracted';
+    else if (r.status === 'notice') {
+      if ((r.notices || []).some(n => n.kind === 'concern')) verdict = 'expression-of-concern';
+      else if ((r.issues || []).length) verdict = 'title-mismatch';
+      else verdict = 'needs-review';
+    } else verdict = ({ verified: 'verified', mismatch: 'title-mismatch', notfound: 'not-found', incomplete: 'could-not-check', error: 'error' })[r.status] || 'could-not-check';
+    const safeToCite = r.status === 'verified' && !r.retracted && !(r.issues || []).length && !(r.notices || []).length && !(r.warnings || []).length;
+    if (r.retracted) {
+      if (r.apa) r.apa = '[RETRACTED - do not cite as supporting evidence] ' + r.apa;
+      if (r.bibtex) r.bibtex = '% [RETRACTED - do not cite as supporting evidence]\n' + r.bibtex;
+    }
+    return { verdict, safeToCite, metadataVerdict: metadata, ...r };
+  }
+
   async function checkOne(raw, options, signal) {
+    return addDecision(await checkOneRaw(raw, options, signal));
+  }
+
+  async function checkOneRaw(raw, options, signal) {
     options = options || {};
     const p = parseInput(raw);
     const ctx = { signal, sources: {}, warnings: [], failed: false };
@@ -1204,6 +1235,7 @@ async function requestInner(host, url, signal, format) {
     const retracted = notices.some(n => n.kind === 'retraction');
     let status = issues.length ? 'mismatch' : 'verified';
     if (notices.length) status = 'notice';
+    if (!issues.length && !notices.length && (ctx.failed || ctx.warnings.length)) status = 'incomplete';
 
     const paper = {
       title: rec.title,
@@ -1355,10 +1387,10 @@ async function requestInner(host, url, signal, format) {
     const card = el('article', 'cc-result cc-' + r.status);
     const head = el('div', 'cc-result-head');
     head.appendChild(el('span', 'cc-index', '#' + (index + 1)));
-    head.appendChild(el('span', 'cc-badge cc-badge-' + r.status, LABELS[r.status]));
+    head.appendChild(el('span', 'cc-badge cc-badge-' + r.status, resultLabel(r)));
     if (r.status === 'notice') {
-      head.appendChild(el('span', 'cc-badge ' + (r.retracted ? 'cc-badge-notice' : 'cc-badge-mismatch'),
-        r.retracted ? 'Retraction' : [...new Set(r.notices.map(n => n.kind === 'correction' ? 'Correction' : n.kind === 'concern' ? 'Expression of concern' : 'Publication update'))].join(', ')));
+      if (!r.retracted) head.appendChild(el('span', 'cc-badge cc-badge-mismatch',
+        [...new Set(r.notices.map(n => n.kind === 'correction' ? 'Correction' : n.kind === 'concern' ? 'Expression of concern' : 'Publication update'))].join(', ')));
       if (r.issues.length) head.appendChild(el('span', 'cc-badge cc-badge-mismatch', 'Citation mismatch'));
     }
     if (r.warnings && r.warnings.length) head.appendChild(el('span', 'cc-badge cc-badge-neutral', 'Some sources unavailable'));
@@ -1465,13 +1497,13 @@ async function requestInner(host, url, signal, format) {
   }
 
   function visibleResults() {
-    return results.map((r, i) => ({ r, i })).filter(x => x.r && (filter === 'all' || x.r.status === filter || (filter === 'mismatch' && x.r.status === 'notice' && x.r.issues.length > 0)));
+    return results.map((r, i) => ({ r, i })).filter(x => x.r && (filter === 'all' || x.r.status === filter || (filter === 'mismatch' && (x.r.status === 'notice' || x.r.status === 'incomplete') && x.r.issues.length > 0)));
   }
 
   function render() {
     const done = results.filter(Boolean);
     $('cc-results').hidden = results.length === 0;
-    const counts = { all: done.length, verified: 0, notice: 0, mismatch: 0, notfound: 0, error: 0 };
+    const counts = { all: done.length, verified: 0, notice: 0, mismatch: 0, notfound: 0, incomplete: 0, error: 0 };
     for (const r of done) {
       counts[r.status]++;
       if (r.status === 'notice' && r.issues.length) counts.mismatch++;
@@ -1481,7 +1513,7 @@ async function requestInner(host, url, signal, format) {
       b.querySelector('.cc-count').textContent = String(counts[f] || 0);
       b.classList.toggle('active', f === filter);
       b.setAttribute('aria-pressed', String(f === filter));
-      if (f === 'error') b.hidden = counts.error === 0 && filter !== 'error';
+      if (f === 'error' || f === 'incomplete') b.hidden = counts[f] === 0 && filter !== f;
     });
     const list = $('cc-list');
     const frag = document.createDocumentFragment();
@@ -1520,11 +1552,11 @@ async function requestInner(host, url, signal, format) {
       download('citation-check-' + stamp + '.json', JSON.stringify({ exportedAt: new Date().toISOString(), filter, results: rows }, null, 2), 'application/json;charset=utf-8');
       return;
     }
-    const headers = ['Input','Status','Retracted','Issues','Notices','Title','Authors','Venue','Year','DOI','PMID','OpenAlex citations','Open access','Open access URL','APA','BibTeX','Warnings','Checked at'];
+    const headers = ['Input','Status','Retracted','Safe to cite','Issues','Notices','Title','Authors','Venue','Year','DOI','PMID','OpenAlex citations','Open access','Open access URL','APA','BibTeX','Warnings','Checked at'];
     const data = rows.map(r => {
       const p = r.paper || {};
       return [
-        r.input, LABELS[r.status], r.paper ? (r.retracted ? 'yes' : 'no') : '',
+        r.input, resultLabel(r), r.paper ? (r.retracted ? 'yes' : 'no') : '', r.safeToCite ? 'yes' : 'no',
         (r.issues || []).join(' | '),
         (r.notices || []).map(n => n.label + (n.date ? ' (' + n.date + ')' : '') + (n.doi ? ' https://doi.org/' + n.doi : '')).join(' | '),
         p.title || '', (p.authors || []).join('; '), p.venue || '', p.year || '', p.doi || '', p.pmid || '',

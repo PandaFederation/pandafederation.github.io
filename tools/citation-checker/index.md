@@ -16,7 +16,7 @@ It is not proof that a paper is accurate, peer-reviewed, or safe to rely on, and
 Single lookupBatch bibliography (up to 25)Try a live example:Landmark paper DOIRetracted paper DOIPMID lookupMixed bibliography (3 lines)
 
 ## Results
-Export CSVExport JSONCopy all BibTeXAll 0Verified 0Retracted / Notice 0Partial / Mismatch 0Not Found 0Lookup Error 0
+Export CSVExport JSONCopy all BibTeXAll 0Verified 0Retracted / Notice 0Partial / Mismatch 0Not Found 0Incomplete Check 0Lookup Error 0
 
 Exports and “Copy all BibTeX” include only the results shown by the current filter.
 
@@ -35,7 +35,7 @@ Each Apify Actor also charges $0.00005 per start event (one event per GB of memo
 The open-source GitHub MCP server is free to install and run yourself. Calls that use paid Apify Actors are billed to your own Apify account.
 
 ## How to read the results
-StatusMeaningWhat to doVerifiedThe DOI or PMID resolved, or the title closely matched a publication. Any authors and year detected in a full reference agree with the record.Read the paper to confirm it supports your claim.Retracted / NoticeAt least one source reports a retraction, correction, expression of concern, or other publication update. The result links to the notice when available.Open the linked notice before citing the work.Partial / MismatchA publication was found, but the title, first author, year, or identifier differs from what you entered. This is a common sign of an incorrect or AI-generated reference.Compare your input with the recorded details and correct the reference.Not Found / Possible HallucinationNo sufficiently close record was found in the databases checked.Check spelling and try the DOI. Older books, theses, and non-English works may not be indexed.
+StatusMeaningWhat to doVerifiedThe DOI or PMID resolved, or the title closely matched a publication. Any authors and year detected in a full reference agree with the record.Read the paper to confirm it supports your claim.Retracted / NoticeA retracted paper is shown as **Retracted — Do Not Cite**, even if the citation also has a mismatch. At least one source reports a retraction, correction, expression of concern, or other publication update. The result links to the notice when available.Open the linked notice before citing the work.Incomplete Check — RetryThe publication was found, but at least one database could not be checked. The result is not marked Verified until the missing check succeeds.Check again later.Partial / MismatchA publication was found, but the title, first author, year, or identifier differs from what you entered. This is a common sign of an incorrect or AI-generated reference.Compare your input with the recorded details and correct the reference.Not Found / Possible HallucinationNo sufficiently close record was found in the databases checked.Check spelling and try the DOI. Older books, theses, and non-English works may not be indexed.
 
 ## Supported input formats
 

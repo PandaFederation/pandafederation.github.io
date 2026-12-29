@@ -2512,7 +2512,7 @@ Free tools · `/tools/`
 
 ### [Free Keyless Remote MCP Server](https://pandafederation.com/mcp/remote/)
 
-Free, keyless remote MCP server (v0.2.2, Streamable HTTP) with 9 public-data tools: citations, grants, Federal Register, DNS, recalls & USGS earthquakes.
+Free, keyless remote MCP server (v0.2.3, Streamable HTTP) with 9 public-data tools: citations, grants, Federal Register, DNS, recalls & USGS earthquakes.
 
 Site page · `/mcp/remote/`
 
@@ -3298,7 +3298,7 @@ Source: https://pandafederation.com/mcp/remote/
 
 ## What it is — and what it is not
 
-**What it is:** A free, public, read-only Streamable HTTP Model Context Protocol (MCP) endpoint (`v0.2.2`) hosted on Cloudflare Workers at `https://mcp.pandafederation.com/mcp`. It wraps 8 official, unauthenticated public-data APIs (Crossref polite pool, OpenAlex, Grants.gov, FederalRegister.gov, Cloudflare DNS-over-HTTPS, CPSC, NHTSA, USGS Earthquakes) plus a pure-JavaScript hidden AI instruction scanner — 9 tools total, with short-TTL Cloudflare edge caching and structured JSON error handling.
+**What it is:** A free, public, read-only Streamable HTTP Model Context Protocol (MCP) endpoint (`v0.2.3`) hosted on Cloudflare Workers at `https://mcp.pandafederation.com/mcp`. It wraps 8 official, unauthenticated public-data APIs (Crossref polite pool, OpenAlex, Grants.gov, FederalRegister.gov, Cloudflare DNS-over-HTTPS, CPSC, NHTSA, USGS Earthquakes) plus a pure-JavaScript hidden AI instruction scanner — 9 tools total, with short-TTL Cloudflare edge caching and structured JSON error handling.
 
 **What it is not:** Not a paid SaaS, not an OAuth-gated proxy, and not a wrapper around private paid accounts. It does not require an Apify token or signup. For bulk Excel/CSV exports across all 48 tools, use our [four focused local MCP servers](https://pandafederation.com/mcp.html) or [Apify Actors](https://pandafederation.com/apify.html).
 
@@ -3366,6 +3366,10 @@ PolicyBehavior**Upstream timeout**`8000ms` per upstream HTTP request (returns `U
 ```
 
 Error codes: `UPSTREAM_RATE_LIMITED`, `UPSTREAM_HTTP_ERROR`, `UPSTREAM_TIMEOUT`, `INVALID_INPUT`, `UNKNOWN_TOOL`, `CLIENT_RATE_LIMITED` (HTTP 429 per-client fair use).
+
+## How to read checker results
+
+The headline `verdict` shows the most serious problem found. A retracted paper returns `RETRACTED` even if its title also differs; `metadataVerdict` keeps the metadata comparison. `safeToCite` is `true` only when the citation passed without a retraction, expression of concern, or mismatch. A failed lookup is reported as incomplete, not as a clean result.
 
 ## Worked JSON output examples (all 9 tools)
 
@@ -4146,7 +4150,7 @@ It is not proof that a paper is accurate, peer-reviewed, or safe to rely on, and
 Single lookupBatch bibliography (up to 25)Try a live example:Landmark paper DOIRetracted paper DOIPMID lookupMixed bibliography (3 lines)
 
 ## Results
-Export CSVExport JSONCopy all BibTeXAll 0Verified 0Retracted / Notice 0Partial / Mismatch 0Not Found 0Lookup Error 0
+Export CSVExport JSONCopy all BibTeXAll 0Verified 0Retracted / Notice 0Partial / Mismatch 0Not Found 0Incomplete Check 0Lookup Error 0
 
 Exports and “Copy all BibTeX” include only the results shown by the current filter.
 
@@ -4165,7 +4169,7 @@ Each Apify Actor also charges $0.00005 per start event (one event per GB of memo
 The open-source GitHub MCP server is free to install and run yourself. Calls that use paid Apify Actors are billed to your own Apify account.
 
 ## How to read the results
-StatusMeaningWhat to doVerifiedThe DOI or PMID resolved, or the title closely matched a publication. Any authors and year detected in a full reference agree with the record.Read the paper to confirm it supports your claim.Retracted / NoticeAt least one source reports a retraction, correction, expression of concern, or other publication update. The result links to the notice when available.Open the linked notice before citing the work.Partial / MismatchA publication was found, but the title, first author, year, or identifier differs from what you entered. This is a common sign of an incorrect or AI-generated reference.Compare your input with the recorded details and correct the reference.Not Found / Possible HallucinationNo sufficiently close record was found in the databases checked.Check spelling and try the DOI. Older books, theses, and non-English works may not be indexed.
+StatusMeaningWhat to doVerifiedThe DOI or PMID resolved, or the title closely matched a publication. Any authors and year detected in a full reference agree with the record.Read the paper to confirm it supports your claim.Retracted / NoticeA retracted paper is shown as **Retracted — Do Not Cite**, even if the citation also has a mismatch. At least one source reports a retraction, correction, expression of concern, or other publication update. The result links to the notice when available.Open the linked notice before citing the work.Incomplete Check — RetryThe publication was found, but at least one database could not be checked. The result is not marked Verified until the missing check succeeds.Check again later.Partial / MismatchA publication was found, but the title, first author, year, or identifier differs from what you entered. This is a common sign of an incorrect or AI-generated reference.Compare your input with the recorded details and correct the reference.Not Found / Possible HallucinationNo sufficiently close record was found in the databases checked.Check spelling and try the DOI. Older books, theses, and non-English works may not be indexed.
 
 ## Supported input formats
 
@@ -4274,6 +4278,8 @@ curl -X POST "https://api.apify.com/v2/acts/pandadad0214~email-domain-security-c
 ```
 
 ## Email Authentication Quick Reference
+
+The audit report includes an overall verdict. If SPF or DMARC does not prevent spoofing, the score is capped at 74 (B-). If DNS lookups fail, the audit is marked incomplete and the score is capped at 89 (A-).
 StandardDNS HostKey Setting / RuleWhat It Does**SPF** (RFC 7208)`@` (root domain TXT)`-all` (hardfail) / `~all` (softfail) · Max **10 DNS lookups**Lists authorized sending IPs & providers. Multiple SPF records or >10 recursive lookups cause a `permerror`; `+all` lets anyone spoof you.**DMARC** (RFC 7489)`_dmarc.domain.com``p=none` → `p=quarantine` → `p=reject` + `rua=mailto:`Tells receiving servers how to handle mail that fails SPF & DKIM alignment, and where to send daily XML aggregate reports.**DKIM** (RFC 6376)`selector._domainkey.domain.com`2048-bit RSA or Ed25519 public key (`p=`)Cryptographically signs outgoing emails so receivers can verify the message was not forged or altered in transit. Empty `p=` revokes a key.**MTA-STS & TLS-RPT**`_mta-sts` & `_smtp._tls``v=STSv1` / `v=TLSRPTv1`Enforces encrypted TLS delivery between mail servers and reports TLS negotiation failures.
 
 ## Frequently Asked Questions

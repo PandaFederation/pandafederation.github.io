@@ -40,5 +40,12 @@
     "title": "Panda Federation Public Remote MCP v0.2.2",
     "url": "https://pandafederation.com/mcp/remote/",
     "note": "Stricter citation title checks, exact-title ranking, fewer hidden-text false alarms, engine-specific VIN recall filtering, clear NOT_FOUND for missing DOIs, and shared-limit protections (longer caching, fallbacks, per-client fair use)."
+  },
+  {
+    "date": "2026-12-29",
+    "kind": "site",
+    "title": "Panda Federation Public Remote MCP v0.2.3",
+    "url": "https://pandafederation.com/mcp/remote/",
+    "note": "Headline results now show the most serious problem found, including retracted papers, expressions of concern, urgent vehicle recalls, and incomplete checks. Citation results include safeToCite."
   }
 ]

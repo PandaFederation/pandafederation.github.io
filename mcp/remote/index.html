@@ -14,13 +14,13 @@
 </script>
 <script src="https://analytics.ahrefs.com/analytics.js" data-key="2PdusYbgwQJCtCe3k2KI1Q" async></script>
 <title>Free Keyless Remote MCP Server · Panda Federation</title>
-<meta name="description" content="Free, keyless remote MCP server (v0.2.2, Streamable HTTP) with 9 public-data tools: citations, grants, Federal Register, DNS, recalls & USGS earthquakes.">
+<meta name="description" content="Free, keyless remote MCP server (v0.2.3, Streamable HTTP) with 9 public-data tools: citations, grants, Federal Register, DNS, recalls & USGS earthquakes.">
 <link rel="canonical" href="https://pandafederation.com/mcp/remote/">
 <meta name="theme-color" content="#0f1420">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Panda Federation">
 <meta property="og:title" content="Free Keyless Remote MCP Server · Panda Federation">
-<meta property="og:description" content="Free, keyless remote MCP server (v0.2.2, Streamable HTTP) with 9 public-data tools: citations, grants, Federal Register, DNS, recalls & USGS earthquakes.">
+<meta property="og:description" content="Free, keyless remote MCP server (v0.2.3, Streamable HTTP) with 9 public-data tools: citations, grants, Federal Register, DNS, recalls & USGS earthquakes.">
 <meta property="og:url" content="https://pandafederation.com/mcp/remote/">
 <meta property="og:image" content="https://pandafederation.com/assets/og.png">
 <meta property="og:image:type" content="image/png">
@@ -31,7 +31,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@PandaFedHQ">
 <meta name="twitter:title" content="Free Keyless Remote MCP Server · Panda Federation">
-<meta name="twitter:description" content="Free, keyless remote MCP server (v0.2.2, Streamable HTTP) with 9 public-data tools: citations, grants, Federal Register, DNS, recalls & USGS earthquakes.">
+<meta name="twitter:description" content="Free, keyless remote MCP server (v0.2.3, Streamable HTTP) with 9 public-data tools: citations, grants, Federal Register, DNS, recalls & USGS earthquakes.">
 <meta name="twitter:image" content="https://pandafederation.com/assets/og.png">
 <link rel="icon" type="image/png" href="../../assets/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -48,8 +48,8 @@
         "SoftwareSourceCode"
       ],
       "name": "Panda Federation Public Remote MCP Server",
-      "softwareVersion": "0.2.2",
-      "description": "Free, keyless remote MCP server (v0.2.2, Streamable HTTP) with 9 public-data tools: citations, grants, Federal Register, DNS, recalls & USGS earthquakes.",
+      "softwareVersion": "0.2.3",
+      "description": "Free, keyless remote MCP server (v0.2.3, Streamable HTTP) with 9 public-data tools: citations, grants, Federal Register, DNS, recalls & USGS earthquakes.",
       "url": "https://pandafederation.com/mcp/remote/",
       "applicationCategory": "DeveloperApplication",
       "operatingSystem": "Any (Cloudflare Workers Streamable HTTP)",
@@ -127,7 +127,7 @@
 <header class="nav"><div class="nav-inner"><a class="brand" href="/"><img src="../../assets/logo.png" width="36" height="36" alt="">Panda Federation</a></div></header>
 <main id="main" class="wrap">
   <header class="page-head">
-    <p class="kicker">Remote MCP Server · v0.2.2 · Streamable HTTP · $0 Free &amp; Keyless</p>
+    <p class="kicker">Remote MCP Server · v0.2.3 · Streamable HTTP · $0 Free &amp; Keyless</p>
     <h1>Panda Federation Public Remote MCP Server</h1>
     <p>Connect Claude, Cursor, VS Code, or any Streamable HTTP MCP client directly to <code>https://mcp.pandafederation.com/mcp</code> — 9 read-only public-data tools, zero signup, zero API key, zero Apify token, and $0 forever.</p>
   </header>
@@ -136,7 +136,7 @@
   <div class="stack">
     <article class="card">
       <h2>What it is — and what it is not</h2>
-      <p><strong>What it is:</strong> A free, public, read-only Streamable HTTP Model Context Protocol (MCP) endpoint (<code>v0.2.2</code>) hosted on Cloudflare Workers at <code>https://mcp.pandafederation.com/mcp</code>. It wraps 8 official, unauthenticated public-data APIs (Crossref polite pool, OpenAlex, Grants.gov, FederalRegister.gov, Cloudflare DNS-over-HTTPS, CPSC, NHTSA, USGS Earthquakes) plus a pure-JavaScript hidden AI instruction scanner — 9 tools total, with short-TTL Cloudflare edge caching and structured JSON error handling.</p>
+      <p><strong>What it is:</strong> A free, public, read-only Streamable HTTP Model Context Protocol (MCP) endpoint (<code>v0.2.3</code>) hosted on Cloudflare Workers at <code>https://mcp.pandafederation.com/mcp</code>. It wraps 8 official, unauthenticated public-data APIs (Crossref polite pool, OpenAlex, Grants.gov, FederalRegister.gov, Cloudflare DNS-over-HTTPS, CPSC, NHTSA, USGS Earthquakes) plus a pure-JavaScript hidden AI instruction scanner — 9 tools total, with short-TTL Cloudflare edge caching and structured JSON error handling.</p>
       <p><strong>What it is not:</strong> Not a paid SaaS, not an OAuth-gated proxy, and not a wrapper around private paid accounts. It does not require an Apify token or signup. For bulk Excel/CSV exports across all 48 tools, use our <a href="../../mcp.html">four focused local MCP servers</a> or <a href="../../apify.html">Apify Actors</a>.</p>
       <p><strong>Pricing:</strong> <strong>$0 free</strong> (MIT-licensed open source, no API key, no credit card; self-hostable on your own Cloudflare Workers account for dedicated upstream rate limits).</p>
       <div class="links">
@@ -244,6 +244,8 @@
     </article>
 
     <article class="card">
+      <h2>How to read checker results</h2>
+      <p>The headline <code>verdict</code> shows the most serious problem found. A retracted paper returns <code>RETRACTED</code> even if its title also differs; <code>metadataVerdict</code> keeps the metadata comparison. <code>safeToCite</code> is <code>true</code> only when the citation passed without a retraction, expression of concern, or mismatch. A failed lookup is reported as incomplete, not as a clean result.</p>
       <h2>Worked JSON output examples (all 9 tools)</h2>
       <p>Every example below was captured from live <code>v0.2.2</code> runs against <code>https://mcp.pandafederation.com/mcp</code>.</p>
       <div class="stack">

@@ -6,7 +6,7 @@ Source: https://pandafederation.com/mcp/remote/
 
 ## What it is — and what it is not
 
-**What it is:** A free, public, read-only Streamable HTTP Model Context Protocol (MCP) endpoint (`v0.2.2`) hosted on Cloudflare Workers at `https://mcp.pandafederation.com/mcp`. It wraps 8 official, unauthenticated public-data APIs (Crossref polite pool, OpenAlex, Grants.gov, FederalRegister.gov, Cloudflare DNS-over-HTTPS, CPSC, NHTSA, USGS Earthquakes) plus a pure-JavaScript hidden AI instruction scanner — 9 tools total, with short-TTL Cloudflare edge caching and structured JSON error handling.
+**What it is:** A free, public, read-only Streamable HTTP Model Context Protocol (MCP) endpoint (`v0.2.3`) hosted on Cloudflare Workers at `https://mcp.pandafederation.com/mcp`. It wraps 8 official, unauthenticated public-data APIs (Crossref polite pool, OpenAlex, Grants.gov, FederalRegister.gov, Cloudflare DNS-over-HTTPS, CPSC, NHTSA, USGS Earthquakes) plus a pure-JavaScript hidden AI instruction scanner — 9 tools total, with short-TTL Cloudflare edge caching and structured JSON error handling.
 
 **What it is not:** Not a paid SaaS, not an OAuth-gated proxy, and not a wrapper around private paid accounts. It does not require an Apify token or signup. For bulk Excel/CSV exports across all 48 tools, use our [four focused local MCP servers](../../mcp.html) or [Apify Actors](../../apify.html).
 
@@ -74,6 +74,10 @@ PolicyBehavior**Upstream timeout**`8000ms` per upstream HTTP request (returns `U
 ```
 
 Error codes: `UPSTREAM_RATE_LIMITED`, `UPSTREAM_HTTP_ERROR`, `UPSTREAM_TIMEOUT`, `INVALID_INPUT`, `UNKNOWN_TOOL`, `CLIENT_RATE_LIMITED` (HTTP 429 per-client fair use).
+
+## How to read checker results
+
+The headline `verdict` shows the most serious problem found. A retracted paper returns `RETRACTED` even if its title also differs; `metadataVerdict` keeps the metadata comparison. `safeToCite` is `true` only when the citation passed without a retraction, expression of concern, or mismatch. A failed lookup is reported as incomplete, not as a clean result.
 
 ## Worked JSON output examples (all 9 tools)
 

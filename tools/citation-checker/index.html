@@ -236,6 +236,7 @@
         <button type="button" class="cc-chip" data-cc-filter="notice" aria-pressed="false">Retracted / Notice <span class="cc-count">0</span></button>
         <button type="button" class="cc-chip" data-cc-filter="mismatch" aria-pressed="false">Partial / Mismatch <span class="cc-count">0</span></button>
         <button type="button" class="cc-chip" data-cc-filter="notfound" aria-pressed="false">Not Found <span class="cc-count">0</span></button>
+        <button type="button" class="cc-chip" data-cc-filter="incomplete" aria-pressed="false" hidden>Incomplete Check <span class="cc-count">0</span></button>
         <button type="button" class="cc-chip" data-cc-filter="error" aria-pressed="false" hidden>Lookup Error <span class="cc-count">0</span></button>
       </div>
       <p class="cc-muted cc-export-note">Exports and “Copy all BibTeX” include only the results shown by the current filter.</p>
@@ -267,7 +268,8 @@
           <thead><tr><th scope="col">Status</th><th scope="col">Meaning</th><th scope="col">What to do</th></tr></thead>
           <tbody>
             <tr><td><span class="cc-badge cc-badge-verified">Verified</span></td><td>The DOI or PMID resolved, or the title closely matched a publication. Any authors and year detected in a full reference agree with the record.</td><td>Read the paper to confirm it supports your claim.</td></tr>
-            <tr><td><span class="cc-badge cc-badge-notice">Retracted / Notice</span></td><td>At least one source reports a retraction, correction, expression of concern, or other publication update. The result links to the notice when available.</td><td>Open the linked notice before citing the work.</td></tr>
+            <tr><td><span class="cc-badge cc-badge-notice">Retracted / Notice</span></td><td>A retracted paper is shown as <strong>Retracted — Do Not Cite</strong>, even if the citation also has a mismatch. At least one source reports a retraction, correction, expression of concern, or other publication update. The result links to the notice when available.</td><td>Open the linked notice before citing the work.</td></tr>
+          <tr><td><span class="cc-badge cc-badge-incomplete">Incomplete Check — Retry</span></td><td>The publication was found, but at least one database could not be checked. The result is not marked Verified until the missing check succeeds.</td><td>Check again later.</td></tr>
             <tr><td><span class="cc-badge cc-badge-mismatch">Partial / Mismatch</span></td><td>A publication was found, but the title, first author, year, or identifier differs from what you entered. This is a common sign of an incorrect or AI-generated reference.</td><td>Compare your input with the recorded details and correct the reference.</td></tr>
             <tr><td><span class="cc-badge cc-badge-notfound">Not Found / Possible Hallucination</span></td><td>No sufficiently close record was found in the databases checked.</td><td>Check spelling and try the DOI. Older books, theses, and non-English works may not be indexed.</td></tr>
           </tbody>

@@ -24,6 +24,8 @@ curl -X POST "https://api.apify.com/v2/acts/pandadad0214~email-domain-security-c
 ```
 
 ## Email Authentication Quick Reference
+
+The audit report includes an overall verdict. If SPF or DMARC does not prevent spoofing, the score is capped at 74 (B-). If DNS lookups fail, the audit is marked incomplete and the score is capped at 89 (A-).
 StandardDNS HostKey Setting / RuleWhat It Does**SPF** (RFC 7208)`@` (root domain TXT)`-all` (hardfail) / `~all` (softfail) · Max **10 DNS lookups**Lists authorized sending IPs & providers. Multiple SPF records or >10 recursive lookups cause a `permerror`; `+all` lets anyone spoof you.**DMARC** (RFC 7489)`_dmarc.domain.com``p=none` → `p=quarantine` → `p=reject` + `rua=mailto:`Tells receiving servers how to handle mail that fails SPF & DKIM alignment, and where to send daily XML aggregate reports.**DKIM** (RFC 6376)`selector._domainkey.domain.com`2048-bit RSA or Ed25519 public key (`p=`)Cryptographically signs outgoing emails so receivers can verify the message was not forged or altered in transit. Empty `p=` revokes a key.**MTA-STS & TLS-RPT**`_mta-sts` & `_smtp._tls``v=STSv1` / `v=TLSRPTv1`Enforces encrypted TLS delivery between mail servers and reports TLS negotiation failures.
 
 ## Frequently Asked Questions

@@ -224,7 +224,8 @@
     const rank = { HIGH: 0, MEDIUM: 1, LOW: 2 };
     findings.sort((a, b) => rank[a.severity] - rank[b.severity]);
 
-    const risk = findings.some((f) => f.severity === "HIGH")
+    const risk = !String(input || "").trim() && findings.length === 0 ? "EMPTY"
+      : findings.some((f) => f.severity === "HIGH")
       ? "HIGH"
       : findings.some((f) => f.severity === "MEDIUM")
       ? "MEDIUM"
@@ -248,14 +249,17 @@
     }
     clean = clean.replace(/\n{3,}/g, "\n\n").trim();
 
-    return { risk, findings, unicodeCount, htmlCssCount, phraseCount, sanitized: clean };
+    const verdict = risk === "EMPTY" ? "no-input" : risk === "HIGH" ? "do-not-trust" : risk === "MEDIUM" ? "review" : risk === "LOW" ? "low-risk" : "no-hidden-instructions-found";
+    const remaining = findings.filter((f) => f.severity === "HIGH" || f.severity === "MEDIUM");
+    return { verdict, risk, findings, unicodeCount, htmlCssCount, phraseCount, sanitized: clean,
+      reviewSanitizedText: remaining.length > 0 };
   }
 
   function render(res) {
     lastReport = res;
     const riskEl = $("stat-risk");
-    riskEl.textContent = res.risk;
-    riskEl.className = "hai-risk hai-risk-" + res.risk.toLowerCase();
+    riskEl.textContent = res.risk === "EMPTY" ? "No input" : res.risk;
+    riskEl.className = "hai-risk hai-risk-" + (res.risk === "EMPTY" ? "low" : res.risk.toLowerCase());
     $("stat-total").textContent = String(res.findings.length);
     $("stat-unicode").textContent = String(res.unicodeCount);
     $("stat-html").textContent = String(res.htmlCssCount);
@@ -263,7 +267,7 @@
 
     const tbody = $("hai-tbody");
     if (!res.findings.length) {
-      tbody.innerHTML = '<tr><td colspan="4" class="hts-empty">No hidden Unicode, hidden HTML/CSS, or prompt-injection phrases detected.</td></tr>';
+      tbody.innerHTML = '<tr><td colspan="4" class="hts-empty">' + (res.risk === "EMPTY" ? "Enter text to scan." : "No hidden Unicode, hidden HTML/CSS, or prompt-injection phrases detected.") + '</td></tr>';
     } else {
       tbody.innerHTML = res.findings
         .map(
@@ -300,9 +304,10 @@
     $("btn-copy-clean").addEventListener("click", () => {
       const btn = $("btn-copy-clean");
       navigator.clipboard.writeText($("hai-sanitized").value).then(() => {
-        const old = btn.textContent;
-        btn.textContent = "Copied sanitized text!";
-        setTimeout(() => { btn.textContent = old; }, 1600);
+        const old = btn.dataset.defaultLabel || btn.textContent;
+        btn.dataset.defaultLabel = old;
+        btn.textContent = lastReport && lastReport.reviewSanitizedText ? "Copied — review remaining warnings" : "Copied sanitized text!";
+        setTimeout(() => { btn.textContent = old; }, 2400);
       });
     });
 

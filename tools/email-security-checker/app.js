@@ -1200,6 +1200,46 @@
     return fixes;
   }
 
+  function applyVerdict(report, dnsFailures) {
+    var serious = [];
+    var spf = report.spf, dm = report.dmarc;
+    function dnsBad(x) { return (x.issues || []).some(function (i) { return i.code === "dns-error"; }); }
+    if (!dnsBad(spf)) {
+      if (!spf.found || spf.records.length !== 1 || !spf.parsed || !spf.parsed.valid) serious.push("SPF is missing, duplicated or invalid.");
+      else if (spf.parsed.allQualifier === "+") serious.push("SPF allows any sender.");
+      else if (spf.status === "fail") serious.push("SPF has a failing configuration.");
+    }
+    if (!dnsBad(dm)) {
+      if (!dm.found || dm.records.length !== 1 || !dm.parsed || !dm.parsed.valid) serious.push("DMARC is missing, duplicated or invalid.");
+      else if (dm.parsed.policy !== "quarantine" && dm.parsed.policy !== "reject") serious.push("DMARC only monitors; it does not block spoofed email.");
+      else if (dm.parsed.pct === 0) serious.push("DMARC applies to 0% of messages.");
+    }
+    var failures = dnsFailures || [];
+    var verdict, label;
+    var raw = report.score.total;
+    var cap = 100;
+    if (serious.length) {
+      verdict = "spoofable"; label = "Spoofing risk — fix SPF or DMARC"; cap = 74;
+    } else if (failures.length || dnsBad(spf) || dnsBad(dm)) {
+      verdict = "incomplete"; label = "Incomplete check — some DNS lookups failed"; cap = 89;
+    } else if (raw >= 80) {
+      verdict = "good"; label = "Good email protection";
+    } else {
+      verdict = "needs-improvement"; label = "Email protection needs improvement";
+    }
+    if (dm.parsed && dm.parsed.pct > 0 && dm.parsed.pct < 100) cap = Math.min(cap, 89);
+    report.score.rawTotal = raw;
+    report.score.total = Math.min(raw, cap);
+    var t = report.score.total;
+    report.score.grade = t >= 95 ? "A+" : t >= 90 ? "A" : t >= 85 ? "A-" : t >= 80 ? "B+" : t >= 75 ? "B" : t >= 70 ? "B-" : t >= 60 ? "C" : t >= 50 ? "D" : "F";
+    report.score.gradeCapReason = t < raw ? label : null;
+    report.verdict = verdict;
+    report.verdictLabel = label;
+    report.seriousIssues = serious;
+    report.dnsFailures = failures;
+    return { verdict: verdict, verdictLabel: label, ...report };
+  }
+
   async function runDomainAudit(rawInput, customSelectorsStr, resolver) {
     var domain = normalizeDomain(rawInput);
     if (!domain) {
@@ -1210,11 +1250,24 @@
       .map(function (s) { return s.trim(); })
       .filter(Boolean);
 
+    var dnsFailures = [];
+    var underlying = resolver || queryDns;
+    async function trackedResolver(name, type) {
+      try {
+        var res = await underlying(name, type);
+        if (res && res.error) dnsFailures.push(name + " " + type + ": " + res.error);
+        else if (res && typeof res.status === "number" && res.status !== 0 && res.status !== 3) dnsFailures.push(name + " " + type + ": DNS status " + res.status);
+        return res;
+      } catch (err) {
+        dnsFailures.push(name + " " + type + ": " + String(err && err.message || err));
+        throw err;
+      }
+    }
     var parts = await Promise.all([
-      checkSpf(domain, resolver),
-      checkDmarc(domain, resolver),
-      checkDkim(domain, customSelectors, resolver),
-      checkTransport(domain, resolver)
+      checkSpf(domain, trackedResolver),
+      checkDmarc(domain, trackedResolver),
+      checkDkim(domain, customSelectors, trackedResolver),
+      checkTransport(domain, trackedResolver)
     ]);
 
     var report = {
@@ -1227,14 +1280,17 @@
     };
     report.score = computeScore(report);
     report.fixes = generateDnsFixes(domain, report);
-    return report;
+    return applyVerdict(report, dnsFailures);
   }
 
   function formatPlainTextReport(report) {
     var lines = [
       "Email Security Audit: " + report.domain,
       "Checked: " + report.checkedAt,
-      "Score: " + report.score.total + "/100 (Grade " + report.score.grade + ")",
+      "Verdict: " + report.verdictLabel,
+      "Score: " + report.score.total + "/100 (Grade " + report.score.grade + ")" + (report.score.gradeCapReason ? " — capped from " + report.score.rawTotal : ""),
+      report.seriousIssues.length ? "Serious issues: " + report.seriousIssues.join(" ") : "",
+      report.dnsFailures.length ? "DNS failures: " + report.dnsFailures.join("; ") : "",
       "",
       "SPF (" + report.spf.status.toUpperCase() + "): " + (report.spf.records[0] || "Missing"),
       "  DNS lookups: " + report.spf.totalLookups + "/10",
@@ -1391,7 +1447,7 @@
         var report = await runDomainAudit(norm, selectorInput ? selectorInput.value : "");
         lastReport = report;
         renderReport(report);
-        statusEl.textContent = "Audit complete for " + norm + " — Score " + report.score.total + "/100 (" + report.score.grade + ").";
+        statusEl.textContent = report.verdictLabel + " — " + norm + " — Score " + report.score.total + "/100 (" + report.score.grade + ").";
         statusEl.className = "esc-status esc-status-ok";
       } catch (err) {
         statusEl.textContent = "Error: " + (err && err.message ? err.message : String(err));
@@ -1407,6 +1463,11 @@
       html += '<div class="esc-grade-box ' + gradeCls + '"><div class="esc-grade-letter">' + esc(r.score.grade) + '</div><div class="esc-grade-score">' + r.score.total + ' / 100</div></div>';
       html += '<div class="esc-summary-meta">';
       html += "<h2>" + esc(r.domain) + "</h2>";
+      html += "<p><strong>" + esc(r.verdictLabel) + "</strong>";
+      if (r.seriousIssues.length) html += ": " + esc(r.seriousIssues.join(" "));
+      if (r.score.gradeCapReason) html += " Score capped from " + r.score.rawTotal + ".";
+      html += "</p>";
+      if (r.dnsFailures.length) html += "<p>" + esc("DNS lookups failed: " + r.dnsFailures.join("; ")) + "</p>";
       html += '<p class="esc-muted">Mail provider: <strong>' + esc(r.transport.mx.provider) + "</strong> · Checked via live DNS-over-HTTPS</p>";
       html += '<div class="esc-rubric">';
       html += "<span>SPF: <strong>" + r.score.breakdown.spf.score + "/" + r.score.breakdown.spf.max + "</strong></span>";
