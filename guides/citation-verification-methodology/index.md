@@ -1,4 +1,4 @@
-# Free Academic Citation Verification Methodology (2026) · Panda Federation
+# Academic Citation Verification Methodology · Panda Federation
 
 Source: https://pandafederation.com/guides/citation-verification-methodology/
 

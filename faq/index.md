@@ -175,32 +175,32 @@ No. [Quiet File Team MCP](/quiet-file-team-mcp/) explains, configures and checks
 
 Source: [Quiet File Team](/quiet-file-team/)
 
-### [Free Academic Citation & Retraction Checker (DOI, PMID)](/tools/citation-checker/)
+### [Free Academic Citation & Retraction Checker](/tools/citation-checker/)
 Does “Verified” mean the paper has never been retracted?
 
 No. It means the reference matched a scholarly record and the databases checked did not report a retraction or notice at the time of the check. Retractions can take time to appear in metadata, so check the publisher's page for important work.
 
-Source: [Free Academic Citation & Retraction Checker (DOI, PMID)](/tools/citation-checker/)
+Source: [Free Academic Citation & Retraction Checker](/tools/citation-checker/)
 Does “Not Found” prove that an AI invented the citation?
 
 No. Some legitimate books, chapters, theses, datasets, and older publications are missing from these indexes. A fabricated citation is one possible explanation; search the publisher or a library catalog before deciding.
 
-Source: [Free Academic Citation & Retraction Checker (DOI, PMID)](/tools/citation-checker/)
+Source: [Free Academic Citation & Retraction Checker](/tools/citation-checker/)
 Why would a correct citation show a different year?
 
 Papers can appear online in one year and in print the next. The checker accepts the online and print years recorded by its sources. If a source lacks one of those dates, a legitimate citation can still be flagged.
 
-Source: [Free Academic Citation & Retraction Checker (DOI, PMID)](/tools/citation-checker/)
+Source: [Free Academic Citation & Retraction Checker](/tools/citation-checker/)
 Are my references uploaded or saved?
 
 The checker runs in your browser and sends the identifiers and reference text directly to Crossref, OpenAlex, and NCBI PubMed to perform the lookup. Panda Federation does not store your references or uploaded text files. Those public databases receive the lookup requests and apply their own privacy policies and rate limits. Do not submit confidential or unpublished manuscript text.
 
-Source: [Free Academic Citation & Retraction Checker (DOI, PMID)](/tools/citation-checker/)
+Source: [Free Academic Citation & Retraction Checker](/tools/citation-checker/)
 Can I use the generated citations without reviewing them?
 
 Review them before submitting your work. APA and BibTeX citations are generated from the available metadata, which may omit details such as editors, editions, or capitalization required by your style guide.
 
-Source: [Free Academic Citation & Retraction Checker (DOI, PMID)](/tools/citation-checker/)
+Source: [Free Academic Citation & Retraction Checker](/tools/citation-checker/)
 
 ### [Free CSV & JSON Merge & Dedupe](/tools/dataset-merge-dedupe/)
 Do my CSV or JSON files get uploaded to a server?
@@ -219,59 +219,59 @@ For multi-megabyte datasets, Apify Datasets, or scheduled ETL workflows, use our
 
 Source: [Free CSV & JSON Merge & Dedupe](/tools/dataset-merge-dedupe/)
 
-### [Free SPF, DKIM & DMARC Checker (Live DNS + Linter)](/tools/email-security-checker/)
+### [Free SPF, DKIM & DMARC Checker (Live DNS)](/tools/email-security-checker/)
 What does the RFC 7208 10-DNS-lookup limit mean for SPF?
 
 RFC 7208 §4.6.4 limits SPF evaluation to at most 10 DNS-querying mechanisms (`include`, `a`, `mx`, `ptr`, `exists`, and `redirect=`) across the entire recursive include tree. Exceeding 10 lookups causes an SPF `permerror`, which makes SPF fail even for legitimate mail. Mechanisms `ip4`, `ip6`, `all`, and `exp` do not count toward the 10-lookup limit.
 
-Source: [Free SPF, DKIM & DMARC Checker (Live DNS + Linter)](/tools/email-security-checker/)
+Source: [Free SPF, DKIM & DMARC Checker (Live DNS)](/tools/email-security-checker/)
 Why did my domain pass SPF and DMARC but show no DKIM selector?
 
 DNS does not allow enumerating all DKIM selectors on a domain. This tool probes 14 common selectors (`google`, `selector1`, `selector2`, `default`, `k1`, `s1`, `s2`, `dkim`, `mail`, `mandrill`, `resend`, `pm`, `fm1`, `zoho`) in parallel. If your provider uses a custom selector name, enter it in the optional custom selector input above (you can find it in the `s=` tag of a `DKIM-Signature` email header).
 
-Source: [Free SPF, DKIM & DMARC Checker (Live DNS + Linter)](/tools/email-security-checker/)
+Source: [Free SPF, DKIM & DMARC Checker (Live DNS)](/tools/email-security-checker/)
 Should my DMARC policy be p=none , p=quarantine , or p=reject ?
 
 Start with `p=none` plus a `rua=mailto:` reporting address for 1–2 weeks to verify every legitimate sender passes SPF or DKIM alignment. Once reports are clean, upgrade to `p=quarantine` (sends spoofed mail to spam) and finally `p=reject` (strictest spoofing protection).
 
-Source: [Free SPF, DKIM & DMARC Checker (Live DNS + Linter)](/tools/email-security-checker/)
+Source: [Free SPF, DKIM & DMARC Checker (Live DNS)](/tools/email-security-checker/)
 Does this tool store my domain queries or send test emails?
 
 No. Live lookups run directly from your browser to public DNS-over-HTTPS resolvers (`dns.google` with `cloudflare-dns.com` fallback), and the Offline Record Linter runs 100% locally with zero network requests. Panda Federation never receives or logs your domain queries and never sends emails.
 
-Source: [Free SPF, DKIM & DMARC Checker (Live DNS + Linter)](/tools/email-security-checker/)
+Source: [Free SPF, DKIM & DMARC Checker (Live DNS)](/tools/email-security-checker/)
 
-### [Free Federal Register Tracker: New Rules & Comment Deadlines](/tools/federal-register/)
+### [Free Federal Register Rules & Deadlines](/tools/federal-register/)
 How do I submit a public comment on a federal rule?
 
 Open the official Federal Register document and follow its instructions for submitting comments. Many agencies accept comments through Regulations.gov, but some specify email, mail, or another method. This tracker does not submit comments.
 
-Source: [Free Federal Register Tracker: New Rules & Comment Deadlines](/tools/federal-register/)
+Source: [Free Federal Register Rules & Deadlines](/tools/federal-register/)
 Why does a document show more than one deadline?
 
 A document can set separate dates for initial comments, reply comments, hearings, or compliance. The tracker uses the single comment closing date and effective date recorded in the Federal Register metadata. Open the details to read the dates as published.
 
-Source: [Free Federal Register Tracker: New Rules & Comment Deadlines](/tools/federal-register/)
+Source: [Free Federal Register Rules & Deadlines](/tools/federal-register/)
 Why are some documents dated tomorrow?
 
 FederalRegister.gov can post documents before the date of the Federal Register issue in which they appear. The tracker keeps the publication date recorded by the official source.
 
-Source: [Free Federal Register Tracker: New Rules & Comment Deadlines](/tools/federal-register/)
+Source: [Free Federal Register Rules & Deadlines](/tools/federal-register/)
 What does the Significant label mean?
 
 It reflects the significance flag recorded by FederalRegister.gov. A document without this label is not necessarily unimportant; the source does not record the flag for every document.
 
-Source: [Free Federal Register Tracker: New Rules & Comment Deadlines](/tools/federal-register/)
+Source: [Free Federal Register Rules & Deadlines](/tools/federal-register/)
 Is FederalRegister.gov the official legal edition?
 
 FederalRegister.gov describes its online edition as an unofficial informational resource. The official legal edition is the PDF published by the Government Publishing Office, which each result links to when available.
 
-Source: [Free Federal Register Tracker: New Rules & Comment Deadlines](/tools/federal-register/)
+Source: [Free Federal Register Rules & Deadlines](/tools/federal-register/)
 Are my searches saved?
 
 Snapshot searches run in your browser, and the current filters are written into the page address so you can share them. Live archive searches are sent directly from your browser to FederalRegister.gov. Panda Federation does not store your searches in a database.
 
-Source: [Free Federal Register Tracker: New Rules & Comment Deadlines](/tools/federal-register/)
+Source: [Free Federal Register Rules & Deadlines](/tools/federal-register/)
 
 ### [H-1B LCA Visa Sponsor & Wage Explorer](/tools/h1b-visa-sponsors/)
 Where does this data come from?
@@ -356,47 +356,47 @@ Clone or install our open-source [international-public-tenders](https://github.c
 
 Source: [UK, Australia & Canada Public Tenders Explorer](/tools/intl-public-tenders/)
 
-### [Free US & EU Government Tenders Search: SAM.gov & TED](/tools/us-eu-public-tenders/)
+### [Free US & EU Government Tenders Search](/tools/us-eu-public-tenders/)
 How do I find open US government contracts for small businesses?
 
 Choose US federal opportunities and select Any small-business or other set-aside in the US set-aside filter. You can also narrow the list to total small-business, 8(a), HUBZone, veteran-owned, or women-owned set-asides. Check the official SAM.gov notice for eligibility and registration requirements before bidding.
 
-Source: [Free US & EU Government Tenders Search: SAM.gov & TED](/tools/us-eu-public-tenders/)
+Source: [Free US & EU Government Tenders Search](/tools/us-eu-public-tenders/)
 What is the difference between NAICS and CPV codes?
 
 US federal agencies classify contract opportunities with NAICS industry codes and Product Service Codes (PSC). European buyers use the Common Procurement Vocabulary (CPV). Enter the beginning of a code in the industry code filter, for example 5415 for US computer-related NAICS codes or 72 for European IT services. The two systems are separate, so combine a code filter with a source filter.
 
-Source: [Free US & EU Government Tenders Search: SAM.gov & TED](/tools/us-eu-public-tenders/)
+Source: [Free US & EU Government Tenders Search](/tools/us-eu-public-tenders/)
 Can I submit a bid through this page?
 
 No. This is an independent search tool. Open the official SAM.gov or TED notice to read amendments, download procurement documents, check eligibility, and follow the buyer's submission instructions.
 
-Source: [Free US & EU Government Tenders Search: SAM.gov & TED](/tools/us-eu-public-tenders/)
+Source: [Free US & EU Government Tenders Search](/tools/us-eu-public-tenders/)
 Does this include every open government tender?
 
 No. Each weekly snapshot keeps up to 2,000 of the newest eligible notices from SAM.gov and up to 2,000 from TED. It includes only notices with a recorded future response deadline. Award notices are excluded, and older opportunities that are still open may not appear. Search the official sites for the complete lists.
 
-Source: [Free US & EU Government Tenders Search: SAM.gov & TED](/tools/us-eu-public-tenders/)
+Source: [Free US & EU Government Tenders Search](/tools/us-eu-public-tenders/)
 Why are some European tender titles partly in another language?
 
 TED provides an English category label for many notices, while the buyer's own title and description often remain in the original language. Search in either English or the original language, and open the TED notice for the full text.
 
-Source: [Free US & EU Government Tenders Search: SAM.gov & TED](/tools/us-eu-public-tenders/)
+Source: [Free US & EU Government Tenders Search](/tools/us-eu-public-tenders/)
 What happens when a deadline passes?
 
 The page checks deadlines in your browser and hides notices whose deadlines have passed by default. You can turn on Show closed notices to see them. A buyer can extend, cancel, or amend a tender after the snapshot was taken, so the official notice is authoritative.
 
-Source: [Free US & EU Government Tenders Search: SAM.gov & TED](/tools/us-eu-public-tenders/)
+Source: [Free US & EU Government Tenders Search](/tools/us-eu-public-tenders/)
 How is this different from the International Public Tenders Explorer?
 
 This page covers US federal opportunities from SAM.gov and European procurement from TED. The separate International Public Tenders Explorer covers notices from the United Kingdom, Australia, and Canada.
 
-Source: [Free US & EU Government Tenders Search: SAM.gov & TED](/tools/us-eu-public-tenders/)
+Source: [Free US & EU Government Tenders Search](/tools/us-eu-public-tenders/)
 Are my searches and saved notices private?
 
 Searching and filtering happen in your browser. Saved notices are stored only in your browser's local storage, and you can remove them at any time. Filters are written into the page address so you can share a search.
 
-Source: [Free US & EU Government Tenders Search: SAM.gov & TED](/tools/us-eu-public-tenders/)
+Source: [Free US & EU Government Tenders Search](/tools/us-eu-public-tenders/)
 
 ### [US Federal Grants & SBIR/STTR Tracker](/tools/us-federal-grants/)
 Where do these federal grant records come from?
@@ -472,7 +472,7 @@ Every public page and catalog listing the site search knows about, rebuilt with 
 
 - 
 
-### [Free Academic Citation & Retraction Checker (DOI, PMID)](/tools/citation-checker/)
+### [Free Academic Citation & Retraction Checker](/tools/citation-checker/)
 
 Free citation and retraction checker for DOIs, PMIDs, and bibliographies. Verify up to 25 references with Crossref, OpenAlex, and PubMed; copy APA.
 
@@ -488,7 +488,7 @@ Free browser tool · `/tools/dataset-merge-dedupe/`
 
 - 
 
-### [Free SPF, DKIM & DMARC Checker (Live DNS + Linter)](/tools/email-security-checker/)
+### [Free SPF, DKIM & DMARC Checker (Live DNS)](/tools/email-security-checker/)
 
 Free live SPF, DKIM, DMARC, MX, MTA-STS & TLS-RPT checker in your browser. Counts recursive SPF lookups, grades security A+–F, and generates DNS fixes.
 
@@ -496,7 +496,7 @@ Free browser tool · `/tools/email-security-checker/`
 
 - 
 
-### [Free Federal Register Tracker: New Rules & Comment Deadlines](/tools/federal-register/)
+### [Free Federal Register Rules & Deadlines](/tools/federal-register/)
 
 Track new US federal rules, upcoming effective dates, executive orders, and public comment deadlines from official FederalRegister.gov data. Free exports.
 
@@ -536,7 +536,7 @@ Free browser tool · `/tools/intl-public-tenders/`
 
 - 
 
-### [Free US & EU Government Tenders Search: SAM.gov & TED](/tools/us-eu-public-tenders/)
+### [Free US & EU Government Tenders Search](/tools/us-eu-public-tenders/)
 
 Search open US federal contract opportunities from SAM.gov and European public tenders from TED. Filter by deadline, industry, and location; export free.
 
@@ -1406,6 +1406,14 @@ Site page · `/about.html`
 
 - 
 
+### [Academic Citation Verification Methodology](/guides/citation-verification-methodology/)
+
+Factual methodology for verifying academic citations against Crossref, OpenAlex, and PubMed to catch AI-hallucinated DOIs, miscited authors, and retractions.
+
+Site page · `/guides/citation-verification-methodology/`
+
+- 
+
 ### [Agent skills](/agensi.html)
 
 Browse 39 free and paid Agensi skills from Panda Federation for research, public funding, leads, and web security, each linked to its Apify Actor.
@@ -1462,19 +1470,19 @@ Site page · `/apify/grants-finder/`
 
 - 
 
-### [Free Academic Citation Verification Methodology (2026)](/guides/citation-verification-methodology/)
-
-Factual methodology for verifying academic citations against Crossref, OpenAlex, and PubMed to catch AI-hallucinated DOIs, miscited authors, and retractions.
-
-Site page · `/guides/citation-verification-methodology/`
-
-- 
-
 ### [Free Browser Tools: Tariffs, CSV, Recalls](/tools/)
 
 12 free browser tools from Panda Federation: citations, Federal Register, grants, recalls, tariffs, H-1B sponsors, VIN lookup, email security, and more.
 
 Free tools · `/tools/`
+
+- 
+
+### [Free Keyless Remote MCP Server](/mcp/remote/)
+
+Free, keyless remote MCP server (v0.2.2, Streamable HTTP) with 9 public-data tools: citations, grants, Federal Register, DNS, recalls & USGS earthquakes.
+
+Site page · `/mcp/remote/`
 
 - 
 
@@ -1491,14 +1499,6 @@ Site page · `/mcp.html`
 Scrape the official CMS NPPES NPI Registry for US doctors and clinics by specialty, state, city, or ZIP. Deduplicated Excel output with no 1,200 cap.
 
 Site page · `/apify/npi-provider-lists/`
-
-- 
-
-### [Panda Federation Public Remote MCP Server (Free, Keyless)](/mcp/remote/)
-
-Free, keyless remote MCP server (v0.2.2, Streamable HTTP) with 9 public-data tools: citations, grants, Federal Register, DNS, recalls & USGS earthquakes.
-
-Site page · `/mcp/remote/`
 
 - 
 
@@ -1606,7 +1606,7 @@ Site page · `/terms.html`
 
 - 
 
-### [US Federal Grant & Public Funding Data Sources Compared (2026)](/guides/us-federal-grant-data-sources/)
+### [US Federal Grant Data Sources Compared](/guides/us-federal-grant-data-sources/)
 
 Factual comparison of official US federal grant and public funding data sources: Grants.gov, USAspending, SAM.gov, Federal Register, SBIR.gov, and OCDS.
 

@@ -1,4 +1,4 @@
-# Free SPF, DKIM & DMARC Checker (Live DNS + Linter) · Panda Federation
+# Free SPF, DKIM & DMARC Checker (Live DNS) · Panda Federation
 
 Source: https://pandafederation.com/tools/email-security-checker/
 

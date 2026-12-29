@@ -1,4 +1,4 @@
-# US Federal Grant & Public Funding Data Sources Compared (2026) · Panda Federation
+# US Federal Grant Data Sources Compared · Panda Federation
 
 Source: https://pandafederation.com/guides/us-federal-grant-data-sources/
 

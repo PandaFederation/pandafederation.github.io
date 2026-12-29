@@ -1,4 +1,4 @@
-# Panda Federation Public Remote MCP Server (Free, Keyless) · Panda Federation
+# Free Keyless Remote MCP Server · Panda Federation
 
 Source: https://pandafederation.com/mcp/remote/
 

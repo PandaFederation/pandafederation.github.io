@@ -1,4 +1,4 @@
-# Free US & EU Government Tenders Search: SAM.gov & TED · Panda Federation
+# Free US & EU Government Tenders Search · Panda Federation
 
 Source: https://pandafederation.com/tools/us-eu-public-tenders/
 

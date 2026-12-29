@@ -1,4 +1,4 @@
-# Free Federal Register Tracker: New Rules & Comment Deadlines · Panda Federation
+# Free Federal Register Rules & Deadlines · Panda Federation
 
 Source: https://pandafederation.com/tools/federal-register/
 

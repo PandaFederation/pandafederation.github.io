@@ -1,4 +1,4 @@
-# Free Academic Citation & Retraction Checker (DOI, PMID) · Panda Federation
+# Free Academic Citation & Retraction Checker · Panda Federation
 
 Source: https://pandafederation.com/tools/citation-checker/
 
