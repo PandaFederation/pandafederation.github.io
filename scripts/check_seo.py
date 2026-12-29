@@ -7,6 +7,7 @@ Fails non-zero if any regression reintroduces Ahrefs Site Audit errors or warnin
   - Offer with invalid isAccessibleForFree property
   - Missing BreadcrumbList on any non-home page
   - Missing <time datetime="..."> on article/guide/digest pages
+  - HTML <title> missing or longer than 65 characters (SERP truncation; standards doc section 6)
   - Known redirecting URLs (agensi.io/skills/, tinylaunch.com/, launchnest badge redirect,
     privacy.microsoft.com/privacystatement, alternativeto.net/static/badges/)
 """
@@ -18,6 +19,8 @@ import json
 import os
 import re
 import sys
+
+MAX_TITLE_CHARS = 65
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(ROOT)
@@ -74,6 +77,13 @@ def main() -> int:
     )
     for p in pages:
         s = open(p, encoding="utf-8").read()
+        tm = re.search(r"<title[^>]*>(.*?)</title>", s, re.S | re.I)
+        if not tm:
+            errors.append(f"{p}: missing <title>")
+        else:
+            title = " ".join(htmllib.unescape(tm.group(1)).split())
+            if len(title) > MAX_TITLE_CHARS:
+                errors.append(f"{p}: <title> length {len(title)} over {MAX_TITLE_CHARS}: {title!r}")
         m = re.search(r'<meta\s+name="description"\s+content="([^"]*)"', s)
         if not m:
             errors.append(f"{p}: missing meta description")
