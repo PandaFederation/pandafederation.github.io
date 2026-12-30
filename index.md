@@ -71,6 +71,13 @@ Free tool · Official DOL OFLC
 Search the 1,500 employers with the most certified H-1B, H-1B1, and E-3 Labor Condition Applications in the official DOL FY2026 Q4 disclosure file by employer, worksite state, occupation, visa class, or median offered wage.
 [Open H-1B explorer](tools/h1b-visa-sponsors/) [H-1B JSON](tools/h1b-visa-sponsors/h1b-data.json)
 
+Free tool · Official IANA & domain registries
+
+### Domain WHOIS & RDAP Lookup
+
+Look up registrar, registration and expiration dates, transfer locks, and nameservers for 828 domain endings using official RDAP registries. Check up to 10 domains and export results.
+[Open domain WHOIS lookup](tools/domain-whois-lookup/) [Bulk domain Apify Actor](https://apify.com/pandadad0214/bulk-domain-whois-expiry)
+
 Free tool · Official SAM.gov & EU TED
 
 ### US & EU Government Tenders Search
@@ -118,25 +125,49 @@ A small Bash kit that lets several AI bots share one computer through plain file
 Rows copied from our own test runs of the live Actors (not mock-ups). Each table says when it ran and how many rows it returned.
 
 ### Fake Citation Checker (Reference Checker)
-Cited titleVerdictWhyIleal-lymphoid-nodular hyperplasia, non-specific colitis, and…RealRetracted (Retraction Watch notice)Hydroxychloroquine or chloroquine with or without a macrolide for…RealRetracted (Retraction Watch notice)Deep residual learning for image recognitionReal, minor mismatchjournal: cited Proc, actual 2016 IEEE Conference on Computer Vision and…Deep learningReal, major mismatchyear: cited 2017, actual 2015Neural lattice frameworks for quantum basket weaving in arid climatesNot foundNo matching record (likely fabricated)
+
+- Cited title | Verdict | Why
+- Ileal-lymphoid-nodular hyperplasia, non-specific colitis, and… | Real | Retracted (Retraction Watch notice)
+- Hydroxychloroquine or chloroquine with or without a macrolide for… | Real | Retracted (Retraction Watch notice)
+- Deep residual learning for image recognition | Real, minor mismatch | journal: cited Proc, actual 2016 IEEE Conference on Computer Vision and…
+- Deep learning | Real, major mismatch | year: cited 2017, actual 2015
+- Neural lattice frameworks for quantum basket weaving in arid climates | Not found | No matching record (likely fabricated)
 
 Platform test run of Reference Checker v0.1 (October 2026), 48 references; 5 rows shown.
 [Open on Apify Store](https://apify.com/pandadad0214/reference-checker)
 
 ### SAM.gov Contract Opportunities
-PostedNotice typeTitleAgencySet-aside2026-11-09Award Notice[DA10--New Action: TIC Application Firewall Maintenance Renewal…](https://sam.gov/opp/34024d55d7654668bcdfcb81acc19b68/view)Veterans Affairs, Department ofService-Disabled Veteran-Owned Small Business2026-11-09Presolicitation[C1DA--657-27-209JB Renovate Main Lobby, Bldgs 1 & 53](https://sam.gov/opp/b2c8f63a5b5b476fb1aee7dddbbaef67/view)Veterans Affairs, Department ofService-Disabled Veteran-Owned Small Business2026-11-09Combined Synopsis/Solicitation[30 RS Mission Planning Software Tool (MPST)](https://sam.gov/opp/73d918da3ba340a28a2d7e5d23c270b1/view)Dept. of DefenseSmall Business Set Aside - Total2026-11-06Sources Sought[C1DA--Renovate Specialty Clinics on 2nd](https://sam.gov/opp/cc0fd029e4f94dd28f101314a39d38cd/view)Veterans Affairs, Department ofService-Disabled Veteran-Owned Small Business2026-11-06Presolicitation[B533--VANIHCS SPS Water Testing (VA-27-00000760)](https://sam.gov/opp/557503071f3d4719a8196424d78b2b7b/view)Veterans Affairs, Department ofService-Disabled Veteran-Owned Small Business
+
+- Posted | Notice type | Title | Agency | Set-aside
+- 2026-11-09 | Award Notice | [DA10--New Action: TIC Application Firewall Maintenance Renewal…](https://sam.gov/opp/34024d55d7654668bcdfcb81acc19b68/view) | Veterans Affairs, Department of | Service-Disabled Veteran-Owned Small Business
+- 2026-11-09 | Presolicitation | [C1DA--657-27-209JB Renovate Main Lobby, Bldgs 1 & 53](https://sam.gov/opp/b2c8f63a5b5b476fb1aee7dddbbaef67/view) | Veterans Affairs, Department of | Service-Disabled Veteran-Owned Small Business
+- 2026-11-09 | Combined Synopsis/Solicitation | [30 RS Mission Planning Software Tool (MPST)](https://sam.gov/opp/73d918da3ba340a28a2d7e5d23c270b1/view) | Dept. of Defense | Small Business Set Aside - Total
+- 2026-11-06 | Sources Sought | [C1DA--Renovate Specialty Clinics on 2nd](https://sam.gov/opp/cc0fd029e4f94dd28f101314a39d38cd/view) | Veterans Affairs, Department of | Service-Disabled Veteran-Owned Small Business
+- 2026-11-06 | Presolicitation | [B533--VANIHCS SPS Water Testing (VA-27-00000760)](https://sam.gov/opp/557503071f3d4719a8196424d78b2b7b/view) | Veterans Affairs, Department of | Service-Disabled Veteran-Owned Small Business
 
 Platform test run, build 0.1.1, checked 2026-11-10: NAICS 5415/5413, last 7 days, small-business set-asides; 38 notices, 5 shown. Contact fields omitted here.
 [Open on Apify Store](https://apify.com/pandadad0214/sam-gov-opportunities)
 
 ### SPF, DKIM & DMARC Checker
-DomainGradeScoreDMARC policySPF ends withMail providerapify.comA100reject-all (fail)Google Workspacegithub.comB87quarantine~all (softfail)Microsoft 365harvard.eduB87quarantine~all (softfail)Proofpointmayoclinic.orgC65none-all (fail)Self-hosted / otherasu.eduB80none~all (softfail)Self-hosted / other
+
+- Domain | Grade | Score | DMARC policy | SPF ends with | Mail provider
+- apify.com | A | 100 | reject | -all (fail) | Google Workspace
+- github.com | B | 87 | quarantine | ~all (softfail) | Microsoft 365
+- harvard.edu | B | 87 | quarantine | ~all (softfail) | Proofpoint
+- mayoclinic.org | C | 65 | none | -all (fail) | Self-hosted / other
+- asu.edu | B | 80 | none | ~all (softfail) | Self-hosted / other
 
 Platform test run, build 0.1.1, checked 2026-11-02; 11 inputs, 5 shown.
 [Open on Apify Store](https://apify.com/pandadad0214/email-domain-security-checker)
 
 ### Domain Availability Checker & WHOIS Expiry (RDAP)
-DomainRegisteredRegistrarCreatedExpiresnytimes.comyesMarkMonitor Inc.1994-01-182027-01-19bbc.co.ukyesBritish Broadcasting Corporation1994-12-132034-12-13apify.comyesAmazon Registrar, Inc.2009-06-022035-06-02t.coyesCSC Corporate Domains, Inc.2010-04-262027-04-25zzqx-panda-unregistered-2026.comno (available)———
+
+- Domain | Registered | Registrar | Created | Expires
+- nytimes.com | yes | MarkMonitor Inc. | 1994-01-18 | 2027-01-19
+- bbc.co.uk | yes | British Broadcasting Corporation | 1994-12-13 | 2034-12-13
+- apify.com | yes | Amazon Registrar, Inc. | 2009-06-02 | 2035-06-02
+- t.co | yes | CSC Corporate Domains, Inc. | 2010-04-26 | 2027-04-25
+- zzqx-panda-unregistered-2026.com | no (available) | — | — | —
 
 Platform test run, build 0.1.1, checked 2026-11-05; 12 domains, 5 shown.
 [Open on Apify Store](https://apify.com/pandadad0214/bulk-domain-whois-expiry)

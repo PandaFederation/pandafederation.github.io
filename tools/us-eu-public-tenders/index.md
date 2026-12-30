@@ -19,7 +19,15 @@ It is not a bidding portal, a complete list of every open tender, or legal advic
 [Try the tender search](#tracker)
 
 ## Search the current snapshot
-Open US opportunities—Open European tenders—Closing within 7 days—Saved notices—
+
+Open US opportunities
+—
+Open European tenders
+—
+Closing within 7 days
+—
+Saved notices
+—
 
 Snapshot: December 28, 2026 · Official SAM.gov and TED data
 
@@ -34,12 +42,67 @@ Show more
 ## Need bulk exports or scheduled tender alerts?
 
 Panda Federation's two Apify Actors use the same official sources. Run a custom search across the full source data, schedule recurring runs, and download Excel or CSV files. The US Actor also returns contracting contacts and award notices; the EU Actor can return other TED notice types.
-PricingOptionPriceThis web search$0 — search, saved shortlist, and exports includedSAM.gov Contract Opportunities on Apify$0.0015 per opportunity returned on the Apify Free plan; $0.00135 on Bronze, $0.0012 on Silver, and $0.00105 on GoldEU TED Tenders on Apify$0.002 per notice returned on the Apify Free plan; $0.0018 on Bronze, $0.0016 on Silver, and $0.0014 on GoldApify Actor start$0.00005 per start event (one event per GB of memory, minimum one). The Apify Store pages are authoritative for current rates.Public Funding MCP on GitHubFree and open source to install; calls that run paid Apify Actors are billed to your own Apify account[SAM.gov Contract Opportunities on Apify](https://apify.com/pandadad0214/sam-gov-opportunities)[EU TED Tenders on Apify](https://apify.com/pandadad0214/eu-ted-tenders)[Public Funding MCP on GitHub](https://github.com/pandadad0214/panda-public-funding-tools)
+
+Pricing
+- Option | Price
+- This web search | $0 — search, saved shortlist, and exports included
+- SAM.gov Contract Opportunities on Apify | $0.0015 per opportunity returned on the Apify Free plan; $0.00135 on Bronze, $0.0012 on Silver, and $0.00105 on Gold
+- EU TED Tenders on Apify | $0.002 per notice returned on the Apify Free plan; $0.0018 on Bronze, $0.0016 on Silver, and $0.0014 on Gold
+- Apify Actor start | $0.00005 per start event (one event per GB of memory, minimum one). The Apify Store pages are authoritative for current rates.
+- Public Funding MCP on GitHub | Free and open source to install; calls that run paid Apify Actors are billed to your own Apify account
+[SAM.gov Contract Opportunities on Apify](https://apify.com/pandadad0214/sam-gov-opportunities)[EU TED Tenders on Apify](https://apify.com/pandadad0214/eu-ted-tenders)[Public Funding MCP on GitHub](https://github.com/pandadad0214/panda-public-funding-tools)
 
 ## US and European tenders: snapshot overview
 
 Figures below describe the snapshot taken December 28, 2026.
-US federal departments with the most notices in this snapshotDepartmentNoticesDEPT OF DEFENSE1,447VETERANS AFFAIRS, DEPARTMENT OF157INTERIOR, DEPARTMENT OF THE107HOMELAND SECURITY, DEPARTMENT OF39AGRICULTURE, DEPARTMENT OF37JUSTICE, DEPARTMENT OF31GENERAL SERVICES ADMINISTRATION27ENERGY, DEPARTMENT OF25HEALTH AND HUMAN SERVICES, DEPARTMENT OF24NATIONAL AERONAUTICS AND SPACE ADMINISTRATION24European buyer countries with the most notices in this snapshotBuyer countryNoticesGermany361Poland257France248Spain143Italy120Czechia92Romania89Belgium60Croatia60Sweden59Recently published US opportunitiesNoticeBuyerDeadline[USCG Base Miami Beach Recurring Pool Maintenance Services](https://sam.gov/opp/fba31c30d9f74db8a5c4da32ea0f6653/view)US COAST GUARD2026-12-29[25--BRAKE SHOE](https://sam.gov/opp/f9b6d5ffd13a46fab524b7999ec88de7/view)DEFENSE LOGISTICS AGENCY2027-01-11[61--CABLE ASSEMBLY,SPECIAL](https://sam.gov/opp/f92888415e1c41b89a7242846d76622f/view)DEFENSE LOGISTICS AGENCY2027-01-04[30--CYLINDER ASSEMBLY,ACTU](https://sam.gov/opp/f44d774801dd4844adb157c2942c12c1/view)DEFENSE LOGISTICS AGENCY2027-01-11[47--ELBOW,PIPE TO TUBE](https://sam.gov/opp/f418ce096b664e7885a18a42cea4d559/view)DEFENSE LOGISTICS AGENCY2027-01-11[47--CLAMP,HOSE](https://sam.gov/opp/f38bb237765b4011a40ed4e7ad494f2b/view)DEFENSE LOGISTICS AGENCY2027-01-11[48--VALVE,GLOBE](https://sam.gov/opp/f2038b3d8f3a4163b5a21c24a5043f22/view)DEFENSE LOGISTICS AGENCY2027-01-11[43--SLEEVE,SHAFT,PUMP](https://sam.gov/opp/f09832edf20443e486c1449d4d72208e/view)DEFENSE LOGISTICS AGENCY2027-01-11Recently published European tendersNoticeBuyerDeadline[Italy – Construction work for sports facilities – Gara n. 17/2026 - Procedura aperta per l'affidamento di un contratto di Partenariato Pubblico-Privato, ai sensi degli artt. 71 e 193 del D.Lgs. n. 36/2023, volto alla realizzazione e gestione del nuovo stadio di Cagliari](https://ted.europa.eu/en/notice/-/detail/904847-2026)Comune di Cagliari - Opere pubbliche2027-03-01[France – Textile-cleaning services – LOCATION ET ENTRETIEN DE VÊTEMENTS PROFESSIONNELS POUR LE PERSONNEL COMMUNAL DE LA VILLE DE BAGNEUX](https://ted.europa.eu/en/notice/-/detail/904828-2026)Mairie de Bagneux2027-01-29[Slovenia – Medical equipments, pharmaceuticals and personal care products – Izdelava, dobava in montaža opreme za infekcijsko kliniko Ljubljana – 1. faza](https://ted.europa.eu/en/notice/-/detail/904824-2026)URAD REPUBLIKE SLOVENIJE ZA INVESTICIJE V ZDRAVSTVU2027-01-06[Denmark – Security, fire-fighting, police and defence equipment – Weapon oil S-758 and S-761](https://ted.europa.eu/en/notice/-/detail/904817-2026)Danish Ministry of Defence Acquisition and Logistics Organisation2027-01-28[Germany – Firefighting vehicles – Burscheid - GW L2](https://ted.europa.eu/en/notice/-/detail/904803-2026)Stadt Burscheid2027-02-12[Belgium – Event services – Meerjarige overeenkomst (48 maanden) tegen prijslijst voor de organisatie en coördinatie van evenementen in heel België ten behoeve van Defensie](https://ted.europa.eu/en/notice/-/detail/904795-2026)Ministère de la Défense2027-01-15[Croatia – Asphalt – Asfalt](https://ted.europa.eu/en/notice/-/detail/904785-2026)KOMUNALAC d.o.o.2027-01-29[Bulgaria – Architectural and related services – Проектиране и осъществяване на авторски надзор на обекти по обособени позиции.](https://ted.europa.eu/en/notice/-/detail/904782-2026)ОБЩИНА ГОРНА ОРЯХОВИЦА2027-01-25
+
+US federal departments with the most notices in this snapshot
+- Department | Notices
+- DEPT OF DEFENSE | 1,447
+- VETERANS AFFAIRS, DEPARTMENT OF | 157
+- INTERIOR, DEPARTMENT OF THE | 107
+- HOMELAND SECURITY, DEPARTMENT OF | 39
+- AGRICULTURE, DEPARTMENT OF | 37
+- JUSTICE, DEPARTMENT OF | 31
+- GENERAL SERVICES ADMINISTRATION | 27
+- ENERGY, DEPARTMENT OF | 25
+- HEALTH AND HUMAN SERVICES, DEPARTMENT OF | 24
+- NATIONAL AERONAUTICS AND SPACE ADMINISTRATION | 24
+
+European buyer countries with the most notices in this snapshot
+- Buyer country | Notices
+- Germany | 361
+- Poland | 257
+- France | 248
+- Spain | 143
+- Italy | 120
+- Czechia | 92
+- Romania | 89
+- Belgium | 60
+- Croatia | 60
+- Sweden | 59
+
+Recently published US opportunities
+- Notice | Buyer | Deadline
+- [USCG Base Miami Beach Recurring Pool Maintenance Services](https://sam.gov/opp/fba31c30d9f74db8a5c4da32ea0f6653/view) | US COAST GUARD | 2026-12-29
+- [25--BRAKE SHOE](https://sam.gov/opp/f9b6d5ffd13a46fab524b7999ec88de7/view) | DEFENSE LOGISTICS AGENCY | 2027-01-11
+- [61--CABLE ASSEMBLY,SPECIAL](https://sam.gov/opp/f92888415e1c41b89a7242846d76622f/view) | DEFENSE LOGISTICS AGENCY | 2027-01-04
+- [30--CYLINDER ASSEMBLY,ACTU](https://sam.gov/opp/f44d774801dd4844adb157c2942c12c1/view) | DEFENSE LOGISTICS AGENCY | 2027-01-11
+- [47--ELBOW,PIPE TO TUBE](https://sam.gov/opp/f418ce096b664e7885a18a42cea4d559/view) | DEFENSE LOGISTICS AGENCY | 2027-01-11
+- [47--CLAMP,HOSE](https://sam.gov/opp/f38bb237765b4011a40ed4e7ad494f2b/view) | DEFENSE LOGISTICS AGENCY | 2027-01-11
+- [48--VALVE,GLOBE](https://sam.gov/opp/f2038b3d8f3a4163b5a21c24a5043f22/view) | DEFENSE LOGISTICS AGENCY | 2027-01-11
+- [43--SLEEVE,SHAFT,PUMP](https://sam.gov/opp/f09832edf20443e486c1449d4d72208e/view) | DEFENSE LOGISTICS AGENCY | 2027-01-11
+
+Recently published European tenders
+- Notice | Buyer | Deadline
+- [Italy – Construction work for sports facilities – Gara n. 17/2026 - Procedura aperta per l'affidamento di un contratto di Partenariato Pubblico-Privato, ai sensi degli artt. 71 e 193 del D.Lgs. n. 36/2023, volto alla realizzazione e gestione del nuovo stadio di Cagliari](https://ted.europa.eu/en/notice/-/detail/904847-2026) | Comune di Cagliari - Opere pubbliche | 2027-03-01
+- [France – Textile-cleaning services – LOCATION ET ENTRETIEN DE VÊTEMENTS PROFESSIONNELS POUR LE PERSONNEL COMMUNAL DE LA VILLE DE BAGNEUX](https://ted.europa.eu/en/notice/-/detail/904828-2026) | Mairie de Bagneux | 2027-01-29
+- [Slovenia – Medical equipments, pharmaceuticals and personal care products – Izdelava, dobava in montaža opreme za infekcijsko kliniko Ljubljana – 1. faza](https://ted.europa.eu/en/notice/-/detail/904824-2026) | URAD REPUBLIKE SLOVENIJE ZA INVESTICIJE V ZDRAVSTVU | 2027-01-06
+- [Denmark – Security, fire-fighting, police and defence equipment – Weapon oil S-758 and S-761](https://ted.europa.eu/en/notice/-/detail/904817-2026) | Danish Ministry of Defence Acquisition and Logistics Organisation | 2027-01-28
+- [Germany – Firefighting vehicles – Burscheid - GW L2](https://ted.europa.eu/en/notice/-/detail/904803-2026) | Stadt Burscheid | 2027-02-12
+- [Belgium – Event services – Meerjarige overeenkomst (48 maanden) tegen prijslijst voor de organisatie en coördinatie van evenementen in heel België ten behoeve van Defensie](https://ted.europa.eu/en/notice/-/detail/904795-2026) | Ministère de la Défense | 2027-01-15
+- [Croatia – Asphalt – Asfalt](https://ted.europa.eu/en/notice/-/detail/904785-2026) | KOMUNALAC d.o.o. | 2027-01-29
+- [Bulgaria – Architectural and related services – Проектиране и осъществяване на авторски надзор на обекти по обособени позиции.](https://ted.europa.eu/en/notice/-/detail/904782-2026) | ОБЩИНА ГОРНА ОРЯХОВИЦА | 2027-01-25
 
 ## What the snapshot includes
 
@@ -71,27 +134,35 @@ Link to this page: `<a href="https://pandafederation.com/tools/us-eu-public-tend
 Data file: [us-eu-tenders-data.json](us-eu-tenders-data.json) · Refresh script: [GitHub](https://github.com/PandaFederation/pandafederation.github.io/blob/main/scripts/refresh_us_eu_public_tenders_data.py)
 
 ## Frequently Asked Questions
+
 How do I find open US government contracts for small businesses?
 
 Choose US federal opportunities and select Any small-business or other set-aside in the US set-aside filter. You can also narrow the list to total small-business, 8(a), HUBZone, veteran-owned, or women-owned set-asides. Check the official SAM.gov notice for eligibility and registration requirements before bidding.
+
 What is the difference between NAICS and CPV codes?
 
 US federal agencies classify contract opportunities with NAICS industry codes and Product Service Codes (PSC). European buyers use the Common Procurement Vocabulary (CPV). Enter the beginning of a code in the industry code filter, for example 5415 for US computer-related NAICS codes or 72 for European IT services. The two systems are separate, so combine a code filter with a source filter.
+
 Can I submit a bid through this page?
 
 No. This is an independent search tool. Open the official SAM.gov or TED notice to read amendments, download procurement documents, check eligibility, and follow the buyer's submission instructions.
+
 Does this include every open government tender?
 
 No. Each weekly snapshot keeps up to 2,000 of the newest eligible notices from SAM.gov and up to 2,000 from TED. It includes only notices with a recorded future response deadline. Award notices are excluded, and older opportunities that are still open may not appear. Search the official sites for the complete lists.
+
 Why are some European tender titles partly in another language?
 
 TED provides an English category label for many notices, while the buyer's own title and description often remain in the original language. Search in either English or the original language, and open the TED notice for the full text.
+
 What happens when a deadline passes?
 
 The page checks deadlines in your browser and hides notices whose deadlines have passed by default. You can turn on Show closed notices to see them. A buyer can extend, cancel, or amend a tender after the snapshot was taken, so the official notice is authoritative.
+
 How is this different from the International Public Tenders Explorer?
 
 This page covers US federal opportunities from SAM.gov and European procurement from TED. The separate International Public Tenders Explorer covers notices from the United Kingdom, Australia, and Canada.
+
 Are my searches and saved notices private?
 
 Searching and filtering happen in your browser. Saved notices are stored only in your browser's local storage, and you can remove them at any time. Filters are written into the page address so you can share a search.

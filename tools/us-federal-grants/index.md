@@ -12,7 +12,11 @@ Search **805** currently open US federal grant opportunities from official [Gran
 All OpenSBIR / STTR OnlyClosing ≤ 30 DaysClosing ≤ 60 DaysNIHNSFDOEDODAgency
  All agenciesDeadline
  All open≤ 14 days≤ 30 days≤ 60 days≤ 90 daysNo close dateSort
- Soonest deadlineLatest postedAgency A–ZTitle A–Z SBIR/STTR onlyOpen grants (filtered / total)—Closing within 30 days—SBIR/STTR open—Federal agencies—Loading grants...Copy shareable linkExport CSVExport JSON[Full snapshot (JSON)](grants-data.json)DeadlineOpportunityAgencyPostedAssistance Listings (CFDA)Official linkLoading official Grants.gov opportunities...PreviousNextLoad more
+ Soonest deadlineLatest postedAgency A–ZTitle A–Z SBIR/STTR onlyOpen grants (filtered / total)—Closing within 30 days—SBIR/STTR open—Federal agencies—Loading grants...Copy shareable linkExport CSVExport JSON[Full snapshot (JSON)](grants-data.json)
+
+- Deadline | Opportunity | Agency | Posted | Assistance Listings (CFDA) | Official link
+- Loading official Grants.gov opportunities...
+PreviousNextLoad more
 
 ## Need bulk grant searches, API access, or scheduled deadline monitoring?
 

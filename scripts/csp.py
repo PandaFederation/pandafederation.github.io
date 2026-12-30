@@ -27,6 +27,51 @@ SOURCES = [
     ("form-action", "'self' https://forms.pandafederation.com"),
     ("upgrade-insecure-requests", ""),
 ]
+# Official registries verified to allow browser (CORS) requests. Only the RDAP tool page needs them.
+RDAP_HOSTS = [
+    "ccrdap.twnic.tw",
+    "pubapi.registry.google",
+    "rdap.blog.fury.ca",
+    "rdap.ca.fury.ca",
+    "rdap.cctld.au",
+    "rdap.centralnic.com",
+    "rdap.dns.pl",
+    "rdap.fi",
+    "rdap.gmoregistry.net",
+    "rdap.hostmaster.ua",
+    "rdap.identitydigital.services",
+    "rdap.isnic.is",
+    "rdap.nic.biz",
+    "rdap.nic.club",
+    "rdap.nic.design",
+    "rdap.nic.fr",
+    "rdap.nic.gov",
+    "rdap.nic.health",
+    "rdap.nic.law",
+    "rdap.nic.ms",
+    "rdap.nic.or.kr",
+    "rdap.nic.tv",
+    "rdap.nic.wiki",
+    "rdap.nixiregistry.in",
+    "rdap.nominet.uk",
+    "rdap.norid.no",
+    "rdap.pandi.id",
+    "rdap.publicinterestregistry.org",
+    "rdap.radix.host",
+    "rdap.registro.br",
+    "rdap.registry.click",
+    "rdap.registry.cloud",
+    "rdap.ryce-rsp.com",
+    "rdap.sgnic.sg",
+    "rdap.sidn.nl",
+    "rdap.thains.co.th",
+    "rdap.uniregistry.net",
+    "rdap.verisign.com",
+    "rdap.zdnsgtld.com",
+    "tld-rdap.verisign.com",
+]
+RDAP_CANONICAL = '<link rel="canonical" href="https://pandafederation.com/tools/domain-whois-lookup/">'
+
 BLOCK_RE = re.compile(r"<!-- csp -->.*?<!-- /csp -->\n?", re.S)
 INLINE_RE = re.compile(r"<script(?![^>]*\bsrc=)(?![^>]*application/ld\+json)[^>]*>(.*?)<\/script>", re.S)
 
@@ -37,6 +82,8 @@ def policy(page: str) -> str:
                               for b in bodies if b.strip()}))
     parts = []
     for name, val in SOURCES:
+        if name == "connect-src" and RDAP_CANONICAL in page:
+            val += " https://data.iana.org " + " ".join("https://" + h for h in RDAP_HOSTS)
         val = re.sub(r"\s+", " ", val.replace("{hashes}", hashes)).strip()
         parts.append(f"{name} {val}".strip())
     return "; ".join(parts)

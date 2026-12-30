@@ -358,12 +358,15 @@ List rate: 0.0002 USD per new item emitted (down to 0.00014 on paid Apify plans)
 [Apify Store](https://apify.com/pandadad0214/only-new-digest-alerts)
 
 ## Frequently asked questions
+
 How does pay-per-event pricing work on Panda Federation Apify Actors?
 
 You pay only for the results each Actor returns on the Apify platform, with no monthly subscription required from Panda Federation. Exact per-event rates and paid-plan discounts are published on each Actor's Apify Store page.
+
 Can AI agents like Claude, Cursor, or ChatGPT call these Apify Actors directly?
 
 Yes. Every Actor returns structured JSON and CSV/Excel datasets via the Apify API, and you can also connect them to Claude, Cursor, or Windsurf using our free Python MCP servers on the MCP Servers page.
+
 Where does the data come from?
 
 All Panda Federation Actors query official public registries, government databases, academic indexes (OpenAlex, PubMed, SEC EDGAR, Grants.gov, SAM.gov), and live public web endpoints with cited source URLs.

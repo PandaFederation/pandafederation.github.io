@@ -16,12 +16,18 @@ Try a preset:Top sponsors overallSoftware developers in TexasCalifornia sponsors
  All LCA classesH-1BH-1B1 (Chile/Singapore)E-3 (Australian)Median offered wage at least
  Any wage$80,000$100,000$120,000$150,000$180,000$200,000Minimum certified LCAs
  Any25+50+100+500+Sort
- Most certified LCAsMost worker positionsHighest median offered wageEmployer name (A–Z)Reset filtersSponsors (filtered / listed)—Certified LCAs (filtered sponsors)—Median offered wage (filtered)—Certified LCAs in file106,746Loading DOL LCA snapshot...Copy shareable linkExport CSVExport JSON[Full snapshot (JSON)](h1b-data.json)#Employer (HQ)Certified LCAsWorker positionsMedian offered wageMedian prevailing wageTop worksite statesTop occupations (SOC titles)Loading official DOL LCA sponsor snapshot...Load more
+ Most certified LCAsMost worker positionsHighest median offered wageEmployer name (A–Z)Reset filtersSponsors (filtered / listed)—Certified LCAs (filtered sponsors)—Median offered wage (filtered)—Certified LCAs in file106,746Loading DOL LCA snapshot...Copy shareable linkExport CSVExport JSON[Full snapshot (JSON)](h1b-data.json)
+
+- # | Employer (HQ) | Certified LCAs | Worker positions | Median offered wage | Median prevailing wage | Top worksite states | Top occupations (SOC titles)
+- Loading official DOL LCA sponsor snapshot...
+Load more
 
 ## Top occupations and worksite states in this file
 
 Certified LCA cases across *all* employers in the FY2026 Q4 file, by SOC occupation and by primary worksite state. Tap an occupation or state to filter the sponsor table.
-SOC codeOccupationCertified LCAsMedian offered wageLoading...
+
+- SOC code | Occupation | Certified LCAs | Median offered wage
+- Loading...
 
 ## Need every LCA case, every employer, or scheduled sponsor lists?
 

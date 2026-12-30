@@ -39,6 +39,17 @@ Inventory used to build the pages (verified URLs only) lives in this repo as `in
 Run locally with `python3 scripts/build.py`. Warnings (for example a public Actor without a card on
 `apify.html`) are printed as `WARN:` lines in the workflow log. A failed JSON-LD check exits non-zero and is not committed.
 
+## Weekly free-tool data refresh
+
+Run every `scripts/refresh_*_data.py` script weekly to refresh the official public-data snapshots used by the free tool pages, for example:
+
+```bash
+for script in scripts/refresh_*_data.py; do python3 "$script" || echo "Refresh failed: $script"; done
+python3 scripts/build.py
+```
+
+If a source fails, the refresh scripts keep the existing snapshot. Review any reported failures before committing.
+
 ## Local preview
 
 Serve the repo root with any static file server, for example:

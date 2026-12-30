@@ -529,12 +529,15 @@ List rate: 0.0002 USD per new item emitted (down to 0.00014 on paid Apify plans)
 [Apify Store](https://apify.com/pandadad0214/only-new-digest-alerts)
 
 ## Frequently asked questions
+
 How does pay-per-event pricing work on Panda Federation Apify Actors?
 
 You pay only for the results each Actor returns on the Apify platform, with no monthly subscription required from Panda Federation. Exact per-event rates and paid-plan discounts are published on each Actor's Apify Store page.
+
 Can AI agents like Claude, Cursor, or ChatGPT call these Apify Actors directly?
 
 Yes. Every Actor returns structured JSON and CSV/Excel datasets via the Apify API, and you can also connect them to Claude, Cursor, or Windsurf using our free Python MCP servers on the MCP Servers page.
+
 Where does the data come from?
 
 All Panda Federation Actors query official public registries, government databases, academic indexes (OpenAlex, PubMed, SEC EDGAR, Grants.gov, SAM.gov), and live public web endpoints with cited source URLs.
@@ -924,18 +927,47 @@ Panda Federation does not submit forms for you, does not ask for your personal d
 Checked December 1, 2026. “Bot check” means our automated check hit a captcha or firewall. The address is still the site's own opt-out path, so open it in your own browser.
 
 ### Opt out here
-SiteOfficial linkStatusNotesSpokeo[www.spokeo.com/optout](https://www.spokeo.com/optout)LoadedEmail verification finishes the request. Click the link promptly.Anywho[www.anywho.com/optout](https://www.anywho.com/optout)LoadedIn our check this address redirected to Spokeo's opt-out page.BeenVerified[www.beenverified.com/app/optout/search](https://www.beenverified.com/app/optout/search)Bot check (open in your browser)Redirects to /svc/optout/search/. Email verification finishes the request.PeopleConnect Suppression Center (Intelius family)[suppression.peopleconnect.us/](https://suppression.peopleconnect.us/)LoadedFree suppression portal for PeopleConnect-owned people-search sites. Do the email step in one sitting: a link in our testing expired in about 15 minutes.Intelius / Addresses.com[www.intelius.com/privacy-center/](https://www.intelius.com/privacy-center/)Bot check (open in your browser)Addresses.com's footer link 'Exercise My Data Privacy Rights' points here. The old addresses.com/optout path returned 404.PeopleFinders[www.peoplefinders.com/opt-out](https://www.peoplefinders.com/opt-out)Bot check (open in your browser)Form-based. It may ask for details such as a phone number and birth date to match your record.SearchPeopleFree[www.searchpeoplefree.com/opt-out](https://www.searchpeoplefree.com/opt-out)LoadedEmails a link to the form (link valid 24 hours). After you validate, the page says you have 30 minutes to remove your record. Allow 3 days.Whitepages[www.whitepages.com/suppression-requests](https://www.whitepages.com/suppression-requests)LoadedFive-step suppression form. Paste the URL of your listing.MyLife[www.mylife.com/privacyrequest](https://www.mylife.com/privacyrequest)Bot check (open in your browser)Page titled 'MyLife Opt-Out Form'. The form is embedded; allow scripts if it looks blank.ThatsThem[thatsthem.com/optout](https://thatsthem.com/optout)Bot check (open in your browser)Open in your own browser.Nuwber[nuwber.com/removal/link](https://nuwber.com/removal/link)Bot check (open in your browser)Cloudflare blocks are common, sometimes in ordinary browsers too. Try another network, such as phone data.IDCrawl[idcrawl.com/remove-my-information](https://idcrawl.com/remove-my-information)Bot check (open in your browser)Asks for the URL of the IDCrawl page that lists you, then emails a link.CocoFinder[cocofinder.com/remove-my-info](https://cocofinder.com/remove-my-info)Bot check (open in your browser)Open in your own browser.PeopleSearchNow[www.peoplesearchnow.com/opt-out](https://www.peoplesearchnow.com/opt-out)Bot check (open in your browser)Open in your own browser.TruePeopleSearch[www.truepeoplesearch.com/removal](https://www.truepeoplesearch.com/removal)Bot check (open in your browser)Open in your own browser. Often grouped with the sites above; we could not read its current policy page.CyberBackgroundChecks[www.cyberbackgroundchecks.com/removal](https://www.cyberbackgroundchecks.com/removal)Bot check (open in your browser)Open in your own browser. Often grouped with the sites above; we could not read its current policy page.FamilyTreeNow[www.familytreenow.com/optout](https://www.familytreenow.com/optout)Bot check (open in your browser)Open in your own browser. Its opt-out runs from the record page and confirms by email.
+
+- Site | Official link | Status | Notes
+- Spokeo | [www.spokeo.com/optout](https://www.spokeo.com/optout) | Loaded | Email verification finishes the request. Click the link promptly.
+- Anywho | [www.anywho.com/optout](https://www.anywho.com/optout) | Loaded | In our check this address redirected to Spokeo's opt-out page.
+- BeenVerified | [www.beenverified.com/app/optout/search](https://www.beenverified.com/app/optout/search) | Bot check (open in your browser) | Redirects to /svc/optout/search/. Email verification finishes the request.
+- PeopleConnect Suppression Center (Intelius family) | [suppression.peopleconnect.us/](https://suppression.peopleconnect.us/) | Loaded | Free suppression portal for PeopleConnect-owned people-search sites. Do the email step in one sitting: a link in our testing expired in about 15 minutes.
+- Intelius / Addresses.com | [www.intelius.com/privacy-center/](https://www.intelius.com/privacy-center/) | Bot check (open in your browser) | Addresses.com's footer link 'Exercise My Data Privacy Rights' points here. The old addresses.com/optout path returned 404.
+- PeopleFinders | [www.peoplefinders.com/opt-out](https://www.peoplefinders.com/opt-out) | Bot check (open in your browser) | Form-based. It may ask for details such as a phone number and birth date to match your record.
+- SearchPeopleFree | [www.searchpeoplefree.com/opt-out](https://www.searchpeoplefree.com/opt-out) | Loaded | Emails a link to the form (link valid 24 hours). After you validate, the page says you have 30 minutes to remove your record. Allow 3 days.
+- Whitepages | [www.whitepages.com/suppression-requests](https://www.whitepages.com/suppression-requests) | Loaded | Five-step suppression form. Paste the URL of your listing.
+- MyLife | [www.mylife.com/privacyrequest](https://www.mylife.com/privacyrequest) | Bot check (open in your browser) | Page titled 'MyLife Opt-Out Form'. The form is embedded; allow scripts if it looks blank.
+- ThatsThem | [thatsthem.com/optout](https://thatsthem.com/optout) | Bot check (open in your browser) | Open in your own browser.
+- Nuwber | [nuwber.com/removal/link](https://nuwber.com/removal/link) | Bot check (open in your browser) | Cloudflare blocks are common, sometimes in ordinary browsers too. Try another network, such as phone data.
+- IDCrawl | [idcrawl.com/remove-my-information](https://idcrawl.com/remove-my-information) | Bot check (open in your browser) | Asks for the URL of the IDCrawl page that lists you, then emails a link.
+- CocoFinder | [cocofinder.com/remove-my-info](https://cocofinder.com/remove-my-info) | Bot check (open in your browser) | Open in your own browser.
+- PeopleSearchNow | [www.peoplesearchnow.com/opt-out](https://www.peoplesearchnow.com/opt-out) | Bot check (open in your browser) | Open in your own browser.
+- TruePeopleSearch | [www.truepeoplesearch.com/removal](https://www.truepeoplesearch.com/removal) | Bot check (open in your browser) | Open in your own browser. Often grouped with the sites above; we could not read its current policy page.
+- CyberBackgroundChecks | [www.cyberbackgroundchecks.com/removal](https://www.cyberbackgroundchecks.com/removal) | Bot check (open in your browser) | Open in your own browser. Often grouped with the sites above; we could not read its current policy page.
+- FamilyTreeNow | [www.familytreenow.com/optout](https://www.familytreenow.com/optout) | Bot check (open in your browser) | Open in your own browser. Its opt-out runs from the record page and confirms by email.
 
 ### Rights depend on your state
 
 SmartBackgroundChecks, USPhonebook and FastPeopleSearch publish near-identical privacy notices. They say your privacy rights depend on your state of residence and point residents of states with comprehensive privacy laws to a supplemental notice. They take requests through a web form or by phone. They also say their data is publicly available information, which they consider outside state privacy laws, and that they apply opt-outs to it as a courtesy. If you live in a state without a comprehensive law, such as Arizona, expect a formal privacy request to be refused. The opt-out form is still worth trying.
-SiteOfficial linkStatusNotesSmartBackgroundChecks[www.smartbackgroundchecks.com/optout](https://privacy.smartbackgroundchecks.com/optout)LoadedEmailed form link expires in 24 hours. Allow 3 days. Privacy rights depend on your state of residence. Phone on its privacy notice: 800-571-0614.USPhonebook[www.usphonebook.com/removal](https://www.usphonebook.com/removal)Bot check (open in your browser)Same 24-hour link and 3-day wording. Privacy rights depend on your state of residence. Phone on its privacy notice: 888-747-4095.FastPeopleSearch[www.fastpeoplesearch.com/optout](https://www.fastpeoplesearch.com/optout)LoadedThe older /removal path redirects here. Privacy rights depend on your state of residence. Phone on its privacy notice: (866) 679-8725.
+
+- Site | Official link | Status | Notes
+- SmartBackgroundChecks | [www.smartbackgroundchecks.com/optout](https://privacy.smartbackgroundchecks.com/optout) | Loaded | Emailed form link expires in 24 hours. Allow 3 days. Privacy rights depend on your state of residence. Phone on its privacy notice: 800-571-0614.
+- USPhonebook | [www.usphonebook.com/removal](https://www.usphonebook.com/removal) | Bot check (open in your browser) | Same 24-hour link and 3-day wording. Privacy rights depend on your state of residence. Phone on its privacy notice: 888-747-4095.
+- FastPeopleSearch | [www.fastpeoplesearch.com/optout](https://www.fastpeoplesearch.com/optout) | Loaded | The older /removal path redirects here. Privacy rights depend on your state of residence. Phone on its privacy notice: (866) 679-8725.
 
 ### Official state tool
-SiteOfficial linkStatusNotesCalifornia DROP (official, CA residents)[consumer.drop.privacy.ca.gov/](https://consumer.drop.privacy.ca.gov/)LoadedOne verified request to registered data brokers. California residents only.
+
+- Site | Official link | Status | Notes
+- California DROP (official, CA residents) | [consumer.drop.privacy.ca.gov/](https://consumer.drop.privacy.ca.gov/) | Loaded | One verified request to registered data brokers. California residents only.
 
 ### Skip these
-SiteOfficial linkStatusNotesRadaris[radaris.com/](https://radaris.com/)Court/domain notice — skipDomain shows 'This Domain Has Been Transferred by Court Order' (Atlas Data Privacy Corporation v. Radaris.com, N.J. Super. Ct., Middlesex County, MID-L-000847-24; default judgment dated August 27, 2026, per the notice). No search and no opt-out. Reporting says the judgment is being challenged. On December 1, 2026 our check hit a Cloudflare challenge and could not re-read the notice; unconfirmed whether the notice is still up.Rehold[rehold.com/](https://rehold.com/)Court/domain notice — skipSame court-order transfer notice as Radaris.PeekYou[peekyou.com/](https://peekyou.com/)Court/domain notice — skipDomain shows a 'Domain Update' notice: now controlled by Atlas Data Privacy Corporation after a settlement (N.J. Super. Ct., Essex County, ESX-L-003299-25). No search and no opt-out.ClustrMaps[clustrmaps.com/bl/opt-out](https://clustrmaps.com/bl/opt-out)Unreachable as of December 1, 2026Connection failed again on December 1, 2026. Retry later.
+
+- Site | Official link | Status | Notes
+- Radaris | [radaris.com/](https://radaris.com/) | Court/domain notice — skip | Domain shows 'This Domain Has Been Transferred by Court Order' (Atlas Data Privacy Corporation v. Radaris.com, N.J. Super. Ct., Middlesex County, MID-L-000847-24; default judgment dated August 27, 2026, per the notice). No search and no opt-out. Reporting says the judgment is being challenged. On December 1, 2026 our check hit a Cloudflare challenge and could not re-read the notice; unconfirmed whether the notice is still up.
+- Rehold | [rehold.com/](https://rehold.com/) | Court/domain notice — skip | Same court-order transfer notice as Radaris.
+- PeekYou | [peekyou.com/](https://peekyou.com/) | Court/domain notice — skip | Domain shows a 'Domain Update' notice: now controlled by Atlas Data Privacy Corporation after a settlement (N.J. Super. Ct., Essex County, ESX-L-003299-25). No search and no opt-out.
+- ClustrMaps | [clustrmaps.com/bl/opt-out](https://clustrmaps.com/bl/opt-out) | Unreachable as of December 1, 2026 | Connection failed again on December 1, 2026. Retry later.
 
 ## State law map: who has a legal right to deletion
 
@@ -948,14 +980,68 @@ SiteOfficial linkStatusNotesRadaris[radaris.com/](https://radaris.com/)Court/dom
 Arizona has no comprehensive consumer privacy law, so Arizona residents have no general legal right to make a people-search site delete a listing. The Arizona Attorney General's consumer pages cover data-breach notice, not deletion, and SB 1815 (2026) was only introduced. Arizona residents can still use each site's free opt-out form. Many sites honor those as a courtesy. Sites that tie formal rights to state law may refuse.
 
 Arkansas: we found no enacted comprehensive privacy law. Some sites cite “Act 549 of 2023,” but the [official Act 549](https://arkleg.state.ar.us/Home/FTPDocument?path=%2FACTS%2F2023R%2FPublic%2FACT549.pdf) is a firearms bill.
-StateDeletion rightEffectiveScope and limitsOfficial sourceAlabamaEnacted, starts 2027-05-012027-05-01public-records exemption[source](https://alison.legislature.state.al.us/) [source 2](https://alison.legislature.state.al.us/files/pdf/SearchableInstruments/2026RS/HB351-enr.pdf)AlaskaNo———ArizonaNo——[source](https://www.azag.gov/consumer/data-breach/faq) [source 2](https://www.azleg.gov/legtext/57leg/2r/bills/sb1815p.htm)ArkansasNo——[source](https://arkleg.state.ar.us/Home/FTPDocument?path=%2FACTS%2F2023R%2FPublic%2FACT549.pdf)CaliforniaYes (in effect)2020-01-01DROP portal (CA residents)[source](https://oag.ca.gov/privacy/ccpa) [source 2](https://privacy.ca.gov/drop/about-drop-and-the-delete-act/) [source 3](https://consumer.drop.privacy.ca.gov/)ColoradoYes (in effect)2023-07-01public-records exemption[source](https://coag.gov/resources/colorado-privacy-act/)ConnecticutYes (in effect)2023-07-01Data provided by or obtained about you; public-records exemption[source](https://www.cga.ct.gov/current/pub/chap_743jj.htm)DelawareYes (in effect)2025-01-01Data provided by or obtained about you; public-records exemption[source](https://delcode.delaware.gov/title6/c012d/index.html) [source 2](https://news.delaware.gov/2026/09/02/governor-meyer-signed-historic-data-privacy-legislation-protecting-delaware-residents-and-businesses/)FloridaLimited (in effect)2024-07-01public-records exemption; very large companies only[source](https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0500-0599/0501/Sections/0501.701.html) [source 2](https://flsenate.gov/Laws/Statutes/2026/501.702) [source 3](https://www.leg.state.fl.us/Statutes/index.cfm?App_mode=Display_Statute&URL=0500-0599/0501/Sections/0501.705.html)GeorgiaNo———HawaiiNo———IdahoNo———IllinoisNo———IndianaYes (in effect)2026-01-01statute text not yet re-read by us[source](https://iga.in.gov/laws/2025/ic/titles/24#24-15)IowaYes (in effect)2025-01-01Only data you gave the company; public-records exemption[source](https://www.legis.iowa.gov/docs/code/715D.pdf)KansasNo———KentuckyYes (in effect)2026-01-01statute text not yet re-read by us[source](https://legislature.ky.gov/Pages/index.aspx)LouisianaEnacted, starts 2027-01-012027-01-01Data provided by or obtained about you; public-records exemption[source](https://www.legis.la.gov/) [source 2](https://legis.la.gov/LEGIS/ViewDocument.aspx?d=1480202)MaineNo———MarylandYes (in effect)2025-10-01statute text not yet re-read by us[source](https://mgaleg.maryland.gov/)MassachusettsNo———MichiganNo———MinnesotaYes (in effect)2025-07-31statute text not yet re-read by us[source](https://www.revisor.mn.gov/)MississippiNo———MissouriNo———MontanaYes (in effect)2024-10-01statute text not yet re-read by us[source](https://mca.legmt.gov/bills/mca/title_0300/chapter_0140/part_0280/sections_index.html)NebraskaYes (in effect)2025-01-01statute text not yet re-read by us[source](https://nebraskalegislature.gov/)NevadaNo———New HampshireYes (in effect)2025-01-01statute text not yet re-read by us[source](https://www.gencourt.state.nh.us/rsa/html/NHTOC/NHTOC-LII-507-H.htm)New JerseyYes (in effect)2025-01-15statute text not yet re-read by us[source](https://www.njleg.state.nj.us/)New MexicoNo———New YorkNo———North CarolinaNo———North DakotaNo———OhioNo———OklahomaEnacted, starts 2027-01-012027-01-01Data provided by or obtained about you; public-records exemption[source](https://www.okhouse.gov/posts/news-20260323_2) [source 2](https://www.oklegislature.gov/) [source 3](https://www.oklegislature.gov/cf_pdf/2025-26%20ENR/SB/SB546%20ENR.PDF)OregonYes (in effect)2024-07-01Data provided by or obtained about you; public-records exemption[source](https://olis.oregonlegislature.gov/liz/2023R1/Downloads/MeasureDocument/SB619/Enrolled) [source 2](https://www.oregonlegislature.gov/bills_laws/lawsstatutes/2023orLaw0395.pdf)PennsylvaniaNo———Rhode IslandYes (in effect)2026-01-01statute text not yet re-read by us[source](https://webserver.rilegislature.gov/Statutes/TITLE6/6-48.1/INDEX.htm)South CarolinaNo———South DakotaNo———TennesseeYes (in effect)2025-07-01statute text not yet re-read by us[source](https://www.capitol.tn.gov/)TexasYes (in effect)2024-07-01Data provided by or obtained about you; public-records exemption[source](https://tcss.legis.texas.gov/resources/BC/htm/BC.541.htm) [source 2](https://tcss.legis.texas.gov/resources/BC/htm/BC.510.htm) [source 3](https://www.sos.texas.gov/business/file-manage-search-a-regulated-registration)UtahYes (in effect)2023-12-31Only data you gave the company[source](https://le.utah.gov/xcode/Title13/Chapter61/13-61-S201.html)VermontEnacted, starts 2028-01-012028-01-01Data provided by or obtained about you[source](https://legislature.vermont.gov/statutes/section/09/061a/02415d) [source 2](https://legislature.vermont.gov/statutes/section/09/062/02446) [source 3](https://sos.vermont.gov/business-services/other-filings/data-broker)VirginiaYes (in effect)2023-01-01Data provided by or obtained about you[source](https://law.lis.virginia.gov/vacode/title59.1/chapter53/section59.1-577/)WashingtonNo———West VirginiaNo———WisconsinNo———WyomingNo———District of ColumbiaNo———
+
+- State | Deletion right | Effective | Scope and limits | Official source
+- Alabama | Enacted, starts 2027-05-01 | 2027-05-01 | public-records exemption | [source](https://alison.legislature.state.al.us/) [source 2](https://alison.legislature.state.al.us/files/pdf/SearchableInstruments/2026RS/HB351-enr.pdf)
+- Alaska | No | — | — | —
+- Arizona | No | — | — | [source](https://www.azag.gov/consumer/data-breach/faq) [source 2](https://www.azleg.gov/legtext/57leg/2r/bills/sb1815p.htm)
+- Arkansas | No | — | — | [source](https://arkleg.state.ar.us/Home/FTPDocument?path=%2FACTS%2F2023R%2FPublic%2FACT549.pdf)
+- California | Yes (in effect) | 2020-01-01 | DROP portal (CA residents) | [source](https://oag.ca.gov/privacy/ccpa) [source 2](https://privacy.ca.gov/drop/about-drop-and-the-delete-act/) [source 3](https://consumer.drop.privacy.ca.gov/)
+- Colorado | Yes (in effect) | 2023-07-01 | public-records exemption | [source](https://coag.gov/resources/colorado-privacy-act/)
+- Connecticut | Yes (in effect) | 2023-07-01 | Data provided by or obtained about you; public-records exemption | [source](https://www.cga.ct.gov/current/pub/chap_743jj.htm)
+- Delaware | Yes (in effect) | 2025-01-01 | Data provided by or obtained about you; public-records exemption | [source](https://delcode.delaware.gov/title6/c012d/index.html) [source 2](https://news.delaware.gov/2026/09/02/governor-meyer-signed-historic-data-privacy-legislation-protecting-delaware-residents-and-businesses/)
+- Florida | Limited (in effect) | 2024-07-01 | public-records exemption; very large companies only | [source](https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0500-0599/0501/Sections/0501.701.html) [source 2](https://flsenate.gov/Laws/Statutes/2026/501.702) [source 3](https://www.leg.state.fl.us/Statutes/index.cfm?App_mode=Display_Statute&URL=0500-0599/0501/Sections/0501.705.html)
+- Georgia | No | — | — | —
+- Hawaii | No | — | — | —
+- Idaho | No | — | — | —
+- Illinois | No | — | — | —
+- Indiana | Yes (in effect) | 2026-01-01 | statute text not yet re-read by us | [source](https://iga.in.gov/laws/2025/ic/titles/24#24-15)
+- Iowa | Yes (in effect) | 2025-01-01 | Only data you gave the company; public-records exemption | [source](https://www.legis.iowa.gov/docs/code/715D.pdf)
+- Kansas | No | — | — | —
+- Kentucky | Yes (in effect) | 2026-01-01 | statute text not yet re-read by us | [source](https://legislature.ky.gov/Pages/index.aspx)
+- Louisiana | Enacted, starts 2027-01-01 | 2027-01-01 | Data provided by or obtained about you; public-records exemption | [source](https://www.legis.la.gov/) [source 2](https://legis.la.gov/LEGIS/ViewDocument.aspx?d=1480202)
+- Maine | No | — | — | —
+- Maryland | Yes (in effect) | 2025-10-01 | statute text not yet re-read by us | [source](https://mgaleg.maryland.gov/)
+- Massachusetts | No | — | — | —
+- Michigan | No | — | — | —
+- Minnesota | Yes (in effect) | 2025-07-31 | statute text not yet re-read by us | [source](https://www.revisor.mn.gov/)
+- Mississippi | No | — | — | —
+- Missouri | No | — | — | —
+- Montana | Yes (in effect) | 2024-10-01 | statute text not yet re-read by us | [source](https://mca.legmt.gov/bills/mca/title_0300/chapter_0140/part_0280/sections_index.html)
+- Nebraska | Yes (in effect) | 2025-01-01 | statute text not yet re-read by us | [source](https://nebraskalegislature.gov/)
+- Nevada | No | — | — | —
+- New Hampshire | Yes (in effect) | 2025-01-01 | statute text not yet re-read by us | [source](https://www.gencourt.state.nh.us/rsa/html/NHTOC/NHTOC-LII-507-H.htm)
+- New Jersey | Yes (in effect) | 2025-01-15 | statute text not yet re-read by us | [source](https://www.njleg.state.nj.us/)
+- New Mexico | No | — | — | —
+- New York | No | — | — | —
+- North Carolina | No | — | — | —
+- North Dakota | No | — | — | —
+- Ohio | No | — | — | —
+- Oklahoma | Enacted, starts 2027-01-01 | 2027-01-01 | Data provided by or obtained about you; public-records exemption | [source](https://www.okhouse.gov/posts/news-20260323_2) [source 2](https://www.oklegislature.gov/) [source 3](https://www.oklegislature.gov/cf_pdf/2025-26%20ENR/SB/SB546%20ENR.PDF)
+- Oregon | Yes (in effect) | 2024-07-01 | Data provided by or obtained about you; public-records exemption | [source](https://olis.oregonlegislature.gov/liz/2023R1/Downloads/MeasureDocument/SB619/Enrolled) [source 2](https://www.oregonlegislature.gov/bills_laws/lawsstatutes/2023orLaw0395.pdf)
+- Pennsylvania | No | — | — | —
+- Rhode Island | Yes (in effect) | 2026-01-01 | statute text not yet re-read by us | [source](https://webserver.rilegislature.gov/Statutes/TITLE6/6-48.1/INDEX.htm)
+- South Carolina | No | — | — | —
+- South Dakota | No | — | — | —
+- Tennessee | Yes (in effect) | 2025-07-01 | statute text not yet re-read by us | [source](https://www.capitol.tn.gov/)
+- Texas | Yes (in effect) | 2024-07-01 | Data provided by or obtained about you; public-records exemption | [source](https://tcss.legis.texas.gov/resources/BC/htm/BC.541.htm) [source 2](https://tcss.legis.texas.gov/resources/BC/htm/BC.510.htm) [source 3](https://www.sos.texas.gov/business/file-manage-search-a-regulated-registration)
+- Utah | Yes (in effect) | 2023-12-31 | Only data you gave the company | [source](https://le.utah.gov/xcode/Title13/Chapter61/13-61-S201.html)
+- Vermont | Enacted, starts 2028-01-01 | 2028-01-01 | Data provided by or obtained about you | [source](https://legislature.vermont.gov/statutes/section/09/061a/02415d) [source 2](https://legislature.vermont.gov/statutes/section/09/062/02446) [source 3](https://sos.vermont.gov/business-services/other-filings/data-broker)
+- Virginia | Yes (in effect) | 2023-01-01 | Data provided by or obtained about you | [source](https://law.lis.virginia.gov/vacode/title59.1/chapter53/section59.1-577/)
+- Washington | No | — | — | —
+- West Virginia | No | — | — | —
+- Wisconsin | No | — | — | —
+- Wyoming | No | — | — | —
+- District of Columbia | No | — | — | —
 
 “Statute text not yet re-read by us” means we confirmed the law and its date but have not yet saved the official text of the deletion section. We check this map monthly. Full notes and every source URL are in [state-law-map.json](https://pandafederation.com/data-broker-removal/state-law-map.json).
 
 ## Tracking checklist
 
 One row per site. Fill it in from receipts, not memory.
-SiteLink usedDate sentVerify email clickedReceipt savedResultRecheck dateStill listed? 
+
+- Site | Link used | Date sent | Verify email clicked | Receipt saved | Result | Recheck date | Still listed?
+-   |  |  |  |  |  |  | 
 
 ## Data and copies
 [state-law-map.json](https://pandafederation.com/data-broker-removal/state-law-map.json)[optout-sites.json](https://pandafederation.com/data-broker-removal/optout-sites.json)[Guide (Markdown)](https://pandafederation.com/data-broker-removal/guide.md)[State map (Markdown)](https://pandafederation.com/data-broker-removal/state-law-map.md)[Source on GitHub](https://github.com/PandaFederation/pandafederation.github.io/tree/main/data-broker-removal)[llms.txt](https://pandafederation.com/data-broker-removal/llms.txt)
@@ -963,12 +1049,15 @@ SiteLink usedDate sentVerify email clickedReceipt savedResultRecheck dateStill l
 This page includes read-only WebMCP tools: get_state_rights, list_optout_sites, list_states_with_rights, get_removal_steps, get_links. They only read the data on this page.
 
 ## Frequently asked questions
+
 Is this data broker removal guide completely free?
 
 Yes. Every opt-out link in this guide points directly to the people-search site's own official free removal form. Panda Federation does not charge for this guide or sell removal services.
+
 Which US states give residents a legal right to data broker deletion?
 
 States with comprehensive consumer privacy or data-broker registry laws — including California (CCPA/Delete Act), Texas, Virginia, Colorado, Connecticut, Oregon, and more — provide statutory deletion rights. Use the interactive US state map above to inspect official statutory links by state.
+
 Why do data broker listings come back after opting out?
 
 People-search sites refresh records from public court filings, property records, voter rolls, and commercial aggregators. Rechecking your top listings every one to two months catches re-appearances early.
@@ -1048,6 +1137,7 @@ Pricing in brief: the free browser tools and MCP server installs are free. Apify
 ## Common questions
 
 Short answers quoted from the Panda Federation pages linked under each answer. If a detail changes, the linked page is authoritative.
+
 What is Panda Federation?
 
 Panda Federation is one dad's workshop. I build public-data tools with a small team of AI bots that share one computer. One bot writes and tests code, another checks listings and links, another keeps the books and the calendar honest, and I decide what ships.
@@ -1057,13 +1147,15 @@ Panda Federation is one dad's workshop. I build public-data tools with a small t
 - **Free guides.** The [data broker removal guide](https://pandafederation.com/data-broker-removal/) grew out of our own opt-out work and became a page anyone can use.
 
 Source: [About](https://pandafederation.com/about.html)
+
 Which tools are free?
 
-Twelve free tools that run right in your browser or read official public data: US and EU government tenders, Federal Register rules and comment deadlines, academic citation and retraction checks, US tariff and duty rates, CSV and JSON cleanup, hidden AI text checks, international public tenders, US product recalls, US federal grants & SBIR/STTR deadlines, VIN decoding with NHTSA vehicle safety recalls, H-1B LCA visa sponsors and wages, and live SPF, DKIM & DMARC email security checks. Pick a tool below to open it.
+Thirteen free tools that run right in your browser or read official public data: domain WHOIS and RDAP lookup, US and EU government tenders, Federal Register rules and comment deadlines, academic citation and retraction checks, US tariff and duty rates, CSV and JSON cleanup, hidden AI text checks, international public tenders, US product recalls, US federal grants & SBIR/STTR deadlines, VIN decoding with NHTSA vehicle safety recalls, H-1B LCA visa sponsors and wages, and live SPF, DKIM & DMARC email security checks. Pick a tool below to open it.
 
 **What these are (and are not):** 100% free browser utilities and official public-data snapshots with no ads or signup. Client-side tools never upload your files; public-data explorers are not legal, customs, or medical advice. For bulk or scheduled API runs, each page links its pay-per-event Apify Actor with live rates.
 
 Source: [Free Browser Tools: Tariffs, CSV, Recalls](https://pandafederation.com/tools/)
+
 How much do Panda Federation tools cost?
 
 **Free tools & installs:** all [free browser tools](https://pandafederation.com/tools/), the [data broker removal guide](https://pandafederation.com/data-broker-removal/), the [Quiet File Team](https://pandafederation.com/quiet-file-team/) Bash core, and [Quiet File Team MCP](https://pandafederation.com/quiet-file-team-mcp/) are 100% free with no signup or API key. Installing any Panda Federation [MCP server](https://pandafederation.com/mcp.html) from PyPI is also free.
@@ -1073,6 +1165,7 @@ How much do Panda Federation tools cost?
 **Optional paid kits & services:** optional pre-configured Quiet File Team setup kits are $29 one-time on Apify or Agensi. Paid [Agensi skills](https://pandafederation.com/agensi.html) and [Fiverr or Upwork packages](https://pandafederation.com/services.html) show their prices on those listings.
 
 Source: [Pricing](https://pandafederation.com/pricing.html)
+
 How do I install a Panda Federation MCP server, and is it free?
 
 **Are Panda Federation MCP servers free to install?**
@@ -1088,6 +1181,7 @@ Quiet File Team MCP runs 100% offline with zero API keys. The four public-data d
 Pick a focused server (Research, Public Funding, Leads, or Web Security) to keep your AI client's tool list small and token usage low. Use the umbrella panda-federation-tools server if you want every tool in one config entry.
 
 Source: [MCP Servers](https://pandafederation.com/mcp.html)
+
 How do I contact support?
 
 Panda Federation is a small workshop in Arizona that publishes public-data tools for AI agents. Email is the fastest way to reach us. We do not publish a phone number or a street address.
@@ -1097,6 +1191,7 @@ Email: [support@pandafederation.com](mailto:support@pandafederation.com)
 We reply by email within 1 business day (Monday–Friday, Arizona time, not US holidays).
 
 Source: [Contact](https://pandafederation.com/contact.html)
+
 How do refunds work?
 
 Who issued the charge is who can refund it. We do not collect card payments on pandafederation.com, so we cannot refund an Apify, Agensi, Fiverr, or Upwork charge ourselves.
@@ -1117,6 +1212,7 @@ Related pages: [Contact](https://pandafederation.com/contact.html) · [Terms](ht
 Last updated November 16, 2026.
 
 Source: [Refunds](https://pandafederation.com/refunds.html)
+
 What information does Panda Federation collect?
 
 Panda Federation is a small workshop. We collect only what we need to run this website and to answer support mail, and we do not sell your information.
@@ -1130,16 +1226,19 @@ Source: [Privacy](https://pandafederation.com/privacy.html)
 Every question-and-answer already published in a FAQ section on a public Panda Federation page, grouped by page.
 
 ### [Apify Tools](https://pandafederation.com/apify.html)
+
 How does pay-per-event pricing work on Panda Federation Apify Actors?
 
 You pay only for the results each Actor returns on the Apify platform, with no monthly subscription required from Panda Federation. Exact per-event rates and paid-plan discounts are published on each Actor's Apify Store page.
 
 Source: [Apify Tools](https://pandafederation.com/apify.html)
+
 Can AI agents like Claude, Cursor, or ChatGPT call these Apify Actors directly?
 
 Yes. Every Actor returns structured JSON and CSV/Excel datasets via the Apify API, and you can also connect them to Claude, Cursor, or Windsurf using our free Python MCP servers on the MCP Servers page.
 
 Source: [Apify Tools](https://pandafederation.com/apify.html)
+
 Where does the data come from?
 
 All Panda Federation Actors query official public registries, government databases, academic indexes (OpenAlex, PubMed, SEC EDGAR, Grants.gov, SAM.gov), and live public web endpoints with cited source URLs.
@@ -1147,16 +1246,19 @@ All Panda Federation Actors query official public registries, government databas
 Source: [Apify Tools](https://pandafederation.com/apify.html)
 
 ### [Free Data Broker Removal Guide + State Law Map](https://pandafederation.com/data-broker-removal/)
+
 Is this data broker removal guide completely free?
 
 Yes. Every opt-out link in this guide points directly to the people-search site's own official free removal form. Panda Federation does not charge for this guide or sell removal services.
 
 Source: [Free Data Broker Removal Guide + State Law Map](https://pandafederation.com/data-broker-removal/)
+
 Which US states give residents a legal right to data broker deletion?
 
 States with comprehensive consumer privacy or data-broker registry laws — including California (CCPA/Delete Act), Texas, Virginia, Colorado, Connecticut, Oregon, and more — provide statutory deletion rights. Use the interactive US state map above to inspect official statutory links by state.
 
 Source: [Free Data Broker Removal Guide + State Law Map](https://pandafederation.com/data-broker-removal/)
+
 Why do data broker listings come back after opting out?
 
 People-search sites refresh records from public court filings, property records, voter rolls, and commercial aggregators. Rechecking your top listings every one to two months catches re-appearances early.
@@ -1164,16 +1266,19 @@ People-search sites refresh records from public court filings, property records,
 Source: [Free Data Broker Removal Guide + State Law Map](https://pandafederation.com/data-broker-removal/)
 
 ### [MCP Servers](https://pandafederation.com/mcp.html)
+
 Are Panda Federation MCP servers free to install?
 
 Yes. All six Python MCP servers are MIT-licensed, published on PyPI and the Official MCP Registry, and free to install with a single uvx command in Cursor, Claude Desktop, or Windsurf.
 
 Source: [MCP Servers](https://pandafederation.com/mcp.html)
+
 Do I need an API key to run these MCP servers?
 
 Quiet File Team MCP runs 100% offline with zero API keys. The four public-data domain servers and the umbrella server connect to your Apify account token to run pay-per-event public-data Actors on demand.
 
 Source: [MCP Servers](https://pandafederation.com/mcp.html)
+
 Should I install a focused domain server or the umbrella server?
 
 Pick a focused server (Research, Public Funding, Leads, or Web Security) to keep your AI client's tool list small and token usage low. Use the umbrella panda-federation-tools server if you want every tool in one config entry.
@@ -1181,26 +1286,31 @@ Pick a focused server (Research, Public Funding, Leads, or Web Security) to keep
 Source: [MCP Servers](https://pandafederation.com/mcp.html)
 
 ### [Quiet File Team](https://pandafederation.com/quiet-file-team/)
+
 Is this a hosted service?
 
 No. It is a local Bash kit on one shared Linux machine. There is no server, chat bus or LLM inside, and it makes no network or model calls.
 
 Source: [Quiet File Team](https://pandafederation.com/quiet-file-team/)
+
 How do idle routines stop spending tokens?
 
 Start every routine with `has-work.sh <id>`. When it prints exactly `NO WORK`, the routine should stop: no chat, no status, no board line. These are operating practices, not a measured savings promise.
 
 Source: [Quiet File Team](https://pandafederation.com/quiet-file-team/)
+
 What does a bot need besides the scripts?
 
 Give each bot the core rules from the repo and paste the early-exit block into each routine, replacing the id and path. Ensure the routine really stops on exactly `NO WORK`.
 
 Source: [Quiet File Team](https://pandafederation.com/quiet-file-team/)
+
 Can I put secrets or personal data in the files?
 
 No. The bus is plain files on one trusted machine, with no encryption or access control. Text is checked for long digit strings and email-shaped content as a rough guardrail, not a secret detector. Never put private data in this bus.
 
 Source: [Quiet File Team](https://pandafederation.com/quiet-file-team/)
+
 Does the free MCP install the scripts for me?
 
 No. [Quiet File Team MCP](https://pandafederation.com/quiet-file-team-mcp/) explains, configures and checks a team from supplied inputs. Install the Bash core from this page or GitHub, then add the MCP companion if you want setup guidance.
@@ -1208,26 +1318,31 @@ No. [Quiet File Team MCP](https://pandafederation.com/quiet-file-team-mcp/) expl
 Source: [Quiet File Team](https://pandafederation.com/quiet-file-team/)
 
 ### [Free Academic Citation & Retraction Checker](https://pandafederation.com/tools/citation-checker/)
+
 Does “Verified” mean the paper has never been retracted?
 
 No. It means the reference matched a scholarly record and the databases checked did not report a retraction or notice at the time of the check. Retractions can take time to appear in metadata, so check the publisher's page for important work.
 
 Source: [Free Academic Citation & Retraction Checker](https://pandafederation.com/tools/citation-checker/)
+
 Does “Not Found” prove that an AI invented the citation?
 
 No. Some legitimate books, chapters, theses, datasets, and older publications are missing from these indexes. A fabricated citation is one possible explanation; search the publisher or a library catalog before deciding.
 
 Source: [Free Academic Citation & Retraction Checker](https://pandafederation.com/tools/citation-checker/)
+
 Why would a correct citation show a different year?
 
 Papers can appear online in one year and in print the next. The checker accepts the online and print years recorded by its sources. If a source lacks one of those dates, a legitimate citation can still be flagged.
 
 Source: [Free Academic Citation & Retraction Checker](https://pandafederation.com/tools/citation-checker/)
+
 Are my references uploaded or saved?
 
 The checker runs in your browser and sends the identifiers and reference text directly to Crossref, OpenAlex, and NCBI PubMed to perform the lookup. Panda Federation does not store your references or uploaded text files. Those public databases receive the lookup requests and apply their own privacy policies and rate limits. Do not submit confidential or unpublished manuscript text.
 
 Source: [Free Academic Citation & Retraction Checker](https://pandafederation.com/tools/citation-checker/)
+
 Can I use the generated citations without reviewing them?
 
 Review them before submitting your work. APA and BibTeX citations are generated from the available metadata, which may omit details such as editors, editions, or capitalization required by your style guide.
@@ -1235,38 +1350,95 @@ Review them before submitting your work. APA and BibTeX citations are generated 
 Source: [Free Academic Citation & Retraction Checker](https://pandafederation.com/tools/citation-checker/)
 
 ### [Free CSV & JSON Merge & Dedupe](https://pandafederation.com/tools/dataset-merge-dedupe/)
+
 Do my CSV or JSON files get uploaded to a server?
 
 No. Every parse, merge, normalization, and deduplication step runs 100% locally inside your web browser. No rows ever leave your device.
 
 Source: [Free CSV & JSON Merge & Dedupe](https://pandafederation.com/tools/dataset-merge-dedupe/)
+
 Can I merge CSV and JSON files that have slightly different column headers?
 
 Yes. The tool builds the union of all headers across every loaded CSV, JSON, and JSONL source. When **Fill blanks from duplicates** is enabled, missing values in the kept row are populated from matching duplicate rows.
 
 Source: [Free CSV & JSON Merge & Dedupe](https://pandafederation.com/tools/dataset-merge-dedupe/)
+
 How do I automate large or scheduled dataset merges via API?
 
 For multi-megabyte datasets, Apify Datasets, or scheduled ETL workflows, use our [Dataset Merge, Dedupe & Clean Actor on Apify](https://apify.com/pandadad0214/dataset-merge-dedupe) or our [GitHub CLI](https://github.com/pandadad0214/dataset-merge-dedupe).
 
 Source: [Free CSV & JSON Merge & Dedupe](https://pandafederation.com/tools/dataset-merge-dedupe/)
 
+### [Free Domain WHOIS & RDAP Lookup](https://pandafederation.com/tools/domain-whois-lookup/)
+
+What is the difference between WHOIS and RDAP?
+
+WHOIS is the older protocol for requesting domain registration information, and it usually returns free-form text. RDAP, the Registration Data Access Protocol, is its standardized successor and returns structured data. This tool queries RDAP services published by domain registries.
+
+Source: [Free Domain WHOIS & RDAP Lookup](https://pandafederation.com/tools/domain-whois-lookup/)
+
+Why can't I see the domain owner's name or email?
+
+Many registries and registrars redact personal registration details for privacy, and registries differ in what they publish. This page shows the registrar, dates, status codes, nameservers, and registrar abuse contact when available. It does not reveal redacted owner information.
+
+Source: [Free Domain WHOIS & RDAP Lookup](https://pandafederation.com/tools/domain-whois-lookup/)
+
+Does 'not found' mean I can register the domain?
+
+Not necessarily. A not-found response means the registry returned no record. The name may still be reserved, restricted to certain registrants, or sold as a premium domain. Check availability and price with a registrar before relying on it.
+
+Source: [Free Domain WHOIS & RDAP Lookup](https://pandafederation.com/tools/domain-whois-lookup/)
+
+Can I buy, renew, or transfer a domain here?
+
+No. This is a read-only lookup tool. Use the registrar shown in the results to renew or transfer a domain you own, or choose a registrar to register a new domain.
+
+Source: [Free Domain WHOIS & RDAP Lookup](https://pandafederation.com/tools/domain-whois-lookup/)
+
+Why are some domain endings not supported?
+
+The tool queries official registries whose RDAP services allow direct requests from a web browser. Some endings, such as .de and .io, are not listed as RDAP services in the IANA directory, and other registries are not enabled for direct browser lookup here. For those endings, the page links to ICANN Lookup.
+
+Source: [Free Domain WHOIS & RDAP Lookup](https://pandafederation.com/tools/domain-whois-lookup/)
+
+What does a transfer lock mean?
+
+A client transfer prohibited or server transfer prohibited status means the registrar or registry blocks transfers to another registrar. These locks help protect domains against unauthorized transfers. If you want to move your own domain, ask your registrar how to unlock it.
+
+Source: [Free Domain WHOIS & RDAP Lookup](https://pandafederation.com/tools/domain-whois-lookup/)
+
+How current are the results?
+
+Each lookup goes directly from your browser to the responsible registry. To reduce repeated requests, this page keeps registered results in memory for 30 minutes and not-found results for 15 minutes. Use Recheck to request fresh data. Clearing the page or closing it discards that cache.
+
+Source: [Free Domain WHOIS & RDAP Lookup](https://pandafederation.com/tools/domain-whois-lookup/)
+
+Are my domain searches private?
+
+Your browser sends the domain names you check to the official registries responsible for those endings, and it requests the IANA directory on the first lookup. Panda Federation does not run a server that receives or stores these lookup queries. The domain names appear in the page address so you can share a search; use Clear to remove them. The site's general privacy policy covers its analytics.
+
+Source: [Free Domain WHOIS & RDAP Lookup](https://pandafederation.com/tools/domain-whois-lookup/)
+
 ### [Free SPF, DKIM & DMARC Checker (Live DNS)](https://pandafederation.com/tools/email-security-checker/)
+
 What does the RFC 7208 10-DNS-lookup limit mean for SPF?
 
 RFC 7208 §4.6.4 limits SPF evaluation to at most 10 DNS-querying mechanisms (`include`, `a`, `mx`, `ptr`, `exists`, and `redirect=`) across the entire recursive include tree. Exceeding 10 lookups causes an SPF `permerror`, which makes SPF fail even for legitimate mail. Mechanisms `ip4`, `ip6`, `all`, and `exp` do not count toward the 10-lookup limit.
 
 Source: [Free SPF, DKIM & DMARC Checker (Live DNS)](https://pandafederation.com/tools/email-security-checker/)
+
 Why did my domain pass SPF and DMARC but show no DKIM selector?
 
 DNS does not allow enumerating all DKIM selectors on a domain. This tool probes 14 common selectors (`google`, `selector1`, `selector2`, `default`, `k1`, `s1`, `s2`, `dkim`, `mail`, `mandrill`, `resend`, `pm`, `fm1`, `zoho`) in parallel. If your provider uses a custom selector name, enter it in the optional custom selector input above (you can find it in the `s=` tag of a `DKIM-Signature` email header).
 
 Source: [Free SPF, DKIM & DMARC Checker (Live DNS)](https://pandafederation.com/tools/email-security-checker/)
+
 Should my DMARC policy be p=none , p=quarantine , or p=reject ?
 
 Start with `p=none` plus a `rua=mailto:` reporting address for 1–2 weeks to verify every legitimate sender passes SPF or DKIM alignment. Once reports are clean, upgrade to `p=quarantine` (sends spoofed mail to spam) and finally `p=reject` (strictest spoofing protection).
 
 Source: [Free SPF, DKIM & DMARC Checker (Live DNS)](https://pandafederation.com/tools/email-security-checker/)
+
 Does this tool store my domain queries or send test emails?
 
 No. Live lookups run directly from your browser to public DNS-over-HTTPS resolvers (`dns.google` with `cloudflare-dns.com` fallback), and the Offline Record Linter runs 100% locally with zero network requests. Panda Federation never receives or logs your domain queries and never sends emails.
@@ -1274,31 +1446,37 @@ No. Live lookups run directly from your browser to public DNS-over-HTTPS resolve
 Source: [Free SPF, DKIM & DMARC Checker (Live DNS)](https://pandafederation.com/tools/email-security-checker/)
 
 ### [Free Federal Register Rules & Deadlines](https://pandafederation.com/tools/federal-register/)
+
 How do I submit a public comment on a federal rule?
 
 Open the official Federal Register document and follow its instructions for submitting comments. Many agencies accept comments through Regulations.gov, but some specify email, mail, or another method. This tracker does not submit comments.
 
 Source: [Free Federal Register Rules & Deadlines](https://pandafederation.com/tools/federal-register/)
+
 Why does a document show more than one deadline?
 
 A document can set separate dates for initial comments, reply comments, hearings, or compliance. The tracker uses the single comment closing date and effective date recorded in the Federal Register metadata. Open the details to read the dates as published.
 
 Source: [Free Federal Register Rules & Deadlines](https://pandafederation.com/tools/federal-register/)
+
 Why are some documents dated tomorrow?
 
 FederalRegister.gov can post documents before the date of the Federal Register issue in which they appear. The tracker keeps the publication date recorded by the official source.
 
 Source: [Free Federal Register Rules & Deadlines](https://pandafederation.com/tools/federal-register/)
+
 What does the Significant label mean?
 
 It reflects the significance flag recorded by FederalRegister.gov. A document without this label is not necessarily unimportant; the source does not record the flag for every document.
 
 Source: [Free Federal Register Rules & Deadlines](https://pandafederation.com/tools/federal-register/)
+
 Is FederalRegister.gov the official legal edition?
 
 FederalRegister.gov describes its online edition as an unofficial informational resource. The official legal edition is the PDF published by the Government Publishing Office, which each result links to when available.
 
 Source: [Free Federal Register Rules & Deadlines](https://pandafederation.com/tools/federal-register/)
+
 Are my searches saved?
 
 Snapshot searches run in your browser, and the current filters are written into the page address so you can share them. Live archive searches are sent directly from your browser to FederalRegister.gov. Panda Federation does not store your searches in a database.
@@ -1306,26 +1484,31 @@ Snapshot searches run in your browser, and the current filters are written into 
 Source: [Free Federal Register Rules & Deadlines](https://pandafederation.com/tools/federal-register/)
 
 ### [H-1B LCA Visa Sponsor & Wage Explorer](https://pandafederation.com/tools/h1b-visa-sponsors/)
+
 Where does this data come from?
 
 Every figure comes from the official, public [DOL OFLC disclosure data](https://www.dol.gov/agencies/eta/foreign-labor/performance) published by the U.S. Department of Labor's Employment and Training Administration. This snapshot uses [LCA_Disclosure_Data_FY2026_Q4.xlsx](https://www.dol.gov/media/LCA_Disclosure_Data_FY2026_Q4.xlsx), which holds 119,207 LCA cases decided July 1, 2026 to September 30, 2026: 106,746 Certified, plus Certified - Withdrawn, Withdrawn, and Denied cases that are not counted in sponsor totals. Snapshot generated 2026-12-24.
 
 Source: [H-1B LCA Visa Sponsor & Wage Explorer](https://pandafederation.com/tools/h1b-visa-sponsors/)
+
 What is a Labor Condition Application (LCA)?
 
 Before an employer can file an H-1B, H-1B1, or E-3 petition with USCIS, it must have an LCA certified by the DOL. The LCA lists the job, worksite, offered wage, and prevailing wage. Certification means the employer attested to the labor conditions; it is not a visa approval, and one LCA can cover more than one worker position.
 
 Source: [H-1B LCA Visa Sponsor & Wage Explorer](https://pandafederation.com/tools/h1b-visa-sponsors/)
+
 How are wages calculated?
 
 “Median offered wage” is the median of the “from” offered wage on each certified LCA for that employer, annualized to a yearly amount (hourly × 2,080, weekly × 52, bi-weekly × 26, monthly × 12). “Median prevailing wage” is the median annualized prevailing wage listed on those LCAs. Wages vary by occupation, location, and experience level, so compare similar roles rather than whole companies.
 
 Source: [H-1B LCA Visa Sponsor & Wage Explorer](https://pandafederation.com/tools/h1b-visa-sponsors/)
+
 Why are some employers missing?
 
 To keep the page fast, the snapshot lists the top 1,500 employers by certified LCA count, which together account for 64,523 of the certified LCAs in the file. Smaller sponsors are in the full DOL file and can be pulled case by case with the Apify Actor above.
 
 Source: [H-1B LCA Visa Sponsor & Wage Explorer](https://pandafederation.com/tools/h1b-visa-sponsors/)
+
 Which worksite state is shown?
 
 The primary place of employment state on each LCA. The state filter matches an employer if any of its certified LCAs lists that worksite state.
@@ -1333,16 +1516,19 @@ The primary place of employment state on each LCA. The state filter matches an e
 Source: [H-1B LCA Visa Sponsor & Wage Explorer](https://pandafederation.com/tools/h1b-visa-sponsors/)
 
 ### [Free Hidden AI Text & Prompt Scanner](https://pandafederation.com/tools/hidden-ai-scanner/)
+
 What hidden prompt-injection techniques does this scanner detect?
 
 It detects zero-width and bidi-override Unicode characters (U+200B–U+200F, U+202A–U+202E, U+2060–U+206F, U+FEFF), decodes covert ASCII text smuggled inside Unicode Tag blocks (U+E0000–U+E007F), flags HTML comments, catches hidden CSS (`display:none`, `opacity:0`, `font-size:0`, white text), and detects common AI instruction-override phrases.
 
 Source: [Free Hidden AI Text & Prompt Scanner](https://pandafederation.com/tools/hidden-ai-scanner/)
+
 Is the text I paste sent to any external server or LLM?
 
 No. Every check and sanitization runs deterministically in your own browser. Nothing leaves your device.
 
 Source: [Free Hidden AI Text & Prompt Scanner](https://pandafederation.com/tools/hidden-ai-scanner/)
+
 How can I scan live web pages automatically in bulk?
 
 Use our free [Hidden AI Instructions Scanner Actor on Apify](https://apify.com/pandadad0214/hidden-ai-instructions-scanner) (no per-result charge) or check our [GitHub repository](https://github.com/pandadad0214/hidden-ai-instructions-watch).
@@ -1350,21 +1536,25 @@ Use our free [Hidden AI Instructions Scanner Actor on Apify](https://apify.com/p
 Source: [Free Hidden AI Text & Prompt Scanner](https://pandafederation.com/tools/hidden-ai-scanner/)
 
 ### [Free US HTS Tariff & Duty Rate Lookup](https://pandafederation.com/tools/hts-tariff-lookup/)
+
 Where do these US HTS tariff codes and duty rates come from?
 
 Every code, description, unit of quantity, and base duty rate on this page is pulled directly from the official United States International Trade Commission (USITC) Harmonized Tariff Schedule public API at [hts.usitc.gov](https://hts.usitc.gov/) (Revision 24, 2026) and saved as a transparent, downloadable [JSON snapshot](https://pandafederation.com/tools/hts-tariff-lookup/hts-data.json).
 
 Source: [Free US HTS Tariff & Duty Rate Lookup](https://pandafederation.com/tools/hts-tariff-lookup/)
+
 What is the difference between Column 1 General, Column 1 Special, and Column 2 rates?
 
 **Column 1 General (MFN)** is the standard base duty rate for imports from countries with Normal Trade Relations with the United States. **Column 1 Special** shows preferential or duty-free rates under US free trade agreements and preference programs (such as USMCA, AU, KR, and SG) when rules of origin are met. **Column 2** applies to imports from countries without Normal Trade Relations.
 
 Source: [Free US HTS Tariff & Duty Rate Lookup](https://pandafederation.com/tools/hts-tariff-lookup/)
+
 Does this free lookup include Chapter 99 Section 301 or Section 232 additional tariffs?
 
 No. The rates shown here are the base Chapter 1–97 schedule rates from USITC. Additional duties under Chapter 99 (such as Section 301, Section 232, or reciprocal tariffs), antidumping/countervailing duties (AD/CVD), quotas, and merchandise processing fees are not calculated. Always confirm final landed duties with CBP or a licensed customs broker.
 
 Source: [Free US HTS Tariff & Duty Rate Lookup](https://pandafederation.com/tools/hts-tariff-lookup/)
+
 How can I search all 26,000+ USITC HTS lines or run bulk CSV/API lookups?
 
 This free browser tool indexes 324 high-demand tariff lines across 12 major import categories for instant zero-latency search. To search the entire live USITC schedule (~26,250 tariff lines) in bulk via CSV, REST API, or MCP for AI agents, use Panda Federation's [HTS Code & US Tariff Lookup Actor on Apify](https://apify.com/pandadad0214/hts-tariff-lookup) or our [open-source Python CLI on GitHub](https://github.com/pandadad0214/hts-tariff-lookup).
@@ -1372,16 +1562,19 @@ This free browser tool indexes 324 high-demand tariff lines across 12 major impo
 Source: [Free US HTS Tariff & Duty Rate Lookup](https://pandafederation.com/tools/hts-tariff-lookup/)
 
 ### [UK, Australia & Canada Public Tenders Explorer](https://pandafederation.com/tools/intl-public-tenders/)
+
 Which official government procurement portals are included?
 
 Notices are fetched directly from four official unauthenticated government feeds: [UK Find a Tender](https://www.find-tender.service.gov.uk/), [UK Contracts Finder](https://www.contractsfinder.service.gov.uk/), [Australia AusTender](https://www.tenders.gov.au/), and [CanadaBuys Open Data](https://canadabuys.canada.ca/).
 
 Source: [UK, Australia & Canada Public Tenders Explorer](https://pandafederation.com/tools/intl-public-tenders/)
+
 How often is the dataset refreshed?
 
 Our automated weekly refresh pipeline updates [tenders-data.json](https://pandafederation.com/tools/intl-public-tenders/tenders-data.json) directly from the official APIs (last refreshed 2026-12-21). Every title links straight to the authoritative government notice.
 
 Source: [UK, Australia & Canada Public Tenders Explorer](https://pandafederation.com/tools/intl-public-tenders/)
+
 How can I run custom keyword monitors or pull full historical feeds?
 
 Clone or install our open-source [international-public-tenders](https://github.com/pandadad0214/international-public-tenders) tool on GitHub. Apify Store publication is queued.
@@ -1389,41 +1582,49 @@ Clone or install our open-source [international-public-tenders](https://github.c
 Source: [UK, Australia & Canada Public Tenders Explorer](https://pandafederation.com/tools/intl-public-tenders/)
 
 ### [Free US & EU Government Tenders Search](https://pandafederation.com/tools/us-eu-public-tenders/)
+
 How do I find open US government contracts for small businesses?
 
 Choose US federal opportunities and select Any small-business or other set-aside in the US set-aside filter. You can also narrow the list to total small-business, 8(a), HUBZone, veteran-owned, or women-owned set-asides. Check the official SAM.gov notice for eligibility and registration requirements before bidding.
 
 Source: [Free US & EU Government Tenders Search](https://pandafederation.com/tools/us-eu-public-tenders/)
+
 What is the difference between NAICS and CPV codes?
 
 US federal agencies classify contract opportunities with NAICS industry codes and Product Service Codes (PSC). European buyers use the Common Procurement Vocabulary (CPV). Enter the beginning of a code in the industry code filter, for example 5415 for US computer-related NAICS codes or 72 for European IT services. The two systems are separate, so combine a code filter with a source filter.
 
 Source: [Free US & EU Government Tenders Search](https://pandafederation.com/tools/us-eu-public-tenders/)
+
 Can I submit a bid through this page?
 
 No. This is an independent search tool. Open the official SAM.gov or TED notice to read amendments, download procurement documents, check eligibility, and follow the buyer's submission instructions.
 
 Source: [Free US & EU Government Tenders Search](https://pandafederation.com/tools/us-eu-public-tenders/)
+
 Does this include every open government tender?
 
 No. Each weekly snapshot keeps up to 2,000 of the newest eligible notices from SAM.gov and up to 2,000 from TED. It includes only notices with a recorded future response deadline. Award notices are excluded, and older opportunities that are still open may not appear. Search the official sites for the complete lists.
 
 Source: [Free US & EU Government Tenders Search](https://pandafederation.com/tools/us-eu-public-tenders/)
+
 Why are some European tender titles partly in another language?
 
 TED provides an English category label for many notices, while the buyer's own title and description often remain in the original language. Search in either English or the original language, and open the TED notice for the full text.
 
 Source: [Free US & EU Government Tenders Search](https://pandafederation.com/tools/us-eu-public-tenders/)
+
 What happens when a deadline passes?
 
 The page checks deadlines in your browser and hides notices whose deadlines have passed by default. You can turn on Show closed notices to see them. A buyer can extend, cancel, or amend a tender after the snapshot was taken, so the official notice is authoritative.
 
 Source: [Free US & EU Government Tenders Search](https://pandafederation.com/tools/us-eu-public-tenders/)
+
 How is this different from the International Public Tenders Explorer?
 
 This page covers US federal opportunities from SAM.gov and European procurement from TED. The separate International Public Tenders Explorer covers notices from the United Kingdom, Australia, and Canada.
 
 Source: [Free US & EU Government Tenders Search](https://pandafederation.com/tools/us-eu-public-tenders/)
+
 Are my searches and saved notices private?
 
 Searching and filtering happen in your browser. Saved notices are stored only in your browser's local storage, and you can remove them at any time. Filters are written into the page address so you can share a search.
@@ -1431,21 +1632,25 @@ Searching and filtering happen in your browser. Saved notices are stored only in
 Source: [Free US & EU Government Tenders Search](https://pandafederation.com/tools/us-eu-public-tenders/)
 
 ### [US Federal Grants & SBIR/STTR Tracker](https://pandafederation.com/tools/us-federal-grants/)
+
 Where do these federal grant records come from?
 
 Every record is pulled from the official, public [Grants.gov](https://www.grants.gov/) search API (all opportunities with status "posted"). Snapshot generated 2026-12-22. Always confirm eligibility, deadlines, and submission instructions on the linked Grants.gov page.
 
 Source: [US Federal Grants & SBIR/STTR Tracker](https://pandafederation.com/tools/us-federal-grants/)
+
 Why are there only a few SBIR/STTR opportunities here?
 
 This tracker flags Grants.gov opportunities whose title or number mentions SBIR or STTR, such as NIH parent SBIR/STTR funding announcements. Individual agency SBIR/STTR topics are published on SBIR.gov; use the [SBIR/STTR Topic Radar](https://apify.com/pandadad0214/sbir-sttr-topic-radar) Actor to track those topics.
 
 Source: [US Federal Grants & SBIR/STTR Tracker](https://pandafederation.com/tools/us-federal-grants/)
+
 What does "No close date" mean?
 
 Some posted opportunities, such as rolling or continuously open programs, list no close date on Grants.gov. They appear last when sorted by soonest deadline and can be isolated with the "No close date" deadline filter.
 
 Source: [US Federal Grants & SBIR/STTR Tracker](https://pandafederation.com/tools/us-federal-grants/)
+
 Can I apply for a grant on this page?
 
 No. Applications are submitted through Grants.gov or the agency's own system. Use the "View on Grants.gov" link on each row to open the official notice.
@@ -1453,16 +1658,19 @@ No. Applications are submitted through Grants.gov or the agency's own system. Us
 Source: [US Federal Grants & SBIR/STTR Tracker](https://pandafederation.com/tools/us-federal-grants/)
 
 ### [US Product Recall Lookup (FDA & CPSC)](https://pandafederation.com/tools/us-product-recalls/)
+
 Where do these US product recall records come from?
 
 Every record is pulled directly from official US federal public APIs: the [openFDA Enforcement API](https://open.fda.gov/) (food, drug, and medical device recalls) and the [US CPSC SaferProducts.gov API](https://www.saferproducts.gov/) (consumer products). Last refreshed 2026-12-21.
 
 Source: [US Product Recall Lookup (FDA & CPSC)](https://pandafederation.com/tools/us-product-recalls/)
+
 What do FDA Class I, Class II, and Class III classifications mean?
 
 **Class I** is the most serious — a reasonable probability that use of or exposure to the product will cause serious adverse health consequences or death. **Class II** covers temporary or medically reversible health problems. **Class III** covers products unlikely to cause adverse health reactions but that violate FDA regulations.
 
 Source: [US Product Recall Lookup (FDA & CPSC)](https://pandafederation.com/tools/us-product-recalls/)
+
 How can I monitor recalls for specific brands, states, or suppliers automatically?
 
 Use Panda Federation's [Product Recall Monitor Actor on Apify](https://apify.com/pandadad0214/product-recall-monitor) for scheduled runs, state filtering, and Excel/CSV reporting.
@@ -1470,26 +1678,31 @@ Use Panda Federation's [Product Recall Monitor Actor on Apify](https://apify.com
 Source: [US Product Recall Lookup (FDA & CPSC)](https://pandafederation.com/tools/us-product-recalls/)
 
 ### [VIN Decoder & NHTSA Recall Lookup](https://pandafederation.com/tools/vin-recall-lookup/)
+
 Where do these recall records come from?
 
 Every campaign comes from the official, public [NHTSA recalls flat file](https://www.nhtsa.gov/nhtsa-datasets-and-apis) published by the U.S. Department of Transportation's National Highway Traffic Safety Administration. The snapshot keeps the 1,125 newest vehicle recall campaigns, one record per NHTSA campaign number, covering reports received 2025-09-11 to 2026-12-18. Snapshot generated 2026-12-23.
 
 Source: [VIN Decoder & NHTSA Recall Lookup](https://pandafederation.com/tools/vin-recall-lookup/)
+
 Does a matching recall mean my vehicle is affected?
 
 Not necessarily. Recalls usually cover specific production ranges within a model year, and a listed recall may already have been repaired. Enter your full VIN at [nhtsa.gov/recalls](https://www.nhtsa.gov/recalls) or contact the manufacturer to see open recalls for your exact vehicle.
 
 Source: [VIN Decoder & NHTSA Recall Lookup](https://pandafederation.com/tools/vin-recall-lookup/)
+
 What does the check digit tell me?
 
 Position 9 of a North American VIN is a check digit calculated from the other 16 characters with the NHTSA modulo-11 formula. If it does not match, the VIN was mistyped or is not valid. A passing check digit confirms the VIN is well-formed; it does not prove the vehicle exists.
 
 Source: [VIN Decoder & NHTSA Recall Lookup](https://pandafederation.com/tools/vin-recall-lookup/)
+
 Why can the model year be ambiguous?
 
 The position-10 year code repeats every 30 years (for example, "A" is 1980 or 2010). For vehicles built for North America, NHTSA's rule is that position 7 is numeric for 1980–2009 and alphabetic for 2010–2039, which this decoder uses. Some vehicles outside that rule can differ, so confirm the year on the vehicle label or with a full NHTSA vPIC decode.
 
 Source: [VIN Decoder & NHTSA Recall Lookup](https://pandafederation.com/tools/vin-recall-lookup/)
+
 What do "Do Not Drive" and "Park Outside" mean?
 
 These are NHTSA consumer advisories recorded on the recall. "Do Not Drive" means owners are advised not to drive the vehicle until it is repaired. "Park Outside" means owners are advised to park it away from structures because of fire risk. Follow the advisory and the manufacturer's instructions.
@@ -1500,7 +1713,7 @@ Source: [VIN Decoder & NHTSA Recall Lookup](https://pandafederation.com/tools/vi
 
 Every public page and catalog listing the site search knows about, rebuilt with the site. Pages marked private, draft, or noindex are left out.
 
-## Free browser tools (12)
+## Free browser tools (13)
 
 - 
 
@@ -1517,6 +1730,14 @@ Free browser tool · `/tools/citation-checker/`
 Merge and deduplicate multiple CSV, JSON, and JSONL files right in your browser. 100% client-side privacy, smart email/domain normalization, 1-click export.
 
 Free browser tool · `/tools/dataset-merge-dedupe/`
+
+- 
+
+### [Free Domain WHOIS & RDAP Lookup](https://pandafederation.com/tools/domain-whois-lookup/)
+
+Look up any domain's registrar, registration date, expiration date, transfer locks, and nameservers from official RDAP registries. Free, with no signup.
+
+Free browser tool · `/tools/domain-whois-lookup/`
 
 - 
 
@@ -2504,7 +2725,7 @@ Site page · `/apify/grants-finder/`
 
 ### [Free Browser Tools: Tariffs, CSV, Recalls](https://pandafederation.com/tools/)
 
-12 free browser tools from Panda Federation: citations, Federal Register, grants, recalls, tariffs, H-1B sponsors, VIN lookup, email security, and more.
+13 free browser tools from Panda Federation: citations, Federal Register, grants, recalls, tariffs, H-1B sponsors, VIN lookup, email security, and more.
 
 Free tools · `/tools/`
 
@@ -2840,6 +3061,13 @@ Free tool · Official DOL OFLC
 Search the 1,500 employers with the most certified H-1B, H-1B1, and E-3 Labor Condition Applications in the official DOL FY2026 Q4 disclosure file by employer, worksite state, occupation, visa class, or median offered wage.
 [Open H-1B explorer](https://pandafederation.com/tools/h1b-visa-sponsors/) [H-1B JSON](https://pandafederation.com/tools/h1b-visa-sponsors/h1b-data.json)
 
+Free tool · Official IANA & domain registries
+
+### Domain WHOIS & RDAP Lookup
+
+Look up registrar, registration and expiration dates, transfer locks, and nameservers for 828 domain endings using official RDAP registries. Check up to 10 domains and export results.
+[Open domain WHOIS lookup](https://pandafederation.com/tools/domain-whois-lookup/) [Bulk domain Apify Actor](https://apify.com/pandadad0214/bulk-domain-whois-expiry)
+
 Free tool · Official SAM.gov & EU TED
 
 ### US & EU Government Tenders Search
@@ -2887,25 +3115,49 @@ A small Bash kit that lets several AI bots share one computer through plain file
 Rows copied from our own test runs of the live Actors (not mock-ups). Each table says when it ran and how many rows it returned.
 
 ### Fake Citation Checker (Reference Checker)
-Cited titleVerdictWhyIleal-lymphoid-nodular hyperplasia, non-specific colitis, and…RealRetracted (Retraction Watch notice)Hydroxychloroquine or chloroquine with or without a macrolide for…RealRetracted (Retraction Watch notice)Deep residual learning for image recognitionReal, minor mismatchjournal: cited Proc, actual 2016 IEEE Conference on Computer Vision and…Deep learningReal, major mismatchyear: cited 2017, actual 2015Neural lattice frameworks for quantum basket weaving in arid climatesNot foundNo matching record (likely fabricated)
+
+- Cited title | Verdict | Why
+- Ileal-lymphoid-nodular hyperplasia, non-specific colitis, and… | Real | Retracted (Retraction Watch notice)
+- Hydroxychloroquine or chloroquine with or without a macrolide for… | Real | Retracted (Retraction Watch notice)
+- Deep residual learning for image recognition | Real, minor mismatch | journal: cited Proc, actual 2016 IEEE Conference on Computer Vision and…
+- Deep learning | Real, major mismatch | year: cited 2017, actual 2015
+- Neural lattice frameworks for quantum basket weaving in arid climates | Not found | No matching record (likely fabricated)
 
 Platform test run of Reference Checker v0.1 (October 2026), 48 references; 5 rows shown.
 [Open on Apify Store](https://apify.com/pandadad0214/reference-checker)
 
 ### SAM.gov Contract Opportunities
-PostedNotice typeTitleAgencySet-aside2026-11-09Award Notice[DA10--New Action: TIC Application Firewall Maintenance Renewal…](https://sam.gov/opp/34024d55d7654668bcdfcb81acc19b68/view)Veterans Affairs, Department ofService-Disabled Veteran-Owned Small Business2026-11-09Presolicitation[C1DA--657-27-209JB Renovate Main Lobby, Bldgs 1 & 53](https://sam.gov/opp/b2c8f63a5b5b476fb1aee7dddbbaef67/view)Veterans Affairs, Department ofService-Disabled Veteran-Owned Small Business2026-11-09Combined Synopsis/Solicitation[30 RS Mission Planning Software Tool (MPST)](https://sam.gov/opp/73d918da3ba340a28a2d7e5d23c270b1/view)Dept. of DefenseSmall Business Set Aside - Total2026-11-06Sources Sought[C1DA--Renovate Specialty Clinics on 2nd](https://sam.gov/opp/cc0fd029e4f94dd28f101314a39d38cd/view)Veterans Affairs, Department ofService-Disabled Veteran-Owned Small Business2026-11-06Presolicitation[B533--VANIHCS SPS Water Testing (VA-27-00000760)](https://sam.gov/opp/557503071f3d4719a8196424d78b2b7b/view)Veterans Affairs, Department ofService-Disabled Veteran-Owned Small Business
+
+- Posted | Notice type | Title | Agency | Set-aside
+- 2026-11-09 | Award Notice | [DA10--New Action: TIC Application Firewall Maintenance Renewal…](https://sam.gov/opp/34024d55d7654668bcdfcb81acc19b68/view) | Veterans Affairs, Department of | Service-Disabled Veteran-Owned Small Business
+- 2026-11-09 | Presolicitation | [C1DA--657-27-209JB Renovate Main Lobby, Bldgs 1 & 53](https://sam.gov/opp/b2c8f63a5b5b476fb1aee7dddbbaef67/view) | Veterans Affairs, Department of | Service-Disabled Veteran-Owned Small Business
+- 2026-11-09 | Combined Synopsis/Solicitation | [30 RS Mission Planning Software Tool (MPST)](https://sam.gov/opp/73d918da3ba340a28a2d7e5d23c270b1/view) | Dept. of Defense | Small Business Set Aside - Total
+- 2026-11-06 | Sources Sought | [C1DA--Renovate Specialty Clinics on 2nd](https://sam.gov/opp/cc0fd029e4f94dd28f101314a39d38cd/view) | Veterans Affairs, Department of | Service-Disabled Veteran-Owned Small Business
+- 2026-11-06 | Presolicitation | [B533--VANIHCS SPS Water Testing (VA-27-00000760)](https://sam.gov/opp/557503071f3d4719a8196424d78b2b7b/view) | Veterans Affairs, Department of | Service-Disabled Veteran-Owned Small Business
 
 Platform test run, build 0.1.1, checked 2026-11-10: NAICS 5415/5413, last 7 days, small-business set-asides; 38 notices, 5 shown. Contact fields omitted here.
 [Open on Apify Store](https://apify.com/pandadad0214/sam-gov-opportunities)
 
 ### SPF, DKIM & DMARC Checker
-DomainGradeScoreDMARC policySPF ends withMail providerapify.comA100reject-all (fail)Google Workspacegithub.comB87quarantine~all (softfail)Microsoft 365harvard.eduB87quarantine~all (softfail)Proofpointmayoclinic.orgC65none-all (fail)Self-hosted / otherasu.eduB80none~all (softfail)Self-hosted / other
+
+- Domain | Grade | Score | DMARC policy | SPF ends with | Mail provider
+- apify.com | A | 100 | reject | -all (fail) | Google Workspace
+- github.com | B | 87 | quarantine | ~all (softfail) | Microsoft 365
+- harvard.edu | B | 87 | quarantine | ~all (softfail) | Proofpoint
+- mayoclinic.org | C | 65 | none | -all (fail) | Self-hosted / other
+- asu.edu | B | 80 | none | ~all (softfail) | Self-hosted / other
 
 Platform test run, build 0.1.1, checked 2026-11-02; 11 inputs, 5 shown.
 [Open on Apify Store](https://apify.com/pandadad0214/email-domain-security-checker)
 
 ### Domain Availability Checker & WHOIS Expiry (RDAP)
-DomainRegisteredRegistrarCreatedExpiresnytimes.comyesMarkMonitor Inc.1994-01-182027-01-19bbc.co.ukyesBritish Broadcasting Corporation1994-12-132034-12-13apify.comyesAmazon Registrar, Inc.2009-06-022035-06-02t.coyesCSC Corporate Domains, Inc.2010-04-262027-04-25zzqx-panda-unregistered-2026.comno (available)———
+
+- Domain | Registered | Registrar | Created | Expires
+- nytimes.com | yes | MarkMonitor Inc. | 1994-01-18 | 2027-01-19
+- bbc.co.uk | yes | British Broadcasting Corporation | 1994-12-13 | 2034-12-13
+- apify.com | yes | Amazon Registrar, Inc. | 2009-06-02 | 2035-06-02
+- t.co | yes | CSC Corporate Domains, Inc. | 2010-04-26 | 2027-04-25
+- zzqx-panda-unregistered-2026.com | no (available) | — | — | —
 
 Platform test run, build 0.1.1, checked 2026-11-05; 12 domains, 5 shown.
 [Open on Apify Store](https://apify.com/pandadad0214/bulk-domain-whois-expiry)
@@ -2972,6 +3224,7 @@ Install
 ```
 uvx panda-research-tools
 ```
+
 MCP client config
 
 ```
@@ -2996,6 +3249,7 @@ Install
 ```
 uvx panda-public-funding-tools
 ```
+
 MCP client config
 
 ```
@@ -3020,6 +3274,7 @@ Install
 ```
 uvx panda-leads-tools
 ```
+
 MCP client config
 
 ```
@@ -3044,6 +3299,7 @@ Install
 ```
 uvx panda-web-security-tools
 ```
+
 MCP client config
 
 ```
@@ -3068,6 +3324,7 @@ Install
 ```
 uvx panda-federation-tools
 ```
+
 MCP client config
 
 ```
@@ -3094,6 +3351,7 @@ Install
 ```
 uvx quiet-file-team-mcp
 ```
+
 MCP client config
 
 ```
@@ -3109,12 +3367,15 @@ Ask your agent
 [](https://glama.ai/mcp/servers/pandadad0214/quiet-file-team-mcp)
 
 ## Frequently asked questions
+
 Are Panda Federation MCP servers free to install?
 
 Yes. All six Python MCP servers are MIT-licensed, published on PyPI and the Official MCP Registry, and free to install with a single uvx command in Cursor, Claude Desktop, or Windsurf.
+
 Do I need an API key to run these MCP servers?
 
 Quiet File Team MCP runs 100% offline with zero API keys. The four public-data domain servers and the umbrella server connect to your Apify account token to run pay-per-event public-data Actors on demand.
+
 Should I install a focused domain server or the umbrella server?
 
 Pick a focused server (Research, Public Funding, Leads, or Web Security) to keep your AI client's tool list small and token usage low. Use the umbrella panda-federation-tools server if you want every tool in one config entry.
@@ -3303,7 +3564,7 @@ Source: https://pandafederation.com/mcp/remote/
 **What it is not:** Not a paid SaaS, not an OAuth-gated proxy, and not a wrapper around private paid accounts. It does not require an Apify token or signup. For bulk Excel/CSV exports across all 48 tools, use our [four focused local MCP servers](https://pandafederation.com/mcp.html) or [Apify Actors](https://pandafederation.com/apify.html).
 
 **Pricing:** **$0 free** (MIT-licensed open source, no API key, no credit card; self-hostable on your own Cloudflare Workers account for dedicated upstream rate limits).
-[Machine-readable metadata (/metadata.json)](https://mcp.pandafederation.com/metadata.json)[Live endpoint health check](https://mcp.pandafederation.com/health)[Try the 12 free browser tools](https://pandafederation.com/tools/)[GitHub source (MIT)](https://github.com/pandadad0214/panda-public-mcp)
+[Machine-readable metadata (/metadata.json)](https://mcp.pandafederation.com/metadata.json)[Live endpoint health check](https://mcp.pandafederation.com/health)[Try the 13 free browser tools](https://pandafederation.com/tools/)[GitHub source (MIT)](https://github.com/pandadad0214/panda-public-mcp)
 
 Directory listing: [Panda Federation Public MCP on Glama ](https://glama.ai/mcp/connectors/com.pandafederation.mcp/panda-federation-public-mcp)
 
@@ -3346,7 +3607,14 @@ Or test immediately with `curl`:
 ## Quota, edge caching & structured error policy
 
 Agents can fetch this policy, cache TTLs, error schema, and worked examples as JSON from [`https://mcp.pandafederation.com/metadata.json`](https://mcp.pandafederation.com/metadata.json) (or send `Accept: application/json` to `https://mcp.pandafederation.com/`).
-PolicyBehavior**Upstream timeout**`8000ms` per upstream HTTP request (returns `UPSTREAM_TIMEOUT` with `retryable: true`).**Edge caching**Per-normalized-query Cloudflare Cache API (`caches.default`): **21600s (6 h)** for `check_citation` DOI lookups and `decode_vin_recalls`; **1800s (30 min)** for title-only citation checks, papers, grants, Federal Register, and CPSC recalls; **900s** for email DNS audits; **300s** for USGS earthquakes; **0s** for local hidden-AI scanning. Upstream responses are also cached separately: Crossref/OpenAlex DOI records 24 h, their searches 30 min, NHTSA vPIC VIN decodes 24 h, NHTSA recalls 6 h. Only successful responses are cached.**Cache telemetry**Every successful tool payload includes `cached` (boolean), `cache_ttl_seconds` (number), and `cached_at` (ISO-8601 timestamp when `cached: true`).**Crossref polite pool**Every Crossref and OpenAlex call sends `mailto=support@pandafederation.com` and an identifying `User-Agent`. Self-hosters can override the email with `CONTACT_MAILTO`.**Rate limits & Retry-After**Upstream HTTP `429` and `503` responses surface the upstream `Retry-After` header in `error.retry_after` and parsed `error.retry_after_seconds` with `retryable: true` inside the MCP `isError: true` JSON payload.**Dedicated limits**For heavy batch jobs, deploy the [MIT-licensed repo](https://github.com/pandadad0214/panda-public-mcp) to your own Cloudflare Workers account.
+
+- Policy | Behavior
+- **Upstream timeout** | `8000ms` per upstream HTTP request (returns `UPSTREAM_TIMEOUT` with `retryable: true`).
+- **Edge caching** | Per-normalized-query Cloudflare Cache API (`caches.default`): **21600s (6 h)** for `check_citation` DOI lookups and `decode_vin_recalls`; **1800s (30 min)** for title-only citation checks, papers, grants, Federal Register, and CPSC recalls; **900s** for email DNS audits; **300s** for USGS earthquakes; **0s** for local hidden-AI scanning. Upstream responses are also cached separately: Crossref/OpenAlex DOI records 24 h, their searches 30 min, NHTSA vPIC VIN decodes 24 h, NHTSA recalls 6 h. Only successful responses are cached.
+- **Cache telemetry** | Every successful tool payload includes `cached` (boolean), `cache_ttl_seconds` (number), and `cached_at` (ISO-8601 timestamp when `cached: true`).
+- **Crossref polite pool** | Every Crossref and OpenAlex call sends `mailto=support@pandafederation.com` and an identifying `User-Agent`. Self-hosters can override the email with `CONTACT_MAILTO`.
+- **Rate limits & Retry-After** | Upstream HTTP `429` and `503` responses surface the upstream `Retry-After` header in `error.retry_after` and parsed `error.retry_after_seconds` with `retryable: true` inside the MCP `isError: true` JSON payload.
+- **Dedicated limits** | For heavy batch jobs, deploy the [MIT-licensed repo](https://github.com/pandadad0214/panda-public-mcp) to your own Cloudflare Workers account.
 
 **Structured error payload (`isError: true`):**
 
@@ -3374,6 +3642,7 @@ The headline `verdict` shows the most serious problem found. A retracted paper r
 ## Worked JSON output examples (all 9 tools)
 
 Every example below was captured from live `v0.2.2` runs against `https://mcp.pandafederation.com/mcp`.
+
 **`check_citation`** — input & live v0.2.2 JSON output
 
 **Input:**
@@ -3417,6 +3686,7 @@ Every example below was captured from live `v0.2.2` runs against `https://mcp.pa
  "cache_ttl_seconds": 21600
 }`
 ```
+
 **`search_federal_grants`** — input & live v0.2.2 JSON output
 
 **Input:**
@@ -3453,6 +3723,7 @@ Every example below was captured from live `v0.2.2` runs against `https://mcp.pa
  "cache_ttl_seconds": 1800
 }`
 ```
+
 **`search_federal_register`** — input & live v0.2.2 JSON output
 
 **Input:**
@@ -3490,6 +3761,7 @@ Every example below was captured from live `v0.2.2` runs against `https://mcp.pa
  "cache_ttl_seconds": 1800
 }`
 ```
+
 **`search_academic_papers`** — input & live v0.2.2 JSON output
 
 **Input:**
@@ -3526,6 +3798,7 @@ Every example below was captured from live `v0.2.2` runs against `https://mcp.pa
  "cache_ttl_seconds": 1800
 }`
 ```
+
 **`audit_email_security`** — input & live v0.2.2 JSON output
 
 **Input:**
@@ -3560,6 +3833,7 @@ Every example below was captured from live `v0.2.2` runs against `https://mcp.pa
  "cache_ttl_seconds": 900
 }`
 ```
+
 **`scan_hidden_ai_instructions`** — input & live v0.2.2 JSON output
 
 **Input:**
@@ -3596,6 +3870,7 @@ Every example below was captured from live `v0.2.2` runs against `https://mcp.pa
  "cache_ttl_seconds": 0
 }`
 ```
+
 **`search_us_product_recalls`** — input & live v0.2.2 JSON output
 
 **Input:**
@@ -3634,6 +3909,7 @@ Every example below was captured from live `v0.2.2` runs against `https://mcp.pa
  "cache_ttl_seconds": 1800
 }`
 ```
+
 **`decode_vin_recalls`** — input & live v0.2.2 JSON output
 
 **Input:**
@@ -3666,6 +3942,7 @@ Every example below was captured from live `v0.2.2` runs against `https://mcp.pa
  "cache_ttl_seconds": 21600
 }`
 ```
+
 **`search_usgs_earthquakes`** — input & live v0.2.2 JSON output
 
 **Input:**
@@ -3753,7 +4030,7 @@ Source: https://pandafederation.com/pricing.html
 
 # Pricing — Panda Federation tools
 
-Apify list rates rebuilt from the Apify Store API when this site builds (2026-12-29). The same sentences appear on the Apify tool cards at [https://pandafederation.com/apify.html](https://pandafederation.com/apify.html). The Store page is authoritative. For tiered events, the list rate is the Apify free-plan tier; paid Apify plans pay less. Every run also has Apify's small Actor-start event.
+Apify list rates rebuilt from the Apify Store API when this site builds (2026-12-30). The same sentences appear on the Apify tool cards at [https://pandafederation.com/apify.html](https://pandafederation.com/apify.html). The Store page is authoritative. For tiered events, the list rate is the Apify free-plan tier; paid Apify plans pay less. Every run also has Apify's small Actor-start event.
 
 ## Apify Actors
 
@@ -4169,7 +4446,13 @@ Each Apify Actor also charges $0.00005 per start event (one event per GB of memo
 The open-source GitHub MCP server is free to install and run yourself. Calls that use paid Apify Actors are billed to your own Apify account.
 
 ## How to read the results
-StatusMeaningWhat to doVerifiedThe DOI or PMID resolved, or the title closely matched a publication. Any authors and year detected in a full reference agree with the record.Read the paper to confirm it supports your claim.Retracted / NoticeA retracted paper is shown as **Retracted — Do Not Cite**, even if the citation also has a mismatch. At least one source reports a retraction, correction, expression of concern, or other publication update. The result links to the notice when available.Open the linked notice before citing the work.Incomplete Check — RetryThe publication was found, but at least one database could not be checked. The result is not marked Verified until the missing check succeeds.Check again later.Partial / MismatchA publication was found, but the title, first author, year, or identifier differs from what you entered. This is a common sign of an incorrect or AI-generated reference.Compare your input with the recorded details and correct the reference.Not Found / Possible HallucinationNo sufficiently close record was found in the databases checked.Check spelling and try the DOI. Older books, theses, and non-English works may not be indexed.
+
+- Status | Meaning | What to do
+- Verified | The DOI or PMID resolved, or the title closely matched a publication. Any authors and year detected in a full reference agree with the record. | Read the paper to confirm it supports your claim.
+- Retracted / Notice | A retracted paper is shown as **Retracted — Do Not Cite**, even if the citation also has a mismatch. At least one source reports a retraction, correction, expression of concern, or other publication update. The result links to the notice when available. | Open the linked notice before citing the work.
+- Incomplete Check — Retry | The publication was found, but at least one database could not be checked. The result is not marked Verified until the missing check succeeds. | Check again later.
+- Partial / Mismatch | A publication was found, but the title, first author, year, or identifier differs from what you entered. This is a common sign of an incorrect or AI-generated reference. | Compare your input with the recorded details and correct the reference.
+- Not Found / Possible Hallucination | No sufficiently close record was found in the databases checked. | Check spelling and try the DOI. Older books, theses, and non-English works may not be indexed.
 
 ## Supported input formats
 
@@ -4182,18 +4465,23 @@ StatusMeaningWhat to doVerifiedThe DOI or PMID resolved, or the title closely ma
 Crossref supplies publisher metadata and links to corrections and retractions, including Retraction Watch records. OpenAlex supplies its retraction flag, citation counts, and open-access links. PubMed supplies biomedical publication types and linked notices. If one database is unavailable, the tool shows the remaining data and marks the check as incomplete.
 
 ## Frequently Asked Questions
+
 Does “Verified” mean the paper has never been retracted?
 
 No. It means the reference matched a scholarly record and the databases checked did not report a retraction or notice at the time of the check. Retractions can take time to appear in metadata, so check the publisher's page for important work.
+
 Does “Not Found” prove that an AI invented the citation?
 
 No. Some legitimate books, chapters, theses, datasets, and older publications are missing from these indexes. A fabricated citation is one possible explanation; search the publisher or a library catalog before deciding.
+
 Why would a correct citation show a different year?
 
 Papers can appear online in one year and in print the next. The checker accepts the online and print years recorded by its sources. If a source lacks one of those dates, a legitimate citation can still be flagged.
+
 Are my references uploaded or saved?
 
 The checker runs in your browser and sends the identifiers and reference text directly to Crossref, OpenAlex, and NCBI PubMed to perform the lookup. Panda Federation does not store your references or uploaded text files. Those public databases receive the lookup requests and apply their own privacy policies and rate limits. Do not submit confidential or unpublished manuscript text.
+
 Can I use the generated citations without reviewing them?
 
 Review them before submitting your work. APA and BibTeX citations are generated from the available metadata, which may omit details such as editors, editions, or capitalization required by your style guide.
@@ -4252,6 +4540,166 @@ Built by Panda Federation · 100% client-side in-browser utility — your files 
 
 ---
 
+# Free Domain WHOIS & RDAP Lookup · Panda Federation
+
+Source: https://pandafederation.com/tools/domain-whois-lookup/
+
+[Free tools](https://pandafederation.com/tools/) · Official IANA & domain registry RDAP
+
+# Free Domain WHOIS & RDAP Lookup
+
+Find a domain's registrar, registration and expiration dates, transfer locks, and nameservers, straight from the official registry.
+**What this is**
+
+A free, no-signup domain registration lookup that queries official RDAP registries for 828 generic and country-code domain endings. Check one domain, up to 10 domains, or the same name across several endings.
+**What this is not**
+
+It is not a domain registrar or a renewal service. It does not reveal redacted owner details, look up IP addresses, or guarantee that a domain not found in a registry is available to buy.
+
+**Pricing:** $0 here, with no account and no ads. Optional bulk runs on Apify cost $0.001 per definite domain result on the free Apify plan, plus Actor start fees. [See all pricing](#automation).
+
+[Try the domain lookup](#tracker)
+
+## Look up domain registration data
+
+Registry directory: [IANA RDAP bootstrap](https://data.iana.org/rdap/dns.json) · Saved snapshot December 30, 2026 · Registration records are live
+
+## Lookup results
+Copy shareable linkExport CSVExport JSONExport expiration calendar (.ics)
+Results
+0
+Registered, review needed
+0
+Not found
+0
+Could not check here
+0Show resultsAll resultsRegistered, review neededAll registered domainsNot found in registryCould not check hereSort byInput orderSoonest expirationProblems firstDomain A–Z
+
+## Need bulk domain checks or scheduled expiry monitoring?
+
+Panda Federation's Domain Availability Checker & WHOIS Expiry Actor uses the same official IANA and registry RDAP data. It also queries WHOIS servers for many endings without RDAP, checks lists of names against multiple endings, and exports Excel or CSV files. Schedule recurring runs on Apify to monitor expiration dates.
+
+Pricing
+- Option | Price
+- This web lookup | $0 — up to 10 domains per check, with CSV, JSON, and calendar exports included
+- Domain Availability Checker & WHOIS Expiry on Apify | $0.001 per domain with a definite result on the Apify Free plan; $0.0009 on Bronze, $0.0008 on Silver, and $0.0007 on Gold. Unknown results are not charged as domain checks.
+- Apify Actor start | $0.00005 per start event (one event per GB of memory, minimum one). The Apify Store page is authoritative for current rates.
+- Worked example | 100 definite domain results on the Apify Free plan cost $0.10, plus $0.00005 per Actor start event.
+- Web Security MCP on GitHub | Free and open source to install; calls that run paid Apify Actors are billed to your own Apify account
+[Domain WHOIS & Expiry on Apify](https://apify.com/pandadad0214/bulk-domain-whois-expiry)[Web Security MCP on GitHub](https://github.com/pandadad0214/panda-web-security-tools)
+
+## Which domain endings are supported?
+
+The International Assigned Numbers Authority (IANA) publishes a directory that maps domain endings to their official RDAP services. Its current saved version lists 1,205 endings. This page can query 828 of them through 40 registry hosts that allow browser requests, covering generic endings and country-code endings from countries including the United Kingdom, Australia, Canada, France, the Netherlands, India, and Brazil.
+
+Coverage for common domain endings
+- Ending | Availability in this tool | Official RDAP service
+- .com | Live lookup on this page | `https://rdap.verisign.com/com/v1/`
+- .net | Live lookup on this page | `https://rdap.verisign.com/net/v1/`
+- .org | Live lookup on this page | `https://rdap.publicinterestregistry.org/rdap/`
+- .ai | Live lookup on this page | `https://rdap.identitydigital.services/rdap/`
+- .app | Live lookup on this page | `https://pubapi.registry.google/rdap/`
+- .dev | Live lookup on this page | `https://pubapi.registry.google/rdap/`
+- .io | No RDAP service listed by IANA; use ICANN Lookup | `—`
+- .uk | Live lookup on this page | `https://rdap.nominet.uk/uk/`
+- .ca | Live lookup on this page | `https://rdap.ca.fury.ca/rdap/`
+- .au | Live lookup on this page | `https://rdap.cctld.au/rdap/`
+- .de | No RDAP service listed by IANA; use ICANN Lookup | `—`
+- .fr | Live lookup on this page | `https://rdap.nic.fr/`
+- .co | No RDAP service listed by IANA; use ICANN Lookup | `—`
+- .edu | No RDAP service listed by IANA; use ICANN Lookup | `—`
+- .us | No RDAP service listed by IANA; use ICANN Lookup | `—`
+- .gov | Live lookup on this page | `https://rdap.nic.gov/rdap/`
+- .xyz | Live lookup on this page | `https://rdap.centralnic.com/xyz/`
+- .info | Live lookup on this page | `https://rdap.identitydigital.services/rdap/`
+- .biz | Live lookup on this page | `https://rdap.nic.biz/`
+- .eu | No RDAP service listed by IANA; use ICANN Lookup | `—`
+- .nl | Live lookup on this page | `https://rdap.sidn.nl/`
+- .in | Live lookup on this page | `https://rdap.nixiregistry.in/rdap/`
+- .br | Live lookup on this page | `https://rdap.registro.br/`
+
+Search the full IANA domain ending directoryEnding or registry hostShow endingsAll endings listed by IANALive lookup on this pageNot enabled on this page
+
+IANA RDAP directory
+- Ending | Availability in this tool | Official RDAP service
+
+## How to read a domain lookup
+
+- **Registrar and registration date:** the registrar is the company through which the domain was registered. The registration date tells you when the current registration was created; it does not prove that the same person or organization owned the domain continuously.
+- **Expiration:** results warn when the recorded expiration is within 30 days. If the date has passed, the domain may still be in a grace or redemption period. Renew through your registrar and use calendar export to add 30-day and 7-day reminders.
+- **Status codes:** the headline result highlights the most serious reported condition, such as pending deletion, a registry hold, or an expired registration. Expand a result to read each status code in plain language. See [ICANN's guide to domain status codes](https://www.icann.org/resources/pages/epp-status-codes-2014-06-16-en) for the official definitions.
+- **Nameservers and DNSSEC:** nameservers identify where the domain's DNS is hosted. A signed DNSSEC delegation means the registry publishes DNSSEC information for the domain; this lookup does not validate the domain's DNS records.
+- **Subdomains:** registries normally store records only for registered domains. The tool removes a leading `www.` and common subdomains. If another ending returns no record, it checks parent domains and tells you when it shows a parent record.
+
+## Limits
+
+- Up to 10 domains per check. The page limits itself to 60 upstream requests per minute.
+- Some registries do not publish expiration dates, registrar names, or nameservers. Those fields are marked as not published.
+- A registry outage, rate limit, or browser access restriction produces a "Could not check" result, never a not-found result.
+- The tool does not provide historical ownership records. The registry directory snapshot is scheduled to refresh weekly; the page also checks IANA for a newer directory when you first run a lookup.
+
+## Privacy
+
+When you submit a lookup, your browser contacts `data.iana.org` and the official registry for each domain. Those services receive your IP address and the domain being requested. Requests do not include the path, query string, or fragment of any website URL you paste. The domains you check stay in memory on this page and are not saved to browser storage; they are placed in the page address for sharing. Click Clear to remove the results and shared query. Exports are created in your browser. See the [Panda Federation privacy policy](https://pandafederation.com/privacy.html) for site analytics.
+
+## Version and What's New
+
+**Version 1.0.0** — December 30, 2026: First release with live RDAP lookups, multi-domain and cross-ending checks, plain-language status explanations, a searchable IANA directory, and CSV, JSON, and calendar exports.
+
+## Cite this tool
+
+Journalists, researchers, security teams, and developers are welcome to cite or link this lookup.
+
+```
+Panda Federation, "Free Domain WHOIS & RDAP Lookup," official IANA and domain registry RDAP data, https://pandafederation.com/tools/domain-whois-lookup/
+```
+Copy citation
+
+Link to this page: `<a href="https://pandafederation.com/tools/domain-whois-lookup/">Domain WHOIS &amp; RDAP Lookup</a>`
+
+Directory file: [domain-whois-data.json](https://pandafederation.com/tools/domain-whois-lookup/domain-whois-data.json) · Refresh script: [GitHub](https://github.com/PandaFederation/pandafederation.github.io/blob/main/scripts/refresh_domain_whois_lookup_data.py)
+
+## Frequently Asked Questions
+
+What is the difference between WHOIS and RDAP?
+
+WHOIS is the older protocol for requesting domain registration information, and it usually returns free-form text. RDAP, the Registration Data Access Protocol, is its standardized successor and returns structured data. This tool queries RDAP services published by domain registries.
+
+Why can't I see the domain owner's name or email?
+
+Many registries and registrars redact personal registration details for privacy, and registries differ in what they publish. This page shows the registrar, dates, status codes, nameservers, and registrar abuse contact when available. It does not reveal redacted owner information.
+
+Does 'not found' mean I can register the domain?
+
+Not necessarily. A not-found response means the registry returned no record. The name may still be reserved, restricted to certain registrants, or sold as a premium domain. Check availability and price with a registrar before relying on it.
+
+Can I buy, renew, or transfer a domain here?
+
+No. This is a read-only lookup tool. Use the registrar shown in the results to renew or transfer a domain you own, or choose a registrar to register a new domain.
+
+Why are some domain endings not supported?
+
+The tool queries official registries whose RDAP services allow direct requests from a web browser. Some endings, such as .de and .io, are not listed as RDAP services in the IANA directory, and other registries are not enabled for direct browser lookup here. For those endings, the page links to ICANN Lookup.
+
+What does a transfer lock mean?
+
+A client transfer prohibited or server transfer prohibited status means the registrar or registry blocks transfers to another registrar. These locks help protect domains against unauthorized transfers. If you want to move your own domain, ask your registrar how to unlock it.
+
+How current are the results?
+
+Each lookup goes directly from your browser to the responsible registry. To reduce repeated requests, this page keeps registered results in memory for 30 minutes and not-found results for 15 minutes. Use Recheck to request fresh data. Clearing the page or closing it discards that cache.
+
+Are my domain searches private?
+
+Your browser sends the domain names you check to the official registries responsible for those endings, and it requests the IANA directory on the first lookup. Panda Federation does not run a server that receives or stores these lookup queries. The domain names appear in the page address so you can share a search; use Clear to remove them. The site's general privacy policy covers its analytics.
+
+**More free Panda Federation tools:** [All free tools](https://pandafederation.com/tools/) · [SPF, DKIM & DMARC Checker](https://pandafederation.com/tools/email-security-checker/) · [Hidden AI Scanner](https://pandafederation.com/tools/hidden-ai-scanner/) · [CSV & JSON Merge/Dedupe](https://pandafederation.com/tools/dataset-merge-dedupe/) · [US Federal Grants Tracker](https://pandafederation.com/tools/us-federal-grants/)
+
+Built by Panda Federation · Not affiliated with ICANN, IANA, or any domain registry · Official data: IANA and domain registries · Directory updated December 30, 2026.
+
+
+---
+
 # Free SPF, DKIM & DMARC Checker (Live DNS) · Panda Federation
 
 Source: https://pandafederation.com/tools/email-security-checker/
@@ -4280,7 +4728,12 @@ curl -X POST "https://api.apify.com/v2/acts/pandadad0214~email-domain-security-c
 ## Email Authentication Quick Reference
 
 The audit report includes an overall verdict. If SPF or DMARC does not prevent spoofing, the score is capped at 74 (B-). If DNS lookups fail, the audit is marked incomplete and the score is capped at 89 (A-).
-StandardDNS HostKey Setting / RuleWhat It Does**SPF** (RFC 7208)`@` (root domain TXT)`-all` (hardfail) / `~all` (softfail) · Max **10 DNS lookups**Lists authorized sending IPs & providers. Multiple SPF records or >10 recursive lookups cause a `permerror`; `+all` lets anyone spoof you.**DMARC** (RFC 7489)`_dmarc.domain.com``p=none` → `p=quarantine` → `p=reject` + `rua=mailto:`Tells receiving servers how to handle mail that fails SPF & DKIM alignment, and where to send daily XML aggregate reports.**DKIM** (RFC 6376)`selector._domainkey.domain.com`2048-bit RSA or Ed25519 public key (`p=`)Cryptographically signs outgoing emails so receivers can verify the message was not forged or altered in transit. Empty `p=` revokes a key.**MTA-STS & TLS-RPT**`_mta-sts` & `_smtp._tls``v=STSv1` / `v=TLSRPTv1`Enforces encrypted TLS delivery between mail servers and reports TLS negotiation failures.
+
+- Standard | DNS Host | Key Setting / Rule | What It Does
+- **SPF** (RFC 7208) | `@` (root domain TXT) | `-all` (hardfail) / `~all` (softfail) · Max **10 DNS lookups** | Lists authorized sending IPs & providers. Multiple SPF records or >10 recursive lookups cause a `permerror`; `+all` lets anyone spoof you.
+- **DMARC** (RFC 7489) | `_dmarc.domain.com` | `p=none` → `p=quarantine` → `p=reject` + `rua=mailto:` | Tells receiving servers how to handle mail that fails SPF & DKIM alignment, and where to send daily XML aggregate reports.
+- **DKIM** (RFC 6376) | `selector._domainkey.domain.com` | 2048-bit RSA or Ed25519 public key (`p=`) | Cryptographically signs outgoing emails so receivers can verify the message was not forged or altered in transit. Empty `p=` revokes a key.
+- **MTA-STS & TLS-RPT** | `_mta-sts` & `_smtp._tls` | `v=STSv1` / `v=TLSRPTv1` | Enforces encrypted TLS delivery between mail servers and reports TLS negotiation failures.
 
 ## Frequently Asked Questions
 
@@ -4304,6 +4757,8 @@ No. Live lookups run directly from your browser to public DNS-over-HTTPS resolve
 
 Built by Panda Federation · Live DNS via DNS-over-HTTPS (Google Public DNS & Cloudflare 1.1.1.1) · Updated December 25, 2026.
 
+Want to check who registered a domain or when it expires? Use the free [Domain WHOIS & RDAP Lookup](https://pandafederation.com/tools/domain-whois-lookup/).
+
 
 ---
 
@@ -4326,7 +4781,15 @@ It is not legal advice, not a tracker of state laws or bills in Congress, and no
 **Pricing:** $0 here, with no account and no ads. Optional bulk and scheduled runs with the Federal Register Monitor on Apify cost $0.001 per document returned on the free Apify plan, plus $0.00005 per Actor start. [See all pricing](#automation).
 
 ## Search the current snapshot
-Documents in snapshot—Open comment periods—Upcoming final rules—Marked significant—
+
+Documents in snapshot
+—
+Open comment periods
+—
+Upcoming final rules
+—
+Marked significant
+—
 
 Snapshot: December 28, 2026 · Official FederalRegister.gov data
 
@@ -4349,7 +4812,15 @@ Previous pageNext page
 ## Need bulk exports or automatic regulatory alerts?
 
 This page is powered by data from the same official source as Panda Federation's **Federal Register Monitor**. Run that Actor on Apify to pull custom searches by keyword, agency, CFR title, or date, schedule daily or weekly monitoring, and download Excel or CSV files.
-PricingOptionPriceThis web tracker$0 — search, live archive lookup, and exports includedFederal Register Monitor on Apify$0.001 per document returned on the Apify Free plan ($1 per 1,000); $0.0009 on Bronze, $0.0008 on Silver, and $0.0007 on GoldApify Actor start$0.00005 per start event (one event per GB of memory, minimum one). Runs that return no documents have no per-document charge.Public Funding MCP on GitHubFree and open source to install; calls that run paid Apify Actors are billed to your own Apify account[Federal Register Monitor on Apify](https://apify.com/pandadad0214/federal-register-monitor)[Public Funding MCP on GitHub](https://github.com/pandadad0214/panda-public-funding-tools)[Browse all Apify Tools](https://pandafederation.com/apify.html)Example API request
+
+Pricing
+- Option | Price
+- This web tracker | $0 — search, live archive lookup, and exports included
+- Federal Register Monitor on Apify | $0.001 per document returned on the Apify Free plan ($1 per 1,000); $0.0009 on Bronze, $0.0008 on Silver, and $0.0007 on Gold
+- Apify Actor start | $0.00005 per start event (one event per GB of memory, minimum one). Runs that return no documents have no per-document charge.
+- Public Funding MCP on GitHub | Free and open source to install; calls that run paid Apify Actors are billed to your own Apify account
+[Federal Register Monitor on Apify](https://apify.com/pandadad0214/federal-register-monitor)[Public Funding MCP on GitHub](https://github.com/pandadad0214/panda-public-funding-tools)[Browse all Apify Tools](https://pandafederation.com/apify.html)
+Example API request
 
 ```
 curl -X POST "https://api.apify.com/v2/acts/pandadad0214~federal-register-monitor/run-sync-get-dataset-items?token=YOUR_APIFY_TOKEN" \
@@ -4360,10 +4831,60 @@ curl -X POST "https://api.apify.com/v2/acts/pandadad0214~federal-register-monito
 ## Federal rules and comment deadlines: snapshot overview
 
 Figures below describe the snapshot taken December 28, 2026.
-Final rules by upcoming effective monthEffective monthFinal rulesMarked significantDecember 2026343January 202714413February 2027432March 202721April 202730June 202795July 202730September 202720Agencies with the most documents in this snapshotAgency (including subagencies)DocumentsOpen commentsUpcoming final rulesTransportation Department26817979Health and Human Services Department18212820Commerce Department1368329Federal Aviation Administration1257644National Oceanic and Atmospheric Administration1116525Homeland Security Department905210Food and Drug Administration78508Treasury Department775912Agriculture Department695511Environmental Protection Agency674015Federal Communications Commission61488Interior Department61563
+
+Final rules by upcoming effective month
+- Effective month | Final rules | Marked significant
+- December 2026 | 34 | 3
+- January 2027 | 144 | 13
+- February 2027 | 43 | 2
+- March 2027 | 2 | 1
+- April 2027 | 3 | 0
+- June 2027 | 9 | 5
+- July 2027 | 3 | 0
+- September 2027 | 2 | 0
+
+Agencies with the most documents in this snapshot
+- Agency (including subagencies) | Documents | Open comments | Upcoming final rules
+- Transportation Department | 268 | 179 | 79
+- Health and Human Services Department | 182 | 128 | 20
+- Commerce Department | 136 | 83 | 29
+- Federal Aviation Administration | 125 | 76 | 44
+- National Oceanic and Atmospheric Administration | 111 | 65 | 25
+- Homeland Security Department | 90 | 52 | 10
+- Food and Drug Administration | 78 | 50 | 8
+- Treasury Department | 77 | 59 | 12
+- Agriculture Department | 69 | 55 | 11
+- Environmental Protection Agency | 67 | 40 | 15
+- Federal Communications Commission | 61 | 48 | 8
+- Interior Department | 61 | 56 | 3
 
 A document can name more than one agency, and subagencies are counted under their parent departments, so agency rows overlap.
-Upcoming final rules: significant rules first, then earliest effective datesEffectiveDocumentAgencySignificantDecember 28, 2026[Health Data, Technology, and Interoperability: ONC Deregulatory Actions To Unleash Prosperity](https://www.federalregister.gov/documents/2026/10/28/2026-21943/health-data-technology-and-interoperability-onc-deregulatory-actions-to-unleash-prosperity)Health and Human Services Department, Office of the SecretaryYesDecember 28, 2026[Health Data, Technology, and Interoperability: ONC Deregulatory Actions To Unleash Prosperity; Correction](https://www.federalregister.gov/documents/2026/12/11/2026-25282/health-data-technology-and-interoperability-onc-deregulatory-actions-to-unleash-prosperity)Health and Human Services Department, Office of the SecretaryYesDecember 31, 2026[Horse Protection Amendments; Further Postponement of Regulations](https://www.federalregister.gov/documents/2026/01/28/2026-01648/horse-protection-amendments-further-postponement-of-regulations)Agriculture Department, Animal and Plant Health Inspection ServiceYesJanuary 1, 2027[Special Registrations for Telemedicine and Limited State Telemedicine Registrations](https://www.federalregister.gov/documents/2026/12/02/2026-24421/special-registrations-for-telemedicine-and-limited-state-telemedicine-registrations)Justice Department, Drug Enforcement AdministrationYesJanuary 1, 2027[Special Registrations for Telemedicine and Limited State Telemedicine Registrations; Correction](https://www.federalregister.gov/documents/2026/12/28/2026-26298/special-registrations-for-telemedicine-and-limited-state-telemedicine-registrations-correction)Justice Department, Drug Enforcement AdministrationYesJanuary 4, 2027[Improving Transparency Into Pharmacy Benefit Manager Fee Disclosure](https://www.federalregister.gov/documents/2026/11/02/2026-22306/improving-transparency-into-pharmacy-benefit-manager-fee-disclosure)Labor Department, Employee Benefits Security AdministrationYesJanuary 4, 2027[Medicare and Medicaid Programs; Organ Procurement Organizations Conditions for Coverage: Revisions to the Conditions for Coverage](https://www.federalregister.gov/documents/2026/11/03/2026-22381/medicare-and-medicaid-programs-organ-procurement-organizations-conditions-for-coverage-revisions-to)Health and Human Services Department, Centers for Medicare & Medicaid ServicesYesJanuary 4, 2027[Water Quality Standards To Protect Human Health in Florida](https://www.federalregister.gov/documents/2026/12/04/2026-24609/water-quality-standards-to-protect-human-health-in-florida)Environmental Protection AgencyYesJanuary 5, 2027[Prohibiting Illegal Discrimination in Registered Apprenticeship Programs](https://www.federalregister.gov/documents/2026/11/06/2026-22680/prohibiting-illegal-discrimination-in-registered-apprenticeship-programs)Labor DepartmentYesJanuary 8, 2027[Promoting Employee Accountability](https://www.federalregister.gov/documents/2026/12/09/2026-24985/promoting-employee-accountability)Personnel Management OfficeYesProposed rules with the earliest comment deadlines at the time of the snapshotComments closeDocumentAgencyDecember 28, 2026[Air Plan Approval; Maryland; Interstate Transport Requirements for the 2010 1-Hour Sulfur Dioxide National Ambient Air Quality Standard](https://www.federalregister.gov/documents/2026/11/27/2026-24042/air-plan-approval-maryland-interstate-transport-requirements-for-the-2010-1-hour-sulfur-dioxide)Environmental Protection AgencyDecember 28, 2026[Air Plan Approval; Texas; Attainment Plan for the Navarro County 2010 Sulfur Dioxide Primary National Ambient Air Quality Standard Nonattainment Area](https://www.federalregister.gov/documents/2026/11/27/2026-24033/air-plan-approval-texas-attainment-plan-for-the-navarro-county-2010-sulfur-dioxide-primary-national)Environmental Protection AgencyDecember 28, 2026[Air Plan Approval; Utah; Cache County Inspection and Maintenance Program Revision](https://www.federalregister.gov/documents/2026/11/27/2026-24036/air-plan-approval-utah-cache-county-inspection-and-maintenance-program-revision)Environmental Protection AgencyDecember 28, 2026[Air Plan Approval; Virginia; Revision to Minor New Source Review Permit Exemptions](https://www.federalregister.gov/documents/2026/11/27/2026-24043/air-plan-approval-virginia-revision-to-minor-new-source-review-permit-exemptions)Environmental Protection AgencyDecember 28, 2026[Airworthiness Directives; Airbus Canada Limited Partnership (Type Certificate Previously Held by C Series Aircraft Limited Partnership (CSALP); Bombardier, Inc.) Airplanes](https://www.federalregister.gov/documents/2026/11/10/2026-22919/airworthiness-directives-airbus-canada-limited-partnership-type-certificate-previously-held-by-c)Transportation Department, Federal Aviation AdministrationDecember 28, 2026[Airworthiness Directives; Bombardier, Inc., Airplanes](https://www.federalregister.gov/documents/2026/11/10/2026-22899/airworthiness-directives-bombardier-inc-airplanes)Transportation Department, Federal Aviation AdministrationDecember 28, 2026[Airworthiness Directives; Dassault Aviation Airplanes](https://www.federalregister.gov/documents/2026/11/12/2026-23074/airworthiness-directives-dassault-aviation-airplanes)Transportation Department, Federal Aviation AdministrationDecember 28, 2026[Airworthiness Directives; Diamond Aircraft Industries GmbH Airplanes](https://www.federalregister.gov/documents/2026/11/12/2026-23068/airworthiness-directives-diamond-aircraft-industries-gmbh-airplanes)Transportation Department, Federal Aviation AdministrationDecember 28, 2026[Airworthiness Directives; General Electric Company Engines](https://www.federalregister.gov/documents/2026/11/13/2026-23116/airworthiness-directives-general-electric-company-engines)Transportation Department, Federal Aviation AdministrationDecember 28, 2026[Airworthiness Directives; Leonardo S.p.a. Helicopters](https://www.federalregister.gov/documents/2026/11/10/2026-22928/airworthiness-directives-leonardo-spa-helicopters)Transportation Department, Federal Aviation Administration
+
+Upcoming final rules: significant rules first, then earliest effective dates
+- Effective | Document | Agency | Significant
+- December 28, 2026 | [Health Data, Technology, and Interoperability: ONC Deregulatory Actions To Unleash Prosperity](https://www.federalregister.gov/documents/2026/10/28/2026-21943/health-data-technology-and-interoperability-onc-deregulatory-actions-to-unleash-prosperity) | Health and Human Services Department, Office of the Secretary | Yes
+- December 28, 2026 | [Health Data, Technology, and Interoperability: ONC Deregulatory Actions To Unleash Prosperity; Correction](https://www.federalregister.gov/documents/2026/12/11/2026-25282/health-data-technology-and-interoperability-onc-deregulatory-actions-to-unleash-prosperity) | Health and Human Services Department, Office of the Secretary | Yes
+- December 31, 2026 | [Horse Protection Amendments; Further Postponement of Regulations](https://www.federalregister.gov/documents/2026/01/28/2026-01648/horse-protection-amendments-further-postponement-of-regulations) | Agriculture Department, Animal and Plant Health Inspection Service | Yes
+- January 1, 2027 | [Special Registrations for Telemedicine and Limited State Telemedicine Registrations](https://www.federalregister.gov/documents/2026/12/02/2026-24421/special-registrations-for-telemedicine-and-limited-state-telemedicine-registrations) | Justice Department, Drug Enforcement Administration | Yes
+- January 1, 2027 | [Special Registrations for Telemedicine and Limited State Telemedicine Registrations; Correction](https://www.federalregister.gov/documents/2026/12/28/2026-26298/special-registrations-for-telemedicine-and-limited-state-telemedicine-registrations-correction) | Justice Department, Drug Enforcement Administration | Yes
+- January 4, 2027 | [Improving Transparency Into Pharmacy Benefit Manager Fee Disclosure](https://www.federalregister.gov/documents/2026/11/02/2026-22306/improving-transparency-into-pharmacy-benefit-manager-fee-disclosure) | Labor Department, Employee Benefits Security Administration | Yes
+- January 4, 2027 | [Medicare and Medicaid Programs; Organ Procurement Organizations Conditions for Coverage: Revisions to the Conditions for Coverage](https://www.federalregister.gov/documents/2026/11/03/2026-22381/medicare-and-medicaid-programs-organ-procurement-organizations-conditions-for-coverage-revisions-to) | Health and Human Services Department, Centers for Medicare & Medicaid Services | Yes
+- January 4, 2027 | [Water Quality Standards To Protect Human Health in Florida](https://www.federalregister.gov/documents/2026/12/04/2026-24609/water-quality-standards-to-protect-human-health-in-florida) | Environmental Protection Agency | Yes
+- January 5, 2027 | [Prohibiting Illegal Discrimination in Registered Apprenticeship Programs](https://www.federalregister.gov/documents/2026/11/06/2026-22680/prohibiting-illegal-discrimination-in-registered-apprenticeship-programs) | Labor Department | Yes
+- January 8, 2027 | [Promoting Employee Accountability](https://www.federalregister.gov/documents/2026/12/09/2026-24985/promoting-employee-accountability) | Personnel Management Office | Yes
+
+Proposed rules with the earliest comment deadlines at the time of the snapshot
+- Comments close | Document | Agency
+- December 28, 2026 | [Air Plan Approval; Maryland; Interstate Transport Requirements for the 2010 1-Hour Sulfur Dioxide National Ambient Air Quality Standard](https://www.federalregister.gov/documents/2026/11/27/2026-24042/air-plan-approval-maryland-interstate-transport-requirements-for-the-2010-1-hour-sulfur-dioxide) | Environmental Protection Agency
+- December 28, 2026 | [Air Plan Approval; Texas; Attainment Plan for the Navarro County 2010 Sulfur Dioxide Primary National Ambient Air Quality Standard Nonattainment Area](https://www.federalregister.gov/documents/2026/11/27/2026-24033/air-plan-approval-texas-attainment-plan-for-the-navarro-county-2010-sulfur-dioxide-primary-national) | Environmental Protection Agency
+- December 28, 2026 | [Air Plan Approval; Utah; Cache County Inspection and Maintenance Program Revision](https://www.federalregister.gov/documents/2026/11/27/2026-24036/air-plan-approval-utah-cache-county-inspection-and-maintenance-program-revision) | Environmental Protection Agency
+- December 28, 2026 | [Air Plan Approval; Virginia; Revision to Minor New Source Review Permit Exemptions](https://www.federalregister.gov/documents/2026/11/27/2026-24043/air-plan-approval-virginia-revision-to-minor-new-source-review-permit-exemptions) | Environmental Protection Agency
+- December 28, 2026 | [Airworthiness Directives; Airbus Canada Limited Partnership (Type Certificate Previously Held by C Series Aircraft Limited Partnership (CSALP); Bombardier, Inc.) Airplanes](https://www.federalregister.gov/documents/2026/11/10/2026-22919/airworthiness-directives-airbus-canada-limited-partnership-type-certificate-previously-held-by-c) | Transportation Department, Federal Aviation Administration
+- December 28, 2026 | [Airworthiness Directives; Bombardier, Inc., Airplanes](https://www.federalregister.gov/documents/2026/11/10/2026-22899/airworthiness-directives-bombardier-inc-airplanes) | Transportation Department, Federal Aviation Administration
+- December 28, 2026 | [Airworthiness Directives; Dassault Aviation Airplanes](https://www.federalregister.gov/documents/2026/11/12/2026-23074/airworthiness-directives-dassault-aviation-airplanes) | Transportation Department, Federal Aviation Administration
+- December 28, 2026 | [Airworthiness Directives; Diamond Aircraft Industries GmbH Airplanes](https://www.federalregister.gov/documents/2026/11/12/2026-23068/airworthiness-directives-diamond-aircraft-industries-gmbh-airplanes) | Transportation Department, Federal Aviation Administration
+- December 28, 2026 | [Airworthiness Directives; General Electric Company Engines](https://www.federalregister.gov/documents/2026/11/13/2026-23116/airworthiness-directives-general-electric-company-engines) | Transportation Department, Federal Aviation Administration
+- December 28, 2026 | [Airworthiness Directives; Leonardo S.p.a. Helicopters](https://www.federalregister.gov/documents/2026/11/10/2026-22928/airworthiness-directives-leonardo-spa-helicopters) | Transportation Department, Federal Aviation Administration
 
 ## What the snapshot includes
 
@@ -4377,7 +4898,12 @@ Every record comes from the public [FederalRegister.gov](https://www.federalregi
 The snapshot is scheduled to refresh weekly. Between refreshes, use the live archive search for documents published since the last update. Countdowns use the current date in US Eastern Time.
 
 ## How to read federal documents
-TypeWhat it usually meansProposed ruleAn agency describes a regulation it is considering and invites public comments before a deadline.Final ruleAn agency adopts, changes, delays, or removes a regulation. The effective date is when the action takes effect.NoticeAn agency announces meetings, information collections, funding, permits, or other actions. Some notices also accept comments.Presidential documentAn executive order, proclamation, memorandum, or other presidential action published in the Federal Register.
+
+- Type | What it usually means
+- Proposed rule | An agency describes a regulation it is considering and invites public comments before a deadline.
+- Final rule | An agency adopts, changes, delays, or removes a regulation. The effective date is when the action takes effect.
+- Notice | An agency announces meetings, information collections, funding, permits, or other actions. Some notices also accept comments.
+- Presidential document | An executive order, proclamation, memorandum, or other presidential action published in the Federal Register.
 
 ## Cite this dataset
 
@@ -4393,21 +4919,27 @@ Link to this page: `<a href="https://pandafederation.com/tools/federal-register/
 Data file: [federal-register-data.json](https://pandafederation.com/tools/federal-register/federal-register-data.json)
 
 ## Frequently Asked Questions
+
 How do I submit a public comment on a federal rule?
 
 Open the official Federal Register document and follow its instructions for submitting comments. Many agencies accept comments through Regulations.gov, but some specify email, mail, or another method. This tracker does not submit comments.
+
 Why does a document show more than one deadline?
 
 A document can set separate dates for initial comments, reply comments, hearings, or compliance. The tracker uses the single comment closing date and effective date recorded in the Federal Register metadata. Open the details to read the dates as published.
+
 Why are some documents dated tomorrow?
 
 FederalRegister.gov can post documents before the date of the Federal Register issue in which they appear. The tracker keeps the publication date recorded by the official source.
+
 What does the Significant label mean?
 
 It reflects the significance flag recorded by FederalRegister.gov. A document without this label is not necessarily unimportant; the source does not record the flag for every document.
+
 Is FederalRegister.gov the official legal edition?
 
 FederalRegister.gov describes its online edition as an unofficial informational resource. The official legal edition is the PDF published by the Government Publishing Office, which each result links to when available.
+
 Are my searches saved?
 
 Snapshot searches run in your browser, and the current filters are written into the page address so you can share them. Live archive searches are sent directly from your browser to FederalRegister.gov. Panda Federation does not store your searches in a database.
@@ -4437,12 +4969,18 @@ Try a preset:Top sponsors overallSoftware developers in TexasCalifornia sponsors
  All LCA classesH-1BH-1B1 (Chile/Singapore)E-3 (Australian)Median offered wage at least
  Any wage$80,000$100,000$120,000$150,000$180,000$200,000Minimum certified LCAs
  Any25+50+100+500+Sort
- Most certified LCAsMost worker positionsHighest median offered wageEmployer name (A–Z)Reset filtersSponsors (filtered / listed)—Certified LCAs (filtered sponsors)—Median offered wage (filtered)—Certified LCAs in file106,746Loading DOL LCA snapshot...Copy shareable linkExport CSVExport JSON[Full snapshot (JSON)](https://pandafederation.com/tools/h1b-visa-sponsors/h1b-data.json)#Employer (HQ)Certified LCAsWorker positionsMedian offered wageMedian prevailing wageTop worksite statesTop occupations (SOC titles)Loading official DOL LCA sponsor snapshot...Load more
+ Most certified LCAsMost worker positionsHighest median offered wageEmployer name (A–Z)Reset filtersSponsors (filtered / listed)—Certified LCAs (filtered sponsors)—Median offered wage (filtered)—Certified LCAs in file106,746Loading DOL LCA snapshot...Copy shareable linkExport CSVExport JSON[Full snapshot (JSON)](https://pandafederation.com/tools/h1b-visa-sponsors/h1b-data.json)
+
+- # | Employer (HQ) | Certified LCAs | Worker positions | Median offered wage | Median prevailing wage | Top worksite states | Top occupations (SOC titles)
+- Loading official DOL LCA sponsor snapshot...
+Load more
 
 ## Top occupations and worksite states in this file
 
 Certified LCA cases across *all* employers in the FY2026 Q4 file, by SOC occupation and by primary worksite state. Tap an occupation or state to filter the sponsor table.
-SOC codeOccupationCertified LCAsMedian offered wageLoading...
+
+- SOC code | Occupation | Certified LCAs | Median offered wage
+- Loading...
 
 ## Need every LCA case, every employer, or scheduled sponsor lists?
 
@@ -4504,7 +5042,10 @@ Free Security Tool · 100% Client-Side
 Paste any resume, email, Markdown document, or HTML snippet to uncover invisible Unicode Tag smuggling, zero-width & bidi characters, hidden CSS/HTML comments, and covert AI prompt-injection phrases — plus 1-click text sanitization.
 
 **What it is not:** not a full web crawler, antivirus, or cloud upload service — it inspects text and HTML locally in your browser. **Pricing:** 100% free here (no signup) and $0 free on the [Apify Actor](https://apify.com/pandadad0214/hidden-ai-instructions-scanner) for automated URL scanning.
-Example: Hidden HTML/CSS InjectionExample: Unicode Tag SmugglingExample: Bidi Override SpoofingExample: Clean TextScan nowCopy sanitized textDownload JSON reportRisk Level—Total Findings0Hidden Unicode0Hidden HTML/CSS0Injection Phrases0SeverityCategoryPositionDetail / Decoded PayloadSanitized output (invisible Unicode, HTML comments & hidden elements stripped)
+Example: Hidden HTML/CSS InjectionExample: Unicode Tag SmugglingExample: Bidi Override SpoofingExample: Clean TextScan nowCopy sanitized textDownload JSON reportRisk Level—Total Findings0Hidden Unicode0Hidden HTML/CSS0Injection Phrases0
+
+- Severity | Category | Position | Detail / Decoded Payload
+Sanitized output (invisible Unicode, HTML comments & hidden elements stripped)
 
 ## Need to scan live URLs with full browser computed-CSS checks?
 
@@ -4553,7 +5094,10 @@ Loading official USITC HTS Revision 24 (2026) snapshot…
 
 **What it is not:** not a licensed customs broker or binding CBP ruling, and this free browser snapshot covers 324 top codes rather than all 17,000+ USITC lines or live Section 301/reciprocal surcharges. **Pricing:** 100% free here (no signup); for full-schedule API lookups, the [Apify Actor](https://apify.com/pandadad0214/hts-tariff-lookup) is $0.0015/result (+ $0.00005 start).
 Search by HTS code or product keywordResetCopy search linkTry:8471.30 (laptops)lithium battery6109.10 (cotton t-shirts)solar cellscoffeedrones (8806)steel Duty-free (General = Free) onlyLoading official USITC records…[Download JSON snapshot](https://pandafederation.com/tools/hts-tariff-lookup/hts-data.json) ·
- [Official USITC HTS](https://hts.usitc.gov/)HTS CodeOfficial Description & HierarchyGeneral (MFN)Special (FTAs)Column 2UnitLoading official USITC tariff data…
+ [Official USITC HTS](https://hts.usitc.gov/)
+
+- HTS Code | Official Description & Hierarchy | General (MFN) | Special (FTAs) | Column 2 | Unit
+- Loading official USITC tariff data…
 
 **No matching HTS lines in this 324-code curated snapshot.**
 
@@ -4633,7 +5177,7 @@ Free browser tools · No ads, no sign-up
 
 **What these tools are:** free, no-signup browser utilities and official public-data explorers. **What they are not:** paid SaaS dashboards, legal/customs advice, or bulk scraping pipelines (for automated API/MCP bulk runs, use our Apify Actors or MCP servers).
 
-Twelve free tools that run right in your browser or read official public data: US and EU government tenders, Federal Register rules and comment deadlines, academic citation and retraction checks, US tariff and duty rates, CSV and JSON cleanup, hidden AI text checks, international public tenders, US product recalls, US federal grants & SBIR/STTR deadlines, VIN decoding with NHTSA vehicle safety recalls, H-1B LCA visa sponsors and wages, and live SPF, DKIM & DMARC email security checks. Pick a tool below to open it.
+Thirteen free tools that run right in your browser or read official public data: domain WHOIS and RDAP lookup, US and EU government tenders, Federal Register rules and comment deadlines, academic citation and retraction checks, US tariff and duty rates, CSV and JSON cleanup, hidden AI text checks, international public tenders, US product recalls, US federal grants & SBIR/STTR deadlines, VIN decoding with NHTSA vehicle safety recalls, H-1B LCA visa sponsors and wages, and live SPF, DKIM & DMARC email security checks. Pick a tool below to open it.
 
 **What these are (and are not):** 100% free browser utilities and official public-data snapshots with no ads or signup. Client-side tools never upload your files; public-data explorers are not legal, customs, or medical advice. For bulk or scheduled API runs, each page links its pay-per-event Apify Actor with live rates.
 
@@ -4693,6 +5237,13 @@ Free tool · Official DOL OFLC
 Search the 1,500 employers with the most certified H-1B, H-1B1, and E-3 Labor Condition Applications in the official DOL FY2026 Q4 disclosure file by employer, worksite state, occupation, visa class, or median offered wage.
 [Open H-1B explorer](https://pandafederation.com/tools/h1b-visa-sponsors/) [H-1B JSON](https://pandafederation.com/tools/h1b-visa-sponsors/h1b-data.json)
 
+Free tool · Official IANA & domain registries
+
+### Domain WHOIS & RDAP Lookup
+
+Look up registrar, registration and expiration dates, transfer locks, and nameservers for 828 domain endings using official RDAP registries. Check up to 10 domains and export results.
+[Open domain WHOIS lookup](https://pandafederation.com/tools/domain-whois-lookup/) [Bulk domain Apify Actor](https://apify.com/pandadad0214/bulk-domain-whois-expiry)
+
 Free tool · Official SAM.gov & EU TED
 
 ### US & EU Government Tenders Search
@@ -4749,7 +5300,10 @@ Free Public-Data Explorer · UK · Australia · Canada
 Search **305** real official government tenders and contract notices from **UK Find a Tender**, **UK Contracts Finder**, **Australia AusTender**, and **CanadaBuys** — no login, direct official links, and open JSON/CSV export.
 
 **What it is not:** not a bid-writing service or official bidding portal — this is a free searchable snapshot of 305 official OCDS notices (always verify deadlines on the linked government notice). **Try it fast:** type `cyber` or `cloud` below. **Pricing:** 100% free here (no signup); live scheduled OCDS API runs via the Apify Actor are $0.001/tender (+ $0.00005 start).
-All statusesOpenActiveComplete / AwardedSort: Newest publishedSort: Highest valueSort: Nearest deadlineAll CountriesUnited Kingdom (UK)Australia (AU)Canada (CA) Only show notices with disclosed valueLoading notices...Copy shareable linkExport CSV[Raw JSON](https://pandafederation.com/tools/intl-public-tenders/tenders-data.json)Country / FeedNotice Title & IDProcuring BuyerCategory / StatusValuePublished / DeadlineLoading official procurement notices...
+All statusesOpenActiveComplete / AwardedSort: Newest publishedSort: Highest valueSort: Nearest deadlineAll CountriesUnited Kingdom (UK)Australia (AU)Canada (CA) Only show notices with disclosed valueLoading notices...Copy shareable linkExport CSV[Raw JSON](https://pandafederation.com/tools/intl-public-tenders/tenders-data.json)
+
+- Country / Feed | Notice Title & ID | Procuring Buyer | Category / Status | Value | Published / Deadline
+- Loading official procurement notices...
 
 ## Want live scheduled monitoring, custom keyword filters, or Excel exports?
 
@@ -4807,7 +5361,15 @@ It is not a bidding portal, a complete list of every open tender, or legal advic
 [Try the tender search](#tracker)
 
 ## Search the current snapshot
-Open US opportunities—Open European tenders—Closing within 7 days—Saved notices—
+
+Open US opportunities
+—
+Open European tenders
+—
+Closing within 7 days
+—
+Saved notices
+—
 
 Snapshot: December 28, 2026 · Official SAM.gov and TED data
 
@@ -4822,12 +5384,67 @@ Show more
 ## Need bulk exports or scheduled tender alerts?
 
 Panda Federation's two Apify Actors use the same official sources. Run a custom search across the full source data, schedule recurring runs, and download Excel or CSV files. The US Actor also returns contracting contacts and award notices; the EU Actor can return other TED notice types.
-PricingOptionPriceThis web search$0 — search, saved shortlist, and exports includedSAM.gov Contract Opportunities on Apify$0.0015 per opportunity returned on the Apify Free plan; $0.00135 on Bronze, $0.0012 on Silver, and $0.00105 on GoldEU TED Tenders on Apify$0.002 per notice returned on the Apify Free plan; $0.0018 on Bronze, $0.0016 on Silver, and $0.0014 on GoldApify Actor start$0.00005 per start event (one event per GB of memory, minimum one). The Apify Store pages are authoritative for current rates.Public Funding MCP on GitHubFree and open source to install; calls that run paid Apify Actors are billed to your own Apify account[SAM.gov Contract Opportunities on Apify](https://apify.com/pandadad0214/sam-gov-opportunities)[EU TED Tenders on Apify](https://apify.com/pandadad0214/eu-ted-tenders)[Public Funding MCP on GitHub](https://github.com/pandadad0214/panda-public-funding-tools)
+
+Pricing
+- Option | Price
+- This web search | $0 — search, saved shortlist, and exports included
+- SAM.gov Contract Opportunities on Apify | $0.0015 per opportunity returned on the Apify Free plan; $0.00135 on Bronze, $0.0012 on Silver, and $0.00105 on Gold
+- EU TED Tenders on Apify | $0.002 per notice returned on the Apify Free plan; $0.0018 on Bronze, $0.0016 on Silver, and $0.0014 on Gold
+- Apify Actor start | $0.00005 per start event (one event per GB of memory, minimum one). The Apify Store pages are authoritative for current rates.
+- Public Funding MCP on GitHub | Free and open source to install; calls that run paid Apify Actors are billed to your own Apify account
+[SAM.gov Contract Opportunities on Apify](https://apify.com/pandadad0214/sam-gov-opportunities)[EU TED Tenders on Apify](https://apify.com/pandadad0214/eu-ted-tenders)[Public Funding MCP on GitHub](https://github.com/pandadad0214/panda-public-funding-tools)
 
 ## US and European tenders: snapshot overview
 
 Figures below describe the snapshot taken December 28, 2026.
-US federal departments with the most notices in this snapshotDepartmentNoticesDEPT OF DEFENSE1,447VETERANS AFFAIRS, DEPARTMENT OF157INTERIOR, DEPARTMENT OF THE107HOMELAND SECURITY, DEPARTMENT OF39AGRICULTURE, DEPARTMENT OF37JUSTICE, DEPARTMENT OF31GENERAL SERVICES ADMINISTRATION27ENERGY, DEPARTMENT OF25HEALTH AND HUMAN SERVICES, DEPARTMENT OF24NATIONAL AERONAUTICS AND SPACE ADMINISTRATION24European buyer countries with the most notices in this snapshotBuyer countryNoticesGermany361Poland257France248Spain143Italy120Czechia92Romania89Belgium60Croatia60Sweden59Recently published US opportunitiesNoticeBuyerDeadline[USCG Base Miami Beach Recurring Pool Maintenance Services](https://sam.gov/opp/fba31c30d9f74db8a5c4da32ea0f6653/view)US COAST GUARD2026-12-29[25--BRAKE SHOE](https://sam.gov/opp/f9b6d5ffd13a46fab524b7999ec88de7/view)DEFENSE LOGISTICS AGENCY2027-01-11[61--CABLE ASSEMBLY,SPECIAL](https://sam.gov/opp/f92888415e1c41b89a7242846d76622f/view)DEFENSE LOGISTICS AGENCY2027-01-04[30--CYLINDER ASSEMBLY,ACTU](https://sam.gov/opp/f44d774801dd4844adb157c2942c12c1/view)DEFENSE LOGISTICS AGENCY2027-01-11[47--ELBOW,PIPE TO TUBE](https://sam.gov/opp/f418ce096b664e7885a18a42cea4d559/view)DEFENSE LOGISTICS AGENCY2027-01-11[47--CLAMP,HOSE](https://sam.gov/opp/f38bb237765b4011a40ed4e7ad494f2b/view)DEFENSE LOGISTICS AGENCY2027-01-11[48--VALVE,GLOBE](https://sam.gov/opp/f2038b3d8f3a4163b5a21c24a5043f22/view)DEFENSE LOGISTICS AGENCY2027-01-11[43--SLEEVE,SHAFT,PUMP](https://sam.gov/opp/f09832edf20443e486c1449d4d72208e/view)DEFENSE LOGISTICS AGENCY2027-01-11Recently published European tendersNoticeBuyerDeadline[Italy – Construction work for sports facilities – Gara n. 17/2026 - Procedura aperta per l'affidamento di un contratto di Partenariato Pubblico-Privato, ai sensi degli artt. 71 e 193 del D.Lgs. n. 36/2023, volto alla realizzazione e gestione del nuovo stadio di Cagliari](https://ted.europa.eu/en/notice/-/detail/904847-2026)Comune di Cagliari - Opere pubbliche2027-03-01[France – Textile-cleaning services – LOCATION ET ENTRETIEN DE VÊTEMENTS PROFESSIONNELS POUR LE PERSONNEL COMMUNAL DE LA VILLE DE BAGNEUX](https://ted.europa.eu/en/notice/-/detail/904828-2026)Mairie de Bagneux2027-01-29[Slovenia – Medical equipments, pharmaceuticals and personal care products – Izdelava, dobava in montaža opreme za infekcijsko kliniko Ljubljana – 1. faza](https://ted.europa.eu/en/notice/-/detail/904824-2026)URAD REPUBLIKE SLOVENIJE ZA INVESTICIJE V ZDRAVSTVU2027-01-06[Denmark – Security, fire-fighting, police and defence equipment – Weapon oil S-758 and S-761](https://ted.europa.eu/en/notice/-/detail/904817-2026)Danish Ministry of Defence Acquisition and Logistics Organisation2027-01-28[Germany – Firefighting vehicles – Burscheid - GW L2](https://ted.europa.eu/en/notice/-/detail/904803-2026)Stadt Burscheid2027-02-12[Belgium – Event services – Meerjarige overeenkomst (48 maanden) tegen prijslijst voor de organisatie en coördinatie van evenementen in heel België ten behoeve van Defensie](https://ted.europa.eu/en/notice/-/detail/904795-2026)Ministère de la Défense2027-01-15[Croatia – Asphalt – Asfalt](https://ted.europa.eu/en/notice/-/detail/904785-2026)KOMUNALAC d.o.o.2027-01-29[Bulgaria – Architectural and related services – Проектиране и осъществяване на авторски надзор на обекти по обособени позиции.](https://ted.europa.eu/en/notice/-/detail/904782-2026)ОБЩИНА ГОРНА ОРЯХОВИЦА2027-01-25
+
+US federal departments with the most notices in this snapshot
+- Department | Notices
+- DEPT OF DEFENSE | 1,447
+- VETERANS AFFAIRS, DEPARTMENT OF | 157
+- INTERIOR, DEPARTMENT OF THE | 107
+- HOMELAND SECURITY, DEPARTMENT OF | 39
+- AGRICULTURE, DEPARTMENT OF | 37
+- JUSTICE, DEPARTMENT OF | 31
+- GENERAL SERVICES ADMINISTRATION | 27
+- ENERGY, DEPARTMENT OF | 25
+- HEALTH AND HUMAN SERVICES, DEPARTMENT OF | 24
+- NATIONAL AERONAUTICS AND SPACE ADMINISTRATION | 24
+
+European buyer countries with the most notices in this snapshot
+- Buyer country | Notices
+- Germany | 361
+- Poland | 257
+- France | 248
+- Spain | 143
+- Italy | 120
+- Czechia | 92
+- Romania | 89
+- Belgium | 60
+- Croatia | 60
+- Sweden | 59
+
+Recently published US opportunities
+- Notice | Buyer | Deadline
+- [USCG Base Miami Beach Recurring Pool Maintenance Services](https://sam.gov/opp/fba31c30d9f74db8a5c4da32ea0f6653/view) | US COAST GUARD | 2026-12-29
+- [25--BRAKE SHOE](https://sam.gov/opp/f9b6d5ffd13a46fab524b7999ec88de7/view) | DEFENSE LOGISTICS AGENCY | 2027-01-11
+- [61--CABLE ASSEMBLY,SPECIAL](https://sam.gov/opp/f92888415e1c41b89a7242846d76622f/view) | DEFENSE LOGISTICS AGENCY | 2027-01-04
+- [30--CYLINDER ASSEMBLY,ACTU](https://sam.gov/opp/f44d774801dd4844adb157c2942c12c1/view) | DEFENSE LOGISTICS AGENCY | 2027-01-11
+- [47--ELBOW,PIPE TO TUBE](https://sam.gov/opp/f418ce096b664e7885a18a42cea4d559/view) | DEFENSE LOGISTICS AGENCY | 2027-01-11
+- [47--CLAMP,HOSE](https://sam.gov/opp/f38bb237765b4011a40ed4e7ad494f2b/view) | DEFENSE LOGISTICS AGENCY | 2027-01-11
+- [48--VALVE,GLOBE](https://sam.gov/opp/f2038b3d8f3a4163b5a21c24a5043f22/view) | DEFENSE LOGISTICS AGENCY | 2027-01-11
+- [43--SLEEVE,SHAFT,PUMP](https://sam.gov/opp/f09832edf20443e486c1449d4d72208e/view) | DEFENSE LOGISTICS AGENCY | 2027-01-11
+
+Recently published European tenders
+- Notice | Buyer | Deadline
+- [Italy – Construction work for sports facilities – Gara n. 17/2026 - Procedura aperta per l'affidamento di un contratto di Partenariato Pubblico-Privato, ai sensi degli artt. 71 e 193 del D.Lgs. n. 36/2023, volto alla realizzazione e gestione del nuovo stadio di Cagliari](https://ted.europa.eu/en/notice/-/detail/904847-2026) | Comune di Cagliari - Opere pubbliche | 2027-03-01
+- [France – Textile-cleaning services – LOCATION ET ENTRETIEN DE VÊTEMENTS PROFESSIONNELS POUR LE PERSONNEL COMMUNAL DE LA VILLE DE BAGNEUX](https://ted.europa.eu/en/notice/-/detail/904828-2026) | Mairie de Bagneux | 2027-01-29
+- [Slovenia – Medical equipments, pharmaceuticals and personal care products – Izdelava, dobava in montaža opreme za infekcijsko kliniko Ljubljana – 1. faza](https://ted.europa.eu/en/notice/-/detail/904824-2026) | URAD REPUBLIKE SLOVENIJE ZA INVESTICIJE V ZDRAVSTVU | 2027-01-06
+- [Denmark – Security, fire-fighting, police and defence equipment – Weapon oil S-758 and S-761](https://ted.europa.eu/en/notice/-/detail/904817-2026) | Danish Ministry of Defence Acquisition and Logistics Organisation | 2027-01-28
+- [Germany – Firefighting vehicles – Burscheid - GW L2](https://ted.europa.eu/en/notice/-/detail/904803-2026) | Stadt Burscheid | 2027-02-12
+- [Belgium – Event services – Meerjarige overeenkomst (48 maanden) tegen prijslijst voor de organisatie en coördinatie van evenementen in heel België ten behoeve van Defensie](https://ted.europa.eu/en/notice/-/detail/904795-2026) | Ministère de la Défense | 2027-01-15
+- [Croatia – Asphalt – Asfalt](https://ted.europa.eu/en/notice/-/detail/904785-2026) | KOMUNALAC d.o.o. | 2027-01-29
+- [Bulgaria – Architectural and related services – Проектиране и осъществяване на авторски надзор на обекти по обособени позиции.](https://ted.europa.eu/en/notice/-/detail/904782-2026) | ОБЩИНА ГОРНА ОРЯХОВИЦА | 2027-01-25
 
 ## What the snapshot includes
 
@@ -4859,27 +5476,35 @@ Link to this page: `<a href="https://pandafederation.com/tools/us-eu-public-tend
 Data file: [us-eu-tenders-data.json](https://pandafederation.com/tools/us-eu-public-tenders/us-eu-tenders-data.json) · Refresh script: [GitHub](https://github.com/PandaFederation/pandafederation.github.io/blob/main/scripts/refresh_us_eu_public_tenders_data.py)
 
 ## Frequently Asked Questions
+
 How do I find open US government contracts for small businesses?
 
 Choose US federal opportunities and select Any small-business or other set-aside in the US set-aside filter. You can also narrow the list to total small-business, 8(a), HUBZone, veteran-owned, or women-owned set-asides. Check the official SAM.gov notice for eligibility and registration requirements before bidding.
+
 What is the difference between NAICS and CPV codes?
 
 US federal agencies classify contract opportunities with NAICS industry codes and Product Service Codes (PSC). European buyers use the Common Procurement Vocabulary (CPV). Enter the beginning of a code in the industry code filter, for example 5415 for US computer-related NAICS codes or 72 for European IT services. The two systems are separate, so combine a code filter with a source filter.
+
 Can I submit a bid through this page?
 
 No. This is an independent search tool. Open the official SAM.gov or TED notice to read amendments, download procurement documents, check eligibility, and follow the buyer's submission instructions.
+
 Does this include every open government tender?
 
 No. Each weekly snapshot keeps up to 2,000 of the newest eligible notices from SAM.gov and up to 2,000 from TED. It includes only notices with a recorded future response deadline. Award notices are excluded, and older opportunities that are still open may not appear. Search the official sites for the complete lists.
+
 Why are some European tender titles partly in another language?
 
 TED provides an English category label for many notices, while the buyer's own title and description often remain in the original language. Search in either English or the original language, and open the TED notice for the full text.
+
 What happens when a deadline passes?
 
 The page checks deadlines in your browser and hides notices whose deadlines have passed by default. You can turn on Show closed notices to see them. A buyer can extend, cancel, or amend a tender after the snapshot was taken, so the official notice is authoritative.
+
 How is this different from the International Public Tenders Explorer?
 
 This page covers US federal opportunities from SAM.gov and European procurement from TED. The separate International Public Tenders Explorer covers notices from the United Kingdom, Australia, and Canada.
+
 Are my searches and saved notices private?
 
 Searching and filtering happen in your browser. Saved notices are stored only in your browser's local storage, and you can remove them at any time. Filters are written into the page address so you can share a search.
@@ -4905,7 +5530,11 @@ Search **805** currently open US federal grant opportunities from official [Gran
 All OpenSBIR / STTR OnlyClosing ≤ 30 DaysClosing ≤ 60 DaysNIHNSFDOEDODAgency
  All agenciesDeadline
  All open≤ 14 days≤ 30 days≤ 60 days≤ 90 daysNo close dateSort
- Soonest deadlineLatest postedAgency A–ZTitle A–Z SBIR/STTR onlyOpen grants (filtered / total)—Closing within 30 days—SBIR/STTR open—Federal agencies—Loading grants...Copy shareable linkExport CSVExport JSON[Full snapshot (JSON)](https://pandafederation.com/tools/us-federal-grants/grants-data.json)DeadlineOpportunityAgencyPostedAssistance Listings (CFDA)Official linkLoading official Grants.gov opportunities...PreviousNextLoad more
+ Soonest deadlineLatest postedAgency A–ZTitle A–Z SBIR/STTR onlyOpen grants (filtered / total)—Closing within 30 days—SBIR/STTR open—Federal agencies—Loading grants...Copy shareable linkExport CSVExport JSON[Full snapshot (JSON)](https://pandafederation.com/tools/us-federal-grants/grants-data.json)
+
+- Deadline | Opportunity | Agency | Posted | Assistance Listings (CFDA) | Official link
+- Loading official Grants.gov opportunities...
+PreviousNextLoad more
 
 ## Need bulk grant searches, API access, or scheduled deadline monitoring?
 
@@ -4965,7 +5594,10 @@ Free Public-Data Lookup · Official openFDA & CPSC
 Search **275** recent official US product recalls across **FDA Food**, **FDA Drugs**, **FDA Medical Devices**, and **CPSC Consumer Products** — filter by agency, recall class, brand, or hazard, with direct federal notice links and CSV/JSON export.
 
 **What it is not:** not medical or legal advice and not an official federal alert service — this is a free searchable snapshot of 275 recent openFDA & CPSC notices. **Try it fast:** type `Listeria` or `battery` below. **Pricing:** 100% free here (no signup); live scheduled monitoring via the [Apify Actor](https://apify.com/pandadad0214/product-recall-monitor) is $0.0015/recall (+ $0.00005 start).
-All classificationsFDA Class I (Highest Risk)FDA Class IIFDA Class IIICPSC Consumer RecallAll SourcesFDA FoodFDA DrugFDA Medical DeviceCPSC ConsumerLoading recalls...Copy shareable linkExport CSV[Raw JSON](https://pandafederation.com/tools/us-product-recalls/recalls-data.json)Source & Recall #Class & DateProduct (Official Notice)Reason / HazardRecalling FirmDistribution & QtyLoading official FDA & CPSC recalls...
+All classificationsFDA Class I (Highest Risk)FDA Class IIFDA Class IIICPSC Consumer RecallAll SourcesFDA FoodFDA DrugFDA Medical DeviceCPSC ConsumerLoading recalls...Copy shareable linkExport CSV[Raw JSON](https://pandafederation.com/tools/us-product-recalls/recalls-data.json)
+
+- Source & Recall # | Class & Date | Product (Official Notice) | Reason / Hazard | Recalling Firm | Distribution & Qty
+- Loading official FDA & CPSC recalls...
 
 ## Need automated supplier/brand recall alerts or full historical queries?
 
@@ -5213,7 +5845,7 @@ Source: https://pandafederation.com/whats-new/
 - 2026-10-29 Apify [New Apify Actor: Citation Generator API: DOI to APA, MLA, Chicago & BibTeX](https://apify.com/pandadad0214/citation-formatter) — Turn DOIs, ISBNs, PMIDs, arXiv IDs, titles or messy references into APA 7, MLA 9, Chicago, Harvard, IEEE, Vancouver, BibTeX and RIS. Still live for…
 - 2026-10-28 Apify [New Apify Actor: Fake Citation Checker: AI-Hallucinated Refs + APA, MLA, BibTeX](https://apify.com/pandadad0214/reference-checker) — Check a bibliography, DOIs, or titles from ChatGPT or any draft for AI-hallucinated, miscited, and retracted citations, then format real ones…
 
-127 entries. Rebuilt 2026-12-29 (Arizona time).
+127 entries. Rebuilt 2026-12-30 (Arizona time).
 
 
 ---

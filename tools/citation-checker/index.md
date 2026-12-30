@@ -35,7 +35,13 @@ Each Apify Actor also charges $0.00005 per start event (one event per GB of memo
 The open-source GitHub MCP server is free to install and run yourself. Calls that use paid Apify Actors are billed to your own Apify account.
 
 ## How to read the results
-StatusMeaningWhat to doVerifiedThe DOI or PMID resolved, or the title closely matched a publication. Any authors and year detected in a full reference agree with the record.Read the paper to confirm it supports your claim.Retracted / NoticeA retracted paper is shown as **Retracted — Do Not Cite**, even if the citation also has a mismatch. At least one source reports a retraction, correction, expression of concern, or other publication update. The result links to the notice when available.Open the linked notice before citing the work.Incomplete Check — RetryThe publication was found, but at least one database could not be checked. The result is not marked Verified until the missing check succeeds.Check again later.Partial / MismatchA publication was found, but the title, first author, year, or identifier differs from what you entered. This is a common sign of an incorrect or AI-generated reference.Compare your input with the recorded details and correct the reference.Not Found / Possible HallucinationNo sufficiently close record was found in the databases checked.Check spelling and try the DOI. Older books, theses, and non-English works may not be indexed.
+
+- Status | Meaning | What to do
+- Verified | The DOI or PMID resolved, or the title closely matched a publication. Any authors and year detected in a full reference agree with the record. | Read the paper to confirm it supports your claim.
+- Retracted / Notice | A retracted paper is shown as **Retracted — Do Not Cite**, even if the citation also has a mismatch. At least one source reports a retraction, correction, expression of concern, or other publication update. The result links to the notice when available. | Open the linked notice before citing the work.
+- Incomplete Check — Retry | The publication was found, but at least one database could not be checked. The result is not marked Verified until the missing check succeeds. | Check again later.
+- Partial / Mismatch | A publication was found, but the title, first author, year, or identifier differs from what you entered. This is a common sign of an incorrect or AI-generated reference. | Compare your input with the recorded details and correct the reference.
+- Not Found / Possible Hallucination | No sufficiently close record was found in the databases checked. | Check spelling and try the DOI. Older books, theses, and non-English works may not be indexed.
 
 ## Supported input formats
 
@@ -48,18 +54,23 @@ StatusMeaningWhat to doVerifiedThe DOI or PMID resolved, or the title closely ma
 Crossref supplies publisher metadata and links to corrections and retractions, including Retraction Watch records. OpenAlex supplies its retraction flag, citation counts, and open-access links. PubMed supplies biomedical publication types and linked notices. If one database is unavailable, the tool shows the remaining data and marks the check as incomplete.
 
 ## Frequently Asked Questions
+
 Does “Verified” mean the paper has never been retracted?
 
 No. It means the reference matched a scholarly record and the databases checked did not report a retraction or notice at the time of the check. Retractions can take time to appear in metadata, so check the publisher's page for important work.
+
 Does “Not Found” prove that an AI invented the citation?
 
 No. Some legitimate books, chapters, theses, datasets, and older publications are missing from these indexes. A fabricated citation is one possible explanation; search the publisher or a library catalog before deciding.
+
 Why would a correct citation show a different year?
 
 Papers can appear online in one year and in print the next. The checker accepts the online and print years recorded by its sources. If a source lacks one of those dates, a legitimate citation can still be flagged.
+
 Are my references uploaded or saved?
 
 The checker runs in your browser and sends the identifiers and reference text directly to Crossref, OpenAlex, and NCBI PubMed to perform the lookup. Panda Federation does not store your references or uploaded text files. Those public databases receive the lookup requests and apply their own privacy policies and rate limits. Do not submit confidential or unpublished manuscript text.
+
 Can I use the generated citations without reviewing them?
 
 Review them before submitting your work. APA and BibTeX citations are generated from the available metadata, which may omit details such as editors, editions, or capitalization required by your style guide.

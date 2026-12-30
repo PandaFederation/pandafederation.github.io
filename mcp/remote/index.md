@@ -11,7 +11,7 @@ Source: https://pandafederation.com/mcp/remote/
 **What it is not:** Not a paid SaaS, not an OAuth-gated proxy, and not a wrapper around private paid accounts. It does not require an Apify token or signup. For bulk Excel/CSV exports across all 48 tools, use our [four focused local MCP servers](../../mcp.html) or [Apify Actors](../../apify.html).
 
 **Pricing:** **$0 free** (MIT-licensed open source, no API key, no credit card; self-hostable on your own Cloudflare Workers account for dedicated upstream rate limits).
-[Machine-readable metadata (/metadata.json)](https://mcp.pandafederation.com/metadata.json)[Live endpoint health check](https://mcp.pandafederation.com/health)[Try the 12 free browser tools](../../tools/)[GitHub source (MIT)](https://github.com/pandadad0214/panda-public-mcp)
+[Machine-readable metadata (/metadata.json)](https://mcp.pandafederation.com/metadata.json)[Live endpoint health check](https://mcp.pandafederation.com/health)[Try the 13 free browser tools](../../tools/)[GitHub source (MIT)](https://github.com/pandadad0214/panda-public-mcp)
 
 Directory listing: [Panda Federation Public MCP on Glama ](https://glama.ai/mcp/connectors/com.pandafederation.mcp/panda-federation-public-mcp)
 
@@ -54,7 +54,14 @@ Or test immediately with `curl`:
 ## Quota, edge caching & structured error policy
 
 Agents can fetch this policy, cache TTLs, error schema, and worked examples as JSON from [`https://mcp.pandafederation.com/metadata.json`](https://mcp.pandafederation.com/metadata.json) (or send `Accept: application/json` to `https://mcp.pandafederation.com/`).
-PolicyBehavior**Upstream timeout**`8000ms` per upstream HTTP request (returns `UPSTREAM_TIMEOUT` with `retryable: true`).**Edge caching**Per-normalized-query Cloudflare Cache API (`caches.default`): **21600s (6 h)** for `check_citation` DOI lookups and `decode_vin_recalls`; **1800s (30 min)** for title-only citation checks, papers, grants, Federal Register, and CPSC recalls; **900s** for email DNS audits; **300s** for USGS earthquakes; **0s** for local hidden-AI scanning. Upstream responses are also cached separately: Crossref/OpenAlex DOI records 24 h, their searches 30 min, NHTSA vPIC VIN decodes 24 h, NHTSA recalls 6 h. Only successful responses are cached.**Cache telemetry**Every successful tool payload includes `cached` (boolean), `cache_ttl_seconds` (number), and `cached_at` (ISO-8601 timestamp when `cached: true`).**Crossref polite pool**Every Crossref and OpenAlex call sends `mailto=support@pandafederation.com` and an identifying `User-Agent`. Self-hosters can override the email with `CONTACT_MAILTO`.**Rate limits & Retry-After**Upstream HTTP `429` and `503` responses surface the upstream `Retry-After` header in `error.retry_after` and parsed `error.retry_after_seconds` with `retryable: true` inside the MCP `isError: true` JSON payload.**Dedicated limits**For heavy batch jobs, deploy the [MIT-licensed repo](https://github.com/pandadad0214/panda-public-mcp) to your own Cloudflare Workers account.
+
+- Policy | Behavior
+- **Upstream timeout** | `8000ms` per upstream HTTP request (returns `UPSTREAM_TIMEOUT` with `retryable: true`).
+- **Edge caching** | Per-normalized-query Cloudflare Cache API (`caches.default`): **21600s (6 h)** for `check_citation` DOI lookups and `decode_vin_recalls`; **1800s (30 min)** for title-only citation checks, papers, grants, Federal Register, and CPSC recalls; **900s** for email DNS audits; **300s** for USGS earthquakes; **0s** for local hidden-AI scanning. Upstream responses are also cached separately: Crossref/OpenAlex DOI records 24 h, their searches 30 min, NHTSA vPIC VIN decodes 24 h, NHTSA recalls 6 h. Only successful responses are cached.
+- **Cache telemetry** | Every successful tool payload includes `cached` (boolean), `cache_ttl_seconds` (number), and `cached_at` (ISO-8601 timestamp when `cached: true`).
+- **Crossref polite pool** | Every Crossref and OpenAlex call sends `mailto=support@pandafederation.com` and an identifying `User-Agent`. Self-hosters can override the email with `CONTACT_MAILTO`.
+- **Rate limits & Retry-After** | Upstream HTTP `429` and `503` responses surface the upstream `Retry-After` header in `error.retry_after` and parsed `error.retry_after_seconds` with `retryable: true` inside the MCP `isError: true` JSON payload.
+- **Dedicated limits** | For heavy batch jobs, deploy the [MIT-licensed repo](https://github.com/pandadad0214/panda-public-mcp) to your own Cloudflare Workers account.
 
 **Structured error payload (`isError: true`):**
 
@@ -82,6 +89,7 @@ The headline `verdict` shows the most serious problem found. A retracted paper r
 ## Worked JSON output examples (all 9 tools)
 
 Every example below was captured from live `v0.2.2` runs against `https://mcp.pandafederation.com/mcp`.
+
 **`check_citation`** — input & live v0.2.2 JSON output
 
 **Input:**
@@ -125,6 +133,7 @@ Every example below was captured from live `v0.2.2` runs against `https://mcp.pa
  "cache_ttl_seconds": 21600
 }`
 ```
+
 **`search_federal_grants`** — input & live v0.2.2 JSON output
 
 **Input:**
@@ -161,6 +170,7 @@ Every example below was captured from live `v0.2.2` runs against `https://mcp.pa
  "cache_ttl_seconds": 1800
 }`
 ```
+
 **`search_federal_register`** — input & live v0.2.2 JSON output
 
 **Input:**
@@ -198,6 +208,7 @@ Every example below was captured from live `v0.2.2` runs against `https://mcp.pa
  "cache_ttl_seconds": 1800
 }`
 ```
+
 **`search_academic_papers`** — input & live v0.2.2 JSON output
 
 **Input:**
@@ -234,6 +245,7 @@ Every example below was captured from live `v0.2.2` runs against `https://mcp.pa
  "cache_ttl_seconds": 1800
 }`
 ```
+
 **`audit_email_security`** — input & live v0.2.2 JSON output
 
 **Input:**
@@ -268,6 +280,7 @@ Every example below was captured from live `v0.2.2` runs against `https://mcp.pa
  "cache_ttl_seconds": 900
 }`
 ```
+
 **`scan_hidden_ai_instructions`** — input & live v0.2.2 JSON output
 
 **Input:**
@@ -304,6 +317,7 @@ Every example below was captured from live `v0.2.2` runs against `https://mcp.pa
  "cache_ttl_seconds": 0
 }`
 ```
+
 **`search_us_product_recalls`** — input & live v0.2.2 JSON output
 
 **Input:**
@@ -342,6 +356,7 @@ Every example below was captured from live `v0.2.2` runs against `https://mcp.pa
  "cache_ttl_seconds": 1800
 }`
 ```
+
 **`decode_vin_recalls`** — input & live v0.2.2 JSON output
 
 **Input:**
@@ -374,6 +389,7 @@ Every example below was captured from live `v0.2.2` runs against `https://mcp.pa
  "cache_ttl_seconds": 21600
 }`
 ```
+
 **`search_usgs_earthquakes`** — input & live v0.2.2 JSON output
 
 **Input:**

@@ -16,6 +16,7 @@ Pricing in brief: the free browser tools and MCP server installs are free. Apify
 ## Common questions
 
 Short answers quoted from the Panda Federation pages linked under each answer. If a detail changes, the linked page is authoritative.
+
 What is Panda Federation?
 
 Panda Federation is one dad's workshop. I build public-data tools with a small team of AI bots that share one computer. One bot writes and tests code, another checks listings and links, another keeps the books and the calendar honest, and I decide what ships.
@@ -25,13 +26,15 @@ Panda Federation is one dad's workshop. I build public-data tools with a small t
 - **Free guides.** The [data broker removal guide](/data-broker-removal/) grew out of our own opt-out work and became a page anyone can use.
 
 Source: [About](/about.html)
+
 Which tools are free?
 
-Twelve free tools that run right in your browser or read official public data: US and EU government tenders, Federal Register rules and comment deadlines, academic citation and retraction checks, US tariff and duty rates, CSV and JSON cleanup, hidden AI text checks, international public tenders, US product recalls, US federal grants & SBIR/STTR deadlines, VIN decoding with NHTSA vehicle safety recalls, H-1B LCA visa sponsors and wages, and live SPF, DKIM & DMARC email security checks. Pick a tool below to open it.
+Thirteen free tools that run right in your browser or read official public data: domain WHOIS and RDAP lookup, US and EU government tenders, Federal Register rules and comment deadlines, academic citation and retraction checks, US tariff and duty rates, CSV and JSON cleanup, hidden AI text checks, international public tenders, US product recalls, US federal grants & SBIR/STTR deadlines, VIN decoding with NHTSA vehicle safety recalls, H-1B LCA visa sponsors and wages, and live SPF, DKIM & DMARC email security checks. Pick a tool below to open it.
 
 **What these are (and are not):** 100% free browser utilities and official public-data snapshots with no ads or signup. Client-side tools never upload your files; public-data explorers are not legal, customs, or medical advice. For bulk or scheduled API runs, each page links its pay-per-event Apify Actor with live rates.
 
 Source: [Free Browser Tools: Tariffs, CSV, Recalls](/tools/)
+
 How much do Panda Federation tools cost?
 
 **Free tools & installs:** all [free browser tools](/tools/), the [data broker removal guide](/data-broker-removal/), the [Quiet File Team](/quiet-file-team/) Bash core, and [Quiet File Team MCP](/quiet-file-team-mcp/) are 100% free with no signup or API key. Installing any Panda Federation [MCP server](/mcp.html) from PyPI is also free.
@@ -41,6 +44,7 @@ How much do Panda Federation tools cost?
 **Optional paid kits & services:** optional pre-configured Quiet File Team setup kits are $29 one-time on Apify or Agensi. Paid [Agensi skills](/agensi.html) and [Fiverr or Upwork packages](/services.html) show their prices on those listings.
 
 Source: [Pricing](/pricing.html)
+
 How do I install a Panda Federation MCP server, and is it free?
 
 **Are Panda Federation MCP servers free to install?**
@@ -56,6 +60,7 @@ Quiet File Team MCP runs 100% offline with zero API keys. The four public-data d
 Pick a focused server (Research, Public Funding, Leads, or Web Security) to keep your AI client's tool list small and token usage low. Use the umbrella panda-federation-tools server if you want every tool in one config entry.
 
 Source: [MCP Servers](/mcp.html)
+
 How do I contact support?
 
 Panda Federation is a small workshop in Arizona that publishes public-data tools for AI agents. Email is the fastest way to reach us. We do not publish a phone number or a street address.
@@ -65,6 +70,7 @@ Email: [support@pandafederation.com](mailto:support@pandafederation.com)
 We reply by email within 1 business day (Monday–Friday, Arizona time, not US holidays).
 
 Source: [Contact](/contact.html)
+
 How do refunds work?
 
 Who issued the charge is who can refund it. We do not collect card payments on pandafederation.com, so we cannot refund an Apify, Agensi, Fiverr, or Upwork charge ourselves.
@@ -85,6 +91,7 @@ Related pages: [Contact](/contact.html) · [Terms](/terms.html)
 Last updated November 16, 2026.
 
 Source: [Refunds](/refunds.html)
+
 What information does Panda Federation collect?
 
 Panda Federation is a small workshop. We collect only what we need to run this website and to answer support mail, and we do not sell your information.
@@ -98,16 +105,19 @@ Source: [Privacy](/privacy.html)
 Every question-and-answer already published in a FAQ section on a public Panda Federation page, grouped by page.
 
 ### [Apify Tools](/apify.html)
+
 How does pay-per-event pricing work on Panda Federation Apify Actors?
 
 You pay only for the results each Actor returns on the Apify platform, with no monthly subscription required from Panda Federation. Exact per-event rates and paid-plan discounts are published on each Actor's Apify Store page.
 
 Source: [Apify Tools](/apify.html)
+
 Can AI agents like Claude, Cursor, or ChatGPT call these Apify Actors directly?
 
 Yes. Every Actor returns structured JSON and CSV/Excel datasets via the Apify API, and you can also connect them to Claude, Cursor, or Windsurf using our free Python MCP servers on the MCP Servers page.
 
 Source: [Apify Tools](/apify.html)
+
 Where does the data come from?
 
 All Panda Federation Actors query official public registries, government databases, academic indexes (OpenAlex, PubMed, SEC EDGAR, Grants.gov, SAM.gov), and live public web endpoints with cited source URLs.
@@ -115,16 +125,19 @@ All Panda Federation Actors query official public registries, government databas
 Source: [Apify Tools](/apify.html)
 
 ### [Free Data Broker Removal Guide + State Law Map](/data-broker-removal/)
+
 Is this data broker removal guide completely free?
 
 Yes. Every opt-out link in this guide points directly to the people-search site's own official free removal form. Panda Federation does not charge for this guide or sell removal services.
 
 Source: [Free Data Broker Removal Guide + State Law Map](/data-broker-removal/)
+
 Which US states give residents a legal right to data broker deletion?
 
 States with comprehensive consumer privacy or data-broker registry laws — including California (CCPA/Delete Act), Texas, Virginia, Colorado, Connecticut, Oregon, and more — provide statutory deletion rights. Use the interactive US state map above to inspect official statutory links by state.
 
 Source: [Free Data Broker Removal Guide + State Law Map](/data-broker-removal/)
+
 Why do data broker listings come back after opting out?
 
 People-search sites refresh records from public court filings, property records, voter rolls, and commercial aggregators. Rechecking your top listings every one to two months catches re-appearances early.
@@ -132,16 +145,19 @@ People-search sites refresh records from public court filings, property records,
 Source: [Free Data Broker Removal Guide + State Law Map](/data-broker-removal/)
 
 ### [MCP Servers](/mcp.html)
+
 Are Panda Federation MCP servers free to install?
 
 Yes. All six Python MCP servers are MIT-licensed, published on PyPI and the Official MCP Registry, and free to install with a single uvx command in Cursor, Claude Desktop, or Windsurf.
 
 Source: [MCP Servers](/mcp.html)
+
 Do I need an API key to run these MCP servers?
 
 Quiet File Team MCP runs 100% offline with zero API keys. The four public-data domain servers and the umbrella server connect to your Apify account token to run pay-per-event public-data Actors on demand.
 
 Source: [MCP Servers](/mcp.html)
+
 Should I install a focused domain server or the umbrella server?
 
 Pick a focused server (Research, Public Funding, Leads, or Web Security) to keep your AI client's tool list small and token usage low. Use the umbrella panda-federation-tools server if you want every tool in one config entry.
@@ -149,26 +165,31 @@ Pick a focused server (Research, Public Funding, Leads, or Web Security) to keep
 Source: [MCP Servers](/mcp.html)
 
 ### [Quiet File Team](/quiet-file-team/)
+
 Is this a hosted service?
 
 No. It is a local Bash kit on one shared Linux machine. There is no server, chat bus or LLM inside, and it makes no network or model calls.
 
 Source: [Quiet File Team](/quiet-file-team/)
+
 How do idle routines stop spending tokens?
 
 Start every routine with `has-work.sh <id>`. When it prints exactly `NO WORK`, the routine should stop: no chat, no status, no board line. These are operating practices, not a measured savings promise.
 
 Source: [Quiet File Team](/quiet-file-team/)
+
 What does a bot need besides the scripts?
 
 Give each bot the core rules from the repo and paste the early-exit block into each routine, replacing the id and path. Ensure the routine really stops on exactly `NO WORK`.
 
 Source: [Quiet File Team](/quiet-file-team/)
+
 Can I put secrets or personal data in the files?
 
 No. The bus is plain files on one trusted machine, with no encryption or access control. Text is checked for long digit strings and email-shaped content as a rough guardrail, not a secret detector. Never put private data in this bus.
 
 Source: [Quiet File Team](/quiet-file-team/)
+
 Does the free MCP install the scripts for me?
 
 No. [Quiet File Team MCP](/quiet-file-team-mcp/) explains, configures and checks a team from supplied inputs. Install the Bash core from this page or GitHub, then add the MCP companion if you want setup guidance.
@@ -176,26 +197,31 @@ No. [Quiet File Team MCP](/quiet-file-team-mcp/) explains, configures and checks
 Source: [Quiet File Team](/quiet-file-team/)
 
 ### [Free Academic Citation & Retraction Checker](/tools/citation-checker/)
+
 Does “Verified” mean the paper has never been retracted?
 
 No. It means the reference matched a scholarly record and the databases checked did not report a retraction or notice at the time of the check. Retractions can take time to appear in metadata, so check the publisher's page for important work.
 
 Source: [Free Academic Citation & Retraction Checker](/tools/citation-checker/)
+
 Does “Not Found” prove that an AI invented the citation?
 
 No. Some legitimate books, chapters, theses, datasets, and older publications are missing from these indexes. A fabricated citation is one possible explanation; search the publisher or a library catalog before deciding.
 
 Source: [Free Academic Citation & Retraction Checker](/tools/citation-checker/)
+
 Why would a correct citation show a different year?
 
 Papers can appear online in one year and in print the next. The checker accepts the online and print years recorded by its sources. If a source lacks one of those dates, a legitimate citation can still be flagged.
 
 Source: [Free Academic Citation & Retraction Checker](/tools/citation-checker/)
+
 Are my references uploaded or saved?
 
 The checker runs in your browser and sends the identifiers and reference text directly to Crossref, OpenAlex, and NCBI PubMed to perform the lookup. Panda Federation does not store your references or uploaded text files. Those public databases receive the lookup requests and apply their own privacy policies and rate limits. Do not submit confidential or unpublished manuscript text.
 
 Source: [Free Academic Citation & Retraction Checker](/tools/citation-checker/)
+
 Can I use the generated citations without reviewing them?
 
 Review them before submitting your work. APA and BibTeX citations are generated from the available metadata, which may omit details such as editors, editions, or capitalization required by your style guide.
@@ -203,38 +229,95 @@ Review them before submitting your work. APA and BibTeX citations are generated 
 Source: [Free Academic Citation & Retraction Checker](/tools/citation-checker/)
 
 ### [Free CSV & JSON Merge & Dedupe](/tools/dataset-merge-dedupe/)
+
 Do my CSV or JSON files get uploaded to a server?
 
 No. Every parse, merge, normalization, and deduplication step runs 100% locally inside your web browser. No rows ever leave your device.
 
 Source: [Free CSV & JSON Merge & Dedupe](/tools/dataset-merge-dedupe/)
+
 Can I merge CSV and JSON files that have slightly different column headers?
 
 Yes. The tool builds the union of all headers across every loaded CSV, JSON, and JSONL source. When **Fill blanks from duplicates** is enabled, missing values in the kept row are populated from matching duplicate rows.
 
 Source: [Free CSV & JSON Merge & Dedupe](/tools/dataset-merge-dedupe/)
+
 How do I automate large or scheduled dataset merges via API?
 
 For multi-megabyte datasets, Apify Datasets, or scheduled ETL workflows, use our [Dataset Merge, Dedupe & Clean Actor on Apify](https://apify.com/pandadad0214/dataset-merge-dedupe) or our [GitHub CLI](https://github.com/pandadad0214/dataset-merge-dedupe).
 
 Source: [Free CSV & JSON Merge & Dedupe](/tools/dataset-merge-dedupe/)
 
+### [Free Domain WHOIS & RDAP Lookup](/tools/domain-whois-lookup/)
+
+What is the difference between WHOIS and RDAP?
+
+WHOIS is the older protocol for requesting domain registration information, and it usually returns free-form text. RDAP, the Registration Data Access Protocol, is its standardized successor and returns structured data. This tool queries RDAP services published by domain registries.
+
+Source: [Free Domain WHOIS & RDAP Lookup](/tools/domain-whois-lookup/)
+
+Why can't I see the domain owner's name or email?
+
+Many registries and registrars redact personal registration details for privacy, and registries differ in what they publish. This page shows the registrar, dates, status codes, nameservers, and registrar abuse contact when available. It does not reveal redacted owner information.
+
+Source: [Free Domain WHOIS & RDAP Lookup](/tools/domain-whois-lookup/)
+
+Does 'not found' mean I can register the domain?
+
+Not necessarily. A not-found response means the registry returned no record. The name may still be reserved, restricted to certain registrants, or sold as a premium domain. Check availability and price with a registrar before relying on it.
+
+Source: [Free Domain WHOIS & RDAP Lookup](/tools/domain-whois-lookup/)
+
+Can I buy, renew, or transfer a domain here?
+
+No. This is a read-only lookup tool. Use the registrar shown in the results to renew or transfer a domain you own, or choose a registrar to register a new domain.
+
+Source: [Free Domain WHOIS & RDAP Lookup](/tools/domain-whois-lookup/)
+
+Why are some domain endings not supported?
+
+The tool queries official registries whose RDAP services allow direct requests from a web browser. Some endings, such as .de and .io, are not listed as RDAP services in the IANA directory, and other registries are not enabled for direct browser lookup here. For those endings, the page links to ICANN Lookup.
+
+Source: [Free Domain WHOIS & RDAP Lookup](/tools/domain-whois-lookup/)
+
+What does a transfer lock mean?
+
+A client transfer prohibited or server transfer prohibited status means the registrar or registry blocks transfers to another registrar. These locks help protect domains against unauthorized transfers. If you want to move your own domain, ask your registrar how to unlock it.
+
+Source: [Free Domain WHOIS & RDAP Lookup](/tools/domain-whois-lookup/)
+
+How current are the results?
+
+Each lookup goes directly from your browser to the responsible registry. To reduce repeated requests, this page keeps registered results in memory for 30 minutes and not-found results for 15 minutes. Use Recheck to request fresh data. Clearing the page or closing it discards that cache.
+
+Source: [Free Domain WHOIS & RDAP Lookup](/tools/domain-whois-lookup/)
+
+Are my domain searches private?
+
+Your browser sends the domain names you check to the official registries responsible for those endings, and it requests the IANA directory on the first lookup. Panda Federation does not run a server that receives or stores these lookup queries. The domain names appear in the page address so you can share a search; use Clear to remove them. The site's general privacy policy covers its analytics.
+
+Source: [Free Domain WHOIS & RDAP Lookup](/tools/domain-whois-lookup/)
+
 ### [Free SPF, DKIM & DMARC Checker (Live DNS)](/tools/email-security-checker/)
+
 What does the RFC 7208 10-DNS-lookup limit mean for SPF?
 
 RFC 7208 §4.6.4 limits SPF evaluation to at most 10 DNS-querying mechanisms (`include`, `a`, `mx`, `ptr`, `exists`, and `redirect=`) across the entire recursive include tree. Exceeding 10 lookups causes an SPF `permerror`, which makes SPF fail even for legitimate mail. Mechanisms `ip4`, `ip6`, `all`, and `exp` do not count toward the 10-lookup limit.
 
 Source: [Free SPF, DKIM & DMARC Checker (Live DNS)](/tools/email-security-checker/)
+
 Why did my domain pass SPF and DMARC but show no DKIM selector?
 
 DNS does not allow enumerating all DKIM selectors on a domain. This tool probes 14 common selectors (`google`, `selector1`, `selector2`, `default`, `k1`, `s1`, `s2`, `dkim`, `mail`, `mandrill`, `resend`, `pm`, `fm1`, `zoho`) in parallel. If your provider uses a custom selector name, enter it in the optional custom selector input above (you can find it in the `s=` tag of a `DKIM-Signature` email header).
 
 Source: [Free SPF, DKIM & DMARC Checker (Live DNS)](/tools/email-security-checker/)
+
 Should my DMARC policy be p=none , p=quarantine , or p=reject ?
 
 Start with `p=none` plus a `rua=mailto:` reporting address for 1–2 weeks to verify every legitimate sender passes SPF or DKIM alignment. Once reports are clean, upgrade to `p=quarantine` (sends spoofed mail to spam) and finally `p=reject` (strictest spoofing protection).
 
 Source: [Free SPF, DKIM & DMARC Checker (Live DNS)](/tools/email-security-checker/)
+
 Does this tool store my domain queries or send test emails?
 
 No. Live lookups run directly from your browser to public DNS-over-HTTPS resolvers (`dns.google` with `cloudflare-dns.com` fallback), and the Offline Record Linter runs 100% locally with zero network requests. Panda Federation never receives or logs your domain queries and never sends emails.
@@ -242,31 +325,37 @@ No. Live lookups run directly from your browser to public DNS-over-HTTPS resolve
 Source: [Free SPF, DKIM & DMARC Checker (Live DNS)](/tools/email-security-checker/)
 
 ### [Free Federal Register Rules & Deadlines](/tools/federal-register/)
+
 How do I submit a public comment on a federal rule?
 
 Open the official Federal Register document and follow its instructions for submitting comments. Many agencies accept comments through Regulations.gov, but some specify email, mail, or another method. This tracker does not submit comments.
 
 Source: [Free Federal Register Rules & Deadlines](/tools/federal-register/)
+
 Why does a document show more than one deadline?
 
 A document can set separate dates for initial comments, reply comments, hearings, or compliance. The tracker uses the single comment closing date and effective date recorded in the Federal Register metadata. Open the details to read the dates as published.
 
 Source: [Free Federal Register Rules & Deadlines](/tools/federal-register/)
+
 Why are some documents dated tomorrow?
 
 FederalRegister.gov can post documents before the date of the Federal Register issue in which they appear. The tracker keeps the publication date recorded by the official source.
 
 Source: [Free Federal Register Rules & Deadlines](/tools/federal-register/)
+
 What does the Significant label mean?
 
 It reflects the significance flag recorded by FederalRegister.gov. A document without this label is not necessarily unimportant; the source does not record the flag for every document.
 
 Source: [Free Federal Register Rules & Deadlines](/tools/federal-register/)
+
 Is FederalRegister.gov the official legal edition?
 
 FederalRegister.gov describes its online edition as an unofficial informational resource. The official legal edition is the PDF published by the Government Publishing Office, which each result links to when available.
 
 Source: [Free Federal Register Rules & Deadlines](/tools/federal-register/)
+
 Are my searches saved?
 
 Snapshot searches run in your browser, and the current filters are written into the page address so you can share them. Live archive searches are sent directly from your browser to FederalRegister.gov. Panda Federation does not store your searches in a database.
@@ -274,26 +363,31 @@ Snapshot searches run in your browser, and the current filters are written into 
 Source: [Free Federal Register Rules & Deadlines](/tools/federal-register/)
 
 ### [H-1B LCA Visa Sponsor & Wage Explorer](/tools/h1b-visa-sponsors/)
+
 Where does this data come from?
 
 Every figure comes from the official, public [DOL OFLC disclosure data](https://www.dol.gov/agencies/eta/foreign-labor/performance) published by the U.S. Department of Labor's Employment and Training Administration. This snapshot uses [LCA_Disclosure_Data_FY2026_Q4.xlsx](https://www.dol.gov/media/LCA_Disclosure_Data_FY2026_Q4.xlsx), which holds 119,207 LCA cases decided July 1, 2026 to September 30, 2026: 106,746 Certified, plus Certified - Withdrawn, Withdrawn, and Denied cases that are not counted in sponsor totals. Snapshot generated 2026-12-24.
 
 Source: [H-1B LCA Visa Sponsor & Wage Explorer](/tools/h1b-visa-sponsors/)
+
 What is a Labor Condition Application (LCA)?
 
 Before an employer can file an H-1B, H-1B1, or E-3 petition with USCIS, it must have an LCA certified by the DOL. The LCA lists the job, worksite, offered wage, and prevailing wage. Certification means the employer attested to the labor conditions; it is not a visa approval, and one LCA can cover more than one worker position.
 
 Source: [H-1B LCA Visa Sponsor & Wage Explorer](/tools/h1b-visa-sponsors/)
+
 How are wages calculated?
 
 “Median offered wage” is the median of the “from” offered wage on each certified LCA for that employer, annualized to a yearly amount (hourly × 2,080, weekly × 52, bi-weekly × 26, monthly × 12). “Median prevailing wage” is the median annualized prevailing wage listed on those LCAs. Wages vary by occupation, location, and experience level, so compare similar roles rather than whole companies.
 
 Source: [H-1B LCA Visa Sponsor & Wage Explorer](/tools/h1b-visa-sponsors/)
+
 Why are some employers missing?
 
 To keep the page fast, the snapshot lists the top 1,500 employers by certified LCA count, which together account for 64,523 of the certified LCAs in the file. Smaller sponsors are in the full DOL file and can be pulled case by case with the Apify Actor above.
 
 Source: [H-1B LCA Visa Sponsor & Wage Explorer](/tools/h1b-visa-sponsors/)
+
 Which worksite state is shown?
 
 The primary place of employment state on each LCA. The state filter matches an employer if any of its certified LCAs lists that worksite state.
@@ -301,16 +395,19 @@ The primary place of employment state on each LCA. The state filter matches an e
 Source: [H-1B LCA Visa Sponsor & Wage Explorer](/tools/h1b-visa-sponsors/)
 
 ### [Free Hidden AI Text & Prompt Scanner](/tools/hidden-ai-scanner/)
+
 What hidden prompt-injection techniques does this scanner detect?
 
 It detects zero-width and bidi-override Unicode characters (U+200B–U+200F, U+202A–U+202E, U+2060–U+206F, U+FEFF), decodes covert ASCII text smuggled inside Unicode Tag blocks (U+E0000–U+E007F), flags HTML comments, catches hidden CSS (`display:none`, `opacity:0`, `font-size:0`, white text), and detects common AI instruction-override phrases.
 
 Source: [Free Hidden AI Text & Prompt Scanner](/tools/hidden-ai-scanner/)
+
 Is the text I paste sent to any external server or LLM?
 
 No. Every check and sanitization runs deterministically in your own browser. Nothing leaves your device.
 
 Source: [Free Hidden AI Text & Prompt Scanner](/tools/hidden-ai-scanner/)
+
 How can I scan live web pages automatically in bulk?
 
 Use our free [Hidden AI Instructions Scanner Actor on Apify](https://apify.com/pandadad0214/hidden-ai-instructions-scanner) (no per-result charge) or check our [GitHub repository](https://github.com/pandadad0214/hidden-ai-instructions-watch).
@@ -318,21 +415,25 @@ Use our free [Hidden AI Instructions Scanner Actor on Apify](https://apify.com/p
 Source: [Free Hidden AI Text & Prompt Scanner](/tools/hidden-ai-scanner/)
 
 ### [Free US HTS Tariff & Duty Rate Lookup](/tools/hts-tariff-lookup/)
+
 Where do these US HTS tariff codes and duty rates come from?
 
 Every code, description, unit of quantity, and base duty rate on this page is pulled directly from the official United States International Trade Commission (USITC) Harmonized Tariff Schedule public API at [hts.usitc.gov](https://hts.usitc.gov/) (Revision 24, 2026) and saved as a transparent, downloadable [JSON snapshot](/tools/hts-tariff-lookup/hts-data.json).
 
 Source: [Free US HTS Tariff & Duty Rate Lookup](/tools/hts-tariff-lookup/)
+
 What is the difference between Column 1 General, Column 1 Special, and Column 2 rates?
 
 **Column 1 General (MFN)** is the standard base duty rate for imports from countries with Normal Trade Relations with the United States. **Column 1 Special** shows preferential or duty-free rates under US free trade agreements and preference programs (such as USMCA, AU, KR, and SG) when rules of origin are met. **Column 2** applies to imports from countries without Normal Trade Relations.
 
 Source: [Free US HTS Tariff & Duty Rate Lookup](/tools/hts-tariff-lookup/)
+
 Does this free lookup include Chapter 99 Section 301 or Section 232 additional tariffs?
 
 No. The rates shown here are the base Chapter 1–97 schedule rates from USITC. Additional duties under Chapter 99 (such as Section 301, Section 232, or reciprocal tariffs), antidumping/countervailing duties (AD/CVD), quotas, and merchandise processing fees are not calculated. Always confirm final landed duties with CBP or a licensed customs broker.
 
 Source: [Free US HTS Tariff & Duty Rate Lookup](/tools/hts-tariff-lookup/)
+
 How can I search all 26,000+ USITC HTS lines or run bulk CSV/API lookups?
 
 This free browser tool indexes 324 high-demand tariff lines across 12 major import categories for instant zero-latency search. To search the entire live USITC schedule (~26,250 tariff lines) in bulk via CSV, REST API, or MCP for AI agents, use Panda Federation's [HTS Code & US Tariff Lookup Actor on Apify](https://apify.com/pandadad0214/hts-tariff-lookup) or our [open-source Python CLI on GitHub](https://github.com/pandadad0214/hts-tariff-lookup).
@@ -340,16 +441,19 @@ This free browser tool indexes 324 high-demand tariff lines across 12 major impo
 Source: [Free US HTS Tariff & Duty Rate Lookup](/tools/hts-tariff-lookup/)
 
 ### [UK, Australia & Canada Public Tenders Explorer](/tools/intl-public-tenders/)
+
 Which official government procurement portals are included?
 
 Notices are fetched directly from four official unauthenticated government feeds: [UK Find a Tender](https://www.find-tender.service.gov.uk/), [UK Contracts Finder](https://www.contractsfinder.service.gov.uk/), [Australia AusTender](https://www.tenders.gov.au/), and [CanadaBuys Open Data](https://canadabuys.canada.ca/).
 
 Source: [UK, Australia & Canada Public Tenders Explorer](/tools/intl-public-tenders/)
+
 How often is the dataset refreshed?
 
 Our automated weekly refresh pipeline updates [tenders-data.json](/tools/intl-public-tenders/tenders-data.json) directly from the official APIs (last refreshed 2026-12-21). Every title links straight to the authoritative government notice.
 
 Source: [UK, Australia & Canada Public Tenders Explorer](/tools/intl-public-tenders/)
+
 How can I run custom keyword monitors or pull full historical feeds?
 
 Clone or install our open-source [international-public-tenders](https://github.com/pandadad0214/international-public-tenders) tool on GitHub. Apify Store publication is queued.
@@ -357,41 +461,49 @@ Clone or install our open-source [international-public-tenders](https://github.c
 Source: [UK, Australia & Canada Public Tenders Explorer](/tools/intl-public-tenders/)
 
 ### [Free US & EU Government Tenders Search](/tools/us-eu-public-tenders/)
+
 How do I find open US government contracts for small businesses?
 
 Choose US federal opportunities and select Any small-business or other set-aside in the US set-aside filter. You can also narrow the list to total small-business, 8(a), HUBZone, veteran-owned, or women-owned set-asides. Check the official SAM.gov notice for eligibility and registration requirements before bidding.
 
 Source: [Free US & EU Government Tenders Search](/tools/us-eu-public-tenders/)
+
 What is the difference between NAICS and CPV codes?
 
 US federal agencies classify contract opportunities with NAICS industry codes and Product Service Codes (PSC). European buyers use the Common Procurement Vocabulary (CPV). Enter the beginning of a code in the industry code filter, for example 5415 for US computer-related NAICS codes or 72 for European IT services. The two systems are separate, so combine a code filter with a source filter.
 
 Source: [Free US & EU Government Tenders Search](/tools/us-eu-public-tenders/)
+
 Can I submit a bid through this page?
 
 No. This is an independent search tool. Open the official SAM.gov or TED notice to read amendments, download procurement documents, check eligibility, and follow the buyer's submission instructions.
 
 Source: [Free US & EU Government Tenders Search](/tools/us-eu-public-tenders/)
+
 Does this include every open government tender?
 
 No. Each weekly snapshot keeps up to 2,000 of the newest eligible notices from SAM.gov and up to 2,000 from TED. It includes only notices with a recorded future response deadline. Award notices are excluded, and older opportunities that are still open may not appear. Search the official sites for the complete lists.
 
 Source: [Free US & EU Government Tenders Search](/tools/us-eu-public-tenders/)
+
 Why are some European tender titles partly in another language?
 
 TED provides an English category label for many notices, while the buyer's own title and description often remain in the original language. Search in either English or the original language, and open the TED notice for the full text.
 
 Source: [Free US & EU Government Tenders Search](/tools/us-eu-public-tenders/)
+
 What happens when a deadline passes?
 
 The page checks deadlines in your browser and hides notices whose deadlines have passed by default. You can turn on Show closed notices to see them. A buyer can extend, cancel, or amend a tender after the snapshot was taken, so the official notice is authoritative.
 
 Source: [Free US & EU Government Tenders Search](/tools/us-eu-public-tenders/)
+
 How is this different from the International Public Tenders Explorer?
 
 This page covers US federal opportunities from SAM.gov and European procurement from TED. The separate International Public Tenders Explorer covers notices from the United Kingdom, Australia, and Canada.
 
 Source: [Free US & EU Government Tenders Search](/tools/us-eu-public-tenders/)
+
 Are my searches and saved notices private?
 
 Searching and filtering happen in your browser. Saved notices are stored only in your browser's local storage, and you can remove them at any time. Filters are written into the page address so you can share a search.
@@ -399,21 +511,25 @@ Searching and filtering happen in your browser. Saved notices are stored only in
 Source: [Free US & EU Government Tenders Search](/tools/us-eu-public-tenders/)
 
 ### [US Federal Grants & SBIR/STTR Tracker](/tools/us-federal-grants/)
+
 Where do these federal grant records come from?
 
 Every record is pulled from the official, public [Grants.gov](https://www.grants.gov/) search API (all opportunities with status "posted"). Snapshot generated 2026-12-22. Always confirm eligibility, deadlines, and submission instructions on the linked Grants.gov page.
 
 Source: [US Federal Grants & SBIR/STTR Tracker](/tools/us-federal-grants/)
+
 Why are there only a few SBIR/STTR opportunities here?
 
 This tracker flags Grants.gov opportunities whose title or number mentions SBIR or STTR, such as NIH parent SBIR/STTR funding announcements. Individual agency SBIR/STTR topics are published on SBIR.gov; use the [SBIR/STTR Topic Radar](https://apify.com/pandadad0214/sbir-sttr-topic-radar) Actor to track those topics.
 
 Source: [US Federal Grants & SBIR/STTR Tracker](/tools/us-federal-grants/)
+
 What does "No close date" mean?
 
 Some posted opportunities, such as rolling or continuously open programs, list no close date on Grants.gov. They appear last when sorted by soonest deadline and can be isolated with the "No close date" deadline filter.
 
 Source: [US Federal Grants & SBIR/STTR Tracker](/tools/us-federal-grants/)
+
 Can I apply for a grant on this page?
 
 No. Applications are submitted through Grants.gov or the agency's own system. Use the "View on Grants.gov" link on each row to open the official notice.
@@ -421,16 +537,19 @@ No. Applications are submitted through Grants.gov or the agency's own system. Us
 Source: [US Federal Grants & SBIR/STTR Tracker](/tools/us-federal-grants/)
 
 ### [US Product Recall Lookup (FDA & CPSC)](/tools/us-product-recalls/)
+
 Where do these US product recall records come from?
 
 Every record is pulled directly from official US federal public APIs: the [openFDA Enforcement API](https://open.fda.gov/) (food, drug, and medical device recalls) and the [US CPSC SaferProducts.gov API](https://www.saferproducts.gov/) (consumer products). Last refreshed 2026-12-21.
 
 Source: [US Product Recall Lookup (FDA & CPSC)](/tools/us-product-recalls/)
+
 What do FDA Class I, Class II, and Class III classifications mean?
 
 **Class I** is the most serious — a reasonable probability that use of or exposure to the product will cause serious adverse health consequences or death. **Class II** covers temporary or medically reversible health problems. **Class III** covers products unlikely to cause adverse health reactions but that violate FDA regulations.
 
 Source: [US Product Recall Lookup (FDA & CPSC)](/tools/us-product-recalls/)
+
 How can I monitor recalls for specific brands, states, or suppliers automatically?
 
 Use Panda Federation's [Product Recall Monitor Actor on Apify](https://apify.com/pandadad0214/product-recall-monitor) for scheduled runs, state filtering, and Excel/CSV reporting.
@@ -438,26 +557,31 @@ Use Panda Federation's [Product Recall Monitor Actor on Apify](https://apify.com
 Source: [US Product Recall Lookup (FDA & CPSC)](/tools/us-product-recalls/)
 
 ### [VIN Decoder & NHTSA Recall Lookup](/tools/vin-recall-lookup/)
+
 Where do these recall records come from?
 
 Every campaign comes from the official, public [NHTSA recalls flat file](https://www.nhtsa.gov/nhtsa-datasets-and-apis) published by the U.S. Department of Transportation's National Highway Traffic Safety Administration. The snapshot keeps the 1,125 newest vehicle recall campaigns, one record per NHTSA campaign number, covering reports received 2025-09-11 to 2026-12-18. Snapshot generated 2026-12-23.
 
 Source: [VIN Decoder & NHTSA Recall Lookup](/tools/vin-recall-lookup/)
+
 Does a matching recall mean my vehicle is affected?
 
 Not necessarily. Recalls usually cover specific production ranges within a model year, and a listed recall may already have been repaired. Enter your full VIN at [nhtsa.gov/recalls](https://www.nhtsa.gov/recalls) or contact the manufacturer to see open recalls for your exact vehicle.
 
 Source: [VIN Decoder & NHTSA Recall Lookup](/tools/vin-recall-lookup/)
+
 What does the check digit tell me?
 
 Position 9 of a North American VIN is a check digit calculated from the other 16 characters with the NHTSA modulo-11 formula. If it does not match, the VIN was mistyped or is not valid. A passing check digit confirms the VIN is well-formed; it does not prove the vehicle exists.
 
 Source: [VIN Decoder & NHTSA Recall Lookup](/tools/vin-recall-lookup/)
+
 Why can the model year be ambiguous?
 
 The position-10 year code repeats every 30 years (for example, "A" is 1980 or 2010). For vehicles built for North America, NHTSA's rule is that position 7 is numeric for 1980–2009 and alphabetic for 2010–2039, which this decoder uses. Some vehicles outside that rule can differ, so confirm the year on the vehicle label or with a full NHTSA vPIC decode.
 
 Source: [VIN Decoder & NHTSA Recall Lookup](/tools/vin-recall-lookup/)
+
 What do "Do Not Drive" and "Park Outside" mean?
 
 These are NHTSA consumer advisories recorded on the recall. "Do Not Drive" means owners are advised not to drive the vehicle until it is repaired. "Park Outside" means owners are advised to park it away from structures because of fire risk. Follow the advisory and the manufacturer's instructions.
@@ -468,7 +592,7 @@ Source: [VIN Decoder & NHTSA Recall Lookup](/tools/vin-recall-lookup/)
 
 Every public page and catalog listing the site search knows about, rebuilt with the site. Pages marked private, draft, or noindex are left out.
 
-## Free browser tools (12)
+## Free browser tools (13)
 
 - 
 
@@ -485,6 +609,14 @@ Free browser tool · `/tools/citation-checker/`
 Merge and deduplicate multiple CSV, JSON, and JSONL files right in your browser. 100% client-side privacy, smart email/domain normalization, 1-click export.
 
 Free browser tool · `/tools/dataset-merge-dedupe/`
+
+- 
+
+### [Free Domain WHOIS & RDAP Lookup](/tools/domain-whois-lookup/)
+
+Look up any domain's registrar, registration date, expiration date, transfer locks, and nameservers from official RDAP registries. Free, with no signup.
+
+Free browser tool · `/tools/domain-whois-lookup/`
 
 - 
 
@@ -1472,7 +1604,7 @@ Site page · `/apify/grants-finder/`
 
 ### [Free Browser Tools: Tariffs, CSV, Recalls](/tools/)
 
-12 free browser tools from Panda Federation: citations, Federal Register, grants, recalls, tariffs, H-1B sponsors, VIN lookup, email security, and more.
+13 free browser tools from Panda Federation: citations, Federal Register, grants, recalls, tariffs, H-1B sponsors, VIN lookup, email security, and more.
 
 Free tools · `/tools/`
 

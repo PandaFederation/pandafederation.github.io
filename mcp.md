@@ -21,6 +21,7 @@ Install
 ```
 uvx panda-research-tools
 ```
+
 MCP client config
 
 ```
@@ -45,6 +46,7 @@ Install
 ```
 uvx panda-public-funding-tools
 ```
+
 MCP client config
 
 ```
@@ -69,6 +71,7 @@ Install
 ```
 uvx panda-leads-tools
 ```
+
 MCP client config
 
 ```
@@ -93,6 +96,7 @@ Install
 ```
 uvx panda-web-security-tools
 ```
+
 MCP client config
 
 ```
@@ -117,6 +121,7 @@ Install
 ```
 uvx panda-federation-tools
 ```
+
 MCP client config
 
 ```
@@ -143,6 +148,7 @@ Install
 ```
 uvx quiet-file-team-mcp
 ```
+
 MCP client config
 
 ```
@@ -158,12 +164,15 @@ Ask your agent
 [](https://glama.ai/mcp/servers/pandadad0214/quiet-file-team-mcp)
 
 ## Frequently asked questions
+
 Are Panda Federation MCP servers free to install?
 
 Yes. All six Python MCP servers are MIT-licensed, published on PyPI and the Official MCP Registry, and free to install with a single uvx command in Cursor, Claude Desktop, or Windsurf.
+
 Do I need an API key to run these MCP servers?
 
 Quiet File Team MCP runs 100% offline with zero API keys. The four public-data domain servers and the umbrella server connect to your Apify account token to run pay-per-event public-data Actors on demand.
+
 Should I install a focused domain server or the umbrella server?
 
 Pick a focused server (Research, Public Funding, Leads, or Web Security) to keep your AI client's tool list small and token usage low. Use the umbrella panda-federation-tools server if you want every tool in one config entry.

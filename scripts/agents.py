@@ -45,7 +45,7 @@ SAME_AS = [
 LD_RE = re.compile(r'\n?[ \t]*<script type="application/ld\+json">.*?</script>', re.S)
 SKIP = ("node_modules/", ".git/")
 # pages whose JSON-LD is hand-written for that product; only facts get patched
-OWN_LD = ("data-broker-removal/index.html", "quiet-file-team/index.html", "quiet-file-team-mcp/index.html", "tools/hts-tariff-lookup/index.html", "tools/dataset-merge-dedupe/index.html", "tools/hidden-ai-scanner/index.html", "tools/intl-public-tenders/index.html", "tools/us-product-recalls/index.html", "tools/us-federal-grants/index.html", "tools/vin-recall-lookup/index.html", "tools/h1b-visa-sponsors/index.html", "tools/email-security-checker/index.html", "tools/citation-checker/index.html", "tools/federal-register/index.html", "tools/us-eu-public-tenders/index.html", "mcp/panda-research-tools/index.html", "mcp/panda-public-funding-tools/index.html", "mcp/panda-leads-tools/index.html", "mcp/panda-web-security-tools/index.html", "apify/reference-checker/index.html", "apify/pubmed-evidence-table/index.html", "apify/grants-finder/index.html", "apify/npi-provider-lists/index.html", "apify/email-domain-security-checker/index.html", "mcp/remote/index.html", "guides/citation-verification-methodology/index.html", "guides/us-federal-grant-data-sources/index.html", "guides/email-security-spf-dkim-dmarc-checklist/index.html")
+OWN_LD = ("data-broker-removal/index.html", "quiet-file-team/index.html", "quiet-file-team-mcp/index.html", "tools/hts-tariff-lookup/index.html", "tools/dataset-merge-dedupe/index.html", "tools/hidden-ai-scanner/index.html", "tools/intl-public-tenders/index.html", "tools/us-product-recalls/index.html", "tools/us-federal-grants/index.html", "tools/vin-recall-lookup/index.html", "tools/h1b-visa-sponsors/index.html", "tools/email-security-checker/index.html", "tools/citation-checker/index.html", "tools/federal-register/index.html", "tools/us-eu-public-tenders/index.html", "tools/domain-whois-lookup/index.html", "mcp/panda-research-tools/index.html", "mcp/panda-public-funding-tools/index.html", "mcp/panda-leads-tools/index.html", "mcp/panda-web-security-tools/index.html", "apify/reference-checker/index.html", "apify/pubmed-evidence-table/index.html", "apify/grants-finder/index.html", "apify/npi-provider-lists/index.html", "apify/email-domain-security-checker/index.html", "mcp/remote/index.html", "guides/citation-verification-methodology/index.html", "guides/us-federal-grant-data-sources/index.html", "guides/email-security-spf-dkim-dmarc-checklist/index.html")
 
 
 def _text(s):
@@ -249,6 +249,7 @@ def run(get, read, write, warn, values, actors):
           f"- Free Academic Citation & Retraction Checker (live DOI, PMID, title & batch bibliography checks against Crossref, OpenAlex & PubMed, with APA & BibTeX, no ads): {SITE}/tools/citation-checker/",
           f"- Free Federal Register Tracker (official US final rules, proposed rules, upcoming effective dates, executive orders and public comment deadlines, with live archive search and CSV, JSON & calendar exports, no ads): {SITE}/tools/federal-register/",
           f"- Free US & EU Government Tenders Search (official SAM.gov federal contract opportunities and EU TED public tenders, with set-aside, NAICS, CPV and deadline filters and CSV, JSON & calendar exports, no ads): {SITE}/tools/us-eu-public-tenders/ — open JSON snapshot: {SITE}/tools/us-eu-public-tenders/us-eu-tenders-data.json",
+          f"- Free Domain WHOIS & RDAP Lookup (live official RDAP lookup of registrar, registration and expiration dates, transfer locks and nameservers, with CSV, JSON & calendar exports, no ads): {SITE}/tools/domain-whois-lookup/ — IANA directory: {SITE}/tools/domain-whois-lookup/domain-whois-data.json",
           f"- Free data broker removal guide + US state law map (not legal advice): {SITE}/data-broker-removal/ — "
           f"plain-text notes and JSON: {SITE}/data-broker-removal/llms.txt", ""]
 
@@ -832,6 +833,19 @@ class _MD(HTMLParser):
             self.out.append("*")
         elif tag == "pre":
             self.out.append("\n\n```\n")
+        elif tag == "table":
+            self.out.append("\n\n")
+        elif tag == "caption":
+            self.out.append("\n")
+        elif tag == "tr":
+            self.table_cells = 0
+            self.out.append("\n- ")
+        elif tag in ("td", "th"):
+            if getattr(self, "table_cells", 0):
+                self.out.append(" | ")
+            self.table_cells = getattr(self, "table_cells", 0) + 1
+        elif tag in ("summary", "legend", "dt", "dd"):
+            self.out.append("\n")
 
     def handle_endtag(self, tag):
         if tag in self.SKIP:
@@ -854,6 +868,8 @@ class _MD(HTMLParser):
             self.out.append("*")
         elif tag == "pre":
             self.out.append("\n```\n")
+        elif tag == "table":
+            self.out.append("\n")
         elif tag in ("ul", "ol", "p"):
             self.out.append("\n")
 

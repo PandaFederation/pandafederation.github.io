@@ -8,7 +8,7 @@ Free browser tools · No ads, no sign-up
 
 **What these tools are:** free, no-signup browser utilities and official public-data explorers. **What they are not:** paid SaaS dashboards, legal/customs advice, or bulk scraping pipelines (for automated API/MCP bulk runs, use our Apify Actors or MCP servers).
 
-Twelve free tools that run right in your browser or read official public data: US and EU government tenders, Federal Register rules and comment deadlines, academic citation and retraction checks, US tariff and duty rates, CSV and JSON cleanup, hidden AI text checks, international public tenders, US product recalls, US federal grants & SBIR/STTR deadlines, VIN decoding with NHTSA vehicle safety recalls, H-1B LCA visa sponsors and wages, and live SPF, DKIM & DMARC email security checks. Pick a tool below to open it.
+Thirteen free tools that run right in your browser or read official public data: domain WHOIS and RDAP lookup, US and EU government tenders, Federal Register rules and comment deadlines, academic citation and retraction checks, US tariff and duty rates, CSV and JSON cleanup, hidden AI text checks, international public tenders, US product recalls, US federal grants & SBIR/STTR deadlines, VIN decoding with NHTSA vehicle safety recalls, H-1B LCA visa sponsors and wages, and live SPF, DKIM & DMARC email security checks. Pick a tool below to open it.
 
 **What these are (and are not):** 100% free browser utilities and official public-data snapshots with no ads or signup. Client-side tools never upload your files; public-data explorers are not legal, customs, or medical advice. For bulk or scheduled API runs, each page links its pay-per-event Apify Actor with live rates.
 
@@ -67,6 +67,13 @@ Free tool · Official DOL OFLC
 
 Search the 1,500 employers with the most certified H-1B, H-1B1, and E-3 Labor Condition Applications in the official DOL FY2026 Q4 disclosure file by employer, worksite state, occupation, visa class, or median offered wage.
 [Open H-1B explorer](h1b-visa-sponsors/) [H-1B JSON](h1b-visa-sponsors/h1b-data.json)
+
+Free tool · Official IANA & domain registries
+
+### Domain WHOIS & RDAP Lookup
+
+Look up registrar, registration and expiration dates, transfer locks, and nameservers for 828 domain endings using official RDAP registries. Check up to 10 domains and export results.
+[Open domain WHOIS lookup](domain-whois-lookup/) [Bulk domain Apify Actor](https://apify.com/pandadad0214/bulk-domain-whois-expiry)
 
 Free tool · Official SAM.gov & EU TED
 
