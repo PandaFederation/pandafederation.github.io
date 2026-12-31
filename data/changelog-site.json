@@ -54,5 +54,12 @@
     "title": "Panda Federation Public Remote MCP v0.2.4",
     "url": "https://pandafederation.com/mcp/remote/",
     "note": "Title searches in check_citation and search_academic_papers now compare exact titles across Crossref and OpenAlex. Exact title matches always rank first; among them, the more cited record wins, then the older record. For example, searching “Attention Is All You Need” returns the 2017 original. Crossref title results now include citation counts. The same ranking is now used by the browser citation checker, Reference Checker, Citation Formatter, and Academic Research MCP."
+  },
+  {
+    "date": "2026-12-31",
+    "kind": "site",
+    "title": "Panda Federation Public Remote MCP v0.2.6",
+    "url": "https://pandafederation.com/mcp/remote/",
+    "note": "Title searches prefer the canonical original over later works that reuse its title, including when the original is indexed under a close title variant. For example, “Generative Adversarial Nets” returns Goodfellow et al. (2014). When different authors share a title, the result lists the other works and adds a note. The result remains safe to cite if it is the earliest journal article or conference paper, has at least 100 citations, and has at least ten times the combined citations of the later works; otherwise it is flagged as ambiguous. If the canonical record has no DOI, the checker returns a DOI-bearing version with the same title and authors and notes the original year."
   }
 ]
