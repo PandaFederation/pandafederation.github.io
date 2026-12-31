@@ -47,5 +47,12 @@
     "title": "Panda Federation Public Remote MCP v0.2.3",
     "url": "https://pandafederation.com/mcp/remote/",
     "note": "Headline results now show the most serious problem found, including retracted papers, expressions of concern, urgent vehicle recalls, and incomplete checks. Citation results include safeToCite."
+  },
+  {
+    "date": "2026-12-30",
+    "kind": "site",
+    "title": "Panda Federation Public Remote MCP v0.2.4",
+    "url": "https://pandafederation.com/mcp/remote/",
+    "note": "Title searches in check_citation and search_academic_papers now compare exact titles across Crossref and OpenAlex. Exact title matches always rank first; among them, the more cited record wins, then the older record. For example, searching “Attention Is All You Need” returns the 2017 original. Crossref title results now include citation counts. The same ranking is now used by the browser citation checker, Reference Checker, Citation Formatter, and Academic Research MCP."
   }
 ]

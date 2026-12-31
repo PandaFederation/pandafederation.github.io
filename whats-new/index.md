@@ -2,6 +2,7 @@
 
 Source: https://pandafederation.com/whats-new/
 
+- 2026-12-30 Site [Panda Federation Public Remote MCP v0.2.4](https://pandafederation.com/mcp/remote/) — Title searches in check_citation and search_academic_papers now compare exact titles across Crossref and OpenAlex. Exact title matches always rank first; among them, the more cited record wins, then the older record. For example, searching “Attention Is All You Need” returns the 2017 original. Crossref title results now include citation counts. The same ranking is now used by the browser citation checker, Reference Checker, Citation Formatter, and Academic Research MCP.
 - 2026-12-29 MCP Registry [Panda Federation Public Remote MCP 0.2.3 on the Official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.pandadad0214/panda-public-mcp) — Free, keyless remote MCP: citations, grants, rules, papers, recalls, USGS earthquakes & email DNS
 - 2026-12-29 Site [Panda Federation Public Remote MCP v0.2.3](https://pandafederation.com/mcp/remote/) — Headline results now show the most serious problem found, including retracted papers, expressions of concern, urgent vehicle recalls, and incomplete checks. Citation results include safeToCite.
 - 2026-12-29 Site [Panda Federation Public Remote MCP v0.2.2](https://pandafederation.com/mcp/remote/) — Stricter citation title checks, exact-title ranking, fewer hidden-text false alarms, engine-specific VIN recall filtering, clear NOT_FOUND for missing DOIs, and shared-limit protections (longer caching, fallbacks, per-client fair use).
@@ -130,4 +131,4 @@ Source: https://pandafederation.com/whats-new/
 - 2026-10-29 Apify [New Apify Actor: Citation Generator API: DOI to APA, MLA, Chicago & BibTeX](https://apify.com/pandadad0214/citation-formatter) — Turn DOIs, ISBNs, PMIDs, arXiv IDs, titles or messy references into APA 7, MLA 9, Chicago, Harvard, IEEE, Vancouver, BibTeX and RIS. Still live for…
 - 2026-10-28 Apify [New Apify Actor: Fake Citation Checker: AI-Hallucinated Refs + APA, MLA, BibTeX](https://apify.com/pandadad0214/reference-checker) — Check a bibliography, DOIs, or titles from ChatGPT or any draft for AI-hallucinated, miscited, and retracted citations, then format real ones…
 
-127 entries. Rebuilt 2026-12-30 (Arizona time).
+128 entries. Rebuilt 2026-12-30 (Arizona time).

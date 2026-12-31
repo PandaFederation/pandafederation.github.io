@@ -721,21 +721,40 @@ async function requestInner(host, url, signal, format) {
   function rankCandidates(p, candidates) {
     const seen = new Set();
     const ranked = [];
+    const counts = new Map();
+    for (const c of candidates) {
+      if (!c || !c.title || !c.doi) continue;
+      const d = normDoi(c.doi);
+      counts.set(d, Math.max(counts.get(d) || 0, Number(c.crossrefCitations) || 0, Number(c.popularity) || 0));
+    }
     for (const c of candidates) {
       if (!c || !c.title) continue;
       const key = c.doi ? 'doi:' + normDoi(c.doi) : c.pmid ? 'pmid:' + c.pmid : norm(c.title) + c.year;
       if (seen.has(key)) continue;
       seen.add(key);
-      ranked.push({ rec: c, cmp: compare(p, c) });
+      const st = structure(p, c);
+      const target = norm(st.citation && st.title ? st.title : (p.rest || ''));
+      const full = Boolean(target && norm(c.title) === target);
+      const main = Boolean(target && c.mainTitle && norm(c.mainTitle) === target);
+      const cites = c.doi ? (counts.get(normDoi(c.doi)) || 0) : Math.max(Number(c.crossrefCitations) || 0, Number(c.popularity) || 0);
+      const cmp = compare(p, c);
+      const authorBad = Boolean(st.citation && st.authorText && cmp.authorOk === false);
+      const yearBad = Boolean(st.citation && st.year && !(c.years || [c.year]).includes(st.year));
+      ranked.push({ rec: c, cmp, level: full ? 2 : main ? 1 : 0, cites, authorBad, yearBad });
     }
-    // An exact normalized title (same words, same order) always ranks ahead of look-alikes;
-    // popularity or other bonuses never beat a closer title.
-    const q = norm(p.rest || '');
+    // Full exact titles first, then main-title matches, then other candidates.
+    // Duplicate exact titles: more citations, then the older work.
     ranked.sort((a, b) => {
-      const ax = q && [a.rec.title, a.rec.mainTitle].some(t => t && norm(t) === q) ? 1 : 0;
-      const bx = q && [b.rec.title, b.rec.mainTitle].some(t => t && norm(t) === q) ? 1 : 0;
-      if (ax !== bx) return bx - ax;
-      if (Math.abs(b.cmp.titleScore - a.cmp.titleScore) > 0.0001 && (ax === bx)) {
+      if (a.level !== b.level) return b.level - a.level;
+      if (a.level === 2) {
+        if (a.authorBad !== b.authorBad) return Number(a.authorBad) - Number(b.authorBad);
+        if (a.yearBad !== b.yearBad) return Number(a.yearBad) - Number(b.yearBad);
+        if (a.cites !== b.cites) return b.cites - a.cites;
+        const ay = Number(a.rec.year) || Infinity;
+        const by = Number(b.rec.year) || Infinity;
+        if (ay !== by) return ay < by ? -1 : 1;
+      }
+      if (a.level === 0 && Math.abs(b.cmp.titleScore - a.cmp.titleScore) > 0.0001) {
         // keep score ordering, but a clearly closer title wins over bonuses
         if (b.cmp.titleScore - a.cmp.titleScore >= 0.05) return 1;
         if (a.cmp.titleScore - b.cmp.titleScore >= 0.05) return -1;
@@ -801,12 +820,12 @@ async function requestInner(host, url, signal, format) {
     let candidates = (cr || []).filter(m => !['component','peer-review','grant'].includes(m.type)).map(fromCrossref);
     let ranked = rankCandidates(p, candidates);
 
-    const strong = ranked[0] && acceptable(ranked[0]) && ranked[0].cmp.issues.length === 0;
-    if (!strong) {
+    // Always compare both sources: an exact-title Crossref result may be a later re-post.
+    {
       const st = structure(p, null);
       const oq = (st.title || q).slice(0, 300);
       const oa = await settle(ctx, 'OpenAlex', async () => {
-        const d = await request('openalex', OA + '?' + qs({ search: oq, 'per-page': '5', select: OA_SELECT, mailto: POLITE_MAILTO }), ctx.signal);
+        const d = await request('openalex', OA + '?' + qs({ search: oq, 'per-page': '10', select: OA_SELECT, mailto: POLITE_MAILTO }), ctx.signal);
         return d && d.results && d.results.length ? d.results : null;
       });
       candidates = candidates.concat((oa || []).map(fromOpenAlex));

@@ -1049,7 +1049,7 @@ REMOTE_MCP_ENDPOINT = "https://mcp.pandafederation.com/mcp"
 # Last verified snapshot, used only when the live server and previous catalog
 # are both unavailable. Normal builds read the live server.
 REMOTE_MCP_FALLBACK = {
-    "version": "0.2.3",
+    "version": "0.2.4",
     "tools": [
         {
             "name": "check_citation",

@@ -5,8 +5,15 @@
   <link href="https://pandafederation.com/feed.xml" rel="self"/>
   <link href="https://pandafederation.com/whats-new/"/>
   <id>https://pandafederation.com/whats-new/</id>
-  <updated>2026-12-30T02:36:50Z</updated>
+  <updated>2026-12-30T19:00:00Z</updated>
   <author><name>Panda Federation</name><uri>https://pandafederation.com/</uri></author>
+  <entry>
+    <title>Panda Federation Public Remote MCP v0.2.4</title>
+    <link href="https://pandafederation.com/mcp/remote/"/>
+    <id>tag:pandafederation.com,2026:ed8e7941387f2be787b995dd59ab88cb791edbf1</id>
+    <updated>2026-12-30T19:00:00Z</updated>
+    <summary>Title searches in check_citation and search_academic_papers now compare exact titles across Crossref and OpenAlex. Exact title matches always rank first; among them, the more cited record wins, then the older record. For example, searching “Attention Is All You Need” returns the 2017 original. Crossref title results now include citation counts. The same ranking is now used by the browser citation checker, Reference Checker, Citation Formatter, and Academic Research MCP.</summary>
+  </entry>
   <entry>
     <title>Panda Federation Public Remote MCP 0.2.3 on the Official MCP Registry</title>
     <link href="https://registry.modelcontextprotocol.io/v0/servers?search=io.github.pandadad0214/panda-public-mcp"/>
@@ -349,12 +356,5 @@
     <id>tag:pandafederation.com,2026:58a9b893333ab26c20800a60b980a10e06f3f98b</id>
     <updated>2026-11-10T15:54:25Z</updated>
     <summary>Focused MCP server (10 tools) for site/email/agent safety &amp; monitors (SPF/DKIM, SEO, RSS/HN/News, delta digests, hidden-AI, WHOIS)</summary>
-  </entry>
-  <entry>
-    <title>panda-research-tools v0.2.0</title>
-    <link href="https://github.com/pandadad0214/panda-research-tools/releases/tag/v0.2.0"/>
-    <id>tag:pandafederation.com,2026:82bd12913a53f27beb35f3ca6f7a073b3bed0c40</id>
-    <updated>2026-11-10T15:54:14Z</updated>
-    <summary>Focused MCP server (10 tools) for scholarly integrity, PubMed/OpenAlex, PDF tables, manual remake &amp; bulk file downloads</summary>
   </entry>
 </feed>
