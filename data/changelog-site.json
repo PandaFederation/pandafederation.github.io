@@ -2,6 +2,13 @@
   {
     "date": "2026-12-31",
     "kind": "site",
+    "title": "Panda Federation Public Remote MCP v0.2.7",
+    "url": "https://pandafederation.com/mcp/remote/",
+    "note": "Title-only searches now put the canonical original first when later works reuse its title. A later reprint by the same authors no longer ranks ahead of the original just because it has more citations, and a heavily cited preprint or arXiv record can be the canonical original. For example, “Auto-Encoding Variational Bayes” returns Kingma and Welling (2013, 10.48550/arxiv.1312.6114), and “Generative Adversarial Networks” returns the 2014 original (10.48550/arxiv.1406.2661) rather than the 2020 version. Both stay safe to cite, and later same-title works are still listed with a note. The same ranking applies to the browser citation checker."
+  },
+  {
+    "date": "2026-12-31",
+    "kind": "site",
     "title": "10 Actors upgraded: only-new alert digests, bulk BibTeX/RIS checking, OSM website audit, TLD presets, keyless Manual Remake, Google News RSS preset",
     "url": "https://pandafederation.com/apify.html",
     "note": "Added persistent onlyNew + stateKey DIGEST.md alerts across 6 monitors, BibTeX/RIS/URL input on Reference Checker, optional website audit & Photon/4-mirror OSM hardening on Local Business Leads, single-name TLD presets on Bulk Domain WHOIS, and a keyless try/preview path on Manual Remake."

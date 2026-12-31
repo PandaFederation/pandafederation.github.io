@@ -8,6 +8,13 @@
   <updated>2026-12-31T19:00:00Z</updated>
   <author><name>Panda Federation</name><uri>https://pandafederation.com/</uri></author>
   <entry>
+    <title>Panda Federation Public Remote MCP v0.2.7</title>
+    <link href="https://pandafederation.com/mcp/remote/"/>
+    <id>tag:pandafederation.com,2026:18357ed264afbdba500a02f98556286b86d8e509</id>
+    <updated>2026-12-31T19:00:00Z</updated>
+    <summary>Title-only searches now put the canonical original first when later works reuse its title. A later reprint by the same authors no longer ranks ahead of the original just because it has more citations, and a heavily cited preprint or arXiv record can be the canonical original. For example, “Auto-Encoding Variational Bayes” returns Kingma and Welling (2013, 10.48550/arxiv.1312.6114), and “Generative Adversarial Networks” returns the 2014 original (10.48550/arxiv.1406.2661) rather than the 2020 version. Both stay safe to cite, and later same-title works are still listed with a note. The same ranking applies to the browser citation checker.</summary>
+  </entry>
+  <entry>
     <title>Panda Federation Public Remote MCP v0.2.6</title>
     <link href="https://pandafederation.com/mcp/remote/"/>
     <id>tag:pandafederation.com,2026:d82b96acb169bd5f1f2442d6bef0303420cb9e1d</id>
@@ -349,12 +356,5 @@
     <id>tag:pandafederation.com,2026:5b1131045756593fe3561f70ef6555a39460eba0</id>
     <updated>2026-11-11T19:00:00Z</updated>
     <summary>Counts now rebuild automatically from the Apify Store, PyPI and GitHub.</summary>
-  </entry>
-  <entry>
-    <title>Read-only WebMCP tools across the official site</title>
-    <link href="https://pandafederation.com/.well-known/webmcp.json"/>
-    <id>tag:pandafederation.com,2026:7a3b29b651050ff27bcfb526957954fcb8425f2c</id>
-    <updated>2026-11-10T19:00:00Z</updated>
-    <summary>Agents in WebMCP-capable browsers can query the catalog directly.</summary>
   </entry>
 </feed>

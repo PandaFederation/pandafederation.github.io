@@ -6,7 +6,7 @@ Source: https://pandafederation.com/mcp/remote/
 
 ## What it is — and what it is not
 
-**What it is:** A free, public, read-only Streamable HTTP Model Context Protocol (MCP) endpoint (`v0.2.6`) hosted on Cloudflare Workers at `https://mcp.pandafederation.com/mcp`. It wraps 8 official, unauthenticated public-data APIs (Crossref polite pool, OpenAlex, Grants.gov, FederalRegister.gov, Cloudflare DNS-over-HTTPS, CPSC, NHTSA, USGS Earthquakes) plus a pure-JavaScript hidden AI instruction scanner — 9 tools total, with short-TTL Cloudflare edge caching and structured JSON error handling.
+**What it is:** A free, public, read-only Streamable HTTP Model Context Protocol (MCP) endpoint (`v0.2.7`) hosted on Cloudflare Workers at `https://mcp.pandafederation.com/mcp`. It wraps 8 official, unauthenticated public-data APIs (Crossref polite pool, OpenAlex, Grants.gov, FederalRegister.gov, Cloudflare DNS-over-HTTPS, CPSC, NHTSA, USGS Earthquakes) plus a pure-JavaScript hidden AI instruction scanner — 9 tools total, with short-TTL Cloudflare edge caching and structured JSON error handling.
 
 **What it is not:** Not a paid SaaS, not an OAuth-gated proxy, and not a wrapper around private paid accounts. It does not require an Apify token or signup. For bulk Excel/CSV exports across all 48 tools, use our [four focused local MCP servers](../../mcp.html) or [Apify Actors](../../apify.html).
 
@@ -82,7 +82,11 @@ Agents can fetch this policy, cache TTLs, error schema, and worked examples as J
 
 Error codes: `UPSTREAM_RATE_LIMITED`, `UPSTREAM_HTTP_ERROR`, `UPSTREAM_TIMEOUT`, `INVALID_INPUT`, `UNKNOWN_TOOL`, `CLIENT_RATE_LIMITED` (HTTP 429 per-client fair use).
 
-## What's new in v0.2.6
+## What's new in v0.2.7
+
+Title-only searches now put the canonical original first when later works reuse its title. A later reprint by the same authors no longer ranks ahead of the original just because it has more citations, and a heavily cited preprint or arXiv record can be the canonical original. For example, “Auto-Encoding Variational Bayes” returns Kingma and Welling (2013, 10.48550/arxiv.1312.6114), and “Generative Adversarial Networks” returns the 2014 original (10.48550/arxiv.1406.2661) rather than the 2020 version. Both stay safe to cite, and later same-title works are still listed with a note. The same ranking applies to the browser citation checker.
+
+### Previously in v0.2.6
 
 Title searches prefer the canonical original over later works that reuse its title, including when the original is indexed under a close title variant. For example, “Generative Adversarial Nets” returns Goodfellow et al. (2014). When different authors share a title, the result lists the other works and adds a note. The result remains safe to cite if it is the earliest journal article or conference paper, has at least 100 citations, and has at least ten times the combined citations of the later works; otherwise it is flagged as ambiguous. If the canonical record has no DOI, the checker returns a DOI-bearing version with the same title and authors and notes the original year.
 
