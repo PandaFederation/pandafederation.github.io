@@ -621,7 +621,10 @@ def run(get, read, write, warn, values, actors):
             warn.append(f"canonical on {p}: {got} (expected {want})")
 
     md_changed = write_markdown_mirrors(read, write, warn, pages)
-    catalog_json = build_ai_catalog(values, servers)
+    remote = remote_mcp_data(get, read, warn) if (
+        values.get(f"registry:{REMOTE_MCP_ID}")
+        or not any(k.startswith("registry:") for k in values)) else None
+    catalog_json = build_ai_catalog(values, servers, remote)
     if write(".well-known/ai-catalog.json", json.dumps(catalog_json, indent=2, ensure_ascii=False) + "\n"):
         md_changed.append(".well-known/ai-catalog.json")
     if write(".well-known/ard.json", json.dumps(build_ard_manifest(catalog_json, servers), indent=2,
@@ -1040,11 +1043,116 @@ def _git_lastmods(urls):
     return out
 
 
-def build_ai_catalog(values, servers):
+REMOTE_MCP_ID = "panda-public-mcp"
+REMOTE_MCP_ENDPOINT = "https://mcp.pandafederation.com/mcp"
+
+# Last verified snapshot, used only when the live server and previous catalog
+# are both unavailable. Normal builds read the live server.
+REMOTE_MCP_FALLBACK = {
+    "version": "0.2.3",
+    "tools": [
+        {
+            "name": "check_citation",
+            "description": "Verify an academic DOI or paper title against official Crossref and OpenAlex APIs to detect AI-hallucinated, miscited, or retracted references."
+        },
+        {
+            "name": "search_federal_grants",
+            "description": "Search open US federal grant opportunities from the official Grants.gov API."
+        },
+        {
+            "name": "search_federal_register",
+            "description": "Search official US Federal Register rules, proposed rules, and agency notices (FederalRegister.gov API)."
+        },
+        {
+            "name": "search_academic_papers",
+            "description": "Search peer-reviewed academic papers and open-access research via the official Crossref API, returning DOIs, authors, publication year, citation counts, and retraction flags."
+        },
+        {
+            "name": "audit_email_security",
+            "description": "Audit a domain's SPF, DMARC, MX, and common DKIM DNS records using Cloudflare DNS-over-HTTPS, returning an A-F grade and plain-English fixes."
+        },
+        {
+            "name": "scan_hidden_ai_instructions",
+            "description": "Scan pasted HTML or plain text for hidden AI prompt-injection tricks: zero-width characters, Unicode tag characters, CSS-hidden text, HTML comments, and override phrases."
+        },
+        {
+            "name": "search_us_product_recalls",
+            "description": "Search official US CPSC consumer product recalls (saferproducts.gov) by keyword."
+        },
+        {
+            "name": "decode_vin_recalls",
+            "description": "Decode a 17-character US VIN using official NHTSA vPIC API and fetch open safety recalls from NHTSA Recalls API."
+        },
+        {
+            "name": "search_usgs_earthquakes",
+            "description": "Query recent earthquakes from the official USGS Earthquake Hazards GeoJSON API with stable event IDs, updated timestamps, coordinates, depth, and automatic/reviewed status for agent monitoring and deduplication."
+        }
+    ]
+}
+
+
+def remote_mcp_data(get, read, warn):
+    """Version and tool list of the hosted server, read live; keep the last good copy on failure."""
+    import time
+    import urllib.error
+    import urllib.request
+
+    try:
+        health1 = get("https://mcp.pandafederation.com/health")
+        meta = get("https://mcp.pandafederation.com/metadata.json")
+        body = json.dumps({"jsonrpc": "2.0", "id": 1, "method": "tools/list", "params": {}}).encode()
+        for attempt in range(3):
+            req = urllib.request.Request(REMOTE_MCP_ENDPOINT, data=body, headers={
+                "User-Agent": "pandafederation-site-build",
+                "Content-Type": "application/json",
+                "Accept": "application/json, text/event-stream",
+            })
+            try:
+                with urllib.request.urlopen(req, timeout=30) as r:
+                    raw = r.read().decode("utf-8")
+                break
+            except urllib.error.HTTPError as e:
+                if e.code not in (500, 502, 503, 504) or attempt == 2:
+                    raise
+            except urllib.error.URLError:
+                if attempt == 2:
+                    raise
+            time.sleep(2 ** attempt)
+        if raw.lstrip().startswith(("event:", "data:")):
+            raw = next(line[5:].strip() for line in raw.splitlines() if line.startswith("data:"))
+        result = json.loads(raw)["result"]
+        health2 = get("https://mcp.pandafederation.com/health")
+        version = health1["server"]["version"]
+        tools = [{"name": t["name"], "description": t["description"]} for t in result["tools"]]
+        if (not health1.get("ok") or not health2.get("ok") or not version
+                or health2["server"]["version"] != version or meta.get("version") != version):
+            raise ValueError("live version responses disagree or server is unhealthy")
+        if (not tools or result.get("nextCursor") or len(tools) != meta.get("tool_count")
+                or len({t["name"] for t in tools}) != len(tools)
+                or any(not t["name"] or not t["description"] for t in tools)):
+            raise ValueError("live tool list is incomplete")
+        if (meta.get("endpoint") != REMOTE_MCP_ENDPOINT or meta.get("transport") != "streamable-http"
+                or meta.get("auth") != "none"):
+            raise ValueError("live endpoint, transport or authentication changed")
+        return {"version": version, "tools": tools}
+    except Exception as e:  # noqa: BLE001
+        warn.append(f"remote MCP catalog lookup failed ({type(e).__name__}: {e}); keeping last known data")
+    try:
+        previous = json.loads(read(".well-known/ai-catalog.json"))
+        for e in previous.get("entries", []):
+            if e.get("identifier") == f"urn:air:pandafederation.com:mcp:{REMOTE_MCP_ID}":
+                old_tools = e["extensions"]["com.pandafederation.artifact"]["tools"]
+                if e.get("version") and old_tools:
+                    return {"version": e["version"], "tools": old_tools}
+    except (OSError, ValueError, KeyError, TypeError):
+        pass
+    return REMOTE_MCP_FALLBACK
+
+
+def build_ai_catalog(values, servers, remote=None):
     # AI Catalog (https://ai-catalog.io/spec/, v0.9 release candidate) fields: specVersion, host
-    # and entries. Our MCP servers are local (stdio via uvx), so there is no
-    # remote MCP Server Card; each entry points to the server's record on the
-    # Official MCP Registry, and only for servers the Registry actually lists.
+    # and entries. Each entry (local stdio servers and the hosted remote server)
+    # points to the server's record on the Official MCP Registry.
     # The older top-level fields stay for existing readers (spec: unrecognized
     # members are allowed and must be ignored).
     entries = []
@@ -1064,6 +1172,32 @@ def build_ai_catalog(values, servers):
                 "format": "Official MCP Registry server entry (server.json inside)",
                 "install": s["install"]["uvx"],
                 "homepage": s.get("homepage") or s.get("repo"),
+            }},
+        })
+    if remote is not None and not any(
+            e["identifier"] == f"urn:air:pandafederation.com:mcp:{REMOTE_MCP_ID}" for e in entries):
+        entries.append({
+            "identifier": f"urn:air:pandafederation.com:mcp:{REMOTE_MCP_ID}",
+            "displayName": "Panda Federation Public Remote MCP",
+            "type": "application/json",
+            "url": f"https://registry.modelcontextprotocol.io/v0/servers/io.github.{OWNER}%2F{REMOTE_MCP_ID}/versions/latest",
+            "description": (f"Free, public, read-only remote MCP server with {len(remote['tools'])} public-data tools: "
+                            "citation checks, academic papers, federal grants, Federal Register, email DNS security, "
+                            "hidden AI instructions, product recalls, VIN recalls, and USGS earthquakes. "
+                            "Streamable HTTP, no auth."),
+            "version": remote["version"],
+            "tags": ["mcp", "remote", "streamable-http"],
+            "publisher": {"identifier": "pandafederation.com", "displayName": "Panda Federation",
+                          "identityType": "dns"},
+            "extensions": {"com.pandafederation.artifact": {
+                "format": "Official MCP Registry server entry (server.json inside)",
+                "install": f"claude mcp add --transport http panda-public-mcp {REMOTE_MCP_ENDPOINT}",
+                "homepage": f"{SITE}/mcp/remote/",
+                "endpoint": REMOTE_MCP_ENDPOINT,
+                "transport": "streamable-http",
+                "auth": "none",
+                "repository": f"https://github.com/{OWNER}/panda-public-mcp",
+                "tools": remote["tools"],
             }},
         })
     return {
@@ -1101,7 +1235,11 @@ def build_ai_catalog(values, servers):
             {"type": "mcp-server", "name": s["name"], "install": s["install"]["uvx"],
              "url": s.get("homepage") or s.get("repo")}
             for s in servers
-        ],
+        ] + ([
+            {"type": "mcp-server", "name": "Panda Federation Public Remote MCP",
+             "endpoint": REMOTE_MCP_ENDPOINT, "transport": "streamable-http", "auth": "none",
+             "url": f"{SITE}/mcp/remote/"}
+        ] if remote is not None and not any(s["id"] == REMOTE_MCP_ID for s in servers) else []),
     }
 
 
@@ -1136,6 +1274,10 @@ ARD_QUERIES = {
         "install one MCP server with public-data tools for grants, leads, research and web security",
         "find an MCP server for official US public data",
     ],
+    "panda-public-mcp": [
+        "check a citation or search official US public data without an API key",
+        "connect to a free hosted MCP server for grants, recalls and earthquakes",
+    ],
     "quiet-file-team-mcp": [
         "explain how several local AI bots can share one computer through files",
         "generate a safe team config for local AI bots",
@@ -1155,6 +1297,17 @@ def build_ard_manifest(catalog_json, servers):
         sid = e["identifier"].split(":")[-1]
         s = by_id.get(sid, {})
         ard = {k: e[k] for k in ("identifier", "displayName", "type", "url", "description", "tags") if k in e}
+        if sid == REMOTE_MCP_ID:
+            art = e["extensions"]["com.pandafederation.artifact"]
+            ard["capabilities"] = [t["name"] for t in art["tools"]]
+            if ARD_QUERIES.get(sid):
+                ard["representativeQueries"] = ARD_QUERIES[sid]
+            ard["version"] = e["version"]
+            ard["metadata"] = {"publisher": "pandafederation.com", "install": art["install"],
+                               "homepage": art["homepage"], "endpoint": art["endpoint"],
+                               "transport": art["transport"], "auth": art["auth"]}
+            entries.append(ard)
+            continue
         caps = [t["name"] for t in s.get("tools", []) if t.get("name")]
         if caps:
             ard["capabilities"] = caps

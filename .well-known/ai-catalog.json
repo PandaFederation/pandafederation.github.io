@@ -149,6 +149,73 @@
           "homepage": "https://pandafederation.com/quiet-file-team-mcp/"
         }
       }
+    },
+    {
+      "identifier": "urn:air:pandafederation.com:mcp:panda-public-mcp",
+      "displayName": "Panda Federation Public Remote MCP",
+      "type": "application/json",
+      "url": "https://registry.modelcontextprotocol.io/v0/servers/io.github.pandadad0214%2Fpanda-public-mcp/versions/latest",
+      "description": "Free, public, read-only remote MCP server with 9 public-data tools: citation checks, academic papers, federal grants, Federal Register, email DNS security, hidden AI instructions, product recalls, VIN recalls, and USGS earthquakes. Streamable HTTP, no auth.",
+      "version": "0.2.3",
+      "tags": [
+        "mcp",
+        "remote",
+        "streamable-http"
+      ],
+      "publisher": {
+        "identifier": "pandafederation.com",
+        "displayName": "Panda Federation",
+        "identityType": "dns"
+      },
+      "extensions": {
+        "com.pandafederation.artifact": {
+          "format": "Official MCP Registry server entry (server.json inside)",
+          "install": "claude mcp add --transport http panda-public-mcp https://mcp.pandafederation.com/mcp",
+          "homepage": "https://pandafederation.com/mcp/remote/",
+          "endpoint": "https://mcp.pandafederation.com/mcp",
+          "transport": "streamable-http",
+          "auth": "none",
+          "repository": "https://github.com/pandadad0214/panda-public-mcp",
+          "tools": [
+            {
+              "name": "check_citation",
+              "description": "Verify an academic DOI or paper title against official Crossref and OpenAlex APIs to detect AI-hallucinated, miscited, or retracted references."
+            },
+            {
+              "name": "search_federal_grants",
+              "description": "Search open US federal grant opportunities from the official Grants.gov API."
+            },
+            {
+              "name": "search_federal_register",
+              "description": "Search official US Federal Register rules, proposed rules, and agency notices (FederalRegister.gov API)."
+            },
+            {
+              "name": "search_academic_papers",
+              "description": "Search peer-reviewed academic papers and open-access research via the official Crossref API, returning DOIs, authors, publication year, citation counts, and retraction flags."
+            },
+            {
+              "name": "audit_email_security",
+              "description": "Audit a domain's SPF, DMARC, MX, and common DKIM DNS records using Cloudflare DNS-over-HTTPS, returning an A-F grade and plain-English fixes."
+            },
+            {
+              "name": "scan_hidden_ai_instructions",
+              "description": "Scan pasted HTML or plain text for hidden AI prompt-injection tricks: zero-width characters, Unicode tag characters, CSS-hidden text, HTML comments, and override phrases."
+            },
+            {
+              "name": "search_us_product_recalls",
+              "description": "Search official US CPSC consumer product recalls (saferproducts.gov) by keyword."
+            },
+            {
+              "name": "decode_vin_recalls",
+              "description": "Decode a 17-character US VIN using official NHTSA vPIC API and fetch open safety recalls from NHTSA Recalls API."
+            },
+            {
+              "name": "search_usgs_earthquakes",
+              "description": "Query recent earthquakes from the official USGS Earthquake Hazards GeoJSON API with stable event IDs, updated timestamps, coordinates, depth, and automatic/reviewed status for agent monitoring and deduplication."
+            }
+          ]
+        }
+      }
     }
   ],
   "name": "Panda Federation",
@@ -247,6 +314,14 @@
       "name": "Quiet File Team MCP",
       "install": "uvx quiet-file-team-mcp",
       "url": "https://pandafederation.com/quiet-file-team-mcp/"
+    },
+    {
+      "type": "mcp-server",
+      "name": "Panda Federation Public Remote MCP",
+      "endpoint": "https://mcp.pandafederation.com/mcp",
+      "transport": "streamable-http",
+      "auth": "none",
+      "url": "https://pandafederation.com/mcp/remote/"
     }
   ]
 }

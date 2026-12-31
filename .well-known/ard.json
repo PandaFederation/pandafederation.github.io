@@ -202,6 +202,42 @@
         "install": "uvx quiet-file-team-mcp",
         "homepage": "https://pandafederation.com/quiet-file-team-mcp/"
       }
+    },
+    {
+      "identifier": "urn:air:pandafederation.com:mcp:panda-public-mcp",
+      "displayName": "Panda Federation Public Remote MCP",
+      "type": "application/json",
+      "url": "https://registry.modelcontextprotocol.io/v0/servers/io.github.pandadad0214%2Fpanda-public-mcp/versions/latest",
+      "description": "Free, public, read-only remote MCP server with 9 public-data tools: citation checks, academic papers, federal grants, Federal Register, email DNS security, hidden AI instructions, product recalls, VIN recalls, and USGS earthquakes. Streamable HTTP, no auth.",
+      "tags": [
+        "mcp",
+        "remote",
+        "streamable-http"
+      ],
+      "capabilities": [
+        "check_citation",
+        "search_federal_grants",
+        "search_federal_register",
+        "search_academic_papers",
+        "audit_email_security",
+        "scan_hidden_ai_instructions",
+        "search_us_product_recalls",
+        "decode_vin_recalls",
+        "search_usgs_earthquakes"
+      ],
+      "representativeQueries": [
+        "check a citation or search official US public data without an API key",
+        "connect to a free hosted MCP server for grants, recalls and earthquakes"
+      ],
+      "version": "0.2.3",
+      "metadata": {
+        "publisher": "pandafederation.com",
+        "install": "claude mcp add --transport http panda-public-mcp https://mcp.pandafederation.com/mcp",
+        "homepage": "https://pandafederation.com/mcp/remote/",
+        "endpoint": "https://mcp.pandafederation.com/mcp",
+        "transport": "streamable-http",
+        "auth": "none"
+      }
     }
   ]
 }
