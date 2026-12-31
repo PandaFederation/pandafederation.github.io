@@ -184,7 +184,7 @@
     },
     {
       "id": "literature-search",
-      "title": "Google Scholar Scraper Alternative: Papers, Citations & BibTeX",
+      "title": "Google Scholar Scraper & API Alternative: Papers & Experts",
       "blurb": "Find scholarly papers on a topic through OpenAlex, with filters and BibTeX/RIS export. A Google Scholar scraper alternative.",
       "family": "research",
       "categories": "AI, developer tools",
@@ -220,7 +220,7 @@
     },
     {
       "id": "pdf-table-extractor",
-      "title": "PDF Table Extractor: PDF to Excel & CSV Converter with OCR",
+      "title": "PDF to Excel in Bulk: Tables, Markdown, Text & RAG Chunks",
       "blurb": "Extract tables from PDF files into Excel and CSV, with OCR for scans.",
       "family": "research",
       "categories": "Automation, developer tools, AI",
@@ -274,7 +274,7 @@
     },
     {
       "id": "ai-search-seo-audit",
-      "title": "AI Search & SEO Audit: GEO, llms.txt & Schema Checker",
+      "title": "SEO Audit Tool: AI Search, GEO, AI Crawlers, llms.txt & Schema",
       "blurb": "Audit pages for SEO and AI-search readiness: schema, crawler rules, scores and related checks.",
       "family": "security",
       "categories": "SEO tools, AI, marketing",
@@ -283,7 +283,7 @@
     },
     {
       "id": "email-domain-security-checker",
-      "title": "SPF, DKIM & DMARC Checker: Bulk Email Domain Security Audit",
+      "title": "Bulk Email Deliverability Checker: SPF, DKIM, DMARC & DNS",
       "blurb": "Check SPF, DKIM, DMARC and related email authentication for a list of domains.",
       "family": "security",
       "categories": "Developer tools, marketing, business",
@@ -292,7 +292,7 @@
     },
     {
       "id": "company-hiring-signals",
-      "title": "Company Hiring Signals: Job Openings & Hiring Intent by Company",
+      "title": "Careers Page & ATS Job Scraper: Company Hiring Signals",
       "blurb": "See which companies are hiring and for what, from company domains, names or job-board links.",
       "family": "leads",
       "categories": "Lead generation, jobs, business",
@@ -310,7 +310,7 @@
     },
     {
       "id": "topic-trends-tracker",
-      "title": "Topic Trends Tracker: Google Trends Alternative, Real Numbers",
+      "title": "Google Trends Alternative: Compare & Export Topic Trends",
       "blurb": "Compare public interest in topics over time using Wikipedia pageviews.",
       "family": "leads",
       "categories": "Marketing, SEO tools, business",
@@ -319,7 +319,7 @@
     },
     {
       "id": "trucking-company-leads",
-      "title": "Trucking Company Leads: New FMCSA Carriers, Email & Phone",
+      "title": "FMCSA Trucking Leads Scraper: New Carriers, Email & Phone",
       "blurb": "Fresh trucking leads from official FMCSA data: new USDOT carriers, brokers and freight forwarders.",
       "family": "leads",
       "categories": "Lead generation, business, automation",
@@ -355,7 +355,7 @@
     },
     {
       "id": "sec-financials-excel",
-      "title": "SEC Financials to Excel: EDGAR XBRL Comps & Model Data",
+      "title": "SEC EDGAR Financials to Excel: XBRL Comps & Model Data",
       "blurb": "Standardized income statement, balance sheet and cash-flow lines for US-listed companies from SEC EDGAR XBRL.",
       "family": "funding",
       "categories": "Business, automation, developer tools",
@@ -364,7 +364,7 @@
     },
     {
       "id": "hidden-ai-instructions-scanner",
-      "title": "Hidden AI Instructions Scanner: Prompt Injection Detector",
+      "title": "Hidden AI Instructions Scanner: Prompt Injection Check",
       "blurb": "Free scanner for web pages that hide text from people but address AI agents.",
       "family": "security",
       "categories": "AI, developer tools, automation",
@@ -391,7 +391,7 @@
     },
     {
       "id": "vin-decoder-recalls",
-      "title": "VIN Decoder + Recalls: Bulk NHTSA Specs & Safety Recalls",
+      "title": "Bulk VIN Decoder API: NHTSA Specs & Safety Recalls",
       "blurb": "Bulk-decode VINs with the official NHTSA vPIC API and list related recall campaigns.",
       "family": "leads",
       "categories": "Automation, developer tools, business",
@@ -400,7 +400,7 @@
     },
     {
       "id": "nonprofit-leads-irs",
-      "title": "Nonprofit Leads: IRS Charities & Foundations by State",
+      "title": "IRS Nonprofit Leads: 990 Links, Charities & Foundations",
       "blurb": "Nonprofit and foundation lists from the official IRS Exempt Organizations file.",
       "family": "leads",
       "categories": "Lead generation, business, automation",
@@ -409,7 +409,7 @@
     },
     {
       "id": "clinical-trial-leads",
-      "title": "Clinical Trial Leads: Sponsors, Sites & Contacts",
+      "title": "ClinicalTrials.gov Scraper: Trial Sponsors, Sites & Contacts",
       "blurb": "Find clinical trials from the official ClinicalTrials.gov API by condition, drug, sponsor and place.",
       "family": "funding",
       "categories": "Lead generation, business, automation",
@@ -463,7 +463,7 @@
     },
     {
       "id": "h1b-lca-sponsor-leads",
-      "title": "H-1B LCA Visa Sponsor Leads: DOL Employers, Jobs & Wages",
+      "title": "H-1B Visa Sponsor Companies: DOL LCA Employers, Jobs & Wages",
       "blurb": "H-1B LCA visa sponsor leads from official U.S. Department of Labor filings: employers, jobs and wages.",
       "family": "leads",
       "categories": "Lead generation, AI, business",
@@ -481,7 +481,7 @@
     },
     {
       "id": "quiet-file-team-setup",
-      "title": "Quiet File Team Setup Kit Generator",
+      "title": "Quiet File Team Setup Kit: Configured Multi-Agent Folder ZIP",
       "blurb": "Generate a configured Quiet File Team starter ZIP so several bots can share one computer through files. Paid generator; the free kit lives on GitHub.",
       "family": "apps",
       "categories": "AI, developer tools, automation",
@@ -508,7 +508,7 @@
     },
     {
       "id": "eu-ted-tenders",
-      "title": "EU TED Tenders: Public Procurement Notices",
+      "title": "TED Tenders Scraper: EU Notices by CPV, Country & Date",
       "blurb": "Search official EU TED (Tenders Electronic Daily) public procurement notices.",
       "family": "funding",
       "categories": "Lead generation, business, automation",
@@ -535,7 +535,7 @@
     },
     {
       "id": "france-company-leads",
-      "title": "France Company Leads: SIREN, Directors, Revenue",
+      "title": "SIRENE / Pappers Alternative: French Company Search & Leads",
       "blurb": "French B2B lead lists from the official SIRENE and RNE company directory, including directors and revenue when published.",
       "family": "leads",
       "categories": "Lead generation, business, automation",

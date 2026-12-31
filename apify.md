@@ -21,7 +21,7 @@ Turn DOIs, ISBNs, PMIDs, arXiv IDs, titles or messy references into APA, MLA, Ch
 List rate: 0.003 USD per citation formatted (down to 0.0021 on paid Apify plans). The Apify Store page is authoritative.
 [Apify Store](https://apify.com/pandadad0214/citation-formatter)research
 
-### Google Scholar Scraper Alternative: Papers, Citations & BibTeX
+### Google Scholar Scraper & API Alternative: Papers & Experts
 
 Find scholarly papers on a topic through OpenAlex, with filters and BibTeX/RIS export. A Google Scholar scraper alternative.
 
@@ -49,7 +49,7 @@ Find US federal funding: open and forecasted Grants.gov opportunities plus funde
 List rate: 0.003 USD per grant found (down to 0.0021 on paid Apify plans). The Apify Store page is authoritative.
 [Apify Store](https://apify.com/pandadad0214/grants-finder) [Guide](apify/grants-finder/) [Public Funding MCP](mcp/panda-public-funding-tools/) [Agensi (free)](https://www.agensi.io/skills/federal-funding-radar-grants-contract-recompetes)research
 
-### PDF Table Extractor: PDF to Excel & CSV Converter with OCR
+### PDF to Excel in Bulk: Tables, Markdown, Text & RAG Chunks
 
 Extract tables from PDF files into Excel and CSV, with OCR for scans.
 
@@ -91,21 +91,21 @@ Find podcasts to pitch by topic, including host contacts published in show RSS f
 List rate: 0.004 USD per podcast found (down to 0.0028 on paid Apify plans). The Apify Store page is authoritative.
 [Apify Store](https://apify.com/pandadad0214/podcast-leads-finder) [Agensi (free)](https://www.agensi.io/skills/podcast-guest-booking-active-shows-host-contacts-pitches)security
 
-### AI Search & SEO Audit: GEO, llms.txt & Schema Checker
+### SEO Audit Tool: AI Search, GEO, AI Crawlers, llms.txt & Schema
 
 Audit pages for SEO and AI-search readiness: schema, crawler rules, scores and related checks.
 
 List rate: 0.004 USD per page audited (down to 0.0028 on paid Apify plans). The Apify Store page is authoritative.
 [Apify Store](https://apify.com/pandadad0214/ai-search-seo-audit) [Agensi (paid)](https://www.agensi.io/skills/geo-seo-site-audit-real-crawl-0-100-score-0-004-page)security
 
-### SPF, DKIM & DMARC Checker: Bulk Email Domain Security Audit
+### Bulk Email Deliverability Checker: SPF, DKIM, DMARC & DNS
 
 Check SPF, DKIM, DMARC and related email authentication for a list of domains.
 
 List rate: 0.002 USD per domain checked (down to 0.0014 on paid Apify plans). The Apify Store page is authoritative.
 [Apify Store](https://apify.com/pandadad0214/email-domain-security-checker) [Guide](apify/email-domain-security-checker/) [Web Security MCP](mcp/panda-web-security-tools/) [Agensi (free)](https://www.agensi.io/skills/email-deliverability-audit-live-spf-dkim-dmarc-in-bulk)leads
 
-### Company Hiring Signals: Job Openings & Hiring Intent by Company
+### Careers Page & ATS Job Scraper: Company Hiring Signals
 
 See which companies are hiring and for what, from company domains, names or job-board links.
 
@@ -119,14 +119,14 @@ Enrich company domains with name, description, public contact fields, socials an
 List rate: 0.003 USD per domain enriched (down to 0.0021 on paid Apify plans). The Apify Store page is authoritative.
 [Apify Store](https://apify.com/pandadad0214/company-website-enricher) [Agensi (free)](https://www.agensi.io/skills/b2b-lead-generation-enrichment)leads
 
-### Topic Trends Tracker: Google Trends Alternative, Real Numbers
+### Google Trends Alternative: Compare & Export Topic Trends
 
 Compare public interest in topics over time using Wikipedia pageviews.
 
 List rate: 0.002 USD per topic tracked (down to 0.0014 on paid Apify plans). The Apify Store page is authoritative.
 [Apify Store](https://apify.com/pandadad0214/topic-trends-tracker) [Agensi (free)](https://www.agensi.io/skills/topic-trends-google-trends-alternative-with-real-numbers)leads
 
-### Trucking Company Leads: New FMCSA Carriers, Email & Phone
+### FMCSA Trucking Leads Scraper: New Carriers, Email & Phone
 
 Fresh trucking leads from official FMCSA data: new USDOT carriers, brokers and freight forwarders.
 
@@ -161,14 +161,14 @@ Find open SBIR and STTR topics from US agencies by keyword, with close dates and
 List rate: 0.003 USD per topic found (down to 0.0021 on paid Apify plans). The Apify Store page is authoritative.
 [Apify Store](https://apify.com/pandadad0214/sbir-sttr-topic-radar) [Agensi (paid)](https://www.agensi.io/skills/sbir-sttr-topic-radar-live-open-topics-fit-scores-dates)funding
 
-### SEC Financials to Excel: EDGAR XBRL Comps & Model Data
+### SEC EDGAR Financials to Excel: XBRL Comps & Model Data
 
 Standardized income statement, balance sheet and cash-flow lines for US-listed companies from SEC EDGAR XBRL.
 
 List rate: 0.002 USD per company-year of financials (down to 0.0014 on paid Apify plans). The Apify Store page is authoritative.
 [Apify Store](https://apify.com/pandadad0214/sec-financials-excel) [Agensi (paid)](https://www.agensi.io/skills/sec-financials-to-comps-dcf-excel-edgar-xbrl-cited)security
 
-### Hidden AI Instructions Scanner: Prompt Injection Detector
+### Hidden AI Instructions Scanner: Prompt Injection Check
 
 Free scanner for web pages that hide text from people but address AI agents.
 
@@ -189,21 +189,21 @@ One feed of US product recalls from FDA and CPSC sources.
 List rate: 0.0015 USD per recall returned (down to 0.00105 on paid Apify plans). The Apify Store page is authoritative.
 [Apify Store](https://apify.com/pandadad0214/product-recall-monitor) [Agensi (free)](https://www.agensi.io/skills/product-recall-monitor-fda-cpsc-feed)leads
 
-### VIN Decoder + Recalls: Bulk NHTSA Specs & Safety Recalls
+### Bulk VIN Decoder API: NHTSA Specs & Safety Recalls
 
 Bulk-decode VINs with the official NHTSA vPIC API and list related recall campaigns.
 
 List rate: 0.001 USD per vin decoded (down to 0.0007 on paid Apify plans). The Apify Store page is authoritative.
 [Apify Store](https://apify.com/pandadad0214/vin-decoder-recalls) [Agensi (free)](https://www.agensi.io/skills/vin-decoder-nhtsa-recalls-bulk)leads
 
-### Nonprofit Leads: IRS Charities & Foundations by State
+### IRS Nonprofit Leads: 990 Links, Charities & Foundations
 
 Nonprofit and foundation lists from the official IRS Exempt Organizations file.
 
 List rate: 0.001 USD per nonprofit returned (down to 0.0007 on paid Apify plans). The Apify Store page is authoritative.
 [Apify Store](https://apify.com/pandadad0214/nonprofit-leads-irs) [Agensi (free)](https://www.agensi.io/skills/nonprofit-leads-irs-charities-by-state)funding
 
-### Clinical Trial Leads: Sponsors, Sites & Contacts
+### ClinicalTrials.gov Scraper: Trial Sponsors, Sites & Contacts
 
 Find clinical trials from the official ClinicalTrials.gov API by condition, drug, sponsor and place.
 
@@ -252,7 +252,7 @@ New Texas LLCs and corporations from official Comptroller franchise taxpayer ope
 List rate: 0.0015 USD per business returned (down to 0.00105 on paid Apify plans). The Apify Store page is authoritative.
 [Apify Store](https://apify.com/pandadad0214/texas-new-business-leads) [Agensi (free)](https://www.agensi.io/skills/texas-new-business-leads-new-franchise-taxpayers)leads
 
-### H-1B LCA Visa Sponsor Leads: DOL Employers, Jobs & Wages
+### H-1B Visa Sponsor Companies: DOL LCA Employers, Jobs & Wages
 
 H-1B LCA visa sponsor leads from official U.S. Department of Labor filings: employers, jobs and wages.
 
@@ -266,7 +266,7 @@ Find Internet Archive Wayback Machine snapshots for pages or domains via the off
 List rate: 0.001 USD per snapshot returned (down to 0.0007 on paid Apify plans). The Apify Store page is authoritative.
 [Apify Store](https://apify.com/pandadad0214/wayback-snapshot-finder) [Agensi (free)](https://www.agensi.io/skills/wayback-machine-snapshot-finder-archive-dates-urls)apps
 
-### Quiet File Team Setup Kit Generator
+### Quiet File Team Setup Kit: Configured Multi-Agent Folder ZIP
 
 Generate a configured Quiet File Team starter ZIP so several bots can share one computer through files. Paid generator; the free kit lives on GitHub.
 
@@ -294,7 +294,7 @@ New Colorado LLCs, corporations and nonprofits from official Secretary of State 
 List rate: 0.0015 USD per business returned (down to 0.00105 on paid Apify plans). The Apify Store page is authoritative.
 [Apify Store](https://apify.com/pandadad0214/colorado-new-business-leads?utm_source=pandafederation&utm_medium=listing&utm_campaign=colorado-new-business-leads)leads
 
-### France Company Leads: SIREN, Directors, Revenue
+### SIRENE / Pappers Alternative: French Company Search & Leads
 
 French B2B lead lists from the official SIRENE and RNE company directory, including directors and revenue when published.
 
@@ -308,7 +308,7 @@ Find open federal contract opportunities from the official SAM.gov public data e
 List rate: 0.0015 USD per opportunity returned (down to 0.00105 on paid Apify plans). The Apify Store page is authoritative.
 [Apify Store](https://apify.com/pandadad0214/sam-gov-opportunities)funding
 
-### EU TED Tenders: Public Procurement Notices
+### TED Tenders Scraper: EU Notices by CPV, Country & Date
 
 Search official EU TED (Tenders Electronic Daily) public procurement notices.
 

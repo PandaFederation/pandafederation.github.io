@@ -788,7 +788,7 @@ Turn DOIs, ISBNs, PMIDs, arXiv IDs, titles or messy references into APA, MLA, Ch
 
 - 
 
-### [Google Scholar Scraper Alternative: Papers, Citations & BibTeX](https://apify.com/pandadad0214/literature-search)
+### [Google Scholar Scraper & API Alternative: Papers & Experts](https://apify.com/pandadad0214/literature-search)
 
 Find scholarly papers on a topic through OpenAlex, with filters and BibTeX/RIS export. A Google Scholar scraper alternative.
 
@@ -820,7 +820,7 @@ Find US federal funding: open and forecasted Grants.gov opportunities plus funde
 
 - 
 
-### [PDF Table Extractor: PDF to Excel & CSV Converter with OCR](https://apify.com/pandadad0214/pdf-table-extractor)
+### [PDF to Excel in Bulk: Tables, Markdown, Text & RAG Chunks](https://apify.com/pandadad0214/pdf-table-extractor)
 
 Extract tables from PDF files into Excel and CSV, with OCR for scans.
 
@@ -868,7 +868,7 @@ Find podcasts to pitch by topic, including host contacts published in show RSS f
 
 - 
 
-### [AI Search & SEO Audit: GEO, llms.txt & Schema Checker](https://apify.com/pandadad0214/ai-search-seo-audit)
+### [SEO Audit Tool: AI Search, GEO, AI Crawlers, llms.txt & Schema](https://apify.com/pandadad0214/ai-search-seo-audit)
 
 Audit pages for SEO and AI-search readiness: schema, crawler rules, scores and related checks.
 
@@ -876,7 +876,7 @@ Audit pages for SEO and AI-search readiness: schema, crawler rules, scores and r
 
 - 
 
-### [SPF, DKIM & DMARC Checker: Bulk Email Domain Security Audit](https://apify.com/pandadad0214/email-domain-security-checker)
+### [Bulk Email Deliverability Checker: SPF, DKIM, DMARC & DNS](https://apify.com/pandadad0214/email-domain-security-checker)
 
 Check SPF, DKIM, DMARC and related email authentication for a list of domains.
 
@@ -884,7 +884,7 @@ Check SPF, DKIM, DMARC and related email authentication for a list of domains.
 
 - 
 
-### [Company Hiring Signals: Job Openings & Hiring Intent by Company](https://apify.com/pandadad0214/company-hiring-signals)
+### [Careers Page & ATS Job Scraper: Company Hiring Signals](https://apify.com/pandadad0214/company-hiring-signals)
 
 See which companies are hiring and for what, from company domains, names or job-board links.
 
@@ -900,7 +900,7 @@ Enrich company domains with name, description, public contact fields, socials an
 
 - 
 
-### [Topic Trends Tracker: Google Trends Alternative, Real Numbers](https://apify.com/pandadad0214/topic-trends-tracker)
+### [Google Trends Alternative: Compare & Export Topic Trends](https://apify.com/pandadad0214/topic-trends-tracker)
 
 Compare public interest in topics over time using Wikipedia pageviews.
 
@@ -908,7 +908,7 @@ Compare public interest in topics over time using Wikipedia pageviews.
 
 - 
 
-### [Trucking Company Leads: New FMCSA Carriers, Email & Phone](https://apify.com/pandadad0214/trucking-company-leads)
+### [FMCSA Trucking Leads Scraper: New Carriers, Email & Phone](https://apify.com/pandadad0214/trucking-company-leads)
 
 Fresh trucking leads from official FMCSA data: new USDOT carriers, brokers and freight forwarders.
 
@@ -948,7 +948,7 @@ Find open SBIR and STTR topics from US agencies by keyword, with close dates and
 
 - 
 
-### [SEC Financials to Excel: EDGAR XBRL Comps & Model Data](https://apify.com/pandadad0214/sec-financials-excel)
+### [SEC EDGAR Financials to Excel: XBRL Comps & Model Data](https://apify.com/pandadad0214/sec-financials-excel)
 
 Standardized income statement, balance sheet and cash-flow lines for US-listed companies from SEC EDGAR XBRL.
 
@@ -956,7 +956,7 @@ Standardized income statement, balance sheet and cash-flow lines for US-listed c
 
 - 
 
-### [Hidden AI Instructions Scanner: Prompt Injection Detector](https://apify.com/pandadad0214/hidden-ai-instructions-scanner)
+### [Hidden AI Instructions Scanner: Prompt Injection Check](https://apify.com/pandadad0214/hidden-ai-instructions-scanner)
 
 Free scanner for web pages that hide text from people but address AI agents.
 
@@ -980,7 +980,7 @@ One feed of US product recalls from FDA and CPSC sources.
 
 - 
 
-### [VIN Decoder + Recalls: Bulk NHTSA Specs & Safety Recalls](https://apify.com/pandadad0214/vin-decoder-recalls)
+### [Bulk VIN Decoder API: NHTSA Specs & Safety Recalls](https://apify.com/pandadad0214/vin-decoder-recalls)
 
 Bulk-decode VINs with the official NHTSA vPIC API and list related recall campaigns.
 
@@ -988,7 +988,7 @@ Bulk-decode VINs with the official NHTSA vPIC API and list related recall campai
 
 - 
 
-### [Nonprofit Leads: IRS Charities & Foundations by State](https://apify.com/pandadad0214/nonprofit-leads-irs)
+### [IRS Nonprofit Leads: 990 Links, Charities & Foundations](https://apify.com/pandadad0214/nonprofit-leads-irs)
 
 Nonprofit and foundation lists from the official IRS Exempt Organizations file.
 
@@ -996,7 +996,7 @@ Nonprofit and foundation lists from the official IRS Exempt Organizations file.
 
 - 
 
-### [Clinical Trial Leads: Sponsors, Sites & Contacts](https://apify.com/pandadad0214/clinical-trial-leads)
+### [ClinicalTrials.gov Scraper: Trial Sponsors, Sites & Contacts](https://apify.com/pandadad0214/clinical-trial-leads)
 
 Find clinical trials from the official ClinicalTrials.gov API by condition, drug, sponsor and place.
 
@@ -1044,7 +1044,7 @@ New Texas LLCs and corporations from official Comptroller franchise taxpayer ope
 
 - 
 
-### [H-1B LCA Visa Sponsor Leads: DOL Employers, Jobs & Wages](https://apify.com/pandadad0214/h1b-lca-sponsor-leads)
+### [H-1B Visa Sponsor Companies: DOL LCA Employers, Jobs & Wages](https://apify.com/pandadad0214/h1b-lca-sponsor-leads)
 
 H-1B LCA visa sponsor leads from official U.S. Department of Labor filings: employers, jobs and wages.
 
@@ -1060,7 +1060,7 @@ Find Internet Archive Wayback Machine snapshots for pages or domains via the off
 
 - 
 
-### [Quiet File Team Setup Kit Generator](https://apify.com/pandadad0214/quiet-file-team-setup)
+### [Quiet File Team Setup Kit: Configured Multi-Agent Folder ZIP](https://apify.com/pandadad0214/quiet-file-team-setup)
 
 Generate a configured Quiet File Team starter ZIP so several bots can share one computer through files. Paid generator; the free kit lives on GitHub.
 
@@ -1084,7 +1084,7 @@ New Colorado LLCs, corporations and nonprofits from official Secretary of State 
 
 - 
 
-### [France Company Leads: SIREN, Directors, Revenue](https://apify.com/pandadad0214/france-company-leads?utm_source=pandafederation&utm_medium=listing&utm_campaign=france-company-leads)
+### [SIRENE / Pappers Alternative: French Company Search & Leads](https://apify.com/pandadad0214/france-company-leads?utm_source=pandafederation&utm_medium=listing&utm_campaign=france-company-leads)
 
 French B2B lead lists from the official SIRENE and RNE company directory, including directors and revenue when published.
 
@@ -1100,7 +1100,7 @@ Find open federal contract opportunities from the official SAM.gov public data e
 
 - 
 
-### [EU TED Tenders: Public Procurement Notices](https://apify.com/pandadad0214/eu-ted-tenders)
+### [TED Tenders Scraper: EU Notices by CPV, Country & Date](https://apify.com/pandadad0214/eu-ted-tenders)
 
 Search official EU TED (Tenders Electronic Daily) public procurement notices.
 

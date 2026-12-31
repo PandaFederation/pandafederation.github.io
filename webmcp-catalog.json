@@ -551,7 +551,7 @@
     },
     {
       "id": "literature-search",
-      "title": "Google Scholar Scraper Alternative: Papers, Citations & BibTeX",
+      "title": "Google Scholar Scraper & API Alternative: Papers & Experts",
       "description": "Find scholarly papers on a topic through OpenAlex, with filters and BibTeX/RIS export. A Google Scholar scraper alternative.",
       "family": "research",
       "url": "https://apify.com/pandadad0214/literature-search"
@@ -579,7 +579,7 @@
     },
     {
       "id": "pdf-table-extractor",
-      "title": "PDF Table Extractor: PDF to Excel & CSV Converter with OCR",
+      "title": "PDF to Excel in Bulk: Tables, Markdown, Text & RAG Chunks",
       "description": "Extract tables from PDF files into Excel and CSV, with OCR for scans.",
       "family": "research",
       "url": "https://apify.com/pandadad0214/pdf-table-extractor"
@@ -621,21 +621,21 @@
     },
     {
       "id": "ai-search-seo-audit",
-      "title": "AI Search & SEO Audit: GEO, llms.txt & Schema Checker",
+      "title": "SEO Audit Tool: AI Search, GEO, AI Crawlers, llms.txt & Schema",
       "description": "Audit pages for SEO and AI-search readiness: schema, crawler rules, scores and related checks.",
       "family": "security",
       "url": "https://apify.com/pandadad0214/ai-search-seo-audit"
     },
     {
       "id": "email-domain-security-checker",
-      "title": "SPF, DKIM & DMARC Checker: Bulk Email Domain Security Audit",
+      "title": "Bulk Email Deliverability Checker: SPF, DKIM, DMARC & DNS",
       "description": "Check SPF, DKIM, DMARC and related email authentication for a list of domains.",
       "family": "security",
       "url": "https://apify.com/pandadad0214/email-domain-security-checker"
     },
     {
       "id": "company-hiring-signals",
-      "title": "Company Hiring Signals: Job Openings & Hiring Intent by Company",
+      "title": "Careers Page & ATS Job Scraper: Company Hiring Signals",
       "description": "See which companies are hiring and for what, from company domains, names or job-board links.",
       "family": "leads",
       "url": "https://apify.com/pandadad0214/company-hiring-signals"
@@ -649,14 +649,14 @@
     },
     {
       "id": "topic-trends-tracker",
-      "title": "Topic Trends Tracker: Google Trends Alternative, Real Numbers",
+      "title": "Google Trends Alternative: Compare & Export Topic Trends",
       "description": "Compare public interest in topics over time using Wikipedia pageviews.",
       "family": "leads",
       "url": "https://apify.com/pandadad0214/topic-trends-tracker"
     },
     {
       "id": "trucking-company-leads",
-      "title": "Trucking Company Leads: New FMCSA Carriers, Email & Phone",
+      "title": "FMCSA Trucking Leads Scraper: New Carriers, Email & Phone",
       "description": "Fresh trucking leads from official FMCSA data: new USDOT carriers, brokers and freight forwarders.",
       "family": "leads",
       "url": "https://apify.com/pandadad0214/trucking-company-leads"
@@ -684,14 +684,14 @@
     },
     {
       "id": "sec-financials-excel",
-      "title": "SEC Financials to Excel: EDGAR XBRL Comps & Model Data",
+      "title": "SEC EDGAR Financials to Excel: XBRL Comps & Model Data",
       "description": "Standardized income statement, balance sheet and cash-flow lines for US-listed companies from SEC EDGAR XBRL.",
       "family": "funding",
       "url": "https://apify.com/pandadad0214/sec-financials-excel"
     },
     {
       "id": "hidden-ai-instructions-scanner",
-      "title": "Hidden AI Instructions Scanner: Prompt Injection Detector",
+      "title": "Hidden AI Instructions Scanner: Prompt Injection Check",
       "description": "Free scanner for web pages that hide text from people but address AI agents.",
       "family": "security",
       "url": "https://apify.com/pandadad0214/hidden-ai-instructions-scanner"
@@ -712,21 +712,21 @@
     },
     {
       "id": "vin-decoder-recalls",
-      "title": "VIN Decoder + Recalls: Bulk NHTSA Specs & Safety Recalls",
+      "title": "Bulk VIN Decoder API: NHTSA Specs & Safety Recalls",
       "description": "Bulk-decode VINs with the official NHTSA vPIC API and list related recall campaigns.",
       "family": "leads",
       "url": "https://apify.com/pandadad0214/vin-decoder-recalls"
     },
     {
       "id": "nonprofit-leads-irs",
-      "title": "Nonprofit Leads: IRS Charities & Foundations by State",
+      "title": "IRS Nonprofit Leads: 990 Links, Charities & Foundations",
       "description": "Nonprofit and foundation lists from the official IRS Exempt Organizations file.",
       "family": "leads",
       "url": "https://apify.com/pandadad0214/nonprofit-leads-irs"
     },
     {
       "id": "clinical-trial-leads",
-      "title": "Clinical Trial Leads: Sponsors, Sites & Contacts",
+      "title": "ClinicalTrials.gov Scraper: Trial Sponsors, Sites & Contacts",
       "description": "Find clinical trials from the official ClinicalTrials.gov API by condition, drug, sponsor and place.",
       "family": "funding",
       "url": "https://apify.com/pandadad0214/clinical-trial-leads"
@@ -768,7 +768,7 @@
     },
     {
       "id": "h1b-lca-sponsor-leads",
-      "title": "H-1B LCA Visa Sponsor Leads: DOL Employers, Jobs & Wages",
+      "title": "H-1B Visa Sponsor Companies: DOL LCA Employers, Jobs & Wages",
       "description": "H-1B LCA visa sponsor leads from official U.S. Department of Labor filings: employers, jobs and wages.",
       "family": "leads",
       "url": "https://apify.com/pandadad0214/h1b-lca-sponsor-leads"
@@ -782,7 +782,7 @@
     },
     {
       "id": "quiet-file-team-setup",
-      "title": "Quiet File Team Setup Kit Generator",
+      "title": "Quiet File Team Setup Kit: Configured Multi-Agent Folder ZIP",
       "description": "Generate a configured Quiet File Team starter ZIP so several bots can share one computer through files. Paid generator; the free kit lives on GitHub.",
       "family": "apps",
       "url": "https://apify.com/pandadad0214/quiet-file-team-setup"
@@ -803,7 +803,7 @@
     },
     {
       "id": "eu-ted-tenders",
-      "title": "EU TED Tenders: Public Procurement Notices",
+      "title": "TED Tenders Scraper: EU Notices by CPV, Country & Date",
       "description": "Search official EU TED (Tenders Electronic Daily) public procurement notices.",
       "family": "funding",
       "url": "https://apify.com/pandadad0214/eu-ted-tenders"
@@ -824,7 +824,7 @@
     },
     {
       "id": "france-company-leads",
-      "title": "France Company Leads: SIREN, Directors, Revenue",
+      "title": "SIRENE / Pappers Alternative: French Company Search & Leads",
       "description": "French B2B lead lists from the official SIRENE and RNE company directory, including directors and revenue when published.",
       "family": "leads",
       "url": "https://apify.com/pandadad0214/france-company-leads"
