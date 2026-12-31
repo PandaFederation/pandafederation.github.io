@@ -341,7 +341,9 @@ async function requestInner(host, url, signal, format) {
       volume: '', issue: '', pages: '',
       type: typeMap[w.type] || w.type || 'journal-article',
       crossrefCitations: null,
-      popularity: w.cited_by_count || 0
+      popularity: w.cited_by_count || 0,
+      originalOpenAlexId: w.id,
+      markedRetracted: Boolean(w.is_retracted)
     };
   }
 
@@ -825,7 +827,64 @@ async function requestInner(host, url, signal, format) {
       }
       return b.cmp.score - a.cmp.score;
     });
+    return promoteBrowserCitableVersion(ranked);
+  }
+
+  function browserFamilies(rec) {
+    return (rec && rec.authors || []).map(a => {
+      if (!a) return '';
+      const value = typeof a === 'object' ? (a.family || displayAuthor(a)) : String(a);
+      const parts = norm(value).split(' ').filter(Boolean);
+      return parts.length ? parts[parts.length - 1] : '';
+    }).filter(Boolean);
+  }
+
+  function browserCites(item) {
+    return Math.max(Number(item.cites) || 0, Number(item.rec.crossrefCitations) || 0, Number(item.rec.popularity) || 0);
+  }
+
+  function promoteBrowserCitableVersion(ranked) {
+    const top = ranked[0];
+    if (!top || !top.titleOnly || top.level !== 2 || top.rec.doi) return ranked;
+    const original = top.rec;
+    const af = browserFamilies(original);
+    if (!af.length || !Number(original.year)) return ranked;
+    const matches = ranked.slice(1).filter(x => {
+      const c = x.rec;
+      if (!c.doi || x.level !== 2 || norm(c.title) !== norm(original.title)) return false;
+      const bf = browserFamilies(c);
+      if (!bf.length || bf[0] !== af[0]) return false;
+      const A = new Set(af), B = new Set(bf);
+      let overlap = 0;
+      for (const f of A) if (B.has(f)) overlap++;
+      if (overlap * 2 < Math.min(A.size, B.size)) return false;
+      return Number(c.year) && Number(c.year) >= Number(original.year);
+    });
+    matches.sort((a, b) => publicationTier(a.rec.type) - publicationTier(b.rec.type) || browserCites(b) - browserCites(a));
+    if (!matches.length) return ranked;
+    const found = matches[0];
+    const promoted = Object.assign({}, found, { original: top });
+    ranked.splice(ranked.indexOf(found), 1);
+    ranked.unshift(promoted);
     return ranked;
+  }
+
+  function browserDominance(top, rec, collisions) {
+    if (!top || !top.titleOnly || !collisions.length) return false;
+    const original = top.original || top;
+    if (publicationTier(rec.type) !== 0 || publicationTier(original.rec.type) !== 0) return false;
+    if (!browserFamilies(rec).length) return false;
+    const year = Number(original.rec.year) || 0;
+    if (!year) return false;
+    const cites = Math.max(browserCites(top), browserCites(original), Number(rec.citations) || 0);
+    if (cites < 100) return false;
+    let others = 0;
+    for (const c of collisions) {
+      const y = Number(c.rec.year) || 0;
+      if (!y || y <= year) return false;
+      others += browserCites(c);
+    }
+    return cites >= 10 * Math.max(1, others);
   }
 
   function acceptable(r) {
@@ -1321,20 +1380,51 @@ async function requestInner(host, url, signal, format) {
     const rec = enriched.rec;
     const cmp = compare(p, rec);
     const issues = [...new Set(identifierIssues.concat(cmp.issues))];
+    const infoNotes = [];
+    let sameTitleWorks = [];
+    let titleCollisionResolved = null;
+    let originalPublication = null;
+    const promotedOriginal = !hadIdentifier && titleRanked.length && titleRanked[0].rec === base ? titleRanked[0].original : null;
+    if (promotedOriginal) {
+      const o = promotedOriginal.rec;
+      originalPublication = { title: o.title, year: o.year || null, venue: o.venue || '', openAlexId: o.originalOpenAlexId || '' };
+      infoNotes.push('This work was first published in ' + o.year + ' in a record without a DOI. The citable result is the ' + (rec.year || 'later') + ' version by the same authors, DOI ' + rec.doi + '.');
+      if (o.markedRetracted && !enriched.notices.some(n => n.kind === 'retraction')) {
+        enriched.notices.push({ kind: 'retraction', label: 'Original publication marked as retracted', date: '', doi: '', pmid: '', sources: ['OpenAlex'] });
+      }
+    }
     if (!hadIdentifier && titleRanked.length && base) {
       const target = norm(p.rest || '');
-      const chosen = new Set((rec.authors || []).map(a => norm(String(a)).split(' ').filter(Boolean).pop()).filter(Boolean));
-      const collision = titleRanked.some(item => {
+      const chosen = new Set(browserFamilies(rec));
+      const collisions = titleRanked.filter(item => {
         const c = item.rec;
         if (!c || !c.title || norm(c.title) !== target) return false;
         if (c === rec) return false;
         if (c.doi && rec.doi && normDoi(c.doi) === normDoi(rec.doi)) return false;
-        const fams = new Set((c.authors || []).map(a => norm(String(a)).split(' ').filter(Boolean).pop()).filter(Boolean));
-        if (!chosen.size || !fams.size) return false;
+        const fams = browserFamilies(c);
+        if (!chosen.size || !fams.length) return false;
         for (const f of fams) if (chosen.has(f)) return false;
         return true;
       });
-      if (collision) issues.push('Other works share this title. Confirm the author and year before citing.');
+      if (collisions.length) {
+        sameTitleWorks = collisions.slice(0, 5).map(item => ({
+          doi: item.rec.doi || '', title: item.rec.title, year: item.rec.year || null,
+          authors: shortAuthors(item.rec.authors), citedByCount: browserCites(item)
+        }));
+        titleCollisionResolved = browserDominance(titleRanked[0], rec, collisions) &&
+          !ctx.failed && !(ctx.warnings && ctx.warnings.length);
+        if (titleCollisionResolved) {
+          infoNotes.push('Other later works share this title, but this result is the earliest and by far the most cited.');
+          if (prefixVariantTitle(p.rest, rec.title)) {
+            const titleIssue = 'Title differs. Recorded title: “' + rec.title + '”.';
+            const idx = issues.indexOf(titleIssue);
+            if (idx >= 0) issues.splice(idx, 1);
+            infoNotes.push('The indexed title “' + rec.title + '” is a close variant of the supplied title.');
+          }
+        } else {
+          issues.push('Other works share this title. Confirm the author and year before citing.');
+        }
+      }
     }
     const notices = enriched.notices;
     const retracted = notices.some(n => n.kind === 'retraction');
@@ -1367,6 +1457,9 @@ async function requestInner(host, url, signal, format) {
       status,
       retracted,
       issues,
+      infoNotes,
+      ...(sameTitleWorks.length ? { sameTitleWorks, titleCollisionResolved } : {}),
+      ...(originalPublication ? { originalPublication } : {}),
       notices,
       match: {
         method: hadIdentifier && !identifierIssues.length ? (p.pmid ? 'PMID' : 'DOI') : 'title search',
@@ -1561,6 +1654,24 @@ async function requestInner(host, url, signal, format) {
       card.appendChild(el('p', 'cc-ok-text', r.match.method === 'title search'
         ? 'High-confidence match based on the title and any author or year information you provided. No retraction or publication notice was found in the sources checked.'
         : 'Matched by ' + r.match.method + '. No retraction or publication notice was found in the sources checked.'));
+    }
+
+    if (r.infoNotes && r.infoNotes.length) {
+      for (const note of r.infoNotes) card.appendChild(el('p', 'cc-info-note', note));
+    }
+    if (r.sameTitleWorks && r.sameTitleWorks.length) {
+      const det = el('details', 'cc-details');
+      det.appendChild(el('summary', '', 'Other works with the same title'));
+      const ul = el('ul');
+      for (const w of r.sameTitleWorks) {
+        const li = el('li');
+        const label = w.title + (w.year ? ' (' + w.year + ')' : '');
+        li.appendChild(w.doi ? link(label, doiUrl(w.doi)) : document.createTextNode(label));
+        li.appendChild(document.createTextNode(' — ' + w.authors));
+        ul.appendChild(li);
+      }
+      det.appendChild(ul);
+      card.appendChild(det);
     }
 
     if (r.suggestions && r.suggestions.length) {
