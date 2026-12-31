@@ -5848,6 +5848,7 @@ Built by Panda Federation · Official US federal data: NHTSA recalls flat file (
 Source: https://pandafederation.com/whats-new/
 
 - 2026-12-31 Site [Panda Federation Public Remote MCP v0.2.6](https://pandafederation.com/mcp/remote/) — Title searches prefer the canonical original over later works that reuse its title, including when the original is indexed under a close title variant. For example, “Generative Adversarial Nets” returns Goodfellow et al. (2014). When different authors share a title, the result lists the other works and adds a note. The result remains safe to cite if it is the earliest journal article or conference paper, has at least 100 citations, and has at least ten times the combined citations of the later works; otherwise it is flagged as ambiguous. If the canonical record has no DOI, the checker returns a DOI-bearing version with the same title and authors and notes the original year.
+- 2026-12-31 Site [10 Actors upgraded: only-new alert digests, bulk BibTeX/RIS checking, OSM website audit, TLD presets, keyless Manual Remake, Google News RSS preset](https://pandafederation.com/apify.html) — Added persistent onlyNew + stateKey DIGEST.md alerts across 6 monitors, BibTeX/RIS/URL input on Reference Checker, optional website audit & Photon/4-mirror OSM hardening on Local Business Leads, single-name TLD presets on Bulk Domain WHOIS, and a keyless try/preview path on Manual Remake.
 - 2026-12-30 Site [Panda Federation Public Remote MCP v0.2.4](https://pandafederation.com/mcp/remote/) — Title searches in check_citation and search_academic_papers now compare exact titles across Crossref and OpenAlex. Exact title matches always rank first; among them, the more cited record wins, then the older record. For example, searching “Attention Is All You Need” returns the 2017 original. Crossref title results now include citation counts. The same ranking is now used by the browser citation checker, Reference Checker, Citation Formatter, and Academic Research MCP.
 - 2026-12-29 MCP Registry [Panda Federation Public Remote MCP 0.2.3 on the Official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.pandadad0214/panda-public-mcp) — Free, keyless remote MCP: citations, grants, rules, papers, recalls, USGS earthquakes & email DNS
 - 2026-12-29 Site [Panda Federation Public Remote MCP v0.2.3](https://pandafederation.com/mcp/remote/) — Headline results now show the most serious problem found, including retracted papers, expressions of concern, urgent vehicle recalls, and incomplete checks. Citation results include safeToCite.
@@ -5977,7 +5978,7 @@ Source: https://pandafederation.com/whats-new/
 - 2026-10-29 Apify [New Apify Actor: Citation Generator API: DOI to APA, MLA, Chicago & BibTeX](https://apify.com/pandadad0214/citation-formatter) — Turn DOIs, ISBNs, PMIDs, arXiv IDs, titles or messy references into APA 7, MLA 9, Chicago, Harvard, IEEE, Vancouver, BibTeX and RIS. Still live for…
 - 2026-10-28 Apify [New Apify Actor: Fake Citation Checker: AI-Hallucinated Refs + APA, MLA, BibTeX](https://apify.com/pandadad0214/reference-checker) — Check a bibliography, DOIs, or titles from ChatGPT or any draft for AI-hallucinated, miscited, and retracted citations, then format real ones…
 
-129 entries. Rebuilt 2026-12-31 (Arizona time).
+130 entries. Rebuilt 2026-12-31 (Arizona time).
 
 
 ---

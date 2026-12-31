@@ -15,6 +15,13 @@
     <summary>Title searches prefer the canonical original over later works that reuse its title, including when the original is indexed under a close title variant. For example, “Generative Adversarial Nets” returns Goodfellow et al. (2014). When different authors share a title, the result lists the other works and adds a note. The result remains safe to cite if it is the earliest journal article or conference paper, has at least 100 citations, and has at least ten times the combined citations of the later works; otherwise it is flagged as ambiguous. If the canonical record has no DOI, the checker returns a DOI-bearing version with the same title and authors and notes the original year.</summary>
   </entry>
   <entry>
+    <title>10 Actors upgraded: only-new alert digests, bulk BibTeX/RIS checking, OSM website audit, TLD presets, keyless Manual Remake, Google News RSS preset</title>
+    <link href="https://pandafederation.com/apify.html"/>
+    <id>tag:pandafederation.com,2026:3fcf744512276d0f655e44ba16ea7dad1d9f48f3</id>
+    <updated>2026-12-31T19:00:00Z</updated>
+    <summary>Added persistent onlyNew + stateKey DIGEST.md alerts across 6 monitors, BibTeX/RIS/URL input on Reference Checker, optional website audit &amp; Photon/4-mirror OSM hardening on Local Business Leads, single-name TLD presets on Bulk Domain WHOIS, and a keyless try/preview path on Manual Remake.</summary>
+  </entry>
+  <entry>
     <title>Panda Federation Public Remote MCP v0.2.4</title>
     <link href="https://pandafederation.com/mcp/remote/"/>
     <id>tag:pandafederation.com,2026:ed8e7941387f2be787b995dd59ab88cb791edbf1</id>
@@ -349,12 +356,5 @@
     <id>tag:pandafederation.com,2026:7a3b29b651050ff27bcfb526957954fcb8425f2c</id>
     <updated>2026-11-10T19:00:00Z</updated>
     <summary>Agents in WebMCP-capable browsers can query the catalog directly.</summary>
-  </entry>
-  <entry>
-    <title>Free data broker removal guide + state law map</title>
-    <link href="https://pandafederation.com/data-broker-removal/"/>
-    <id>tag:pandafederation.com,2026:e305fd4b9cb683a059e8ea0356bad5d8ced784c9</id>
-    <updated>2026-11-10T19:00:00Z</updated>
-    <summary>Official people-search opt-out links checked November 10, 2026, with JSON for agents.</summary>
   </entry>
 </feed>
