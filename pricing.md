@@ -22,7 +22,7 @@ Apify list rates rebuilt from the Apify Store API when this site builds (2026-12
 ### Public funding
 
 - [ClinicalTrials.gov Scraper: Trial Sponsors, Sites & Contacts](https://apify.com/pandadad0214/clinical-trial-leads): List rate: 0.002 USD per trial returned (down to 0.0014 on paid Apify plans). The Apify Store page is authoritative.
-- [Federal Grant Finder for Grant Writers & Nonprofits: Grants.gov](https://apify.com/pandadad0214/grants-finder): List rate: 0.003 USD per grant found (down to 0.0021 on paid Apify plans). The Apify Store page is authoritative.
+- [Federal Funding Engine: Grants, SAM.gov Bids & SBIR](https://apify.com/pandadad0214/grants-finder): List rate: 0.003 USD per grant found (down to 0.0021 on paid Apify plans). The Apify Store page is authoritative.
 - [Federal Register Monitor: New Rules & Comment Deadlines](https://apify.com/pandadad0214/federal-register-monitor): List rate: 0.001 USD per document returned (down to 0.0007 on paid Apify plans). The Apify Store page is authoritative.
 - [HTS Code & US Tariff Lookup: Duty Rates by Code or Product](https://apify.com/pandadad0214/hts-tariff-lookup): List rate: 0.0015 USD per hts result returned (down to 0.00105 on paid Apify plans). The Apify Store page is authoritative.
 - [Product Recall Monitor: FDA Food, Drug, Device & CPSC Recalls](https://apify.com/pandadad0214/product-recall-monitor): List rate: 0.0015 USD per recall returned (down to 0.00105 on paid Apify plans). The Apify Store page is authoritative.

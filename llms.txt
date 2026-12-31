@@ -33,7 +33,7 @@ Install and client-config snippets for every server: https://pandafederation.com
 
 ### Public funding
 - ClinicalTrials.gov Scraper: Trial Sponsors, Sites & Contacts: https://apify.com/pandadad0214/clinical-trial-leads — 0.002 USD per trial returned (down to 0.0014 on paid Apify plans)
-- Federal Grant Finder for Grant Writers & Nonprofits: Grants.gov: https://apify.com/pandadad0214/grants-finder — 0.003 USD per grant found (down to 0.0021 on paid Apify plans)
+- Federal Funding Engine: Grants, SAM.gov Bids & SBIR: https://apify.com/pandadad0214/grants-finder — 0.003 USD per grant found (down to 0.0021 on paid Apify plans)
 - Federal Register Monitor: New Rules & Comment Deadlines: https://apify.com/pandadad0214/federal-register-monitor — 0.001 USD per document returned (down to 0.0007 on paid Apify plans)
 - HTS Code & US Tariff Lookup: Duty Rates by Code or Product: https://apify.com/pandadad0214/hts-tariff-lookup — 0.0015 USD per hts result returned (down to 0.00105 on paid Apify plans)
 - Product Recall Monitor: FDA Food, Drug, Device & CPSC Recalls: https://apify.com/pandadad0214/product-recall-monitor — 0.0015 USD per recall returned (down to 0.00105 on paid Apify plans)
