@@ -728,6 +728,26 @@ async function requestInner(host, url, signal, format) {
     if (t === 'preprint') return 2;
     return 0;
   }
+  function browserCitesOf(c) {
+    return Math.max(Number(c.crossrefCitations) || 0, Number(c.popularity) || 0, Number(c.citations) || 0);
+  }
+  function isPreprintLike(c) {
+    const t = String((c && c.type) || '').toLowerCase();
+    const d = String((c && c.doi) || '').toLowerCase().replace(/^https?:\/\/(?:dx\.)?doi\.org\//, '');
+    return t === 'preprint' || t === 'posted-content' || d.startsWith('10.48550/arxiv.');
+  }
+  // A heavily cited preprint or arXiv record (many famous ML originals) counts as a canonical original.
+  function preprintIsCanonicalOriginal(c, peerMax) {
+    if (!isPreprintLike(c)) return false;
+    const n = browserCitesOf(c);
+    return n >= 1000 && n >= 0.25 * Math.max(0, peerMax);
+  }
+  function canonicalTier(c, peerMax) {
+    const t = publicationTier(c.type);
+    if (t !== 0 && preprintIsCanonicalOriginal(c, peerMax)) return 0;
+    return t;
+  }
+
   function stemPlural(word) {
     return word.length >= 4 && word.endsWith('s') && !word.endsWith('ss') ? word.slice(0, -1) : word;
   }
@@ -784,11 +804,13 @@ async function requestInner(host, url, signal, format) {
     const titleOnly = ranked.some(x => x.titleOnly);
     if (titleOnly) {
       const exacts = ranked.filter(x => x.level === 2);
-      const bestExact = exacts.slice().sort((a, b) => publicationTier(a.rec.type) - publicationTier(b.rec.type) || b.cites - a.cites)[0] || null;
+      const exactPeer = Math.max(0, ...exacts.map(x => x.cites));
+      const bestExact = exacts.slice().sort((a, b) => canonicalTier(a.rec, exactPeer) - canonicalTier(b.rec, exactPeer) || b.cites - a.cites)[0] || null;
       for (const x of ranked) {
         if (!x.variant || !x.titleOnly || !bestExact) continue;
-        const vt = publicationTier(x.rec.type);
-        const et = publicationTier(bestExact.rec.type);
+        const vPeer = Math.max(x.cites, bestExact.cites);
+        const vt = canonicalTier(x.rec, vPeer);
+        const et = canonicalTier(bestExact.rec, vPeer);
         const vy = Number(x.rec.year) || 9999;
         const ey = Number(bestExact.rec.year) || 9999;
         if (vt > et) continue;
@@ -804,10 +826,11 @@ async function requestInner(host, url, signal, format) {
         if (a.authorBad !== b.authorBad) return Number(a.authorBad) - Number(b.authorBad);
         if (a.yearBad !== b.yearBad) return Number(a.yearBad) - Number(b.yearBad);
         if (a.titleOnly && b.titleOnly) {
-          const at = publicationTier(a.rec.type), bt = publicationTier(b.rec.type);
-          if (at !== bt) return at - bt;
           const peer = Math.max(a.cites, b.cites);
-          const threshold = Math.max(20, 0.5 * peer);
+          const at = canonicalTier(a.rec, peer), bt = canonicalTier(b.rec, peer);
+          if (at !== bt) return at - bt;
+          // A quarter of the peer maximum: a later reprint can out-cite the original.
+          const threshold = Math.max(20, 0.25 * peer);
           const ae = a.cites >= threshold ? 1 : 0;
           const be = b.cites >= threshold ? 1 : 0;
           if (ae !== be) return be - ae;
@@ -872,7 +895,9 @@ async function requestInner(host, url, signal, format) {
   function browserDominance(top, rec, collisions) {
     if (!top || !top.titleOnly || !collisions.length) return false;
     const original = top.original || top;
-    if (publicationTier(rec.type) !== 0 || publicationTier(original.rec.type) !== 0) return false;
+    const domPeer = Math.max(browserCites(top), browserCites(original), ...collisions.map(browserCites), 0);
+    const primary = (r) => publicationTier(r.type) === 0 || preprintIsCanonicalOriginal(r, domPeer);
+    if (!primary(rec) || !primary(original.rec)) return false;
     if (!browserFamilies(rec).length) return false;
     const year = Number(original.rec.year) || 0;
     if (!year) return false;
