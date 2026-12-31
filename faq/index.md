@@ -94,9 +94,9 @@ Source: [Refunds](/refunds.html)
 
 What information does Panda Federation collect?
 
-Panda Federation is a small workshop. We collect only what we need to run this website and to answer support mail, and we do not sell your information.
+Panda Federation is a small workshop. This page explains what personal data we handle on our website, in our tools and skills, and for paid products. We do not sell your personal data.
 
-We also use Microsoft Clarity for usage analytics, including heatmaps and session replay, to understand how visitors use the site. Clarity sets first-party cookies, and Microsoft processes this data under the [Microsoft Privacy Statement](https://www.microsoft.com/en-us/privacy/privacystatement). The contact form and the site search box are masked in Clarity, so what you type there is not recorded.
+We also use Microsoft Clarity for usage analytics, including heatmaps and session replay, to understand how visitors use the site. Clarity records pages visited, clicks, scrolling and mouse movement, along with device and browser details. It sets first-party cookies and may set Microsoft third-party cookies; Microsoft documents that one of those, MUID, is also used for advertising, site analytics and other operations. Microsoft processes this data under the [Microsoft Privacy Statement](https://www.microsoft.com/en-us/privacy/privacystatement). The contact form and the site search box are masked in Clarity, so what you type there is not recorded.
 
 Source: [Privacy](/privacy.html)
 
@@ -1676,7 +1676,7 @@ Site page · `/pricing.html`
 
 ### [Privacy](/privacy.html)
 
-Panda Federation collects only what we need to run this website and to answer support mail. We do not sell your information.
+This page explains what personal data we handle on our website, in our tools and skills, and for paid products. We do not sell your personal data.
 
 Site page · `/privacy.html`
 

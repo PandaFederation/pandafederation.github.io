@@ -74,7 +74,21 @@ def main() -> int:
         if not f.startswith((".git", "node_modules"))
         and not re.fullmatch(r"naver[0-9a-f]+\.html", os.path.basename(f))
         and f != "404.html"
+        and f != "privacy/index.html"
     )
+
+    # The /privacy/ alias must keep redirecting to the canonical privacy page.
+    redirect = "privacy/index.html"
+    if not os.path.exists(redirect):
+        errors.append(f"{redirect}: missing privacy redirect")
+    else:
+        r = open(redirect, encoding="utf-8").read()
+        if '<meta http-equiv="refresh" content="0; url=/privacy.html">' not in r:
+            errors.append(f"{redirect}: missing refresh to /privacy.html")
+        if '<link rel="canonical" href="https://pandafederation.com/privacy.html">' not in r:
+            errors.append(f"{redirect}: missing canonical link to /privacy.html")
+        if "https://pandafederation.com/privacy/" in open("sitemap.xml", encoding="utf-8").read():
+            errors.append(f"{redirect}: redirect URL must not be in sitemap.xml")
     for p in pages:
         s = open(p, encoding="utf-8").read()
         tm = re.search(r"<title[^>]*>(.*?)</title>", s, re.S | re.I)

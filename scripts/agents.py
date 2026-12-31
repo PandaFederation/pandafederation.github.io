@@ -477,10 +477,15 @@ def run(get, read, write, warn, values, actors):
         }
         if p in POLICY_PAGES:
             typ, name = POLICY_PAGES[p]
-            return {"@context": ctx, "@graph": [org, {
+            node = {
                 "@type": typ, "url": url, "name": name, "description": desc,
                 "isPartOf": {"@id": f"{SITE}/#site"}, "about": {"@id": f"{SITE}/#org"},
-            }]}
+            }
+            if p == "privacy.html":
+                updated = re.search(r'<time datetime="(\d{4}-\d{2}-\d{2})"', read(p))
+                if updated:
+                    node["dateModified"] = updated.group(1)
+            return {"@context": ctx, "@graph": [org, node]}
         # Automatic catalog fallback: any page with visible article.card
         # elements (books, services, and any future catalog) gets an ItemList
         # built from those cards. Do not invent urls or prices.

@@ -14,13 +14,13 @@
 </script>
 <script src="https://analytics.ahrefs.com/analytics.js" data-key="2PdusYbgwQJCtCe3k2KI1Q" async></script>
 <title>Privacy · Panda Federation</title>
-<meta name="description" content="Panda Federation collects only what we need to run this website and to answer support mail. We do not sell your information.">
+<meta name="description" content="This page explains what personal data we handle on our website, in our tools and skills, and for paid products. We do not sell your personal data.">
 <link rel="canonical" href="https://pandafederation.com/privacy.html">
 <meta name="theme-color" content="#0f1420">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Panda Federation">
 <meta property="og:title" content="Privacy · Panda Federation">
-<meta property="og:description" content="Panda Federation collects only what we need to run this website and to answer support mail. We do not sell your information.">
+<meta property="og:description" content="This page explains what personal data we handle on our website, in our tools and skills, and for paid products. We do not sell your personal data.">
 <meta property="og:url" content="https://pandafederation.com/privacy.html">
 <meta property="og:image" content="https://pandafederation.com/assets/og.png">
 <meta property="og:image:type" content="image/png">
@@ -31,7 +31,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@PandaFedHQ">
 <meta name="twitter:title" content="Privacy · Panda Federation">
-<meta name="twitter:description" content="Panda Federation collects only what we need to run this website and to answer support mail. We do not sell your information.">
+<meta name="twitter:description" content="This page explains what personal data we handle on our website, in our tools and skills, and for paid products. We do not sell your personal data.">
 <meta name="twitter:image" content="https://pandafederation.com/assets/og.png">
 <link rel="icon" type="image/png" href="assets/favicon.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
@@ -88,13 +88,14 @@
       "@type": "WebPage",
       "url": "https://pandafederation.com/privacy.html",
       "name": "Privacy",
-      "description": "Panda Federation collects only what we need to run this website and to answer support mail. We do not sell your information.",
+      "description": "This page explains what personal data we handle on our website, in our tools and skills, and for paid products. We do not sell your personal data.",
       "isPartOf": {
         "@id": "https://pandafederation.com/#site"
       },
       "about": {
         "@id": "https://pandafederation.com/#org"
-      }
+      },
+      "dateModified": "2026-12-31"
     },
     {
       "@type": "BreadcrumbList",
@@ -128,24 +129,139 @@
 </header>
 <main id="main" class="wrap">
   <article class="prose">
-  <h1>Privacy</h1>
-<p>Panda Federation is a small workshop. We collect only what we need to run this website and to answer support mail, and we do not sell your information.</p>
-<h2>What we collect</h2>
+<h1>Privacy</h1>
+<p>Panda Federation is a small workshop. This page explains what personal data we handle on our website, in our tools and skills, and for paid products. We do not sell your personal data.</p>
+<p class="note">Effective and last updated: <time datetime="2026-12-31">December 31, 2026</time>.</p>
+
+<h2>Website</h2>
+<p>You can browse pandafederation.com and use its free tools without creating an account. We do not have accounts, a shopping cart, or checkout on this site.</p>
+<h3>Email and the contact form</h3>
 <ul>
-<li>If you email <a href="mailto:support@pandafederation.com">support@pandafederation.com</a>, we receive your email address, the message, and any order or run details you include, so we can reply.</li>
-<li>If you use the <a href="contact.html#form">contact form</a>, we receive your name, your email address, the topic you pick, the optional order or run id, and your message. The form is run by a small Cloudflare Worker: it stores the message in a Cloudflare D1 database and emails it to support@pandafederation.com through Resend, our email delivery service. We use it only to reply to you and keep it for up to 12 months. To limit abuse, the Worker also keeps a one-way hash of your IP address with the message, and short-lived rate-limit counters keyed by one-way hashes of your IP address and email address. We do not send an automatic copy of the form to you, and we do not add you to any mailing list.</li>
-<li>This website is hosted on GitHub Pages, and Cloudflare runs our DNS, the www redirect and the contact form. They may keep basic technical logs (such as IP address and browser type) to operate and secure the site. The pages also load Cloudflare Web Analytics, which helps us see aggregate traffic. It is not used to sell ads.</li>
-<li>The pages load the Inter font from Google Fonts, and on wide screens the home page loads the three.js library from jsDelivr for the 3D emblem. Those services receive your IP address and browser details when your browser fetches the files.</li>
-<li>We also use Microsoft Clarity for usage analytics, including heatmaps and session replay, to understand how visitors use the site. Clarity sets first-party cookies, and Microsoft processes this data under the <a href="https://www.microsoft.com/en-us/privacy/privacystatement" rel="noopener">Microsoft Privacy Statement</a>. The contact form and the site search box are masked in Clarity, so what you type there is not recorded.</li>
-<li>The free remote MCP server at mcp.pandafederation.com (also offered as the Panda Federation Public Data plugin for ChatGPT) needs no account, sign-in, or API key. It only receives the lookup text you or your AI assistant send it, such as a DOI, paper title, search terms, VIN, or domain name, and passes that query to the official public source it names (Crossref, OpenAlex, Grants.gov, the Federal Register, CPSC, NHTSA, USGS, or public DNS resolvers). The text-scanning tool checks the text you send inside the server and does not send it anywhere else. We do not save your queries or tool results in a database, do not build profiles, and do not sell or share them. Public-source responses may be held briefly in Cloudflare's cache to speed up repeat lookups, and Cloudflare may keep basic technical logs (such as IP address) to operate and secure the service. Please don't send personal or confidential information to these tools; they are built for public data.</li>
-<li>We do not have accounts, a shopping cart, or checkout on pandafederation.com. There is no customer payment information on this site. When you buy on Apify, Agensi, Fiverr, Upwork, or the hardware shop, that platform&#x27;s privacy policy covers the information you give them.</li>
+<li>If you email <a href="mailto:support@pandafederation.com">support@pandafederation.com</a>, we receive your email address, the message, and any order or run details you include, so we can reply. Cloudflare forwards support mail to our support inboxes, including Google Gmail and the inbox of the assistant that helps us with support.</li>
+<li>If you use the <a href="contact.html#form">contact form</a>, we receive your name, your email address, the topic you pick, the optional order or run id, and your message. The form is run by a small Cloudflare Worker: it stores the message in a Cloudflare D1 database and emails it to support@pandafederation.com through Resend, our email delivery service. We use it only to reply to you. To limit abuse, the Worker also keeps a one-way hash of your IP address with the message, and short-lived rate-limit counters keyed by one-way hashes of your IP address and email address. We do not send an automatic copy of the form to you, and we do not add you to any mailing list.</li>
+</ul>
+<h3>Hosting, analytics and cookies</h3>
+<ul>
+<li>This website is hosted on GitHub Pages, and Cloudflare runs our DNS, delivers the site and its redirects, and runs the contact form. They may keep basic technical logs (such as IP address and browser type) to operate and secure the site.</li>
+<li>The pages load Cloudflare Web Analytics and Ahrefs Web Analytics, which help us see how many people visit and which pages they use.</li>
+<li>We also use Microsoft Clarity for usage analytics, including heatmaps and session replay, to understand how visitors use the site. Clarity records pages visited, clicks, scrolling and mouse movement, along with device and browser details. It sets first-party cookies and may set Microsoft third-party cookies; Microsoft documents that one of those, MUID, is also used for advertising, site analytics and other operations. Microsoft processes this data under the <a href="https://www.microsoft.com/en-us/privacy/privacystatement" rel="noopener">Microsoft Privacy Statement</a>. The contact form and the site search box are masked in Clarity, so what you type there is not recorded.</li>
+<li>The website uses your browser's local storage for two features: the site search caches its search index, and the US and EU public tenders page saves the notices you choose to save. This saved information stays in your browser, and you can remove it by clearing your browser's site data.</li>
+<li>The pages load the Inter font from Google Fonts, and on wide screens the home page loads the three.js library from jsDelivr for the 3D emblem. Some pages also load directory badge images from other websites. Those services receive your IP address and browser details when your browser fetches the files.</li>
+</ul>
+<h3>Browser tools and site search</h3>
+<ul>
+<li>Some browser tools work inside your browser with data served by this site. The browser VIN decoder, the CSV and JSON dataset tool, and the browser text scanner process what you enter in your browser without sending it to a lookup service. Site search also runs in your browser against a search index downloaded from this site.</li>
+<li>Other browser tools send your lookup directly from your browser to an outside service. That service receives your lookup and your IP address:
+<ul>
+<li>Citation checker: Crossref, OpenAlex and NCBI PubMed (DOIs, paper titles and related citation details).</li>
+<li>Email security checker: Cloudflare DNS and Google Public DNS (the domain name; if you enter an email address, only the part after @ is used).</li>
+<li>Federal Register: the Federal Register (your search terms).</li>
+<li>Domain WHOIS lookup: IANA and public domain-registry RDAP servers (the domain name).</li>
+</ul></li>
+<li>The US HTS tariff lookup on this website searches tariff data from the US International Trade Commission (USITC) that we download to this site in advance, so your search on that page is not sent to USITC.</li>
+<li>Please don't enter personal or confidential information into these tools.</li>
+</ul>
+
+<h2>Remote MCP server and ChatGPT plugin</h2>
+<p>The free remote MCP server at mcp.pandafederation.com, also offered as the Panda Federation Public Data plugin for ChatGPT, is a read-only set of nine public-data tools. It needs no account, sign-in, or API key. The tools do not create, change or delete anything in the public sources they read.</p>
+<ul>
+<li><strong>What we receive:</strong> the name of the tool and the input you or your AI assistant send to that tool, such as a DOI, paper title, search terms, VIN, domain name, location coordinates, or text to scan, plus your IP address and the technical details of the connection. When you use an AI assistant, that IP address may belong to the assistant's service.</li>
+<li><strong>What we don't receive:</strong> we don't ask for your name, email address, payment details or sign-in. The server receives only the tool calls sent to it, not the rest of your conversation with your AI assistant.</li>
+<li><strong>Where it is stored:</strong> the server runs on Cloudflare Workers. It has no database or permanent storage and keeps no user accounts, profiles or search history. Successful results are cached only temporarily, as described below.</li>
+<li><strong>Rate limits:</strong> to limit each client to 60 requests per minute, the server uses your IP address (an IPv6 address is grouped into its /64 network) as a counter key. The Cloudflare cache counter is set to expire after 120 seconds from its last update; other counters are temporary Cloudflare rate-limit and server-memory counters.</li>
+<li><strong>Logging:</strong> the server's code does not write logs of your inputs or results, and we have not enabled Workers observability, log forwarding or analytics for this server. Cloudflare may still keep basic technical logs (such as IP address) to operate and secure the service.</li>
+</ul>
+<p>If you use the server through ChatGPT or another AI assistant, that assistant's own privacy policy covers your conversation and any record it keeps of the tool call and its result.</p>
+
+<h2>How tool inputs are used</h2>
+<p>We use tool inputs only to perform the lookup, return the result and limit abuse. Unless a valid cached result already exists, the remote MCP server sends the relevant input to the public source below. These requests come from our server: they identify Panda Federation (Crossref and OpenAlex also receive our own support email address so the sources can contact us), use our own OpenAlex API key for OpenAlex, and do not include your IP address.</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Remote MCP tool</th><th>Who receives the input</th><th>Tool result cache</th></tr></thead>
+<tbody>
+<tr><td>Check a citation</td><td>Crossref and OpenAlex: DOI or paper title</td><td>1,800 seconds (30 minutes)</td></tr>
+<tr><td>Search academic papers</td><td>Crossref and, depending on the request or if Crossref is unavailable, OpenAlex: search terms</td><td>1,800 seconds (30 minutes)</td></tr>
+<tr><td>Search federal grants</td><td>Grants.gov: search terms and filters</td><td>1,800 seconds (30 minutes)</td></tr>
+<tr><td>Search the Federal Register</td><td>Federal Register: search terms and filters</td><td>1,800 seconds (30 minutes)</td></tr>
+<tr><td>Search US product recalls</td><td>US Consumer Product Safety Commission (CPSC): search keyword</td><td>1,800 seconds (30 minutes)</td></tr>
+<tr><td>Decode a VIN and find recalls</td><td>NHTSA: the full VIN goes to NHTSA's decoder; the resulting make, model and year go to NHTSA's recall service</td><td>21,600 seconds (6 hours)</td></tr>
+<tr><td>Check a domain's email security</td><td>Cloudflare DNS: the domain name and related DNS record names</td><td>900 seconds (15 minutes)</td></tr>
+<tr><td>Search earthquakes</td><td>US Geological Survey (USGS): time, magnitude and location filters</td><td>300 seconds (5 minutes)</td></tr>
+<tr><td>Scan text for hidden AI instructions</td><td>No outside service. The server checks the text itself and returns the result</td><td>Not cached (0 seconds)</td></tr>
+</tbody>
+</table></div>
+<p>The tool result cache is in Cloudflare's cache. Its key contains the tool name and the input, and the cached result can repeat that input. Anyone who sends exactly the same input may receive the same cached result; the cache does not let others see who made the earlier request. Failed or incomplete results are not stored in the result cache.</p>
+<p>Separately, successful responses to direct (GET) requests made to public sources may also be cached in Cloudflare's cache, keyed by the request URL: 86,400 seconds (24 hours) for a single Crossref or OpenAlex record and for NHTSA VIN decoding; 21,600 seconds (6 hours) for NHTSA recalls; 1,800 seconds (30 minutes) for Crossref and OpenAlex searches and for the Federal Register and CPSC; 900 seconds (15 minutes) for Cloudflare DNS; and 300 seconds (5 minutes) for USGS. Grants.gov searches are sent as POST requests and are cached only as tool results.</p>
+<p>The other tools described on this page also send inputs to outside sources:</p>
+<ul>
+<li><strong>Apify Actors:</strong> each Actor sends what it needs to the source named on its listing. Examples include Crossref and OpenAlex for papers, NHTSA for VINs and recalls, and USITC for tariff data. The tariff Actor downloads the USITC tariff schedule itself; if you ask for customs rulings, it sends your search term to US Customs and Border Protection. Auditing, link-checking and monitoring Actors request the web pages you specify, and those websites receive the request. Lead-generation Actors may return public information about businesses or people, such as professional names or business contact details.</li>
+<li><strong>Agensi skills:</strong> your AI assistant follows the skill's instructions and may send your input to Apify, to a public data source, to the websites you provide, or to an optional Agensi tool.</li>
+</ul>
+<p>Each outside source handles incoming requests under its own policies. Please don't send personal or confidential information to these tools; they are built for public data.</p>
+
+<h2>Apify Actors</h2>
+<p>Our Actors run on the Apify platform. Apify manages your Apify account and billing. When you start a run, the Actor receives the input you provide, which can include search terms, identifiers, web addresses, files or links to files, and webhook addresses.</p>
+<ul>
+<li>Apify stores the run's input, results and other output files in the storage of the Apify account that ran it. Actors also write run logs to Apify, which may include progress and error details and, depending on the Actor, some of the input.</li>
+<li>Some Actors, such as website change monitors, keep named Apify storage so they can compare one run with another. That storage remains until it is deleted in Apify.</li>
+<li>If you provide a webhook, for example for Slack or Discord, the Actor sends its results to that address.</li>
+<li>Apify gives us overall usage statistics for our Actors, such as the number of runs. Apify controls how long run data is kept under its own policies. See the <a href="https://docs.apify.com/legal/privacy-policy" rel="noopener">Apify privacy policy</a>.</li>
+</ul>
+
+<h2>Agensi skills</h2>
+<p>Our Agensi skills are instructions that Agensi delivers to your AI assistant. The assistant and the services it calls process the content of your task under their own policies.</p>
+<ul>
+<li>We don't run a separate server that collects what you do with a skill. If the skill calls one of our Actors or our remote MCP server, the sections above apply to that call.</li>
+<li>According to Agensi, creators can see a user's display name (or, for some purchases, a masked email address) when the user first uses or buys a skill or starts a purchase, along with reviews and feedback from the user's agent. Agensi says creators do not see what users search for or their individual tool use. See <a href="https://www.agensi.io/docs/privacy" rel="noopener">Agensi's explanation of privacy when using skills</a>.</li>
+<li>Some skills offer Agensi's optional web reader for pages that build their content with JavaScript. If your agent uses it, the page address goes through Agensi to the provider of that reader, and any charge comes from your Agensi balance. The B2B Lead Generation &amp; Enrichment skill also has an optional Agensi company-lookup tool attached.</li>
+</ul>
+
+<h2>Paid products</h2>
+<ul>
+<li>We do not collect or store card or bank details on pandafederation.com. Paid Apify Actor runs are billed by Apify. Paid Agensi skills are billed by Agensi, which uses Stripe for card payments.</li>
+<li>For purchases on Apify, Agensi, Fiverr, Upwork, or the <a href="https://shop.pandafederation.com/">hardware shop</a>, that platform's privacy policy covers the account and payment information you give them.</li>
+<li>If you order a service from us on Fiverr or Upwork, we receive the messages and files you send through that platform and use them to do the work, deliver it and provide support.</li>
+<li>If you contact us about an order, we receive whatever order details you choose to send.</li>
+</ul>
+
+<h2>Selling data and advertising</h2>
+<p>We do not sell or rent your personal data, and we do not show advertisements on pandafederation.com. The remote MCP server contains no analytics or advertising code. We do not use advertising pixels of our own on the website; the website does use the analytics services above, and Microsoft's handling of Clarity data is described in its privacy statement.</p>
+
+<h2>Third parties</h2>
+<p>These services help us operate, or receive data when you use a particular feature. Some are service providers working for us; others, such as app marketplaces and public data sources, decide for themselves how to handle the data they receive.</p>
+<ul>
+<li><strong>GitHub:</strong> hosts this website.</li>
+<li><strong>Cloudflare:</strong> DNS, website delivery and security, the contact form and its database, support email forwarding, the remote MCP server and its cache, and web analytics.</li>
+<li><strong>Resend and Google Gmail,</strong> together with our support assistant's email service: delivery and storage of support email.</li>
+<li><strong>Microsoft Clarity, Cloudflare Web Analytics and Ahrefs:</strong> website analytics.</li>
+<li><strong>Google Fonts, jsDelivr and directory badge hosts:</strong> fonts, a script library and badge images loaded by your browser.</li>
+<li><strong>Apify and Agensi:</strong> distribution and running of Actors and skills, and billing.</li>
+<li><strong>Stripe:</strong> card payments for Agensi purchases, through Agensi.</li>
+<li><strong>Fiverr and Upwork:</strong> freelance orders and payments.</li>
+<li><strong>Public data sources and websites:</strong> Crossref, OpenAlex, NCBI PubMed, Grants.gov, the Federal Register, CPSC, NHTSA, USGS, USITC, DNS resolvers, domain registries and other sources named above.</li>
 </ul>
 <p>We may also share information if the law requires it, or to prevent fraud or abuse.</p>
-<p>You can ask what information we have about you, or ask us to correct or delete it, by writing <a href="mailto:support@pandafederation.com">support@pandafederation.com</a>. We may need to keep some records (for example, a support thread about a paid order) for bookkeeping or legal reasons.</p>
-<p>This site is not directed at children under 13, and we do not knowingly collect their information.</p>
-<p>If this policy changes in a meaningful way, we will update this page and the date at the bottom.</p>
+
+<h2>Retention</h2>
+<ul>
+<li><strong>Contact form:</strong> a daily job deletes messages, including the IP address hash stored with them, from the contact database after 365 days. The same job deletes rate-limit counters after their window is more than one day old and any lock has ended. Copies sent by email remain in our support inboxes.</li>
+<li><strong>Support email:</strong> we keep support conversations to answer you and to handle follow-up questions, and we delete them on request unless we need to keep a record for bookkeeping or legal reasons. We don't apply an automatic deletion period to email.</li>
+<li><strong>Remote MCP server:</strong> cached results expire after the times listed above (at most 24 hours each); a new result cache can be created from an earlier cached source response. Rate-limit counters are temporary.</li>
+<li><strong>Website analytics:</strong> Microsoft says Clarity keeps session playback data for 30 days, and keeps labeled or favorited sessions, click data and heatmaps for 9 months. Cloudflare and Ahrefs keep analytics data under their own policies.</li>
+<li><strong>Platforms and hosting:</strong> Apify, Agensi, GitHub, Cloudflare and other platforms keep their own logs, storage and transaction records under their own policies.</li>
+</ul>
+
+<h2>Your choices, deletion requests and questions</h2>
+<p>You can ask what information we have about you, or ask us to correct or delete it, through our <a href="contact.html">contact page</a> or by writing <a href="mailto:support@pandafederation.com">support@pandafederation.com</a>. Use the same page for any privacy question. We may ask for information to confirm that the request is yours. We may need to keep some records (for example, a support thread about a paid order) for bookkeeping or legal reasons.</p>
+<p>Because the remote MCP server has no accounts and does not tie lookups to a named user, we generally cannot find a particular person's remote MCP requests. Those cached entries expire on their own. You can delete your Apify run data in your Apify account. For data held by Apify, Agensi, Fiverr, Upwork or your AI assistant, you can also contact that service directly.</p>
+<p>You can block or delete cookies, including analytics cookies, in your browser settings, or use a content blocker. The website's main content works without these cookies.</p>
+
+<h2>Children</h2>
+<p>Our website and tools are not directed at children under 13, and we do not knowingly collect their personal information. If you believe a child under 13 has sent us personal information, contact us through our <a href="contact.html">contact page</a> and we will delete it.</p>
+
+<h2>Changes to this policy</h2>
+<p>If this policy changes in a meaningful way, we will update this page and the date.</p>
 <p>Related pages: <a href="contact.html">Contact</a> · <a href="terms.html">Terms</a></p>
-<p class="note">Last updated December 15, 2026.</p>
+<p class="note">Last updated December 31, 2026.</p>
   </article>
 </main>
 <footer class="site">
