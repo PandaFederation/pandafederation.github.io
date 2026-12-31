@@ -718,6 +718,40 @@ async function requestInner(host, url, signal, format) {
     return names.join(', ') + (authors.length > 3 ? ', et al.' : '');
   }
 
+
+  function publicationTier(type) {
+    const t = String(type || '').toLowerCase();
+    if (!t) return 1;
+    if (['book-chapter','book-section','book-part','book','posted-content','dataset','peer-review','component','other','paratext','reference-entry','report','dissertation','grant','database'].includes(t)) return 3;
+    if (t === 'preprint') return 2;
+    return 0;
+  }
+  function stemPlural(word) {
+    return word.length >= 4 && word.endsWith('s') && !word.endsWith('ss') ? word.slice(0, -1) : word;
+  }
+  function closeWordForms(a, b) {
+    if (!a || !b || a === b) return false;
+    const pairs = [[a, b], [stemPlural(a), stemPlural(b)]];
+    for (const [x, y] of pairs) {
+      const shorter = x.length <= y.length ? x : y;
+      const longer = x.length <= y.length ? y : x;
+      if (shorter.length >= 3 && longer.startsWith(shorter) && longer.length - shorter.length >= 2) return true;
+    }
+    return false;
+  }
+  function prefixVariantTitle(query, candidate) {
+    const tq = norm(query || '').split(' ').filter(Boolean);
+    const tc = norm(candidate || '').split(' ').filter(Boolean);
+    if (tq.length < 2 || tq.length !== tc.length) return false;
+    let diffs = 0;
+    for (let i = 0; i < tq.length; i++) {
+      if (tq[i] === tc[i]) continue;
+      diffs++;
+      if (diffs > 1 || !closeWordForms(tq[i], tc[i])) return false;
+    }
+    return diffs === 1;
+  }
+
   function rankCandidates(p, candidates) {
     const seen = new Set();
     const ranked = [];
@@ -736,19 +770,49 @@ async function requestInner(host, url, signal, format) {
       const target = norm(st.citation && st.title ? st.title : (p.rest || ''));
       const full = Boolean(target && norm(c.title) === target);
       const main = Boolean(target && c.mainTitle && norm(c.mainTitle) === target);
+      const variant = Boolean(target && !full && prefixVariantTitle(target, c.title));
       const cites = c.doi ? (counts.get(normDoi(c.doi)) || 0) : Math.max(Number(c.crossrefCitations) || 0, Number(c.popularity) || 0);
       const cmp = compare(p, c);
       const authorBad = Boolean(st.citation && st.authorText && cmp.authorOk === false);
       const yearBad = Boolean(st.citation && st.year && !(c.years || [c.year]).includes(st.year));
-      ranked.push({ rec: c, cmp, level: full ? 2 : main ? 1 : 0, cites, authorBad, yearBad });
+      ranked.push({ rec: c, cmp, level: full ? 2 : main ? 1 : 0, cites, authorBad, yearBad, variant, titleOnly: !st.citation, target });
     }
     // Full exact titles first, then main-title matches, then other candidates.
     // Duplicate exact titles: more citations, then the older work.
+    const titleOnly = ranked.some(x => x.titleOnly);
+    if (titleOnly) {
+      const exacts = ranked.filter(x => x.level === 2);
+      const bestExact = exacts.slice().sort((a, b) => publicationTier(a.rec.type) - publicationTier(b.rec.type) || b.cites - a.cites)[0] || null;
+      for (const x of ranked) {
+        if (!x.variant || !x.titleOnly || !bestExact) continue;
+        const vt = publicationTier(x.rec.type);
+        const et = publicationTier(bestExact.rec.type);
+        const vy = Number(x.rec.year) || 9999;
+        const ey = Number(bestExact.rec.year) || 9999;
+        if (vt > et) continue;
+        if (vt >= 2 && et === 0) continue;
+        if (vy >= ey) continue;
+        if (x.cites <= bestExact.cites) continue;
+        if (et >= 3 || x.cites >= Math.max(1000, 5 * Math.max(bestExact.cites, 1))) x.level = 2;
+      }
+    }
     ranked.sort((a, b) => {
       if (a.level !== b.level) return b.level - a.level;
       if (a.level === 2) {
         if (a.authorBad !== b.authorBad) return Number(a.authorBad) - Number(b.authorBad);
         if (a.yearBad !== b.yearBad) return Number(a.yearBad) - Number(b.yearBad);
+        if (a.titleOnly && b.titleOnly) {
+          const at = publicationTier(a.rec.type), bt = publicationTier(b.rec.type);
+          if (at !== bt) return at - bt;
+          const peer = Math.max(a.cites, b.cites);
+          const threshold = Math.max(20, 0.5 * peer);
+          const ae = a.cites >= threshold ? 1 : 0;
+          const be = b.cites >= threshold ? 1 : 0;
+          if (ae !== be) return be - ae;
+          const ay = Number(a.rec.year) || Infinity;
+          const by = Number(b.rec.year) || Infinity;
+          if (ae && be && ay !== by) return ay < by ? -1 : 1;
+        }
         if (a.cites !== b.cites) return b.cites - a.cites;
         const ay = Number(a.rec.year) || Infinity;
         const by = Number(b.rec.year) || Infinity;
@@ -829,6 +893,11 @@ async function requestInner(host, url, signal, format) {
         return d && d.results && d.results.length ? d.results : null;
       });
       candidates = candidates.concat((oa || []).map(fromOpenAlex));
+      const cited = await settle(ctx, 'OpenAlex', async () => {
+        const d = await request('openalex', OA + '?' + qs({ search: oq, sort: 'cited_by_count:desc', 'per-page': '100', select: OA_SELECT, mailto: POLITE_MAILTO }), ctx.signal);
+        return d && d.results && d.results.length ? d.results : null;
+      });
+      candidates = candidates.concat((cited || []).map(fromOpenAlex));
       ranked = rankCandidates(p, candidates);
     }
 
@@ -1217,8 +1286,10 @@ async function requestInner(host, url, signal, format) {
     }
 
     const hadIdentifier = !!(p.doi || p.pmid);
+    let titleRanked = [];
     if (!base && p.rest) {
       const ranked = await searchText(ctx, p, options);
+      titleRanked = ranked;
       alternatives = ranked.slice(0, 3);
       if (ranked.length && acceptable(ranked[0])) {
         base = ranked[0].rec;
@@ -1250,6 +1321,21 @@ async function requestInner(host, url, signal, format) {
     const rec = enriched.rec;
     const cmp = compare(p, rec);
     const issues = [...new Set(identifierIssues.concat(cmp.issues))];
+    if (!hadIdentifier && titleRanked.length && base) {
+      const target = norm(p.rest || '');
+      const chosen = new Set((rec.authors || []).map(a => norm(String(a)).split(' ').filter(Boolean).pop()).filter(Boolean));
+      const collision = titleRanked.some(item => {
+        const c = item.rec;
+        if (!c || !c.title || norm(c.title) !== target) return false;
+        if (c === rec) return false;
+        if (c.doi && rec.doi && normDoi(c.doi) === normDoi(rec.doi)) return false;
+        const fams = new Set((c.authors || []).map(a => norm(String(a)).split(' ').filter(Boolean).pop()).filter(Boolean));
+        if (!chosen.size || !fams.size) return false;
+        for (const f of fams) if (chosen.has(f)) return false;
+        return true;
+      });
+      if (collision) issues.push('Other works share this title. Confirm the author and year before citing.');
+    }
     const notices = enriched.notices;
     const retracted = notices.some(n => n.kind === 'retraction');
     let status = issues.length ? 'mismatch' : 'verified';
