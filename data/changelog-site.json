@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-31",
+    "title": "Group C build-outs: only-new alert digests, bulk BibTeX/RIS checking, OSM website audit, TLD presets, keyless Manual Remake, Google News RSS preset",
+    "summary": "Upgraded 10 Apify Actors with persistent only-new DIGEST.md alerts (Federal Register, Product Recalls, Building Permits, Website Change Monitor, NPI New Registrations, RSS Google News preset), bulk .bib/.ris/URL bibliography input on Reference Checker, optional website audit & contact enrichment + Photon/4-mirror OSM hardening on Local Business Leads, single-name multi-TLD availability presets on Bulk Domain WHOIS, and a keyless try/preview path on Manual Remake.",
+    "link": "/apify.html"
+  },
+  {
     "date": "2026-11-09",
     "kind": "site",
     "title": "pandafederation.com goes live",
