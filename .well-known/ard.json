@@ -229,7 +229,7 @@
         "check a citation or search official US public data without an API key",
         "connect to a free hosted MCP server for grants, recalls and earthquakes"
       ],
-      "version": "0.2.4",
+      "version": "0.2.5",
       "metadata": {
         "publisher": "pandafederation.com",
         "install": "claude mcp add --transport http panda-public-mcp https://mcp.pandafederation.com/mcp",
