@@ -462,7 +462,7 @@ def _is_excluded_rel(rel: str) -> bool:
         return True
     if re.fullmatch(r"(naver|google)[0-9a-f]+\.html", base, re.I):
         return True
-    if rel == "privacy/index.html":
+    if rel in ("privacy/index.html", "tools/federal-grants/index.html", "tools/vin-decoder/index.html", "mcp/index.html"):
         return True
     return False
 

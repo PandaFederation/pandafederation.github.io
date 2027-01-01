@@ -244,7 +244,7 @@ def run(get, read, write, warn, values, actors):
     pages = sorted(p for p in glob.glob("**/*.html", recursive=True) if not p.startswith(SKIP))
     for p in pages:
         # Keep the privacy alias a simple redirect without added analytics.
-        if p == "privacy/index.html":
+        if p == "privacy/index.html" or 'http-equiv="refresh"' in read(p):
             continue
         # Naver ownership-proof files are not pages; do not wrap or rewrite them.
         if re.fullmatch(r"naver[0-9a-f]+\.html", os.path.basename(p)):

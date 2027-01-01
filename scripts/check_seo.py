@@ -77,6 +77,27 @@ def main() -> int:
         and f != "privacy/index.html"
     )
 
+    # Preserve inbound links to alternate URLs with static redirect stubs.
+    link_redirects = {
+        "tools/federal-grants/index.html": "/tools/us-federal-grants/",
+        "tools/vin-decoder/index.html": "/tools/vin-recall-lookup/",
+        "mcp/index.html": "/mcp.html",
+    }
+    pages = [p for p in pages if p not in link_redirects]
+    sitemap_text = open("sitemap.xml", encoding="utf-8").read()
+    for alias, target in link_redirects.items():
+        if not os.path.exists(alias):
+            errors.append(f"{alias}: missing redirect")
+            continue
+        stub = open(alias, encoding="utf-8").read()
+        if f'<meta http-equiv="refresh" content="0; url={target}">' not in stub:
+            errors.append(f"{alias}: missing refresh to {target}")
+        if f'<link rel="canonical" href="https://pandafederation.com{target}">' not in stub:
+            errors.append(f"{alias}: missing canonical to {target}")
+        alias_url = "https://pandafederation.com/" + alias[:-len("index.html")]
+        if f"<loc>{alias_url}</loc>" in sitemap_text:
+            errors.append(f"{alias}: redirect URL must not be in sitemap.xml")
+
     # The /privacy/ alias must keep redirecting to the canonical privacy page.
     redirect = "privacy/index.html"
     if not os.path.exists(redirect):
