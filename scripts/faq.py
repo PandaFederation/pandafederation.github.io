@@ -644,6 +644,14 @@ def build_faq_html(root: str, actors: list[dict] | None = None) -> tuple[str, di
         a = first_paragraph(raw, "/refunds.html", r"^Who issued the charge")
         b = section_html(raw, "/refunds.html", r"^Who issued the charge")
         add_common("refunds", "How do refunds work?", a + b, "/refunds.html")
+    if "/payments-and-taxes/" in by_url:
+        add_common(
+            "payments-and-taxes",
+            "How are sales tax, VAT, and GST handled when I pay?",
+            '<p>pandafederation.com does not take payments. See <a href="/payments-and-taxes/">Payments and taxes</a> '
+            'for how each checkout handles sales tax, VAT, and GST.</p>',
+            "/payments-and-taxes/",
+        )
     if "/privacy.html" in by_url:
         raw = by_url["/privacy.html"][1]
         a = first_paragraph(raw, "/privacy.html", r"^Panda Federation is a small workshop")

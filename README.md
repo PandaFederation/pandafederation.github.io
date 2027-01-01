@@ -13,7 +13,7 @@ It is a static site hosted on GitHub Pages at the root of the `PandaFederation/p
 - **Services** — public Fiverr gigs, Upwork profile, live Agensi skills, dev.to writing, Product Hunt, X, and LinkedIn
 - **What's New** — changelog generated from our releases, with an Atom feed at `/feed.xml`, plus the weekly digest
 - **About** — workshop background, plus email contact at support@pandafederation.com
-- **Contact, Refunds, Privacy, Terms** — support email and policy pages
+- **Contact, Refunds, Payments and taxes, Privacy, Terms** — support email and policy pages
 - **Books** (footer link) — Spiral Saga titles that are in progress; no store links until a book is actually published
 
 Inventory used to build the pages (verified URLs only) lives in this repo as `inventory.json`.

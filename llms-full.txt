@@ -1307,6 +1307,12 @@ Last updated November 16, 2026.
 
 Source: [Refunds](https://pandafederation.com/refunds.html)
 
+How are sales tax, VAT, and GST handled when I pay?
+
+pandafederation.com does not take payments. See [Payments and taxes](https://pandafederation.com/payments-and-taxes/) for how each checkout handles sales tax, VAT, and GST.
+
+Source: [Payments and taxes](https://pandafederation.com/payments-and-taxes/)
+
 What information does Panda Federation collect?
 
 Panda Federation is a small workshop. This page explains what personal data we handle on our website, in our tools and skills, and for paid products. We do not sell your personal data.
@@ -2733,7 +2739,7 @@ Free people-search opt-out links checked December 1, 2026, step-by-step removal 
 
 Free guide · `/data-broker-removal/`
 
-## Site pages (28)
+## Site pages (29)
 
 - 
 
@@ -2878,6 +2884,14 @@ Site page · `/mcp/panda-research-tools/`
 Free MIT Python MCP server with 10 site & email safety tools: SPF/DKIM/DMARC, AI/SEO audit, hidden AI scanner, WHOIS expiry, broken links, and monitors.
 
 Site page · `/mcp/panda-web-security-tools/`
+
+- 
+
+### [Payments and taxes](https://pandafederation.com/payments-and-taxes/)
+
+How sales tax, VAT, and GST are handled when you pay for Panda Federation tools and services on Apify, Agensi, Fiverr, Upwork, or our shop.
+
+Site page · `/payments-and-taxes/`
 
 - 
 
@@ -4132,13 +4146,66 @@ Then point your MCP client at `https://<your-worker>.workers.dev/mcp`. Both opti
 
 ---
 
+# Payments and taxes · Panda Federation
+
+Source: https://pandafederation.com/payments-and-taxes/
+
+# Payments and taxes
+
+This page explains where payments for Panda Federation tools and services are taken and how sales tax, value-added tax (VAT), and goods and services tax (GST) are handled. It describes each checkout; it is not legal or tax advice.
+
+pandafederation.com is a catalog and does not take payments. Most purchases are billed by the platform where you buy. Only the separate [Panda Federation Shop](https://shop.pandafederation.com/) takes payments through our own Stripe checkout. For current prices, see [Pricing](https://pandafederation.com/pricing.html).
+
+## Apify Store
+
+Our paid Actors on [Apify Store](https://apify.com/pandadad0214) use prepaid usage that you purchased from Apify. No direct payment between you and Panda Federation is required. See [Apify's Standard Actor Contract](https://docs.apify.com/legal/standard-actor-contract).
+
+Apify's fees are subject to applicable taxes. Apify is a VAT payer in the Czech Republic and adds VAT to its fees in the amount stipulated by the respective tax laws. See [Apify's General Terms and Conditions](https://docs.apify.com/legal/general-terms-and-conditions) (section 7.8).
+
+If you have a registered business with a valid tax identification number, you can add your VAT ID in Apify Console to receive future invoices without VAT. VAT always applies if your billing country is the Czech Republic, and Apify cannot retroactively change invoices already issued. See [Apify's VAT exemption guide](https://docs.apify.com/account/subscriptions/vat-exemption). Your invoices are in the Invoices tab of Apify Console billing, as described in [Apify's billing guide](https://docs.apify.com/account/billing).
+
+## Agensi
+
+Paid skills, including the Quiet File Team Setup Kit, can be bought from our [Agensi creator page](https://www.agensi.io/creators/panda-federation). Agensi is the merchant of record: it sells skills to buyers in its own name and calculates, collects, and remits any VAT, GST, or sales tax due. Card payments are charged by Agensi through Stripe.
+
+Agensi prices exclude VAT or sales tax. Applicable tax is calculated from your billing country, added at checkout, shown before you pay, and included on your receipt. Business buyers can enter a VAT ID. See [Agensi's Terms of Service](https://www.agensi.io/terms) (section 7.5), [Agensi's Stripe Payment Terms](https://www.agensi.io/stripe-terms), and [Agensi's prices and payment guide](https://www.agensi.io/docs/prices-and-payment).
+
+## Fiverr
+
+Our custom services ordered through [Fiverr](https://www.fiverr.com/pandafederation) are paid for on Fiverr. Fiverr may charge sales tax, VAT, or GST in addition to the service price, depending on your location and local laws. For US clients, Fiverr calculates sales tax according to the billing address, relevant state tax laws, and the type of service; not all states or services are taxed the same way.
+
+Fiverr shows applicable fees and taxes on the final checkout page before payment and lists the taxes on its invoice. Taxes Fiverr collects are forwarded to the relevant tax authorities. In certain countries, providing a valid tax identification number changes whether VAT or GST is charged; Fiverr does not accommodate exemptions from state sales or use taxes. See [Fiverr's taxes on purchases guide](https://help.fiverr.com/hc/en-us/articles/37554425847953-Taxes-on-orders).
+
+## Upwork
+
+Services purchased through our [Upwork profile](https://www.upwork.com/freelancers/~010efd521970a9d3e1) are paid for on Upwork. Upwork calculates and collects the taxes it is required to collect, such as VAT, GST, and sales tax, and sends them directly to government tax authorities. The taxes depend on the jurisdiction. See [Upwork's guide to client taxes](https://support.upwork.com/hc/en-us/articles/14709420004883-How-taxes-work-for-clients-on-Upwork).
+
+## Panda Federation Shop
+
+The [Panda Federation Shop](https://shop.pandafederation.com/) is our own storefront for hardware. When you buy there, you are buying from us, and checkout is handled by Stripe. As of January 1, 2027, the shop lists no products.
+
+Stripe's automatic tax calculation is enabled for the shop's checkout. Tax is added on top of the item and shipping prices where we collect it, including Arizona transaction privilege tax on Arizona deliveries, and it is calculated from the delivery address and shown before you pay. See the [shop's terms of sale](https://shop.pandafederation.com/terms) and [Stripe's documentation on automatic tax in Checkout](https://docs.stripe.com/tax/checkout/page). International import duties, taxes, or customs fees charged by the destination country are not included and are the buyer's responsibility.
+
+## Free tools
+
+The [free remote MCP server](https://pandafederation.com/mcp/remote/) and the [free browser-based hidden AI instructions scanner](https://pandafederation.com/tools/hidden-ai-scanner/) have no checkout and take no payment. Separate paid Actors on Apify and paid skills on Agensi are billed by those platforms, as described above.
+
+## Questions about an invoice
+
+For questions about a specific invoice, contact the platform that billed you. This page summarizes the linked sources as checked on January 1, 2027; those platforms may change their terms, and their current terms and your invoice are authoritative.
+
+Related pages: [Pricing](https://pandafederation.com/pricing.html) · [Terms](https://pandafederation.com/terms.html) · [Refunds](https://pandafederation.com/refunds.html) · [F.A.Q.](https://pandafederation.com/faq/)
+
+
+---
+
 # Pricing · Panda Federation
 
 Source: https://pandafederation.com/pricing.html
 
 # Pricing — Panda Federation tools
 
-Apify list rates rebuilt from the Apify Store API when this site builds (2026-12-31). The same sentences appear on the Apify tool cards at [https://pandafederation.com/apify.html](https://pandafederation.com/apify.html). The Store page is authoritative. For tiered events, the list rate is the Apify free-plan tier; paid Apify plans pay less. Every run also has Apify's small Actor-start event.
+Apify list rates rebuilt from the Apify Store API when this site builds (2027-01-01). The same sentences appear on the Apify tool cards at [https://pandafederation.com/apify.html](https://pandafederation.com/apify.html). The Store page is authoritative. For tiered events, the list rate is the Apify free-plan tier; paid Apify plans pay less. Every run also has Apify's small Actor-start event.
 
 ## Apify Actors
 
@@ -4624,15 +4691,17 @@ Public-data tools read official sources for research and reference. They do not 
 
 Refunds are described on the [refunds page](https://pandafederation.com/refunds.html), which is part of these terms.
 
+How sales tax, VAT, and GST are handled at each checkout is described on the [payments and taxes page](https://pandafederation.com/payments-and-taxes/).
+
 To the fullest extent Arizona law allows, we are not liable for indirect or consequential damages, and our total liability for a purchase is limited to the amount you paid for that purchase (on the platform that charged you). Some of these limits may not apply if the law in your place of residence says otherwise.
 
 These terms are governed by the laws of the State of Arizona, without regard to conflict-of-law rules. If we ever have a dispute we cannot work out by email, the courts of Arizona will have jurisdiction, unless the law gives you a right to another forum.
 
 Questions: [support@pandafederation.com](mailto:support@pandafederation.com).
 
-Related pages: [Contact](https://pandafederation.com/contact.html) · [Privacy](https://pandafederation.com/privacy.html) · [Refunds](https://pandafederation.com/refunds.html)
+Related pages: [Contact](https://pandafederation.com/contact.html) · [Privacy](https://pandafederation.com/privacy.html) · [Refunds](https://pandafederation.com/refunds.html) · [Payments and taxes](https://pandafederation.com/payments-and-taxes/)
 
-Last updated November 16, 2026.
+Last updated January 1, 2027.
 
 
 ---
@@ -6077,7 +6146,7 @@ Source: https://pandafederation.com/whats-new/
 - 2026-10-29 Apify [New Apify Actor: Citation Generator API: DOI to APA, MLA, Chicago & BibTeX](https://apify.com/pandadad0214/citation-formatter) — Turn DOIs, ISBNs, PMIDs, arXiv IDs, titles or messy references into APA 7, MLA 9, Chicago, Harvard, IEEE, Vancouver, BibTeX and RIS. Still live for…
 - 2026-10-28 Apify [New Apify Actor: Fake Citation Checker: AI-Hallucinated Refs + APA, MLA, BibTeX](https://apify.com/pandadad0214/reference-checker) — Check a bibliography, DOIs, or titles from ChatGPT or any draft for AI-hallucinated, miscited, and retracted citations, then format real ones…
 
-131 entries. Rebuilt 2026-12-31 (Arizona time).
+131 entries. Rebuilt 2027-01-01 (Arizona time).
 
 
 ---

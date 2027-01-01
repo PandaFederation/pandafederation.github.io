@@ -26,3 +26,4 @@ Paid → free: keep scripts, drop optional kit rules, or clone a clean copy and 
 This page exposes read-only WebMCP tools: list_servers, list_tools, get_install_command, get_links, list_editions. Catalog: webmcp-catalog.json
 - X: https://x.com/PandaFedHQ  (Follow on X: @PandaFedHQ)
 - LinkedIn: https://www.linkedin.com/company/pandafederation/
+- Payments and taxes (how sales tax, VAT, and GST are handled at each checkout): https://pandafederation.com/payments-and-taxes/

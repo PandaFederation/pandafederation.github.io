@@ -383,6 +383,7 @@ main [id], .faq-item { scroll-margin-top: 96px; }
 
 /* Footer row linking every Markdown mirror and agent catalog */
 .machine-copies { max-width: 1100px; margin: 14px auto 0; padding: 10px 16px 0; font-size: 0.78rem; opacity: 0.75; line-height: 1.7; }
+.foot-payments { max-width: 1100px; margin: 0 auto; padding: 0 16px; }
 .machine-copies span { font-weight: 600; margin-right: 6px; }
 
 .notfound-search {

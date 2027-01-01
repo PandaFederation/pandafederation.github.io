@@ -275,6 +275,8 @@ def run(get, read, write, warn, values, actors):
           f"Privacy: {SITE}/privacy.html. Terms: {SITE}/terms.html. "
           "GitHub, X, and LinkedIn are public channels.",
           "",
+          f"- Payments and taxes (how sales tax, VAT, and GST are handled at each checkout): {SITE}/payments-and-taxes/ (markdown: {SITE}/payments-and-taxes/index.md)",
+          "",
           "This site does not take card payments. Apify Actors and the Quiet File Team setup kit "
           "on the Apify Store are billed by Apify; Apify's terms apply. MCP server installs from "
           "PyPI are free; when a server calls our Actors, usage bills to your own Apify account. "
@@ -470,6 +472,7 @@ def run(get, read, write, warn, values, actors):
         POLICY_PAGES = {
             "contact.html": ("ContactPage", "Contact"),
             "refunds.html": ("WebPage", "Refunds"),
+            "payments-and-taxes/index.html": ("WebPage", "Payments and taxes"),
             "privacy.html": ("WebPage", "Privacy"),
             "terms.html": ("WebPage", "Terms"),
             "pricing.html": ("WebPage", "Pricing"),

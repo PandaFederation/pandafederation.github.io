@@ -92,6 +92,12 @@ Last updated November 16, 2026.
 
 Source: [Refunds](/refunds.html)
 
+How are sales tax, VAT, and GST handled when I pay?
+
+pandafederation.com does not take payments. See [Payments and taxes](/payments-and-taxes/) for how each checkout handles sales tax, VAT, and GST.
+
+Source: [Payments and taxes](/payments-and-taxes/)
+
 What information does Panda Federation collect?
 
 Panda Federation is a small workshop. This page explains what personal data we handle on our website, in our tools and skills, and for paid products. We do not sell your personal data.
@@ -1518,7 +1524,7 @@ Free people-search opt-out links checked December 1, 2026, step-by-step removal 
 
 Free guide · `/data-broker-removal/`
 
-## Site pages (28)
+## Site pages (29)
 
 - 
 
@@ -1663,6 +1669,14 @@ Site page · `/mcp/panda-research-tools/`
 Free MIT Python MCP server with 10 site & email safety tools: SPF/DKIM/DMARC, AI/SEO audit, hidden AI scanner, WHOIS expiry, broken links, and monitors.
 
 Site page · `/mcp/panda-web-security-tools/`
+
+- 
+
+### [Payments and taxes](/payments-and-taxes/)
+
+How sales tax, VAT, and GST are handled when you pay for Panda Federation tools and services on Apify, Agensi, Fiverr, Upwork, or our shop.
+
+Site page · `/payments-and-taxes/`
 
 - 
 

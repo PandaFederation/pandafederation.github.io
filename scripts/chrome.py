@@ -63,6 +63,7 @@ FOOT_LINKS = [
     ("about.html", "About"),
     ("contact.html", "Contact"),
     ("refunds.html", "Refunds"),
+    ("payments-and-taxes/", "Payments and taxes"),
     ("faq/", "F.A.Q."),
     ("privacy.html", "Privacy"),
     ("terms.html", "Terms"),
@@ -261,6 +262,18 @@ def run(get, read, write, warn, values, actors):
         )
         s2 = re.sub(r'(<div class="foot-inner">\s*<div>.*?</div>\s*<div>)(.*?)(</div>)',
                     lambda m: m.group(1) + "\n      " + foot + "\n    " + m.group(3), s2, count=1, flags=re.S)
+        # Some product and guide pages use a shorter footer. Give those pages a
+        # visible Payments and taxes link as well.
+        def _fallback_footer(m):
+            footer = m.group(0)
+            # Ignore machine-copy links: only a visible footer link counts.
+            visible = re.sub(r"<!-- machine-copies -->.*?<!-- /machine-copies -->", "", footer, flags=re.S)
+            if re.search(r'<a href="[^"]*payments-and-taxes/?"', visible):
+                return footer
+            extra = '<div class="foot-payments"><a href="/payments-and-taxes/">Payments and taxes</a></div>' + "\n  "
+            return footer[:-len("</footer>")] + extra + "</footer>"
+
+        s2 = re.sub(r"<footer(?:\s[^>]*)?>.*?</footer>", _fallback_footer, s2, count=1, flags=re.S)
         # Machine-readable copies row: every Markdown mirror and WebMCP catalog
         # gets a dofollow link from every page, so none is an orphan or has a
         # single incoming link.
