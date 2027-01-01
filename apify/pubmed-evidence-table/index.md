@@ -2,8 +2,6 @@
 
 Source: https://pandafederation.com/apify/pubmed-evidence-table/
 
-**Free demo:** blank input runs a free demo of up to 5 rows, marked `demo: true`, with no per-result charge. The small Apify Actor-start fee can still apply. Blank input that arrives with the untouched default example queries and no other filters also counts as the demo.
-
 ## What it is & what it is not
 
 **What it is:** A pay-per-event Apify Actor built for systematic reviews, scoping reviews, and medical writers. It queries NCBI PubMed directly and outputs one structured row per study alongside PRISMA counts and Rayyan, Covidence, and EndNote import files.

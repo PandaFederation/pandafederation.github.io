@@ -2,8 +2,6 @@
 
 Source: https://pandafederation.com/apify/email-domain-security-checker/
 
-**Free demo:** blank input runs a free demo of up to 5 rows, marked `demo: true`, with no per-result charge. The small Apify Actor-start fee can still apply.
-
 ## What it is & what it is not
 
 **What it is:** A pay-per-event Apify Actor for agencies, IT teams, and deliverability consultants auditing dozens or thousands of domains at once. Returns A–F security grades, spoofing risk, mail provider detection, allowed senders, and copy-paste DNS remediation.

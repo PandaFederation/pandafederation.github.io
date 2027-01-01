@@ -2,8 +2,6 @@
 
 Source: https://pandafederation.com/apify/grants-finder/
 
-**Free demo:** blank input runs a free demo of up to 5 rows, marked `demo: true`, with no per-result charge. The small Apify Actor-start fee can still apply. Blank input that arrives with the untouched default keywords and no other filters also counts as the demo.
-
 ## What it is & what it is not
 
 **What it is:** A pay-per-event Apify Actor for grant writers, nonprofits, schools, cities, and small businesses. It pulls open US federal opportunities from Grants.gov alongside historical NIH and NSF awards into one structured spreadsheet.
