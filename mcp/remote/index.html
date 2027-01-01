@@ -13,14 +13,14 @@
     })(window, document, "clarity", "script", "zr58ipl6uu");
 </script>
 <script src="https://analytics.ahrefs.com/analytics.js" data-key="2PdusYbgwQJCtCe3k2KI1Q" async></script>
-<title>Free Keyless Remote MCP Server · Panda Federation</title>
-<meta name="description" content="Free, keyless remote MCP server (v0.2.8, Streamable HTTP) with 9 public-data tools: citations, grants, Federal Register, DNS, recalls & USGS earthquakes.">
+<title>Free Remote MCP Server for Claude &amp; Cursor · Panda Federation</title>
+<meta name="description" content="Connect Claude, Cursor, or VS Code to a free, keyless remote MCP server. Check citations, search grants and recalls, and audit domains without signing up.">
 <link rel="canonical" href="https://pandafederation.com/mcp/remote/">
 <meta name="theme-color" content="#0f1420">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Panda Federation">
-<meta property="og:title" content="Free Keyless Remote MCP Server · Panda Federation">
-<meta property="og:description" content="Free, keyless remote MCP server (v0.2.8, Streamable HTTP) with 9 public-data tools: citations, grants, Federal Register, DNS, recalls & USGS earthquakes.">
+<meta property="og:title" content="Free Remote MCP Server for Claude &amp; Cursor · Panda Federation">
+<meta property="og:description" content="Connect Claude, Cursor, or VS Code to a free, keyless remote MCP server. Check citations, search grants and recalls, and audit domains without signing up.">
 <meta property="og:url" content="https://pandafederation.com/mcp/remote/">
 <meta property="og:image" content="https://pandafederation.com/assets/og.png">
 <meta property="og:image:type" content="image/png">
@@ -30,8 +30,8 @@
 <meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@PandaFedHQ">
-<meta name="twitter:title" content="Free Keyless Remote MCP Server · Panda Federation">
-<meta name="twitter:description" content="Free, keyless remote MCP server (v0.2.8, Streamable HTTP) with 9 public-data tools: citations, grants, Federal Register, DNS, recalls & USGS earthquakes.">
+<meta name="twitter:title" content="Free Remote MCP Server for Claude &amp; Cursor · Panda Federation">
+<meta name="twitter:description" content="Connect Claude, Cursor, or VS Code to a free, keyless remote MCP server. Check citations, search grants and recalls, and audit domains without signing up.">
 <meta name="twitter:image" content="https://pandafederation.com/assets/og.png">
 <link rel="icon" type="image/png" href="../../assets/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -49,7 +49,7 @@
       ],
       "name": "Panda Federation Public Remote MCP Server",
       "softwareVersion": "0.2.8",
-      "description": "Free, keyless remote MCP server (v0.2.8, Streamable HTTP) with 9 public-data tools: citations, grants, Federal Register, DNS, recalls & USGS earthquakes.",
+      "description": "Connect Claude, Cursor, or VS Code to a free, keyless remote MCP server. Check citations, search grants and recalls, and audit domains without signing up.",
       "url": "https://pandafederation.com/mcp/remote/",
       "applicationCategory": "DeveloperApplication",
       "operatingSystem": "Any (Cloudflare Workers Streamable HTTP)",
@@ -130,6 +130,7 @@
     <p class="kicker">Remote MCP Server · v0.2.8 · Streamable HTTP · $0 Free &amp; Keyless</p>
     <h1>Panda Federation Public Remote MCP Server</h1>
     <p>Connect Claude, Cursor, VS Code, or any Streamable HTTP MCP client directly to <code>https://mcp.pandafederation.com/mcp</code> — 9 read-only public-data tools, zero signup, zero API key, zero Apify token, and $0 forever.</p>
+    <p><strong>Who it is for:</strong> developers, researchers, and AI agent builders who need read-only public data. <a href="#setup">Set up and try the remote MCP server</a>.</p>
   </header>
   <p class="independent-review"><strong>Independent review:</strong> <a href="https://www.reviewramble.com/mcp-tools/panda-federation-mcp" rel="noopener">Independently reviewed by ReviewRamble (Dec 2026)</a></p>
 
@@ -179,7 +180,7 @@
     </article>
 
     <article class="card">
-      <h2>Fast setup &amp; live try-it (paste one URL)</h2>
+      <h2 id="setup">Fast setup &amp; live try-it (paste one URL)</h2>
       <p>Add this to your <code>mcp.json</code> in Cursor, VS Code, or any Streamable HTTP MCP client:</p>
       <pre><code>{
   "mcpServers": {

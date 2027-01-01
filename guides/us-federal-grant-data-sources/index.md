@@ -16,3 +16,5 @@ Source: https://pandafederation.com/guides/us-federal-grant-data-sources/
 **Inside Claude, Cursor, or VS Code (free, keyless):** Use our [Public Remote MCP Server](../../mcp/remote/) (`search_federal_grants` and `search_federal_register`).
 
 **Scheduled alerts & Excel/CSV exports (12 tools):** Use [Panda Public Funding Tools MCP](../../mcp/panda-public-funding-tools/) or [Federal Grant Finder on Apify](../../apify/grants-finder/) ([transparent per-result pricing](../../pricing.html)).
+
+Looking beyond grants? Search [US and EU government tenders](/tools/us-eu-public-tenders/) from SAM.gov and TED, browse [public-data Apify Actors](/apify.html) for bulk exports, or return to [Panda Federation](/) for the full catalog.

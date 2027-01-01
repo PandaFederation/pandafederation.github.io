@@ -1,4 +1,4 @@
-# Free Keyless Remote MCP Server · Panda Federation
+# Free Remote MCP Server for Claude & Cursor · Panda Federation
 
 Source: https://pandafederation.com/mcp/remote/
 

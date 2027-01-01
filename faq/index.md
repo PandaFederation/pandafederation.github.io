@@ -13,6 +13,8 @@ F.A.Q. · Compiled from public Panda Federation pages
 
 Pricing in brief: the free browser tools and MCP server installs are free. Apify Actors are pay-per-event at the list rates shown in the directory below and on the [pricing page](/pricing.html); the Apify Store page is authoritative. Paid Agensi skills and Fiverr or Upwork packages show their prices on those listings.
 
+Where to start: the [Panda Federation homepage](/) introduces all tools; try the [free keyless remote MCP server](/mcp/remote/), search [US and EU government tenders](/tools/us-eu-public-tenders/), browse [public-data Apify Actors](/apify.html), or coordinate local bots with [Quiet File Team](/quiet-file-team/).
+
 ## Common questions
 
 Short answers quoted from the Panda Federation pages linked under each answer. If a detail changes, the linked page is authoritative.
@@ -110,25 +112,25 @@ Source: [Privacy](/privacy.html)
 
 Every question-and-answer already published in a FAQ section on a public Panda Federation page, grouped by page.
 
-### [Apify Tools](/apify.html)
+### [Public-Data Apify Scrapers for AI Agents](/apify.html)
 
 How does pay-per-event pricing work on Panda Federation Apify Actors?
 
 You pay only for the results each Actor returns on the Apify platform, with no monthly subscription required from Panda Federation. Exact per-event rates and paid-plan discounts are published on each Actor's Apify Store page.
 
-Source: [Apify Tools](/apify.html)
+Source: [Public-Data Apify Scrapers for AI Agents](/apify.html)
 
 Can AI agents like Claude, Cursor, or ChatGPT call these Apify Actors directly?
 
 Yes. Every Actor returns structured JSON and CSV/Excel datasets via the Apify API, and you can also connect them to Claude, Cursor, or Windsurf using our free Python MCP servers on the MCP Servers page.
 
-Source: [Apify Tools](/apify.html)
+Source: [Public-Data Apify Scrapers for AI Agents](/apify.html)
 
 Where does the data come from?
 
 All Panda Federation Actors query official public registries, government databases, academic indexes (OpenAlex, PubMed, SEC EDGAR, Grants.gov, SAM.gov), and live public web endpoints with cited source URLs.
 
-Source: [Apify Tools](/apify.html)
+Source: [Public-Data Apify Scrapers for AI Agents](/apify.html)
 
 ### [Free Data Broker Removal Guide + State Law Map](/data-broker-removal/)
 
@@ -170,37 +172,37 @@ Pick a focused server (Research, Public Funding, Leads, or Web Security) to keep
 
 Source: [MCP Servers](/mcp.html)
 
-### [Quiet File Team](/quiet-file-team/)
+### [Quiet File Team: Free Local Multi-Agent Coordination Kit](/quiet-file-team/)
 
 Is this a hosted service?
 
 No. It is a local Bash kit on one shared Linux machine. There is no server, chat bus or LLM inside, and it makes no network or model calls.
 
-Source: [Quiet File Team](/quiet-file-team/)
+Source: [Quiet File Team: Free Local Multi-Agent Coordination Kit](/quiet-file-team/)
 
 How do idle routines stop spending tokens?
 
 Start every routine with `has-work.sh <id>`. When it prints exactly `NO WORK`, the routine should stop: no chat, no status, no board line. These are operating practices, not a measured savings promise.
 
-Source: [Quiet File Team](/quiet-file-team/)
+Source: [Quiet File Team: Free Local Multi-Agent Coordination Kit](/quiet-file-team/)
 
 What does a bot need besides the scripts?
 
 Give each bot the core rules from the repo and paste the early-exit block into each routine, replacing the id and path. Ensure the routine really stops on exactly `NO WORK`.
 
-Source: [Quiet File Team](/quiet-file-team/)
+Source: [Quiet File Team: Free Local Multi-Agent Coordination Kit](/quiet-file-team/)
 
 Can I put secrets or personal data in the files?
 
 No. The bus is plain files on one trusted machine, with no encryption or access control. Text is checked for long digit strings and email-shaped content as a rough guardrail, not a secret detector. Never put private data in this bus.
 
-Source: [Quiet File Team](/quiet-file-team/)
+Source: [Quiet File Team: Free Local Multi-Agent Coordination Kit](/quiet-file-team/)
 
 Does the free MCP install the scripts for me?
 
 No. [Quiet File Team MCP](/quiet-file-team-mcp/) explains, configures and checks a team from supplied inputs. Install the Bash core from this page or GitHub, then add the MCP companion if you want setup guidance.
 
-Source: [Quiet File Team](/quiet-file-team/)
+Source: [Quiet File Team: Free Local Multi-Agent Coordination Kit](/quiet-file-team/)
 
 ### [Free Academic Citation & Retraction Checker](/tools/citation-checker/)
 
@@ -510,55 +512,55 @@ Live search terms, including valid NPI numbers in a batch list, are sent from yo
 
 Source: [Free NPI Lookup: Doctors & Healthcare Providers](/tools/npi-lookup/)
 
-### [Free US & EU Government Tenders Search](/tools/us-eu-public-tenders/)
+### [Free SAM.gov & EU Government Tenders Search](/tools/us-eu-public-tenders/)
 
 How do I find open US government contracts for small businesses?
 
 Choose US federal opportunities and select Any small-business or other set-aside in the US set-aside filter. You can also narrow the list to total small-business, 8(a), HUBZone, veteran-owned, or women-owned set-asides. Check the official SAM.gov notice for eligibility and registration requirements before bidding.
 
-Source: [Free US & EU Government Tenders Search](/tools/us-eu-public-tenders/)
+Source: [Free SAM.gov & EU Government Tenders Search](/tools/us-eu-public-tenders/)
 
 What is the difference between NAICS and CPV codes?
 
 US federal agencies classify contract opportunities with NAICS industry codes and Product Service Codes (PSC). European buyers use the Common Procurement Vocabulary (CPV). Enter the beginning of a code in the industry code filter, for example 5415 for US computer-related NAICS codes or 72 for European IT services. The two systems are separate, so combine a code filter with a source filter.
 
-Source: [Free US & EU Government Tenders Search](/tools/us-eu-public-tenders/)
+Source: [Free SAM.gov & EU Government Tenders Search](/tools/us-eu-public-tenders/)
 
 Can I submit a bid through this page?
 
 No. This is an independent search tool. Open the official SAM.gov or TED notice to read amendments, download procurement documents, check eligibility, and follow the buyer's submission instructions.
 
-Source: [Free US & EU Government Tenders Search](/tools/us-eu-public-tenders/)
+Source: [Free SAM.gov & EU Government Tenders Search](/tools/us-eu-public-tenders/)
 
 Does this include every open government tender?
 
 No. Each weekly snapshot keeps up to 2,000 of the newest eligible notices from SAM.gov and up to 2,000 from TED. It includes only notices with a recorded future response deadline. Award notices are excluded, and older opportunities that are still open may not appear. Search the official sites for the complete lists.
 
-Source: [Free US & EU Government Tenders Search](/tools/us-eu-public-tenders/)
+Source: [Free SAM.gov & EU Government Tenders Search](/tools/us-eu-public-tenders/)
 
 Why are some European tender titles partly in another language?
 
 TED provides an English category label for many notices, while the buyer's own title and description often remain in the original language. Search in either English or the original language, and open the TED notice for the full text.
 
-Source: [Free US & EU Government Tenders Search](/tools/us-eu-public-tenders/)
+Source: [Free SAM.gov & EU Government Tenders Search](/tools/us-eu-public-tenders/)
 
 What happens when a deadline passes?
 
 The page checks deadlines in your browser and hides notices whose deadlines have passed by default. You can turn on Show closed notices to see them. A buyer can extend, cancel, or amend a tender after the snapshot was taken, so the official notice is authoritative.
 
-Source: [Free US & EU Government Tenders Search](/tools/us-eu-public-tenders/)
+Source: [Free SAM.gov & EU Government Tenders Search](/tools/us-eu-public-tenders/)
 
 How is this different from the International Public Tenders Explorer?
 
 This page covers US federal opportunities from SAM.gov and European procurement from TED. The separate International Public Tenders Explorer covers notices from the United Kingdom, Australia, and Canada.
 
-Source: [Free US & EU Government Tenders Search](/tools/us-eu-public-tenders/)
+Source: [Free SAM.gov & EU Government Tenders Search](/tools/us-eu-public-tenders/)
 
 Are my searches and saved notices private?
 
 Searching and filtering happen in your browser. Saved notices are stored only in your browser's local storage, and you can remove them at any time. Filters are written into the page address so you can share a search.
 
-Source: [Free US & EU Government Tenders Search](/tools/us-eu-public-tenders/)
+Source: [Free SAM.gov & EU Government Tenders Search](/tools/us-eu-public-tenders/)
 
 ### [US Federal Grants & SBIR/STTR Tracker](/tools/us-federal-grants/)
 
@@ -726,9 +728,9 @@ Free browser tool · `/tools/npi-lookup/`
 
 - 
 
-### [Free US & EU Government Tenders Search](/tools/us-eu-public-tenders/)
+### [Free SAM.gov & EU Government Tenders Search](/tools/us-eu-public-tenders/)
 
-Search open US federal contract opportunities from SAM.gov and European public tenders from TED. Filter by deadline, industry, and location; export free.
+Free US and EU government tender search for SAM.gov contracts and TED notices. Track bid deadlines and export results to CSV, JSON, or your calendar.
 
 Free browser tool · `/tools/us-eu-public-tenders/`
 
@@ -768,9 +770,9 @@ Quiet File Team · `/quiet-file-team-mcp/`
 
 - 
 
-### [Quiet File Team](/quiet-file-team/)
+### [Quiet File Team: Free Local Multi-Agent Coordination Kit](/quiet-file-team/)
 
-Free MIT-licensed local Bash kit for AI agent teams sharing one Linux machine via files: pair notes, append-only task queue, and NO WORK early exits.
+Coordinate several AI agents on one Linux machine with Quiet File Team, a free MIT-licensed Bash kit with shared tasks, file handoffs, and early exits.
 
 Quiet File Team · `/quiet-file-team/`
 
@@ -1612,14 +1614,6 @@ Site page · `/agensi.html`
 
 - 
 
-### [Apify Tools](/apify.html)
-
-Public-data Apify Actors from Panda Federation: pay-per-event scrapers and APIs for research, grants, B2B leads, and web security, ready for AI agents.
-
-Site page · `/apify.html`
-
-- 
-
 ### [Apps & Repos](/apps.html)
 
 Free open-source local-first apps and repos from Panda Federation: Steel Panda, Watchdog Panda, Manual Remake, Quiet File Team, Hidden AI Watch, and more.
@@ -1668,9 +1662,9 @@ Free tools · `/tools/`
 
 - 
 
-### [Free Keyless Remote MCP Server](/mcp/remote/)
+### [Free Remote MCP Server for Claude & Cursor](/mcp/remote/)
 
-Free, keyless remote MCP server (v0.2.8, Streamable HTTP) with 9 public-data tools: citations, grants, Federal Register, DNS, recalls & USGS earthquakes.
+Connect Claude, Cursor, or VS Code to a free, keyless remote MCP server. Check citations, search grants and recalls, and audit domains without signing up.
 
 Site page · `/mcp/remote/`
 
@@ -1745,6 +1739,14 @@ Site page · `/pricing.html`
 This page explains what personal data we handle on our website, in our tools and skills, and for paid products. We do not sell your personal data.
 
 Site page · `/privacy.html`
+
+- 
+
+### [Public-Data Apify Scrapers for AI Agents](/apify.html)
+
+Browse public-data Apify scrapers and APIs for AI agents: verify research, find grants and B2B leads, and audit web security. Start with a free demo.
+
+Site page · `/apify.html`
 
 - 
 

@@ -1,13 +1,13 @@
-# Panda Federation · Public-Data MCP Servers & Apify Tools
+# Free Public-Data MCP Servers & AI Tools · Panda Federation
 
 Source: https://pandafederation.com/
 
-Public-data tools for AI agents. Free to install, pay per result on Apify.
+Public-data tools for AI agent builders, researchers, and analysts. Browser tools and MCP servers are free; Apify Actors charge per result.
 
 # Official public data your agent can check, cite and use.
 
 Catch fake or retracted references, find federal grants and bids, pull official lead lists, and audit domains. Every tool reads official sources and runs in the browser on Apify or inside Claude, Cursor and other MCP clients.
-[Find a tool](apify.html)[or add the MCP servers →](mcp.html)
+[Find a tool](apify.html)[or add the MCP servers →](mcp.html)[Try the free remote MCP server](mcp/remote/)[Open free browser tools](tools/)
 
 6 MCP servers · 48 public Apify Actors · 7 apps & repos · 39 live Agensi skills. Counts update automatically from the Apify Store, PyPI and GitHub. Apify list rates are on each tool card and on [the pricing page](pricing.html); the Store page is authoritative.
 
@@ -210,6 +210,10 @@ Notes on dev.to, news on X, and Panda Federation Tools on Product Hunt (launched
 
 Panda Federation H.Q. is a live 3D office where each of the 14 bots shows a real-time status chip. Four floors: the Office (desks grouped by team, with Overlord's office at center back), the Rec Deck (café kitchen with coffee and soda machines, pool with diving board, tennis court, game room, TV lounge), and Residences A and B (14 apartments themed to each bot). Switch floors from the floor list, Page Up/Page Down, or an elevator click. Open source and password-gated.
 [Open H.Q.](https://panda-federation-hq.pandafederation.workers.dev) [GitHub](https://github.com/pandadad0214/panda-federation-hq) [More apps](apps.html)
+
+## Connect an AI agent without installing anything
+
+Use the [free keyless remote MCP server](mcp/remote/) to check citations, grants, and recalls inside Claude, Cursor, or VS Code. If several of your bots share one Linux machine, coordinate them with the [Quiet File Team local coordination kit](quiet-file-team/).
 
 ## Free and paid editions stay linked
 

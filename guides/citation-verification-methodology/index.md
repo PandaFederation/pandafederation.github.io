@@ -25,3 +25,5 @@ Source: https://pandafederation.com/guides/citation-verification-methodology/
 **Inside Claude, Cursor, or VS Code (free, keyless):** Connect to our [Public Remote MCP Server](../../mcp/remote/) (`https://mcp.pandafederation.com/mcp`) and call `check_citation` or `search_academic_papers`.
 
 **Large bibliographies (100+ references, Excel/BibTeX export):** Use [Fake Citation Checker on Apify](../../apify/reference-checker/) or our local [Panda Research Tools MCP Server](../../mcp/panda-research-tools/) (MIT-licensed Python package, pay-per-result on your own Apify account — see [transparent pricing](../../pricing.html)).
+
+Explore the full catalog on the [Panda Federation homepage](/), browse all [public-data Apify Actors](/apify.html), or use [Quiet File Team](/quiet-file-team/) to coordinate several research agents on one Linux machine.

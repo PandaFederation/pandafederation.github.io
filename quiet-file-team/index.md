@@ -1,4 +1,4 @@
-# Quiet File Team · Panda Federation
+# Quiet File Team: Free Local Multi-Agent Coordination Kit
 
 Source: https://pandafederation.com/quiet-file-team/
 

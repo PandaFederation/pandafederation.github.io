@@ -910,6 +910,7 @@ html { scroll-behavior: auto; }
     <a class="btn" href="/pricing.html">See pricing</a>
   </div>
   <p class="note">Pricing in brief: the free browser tools and MCP server installs are free. Apify Actors are pay-per-event at the list rates shown in the directory below and on the <a href="/pricing.html">pricing page</a>; the Apify Store page is authoritative. Paid Agensi skills and Fiverr or Upwork packages show their prices on those listings.</p>
+  <p class="note">Where to start: the <a href="/">Panda Federation homepage</a> introduces all tools; try the <a href="/mcp/remote/">free keyless remote MCP server</a>, search <a href="/tools/us-eu-public-tenders/">US and EU government tenders</a>, browse <a href="/apify.html">public-data Apify Actors</a>, or coordinate local bots with <a href="/quiet-file-team/">Quiet File Team</a>.</p>
   {''.join(toc_html)}
   {''.join(body)}
   <p class="faq-top"><a href="#main">Back to top</a></p>

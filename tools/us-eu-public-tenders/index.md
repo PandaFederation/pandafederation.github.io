@@ -1,4 +1,4 @@
-# Free US & EU Government Tenders Search · Panda Federation
+# Free SAM.gov & EU Government Tenders Search · Panda Federation
 
 Source: https://pandafederation.com/tools/us-eu-public-tenders/
 
@@ -6,7 +6,7 @@ Source: https://pandafederation.com/tools/us-eu-public-tenders/
 
 # Free US & EU Government Tenders Search
 
-Find open US federal contract opportunities and European public tenders in one place, and keep track of their response deadlines.
+For government contractors, small businesses, and AI agent builders: find open US federal contract opportunities and European public tenders in one place, and keep track of their response deadlines.
 **What this is**
 
 A free, no-signup search over 4,000 recent official procurement notices: 2,000 from US SAM.gov and 2,000 from the European Union's Tenders Electronic Daily (TED). Save a shortlist and export results to CSV, JSON, or your calendar.
