@@ -2,6 +2,8 @@
 
 Source: https://pandafederation.com/apify/reference-checker/
 
+**Free demo:** blank input runs a free demo of up to 5 sample references, marked `demo: true`, with no per-reference charge. The small Apify Actor-start fee can still apply.
+
 ## What it is & what it is not
 
 **What it is:** A pay-per-event Apify Actor for bulk bibliography auditing. Paste raw references, DOIs, or titles and receive one verified row per reference with OK/CHECK/FIX status, matched DOI, retraction flags, discrepancy details, and ready-to-paste APA, MLA, or BibTeX.

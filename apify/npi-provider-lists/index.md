@@ -2,6 +2,8 @@
 
 Source: https://pandafederation.com/apify/npi-provider-lists/
 
+**Free demo:** blank input runs a free demo of up to 5 rows, marked `demo: true`, with no per-result charge. The small Apify Actor-start fee can still apply.
+
 ## What it is & what it is not
 
 **What it is:** A pay-per-event Apify Actor that queries the official CMS NPPES NPI Registry and paginates around the 1,200-result API cap to deliver clean, deduplicated Excel and CSV lists of US healthcare providers and organizations.

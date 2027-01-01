@@ -201,7 +201,7 @@ def run(get, read, write, warn, values, actors):
           f"{len(actors)} public Actors, read live from the Apify Store. {n_ppe} are pay-per-event and {n_free} is free. "
           "Per-event rates below are read from the Apify Store API each time this site builds (list rate = Apify free plan; "
           "paid Apify plans pay less). Every run also has Apify's small Actor-start event. The Store page is authoritative. "
-          f"Sources are official or public. Cards with descriptions: {SITE}/apify.html", ""]
+          f"Sources are official or public. On every pay-per-event Actor except the free Hidden AI Instructions Scanner, blank input runs a free demo of up to 5 rows (fewer where one sample is the natural unit), marked demo: true, with no per-result charge; the small Apify Actor-start fee can still apply. Cards with descriptions: {SITE}/apify.html", ""]
     by = {}
     for a in actors:
         f = fam.get(a["name"])
