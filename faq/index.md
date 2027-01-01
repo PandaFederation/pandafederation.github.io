@@ -31,7 +31,7 @@ Source: [About](/about.html)
 
 Which tools are free?
 
-Fourteen free tools that run right in your browser or read official public data: domain WHOIS and RDAP lookup, US and EU government tenders, Federal Register rules and comment deadlines, academic citation and retraction checks, US tariff and duty rates, CSV and JSON cleanup, hidden AI text checks, international public tenders, US product recalls, US federal grants & SBIR/STTR deadlines, VIN decoding with NHTSA vehicle safety recalls, H-1B LCA visa sponsors and wages, live SPF, DKIM & DMARC email security checks, and NPI lookups for US healthcare providers. Pick a tool below to open it.
+Fourteen free tools that run right in your browser or read official public data: domain WHOIS and RDAP lookup, US and EU government tenders, Federal Register rules and comment deadlines, academic citation and retraction checks, US tariff and duty rates, CSV and JSON cleanup, hidden AI text checks, international public tenders, US product recalls, US federal grants & SBIR/STTR deadlines, VIN decoding with NHTSA vehicle safety recalls, H-1B LCA visa sponsors and wages, live SPF, DKIM & DMARC email security checks, and NPI lookups for US healthcare providers. Pick a tool below to open it, or read our [free technical guides](/guides/).
 
 **What these are (and are not):** 100% free browser utilities and official public-data snapshots with no ads or signup. Client-side tools never upload your files; public-data explorers are not legal, customs, or medical advice. For bulk or scheduled API runs, each page links its pay-per-event Apify Actor with live rates.
 
@@ -370,37 +370,55 @@ Snapshot searches run in your browser, and the current filters are written into 
 
 Source: [Free Federal Register Rules & Deadlines](/tools/federal-register/)
 
-### [H-1B LCA Visa Sponsor & Wage Explorer](/tools/h1b-visa-sponsors/)
+### [Free H-1B Sponsor Lookup & Salary Database](/tools/h1b-visa-sponsors/)
 
 Where does this data come from?
 
 Every figure comes from the official, public [DOL OFLC disclosure data](https://www.dol.gov/agencies/eta/foreign-labor/performance) published by the U.S. Department of Labor's Employment and Training Administration. This snapshot uses [LCA_Disclosure_Data_FY2026_Q4.xlsx](https://www.dol.gov/media/LCA_Disclosure_Data_FY2026_Q4.xlsx), which holds 119,207 LCA cases decided July 1, 2026 to September 30, 2026: 106,746 Certified, plus Certified - Withdrawn, Withdrawn, and Denied cases that are not counted in sponsor totals. Snapshot generated 2026-12-24.
 
-Source: [H-1B LCA Visa Sponsor & Wage Explorer](/tools/h1b-visa-sponsors/)
+Source: [Free H-1B Sponsor Lookup & Salary Database](/tools/h1b-visa-sponsors/)
+
+How does the 2027 H-1B weighted selection rule use wage levels?
+
+Under DHS's final rule ([90 FR 60864](https://www.federalregister.gov/documents/2025/12/29/2025-23853/weighted-selection-process-for-registrants-and-petitioners-seeking-to-file-cap-subject-h-1b-petitions), effective February 27, 2026), USCIS replaced the unweighted random H-1B cap lottery with a weighted selection process based on DOL OEWS prevailing wage levels (Levels I–IV). Each employer row above shows its Level I–IV LCA counts and the percentage at Levels III–IV.
+
+Source: [Free H-1B Sponsor Lookup & Salary Database](/tools/h1b-visa-sponsors/)
+
+When does FY 2028 H-1B cap registration open?
+
+As of January 1, 2027, USCIS has not yet announced FY 2028 initial registration dates. For FY 2027, registration opened March 4, 2026 ($215 per beneficiary) and both the 65,000 regular cap and 20,000 master's cap were reached on July 17, 2026.
+
+Source: [Free H-1B Sponsor Lookup & Salary Database](/tools/h1b-visa-sponsors/)
+
+What is the status of the $100,000 H-1B petition payment requirement?
+
+On June 8, 2026, a federal district court in Massachusetts vacated agency guidance implementing the $100,000 payment requirement (*State of California v. Mullin*), and on July 24, 2026, the First Circuit denied DHS's stay motion. USCIS is complying with the court's order while DHS considers next steps.
+
+Source: [Free H-1B Sponsor Lookup & Salary Database](/tools/h1b-visa-sponsors/)
 
 What is a Labor Condition Application (LCA)?
 
 Before an employer can file an H-1B, H-1B1, or E-3 petition with USCIS, it must have an LCA certified by the DOL. The LCA lists the job, worksite, offered wage, and prevailing wage. Certification means the employer attested to the labor conditions; it is not a visa approval, and one LCA can cover more than one worker position.
 
-Source: [H-1B LCA Visa Sponsor & Wage Explorer](/tools/h1b-visa-sponsors/)
+Source: [Free H-1B Sponsor Lookup & Salary Database](/tools/h1b-visa-sponsors/)
 
 How are wages calculated?
 
 “Median offered wage” is the median of the “from” offered wage on each certified LCA for that employer, annualized to a yearly amount (hourly × 2,080, weekly × 52, bi-weekly × 26, monthly × 12). “Median prevailing wage” is the median annualized prevailing wage listed on those LCAs. Wages vary by occupation, location, and experience level, so compare similar roles rather than whole companies.
 
-Source: [H-1B LCA Visa Sponsor & Wage Explorer](/tools/h1b-visa-sponsors/)
+Source: [Free H-1B Sponsor Lookup & Salary Database](/tools/h1b-visa-sponsors/)
 
 Why are some employers missing?
 
 To keep the page fast, the snapshot lists the top 1,500 employers by certified LCA count, which together account for 64,523 of the certified LCAs in the file. Smaller sponsors are in the full DOL file and can be pulled case by case with the Apify Actor above.
 
-Source: [H-1B LCA Visa Sponsor & Wage Explorer](/tools/h1b-visa-sponsors/)
+Source: [Free H-1B Sponsor Lookup & Salary Database](/tools/h1b-visa-sponsors/)
 
 Which worksite state is shown?
 
 The primary place of employment state on each LCA. The state filter matches an employer if any of its certified LCAs lists that worksite state.
 
-Source: [H-1B LCA Visa Sponsor & Wage Explorer](/tools/h1b-visa-sponsors/)
+Source: [Free H-1B Sponsor Lookup & Salary Database](/tools/h1b-visa-sponsors/)
 
 ### [Free Hidden AI Text & Prompt Scanner](/tools/hidden-ai-scanner/)
 
@@ -422,31 +440,31 @@ Use our free [Hidden AI Instructions Scanner Actor on Apify](https://apify.com/p
 
 Source: [Free Hidden AI Text & Prompt Scanner](/tools/hidden-ai-scanner/)
 
-### [Free US HTS Tariff & Duty Rate Lookup](/tools/hts-tariff-lookup/)
+### [Free US HTS Tariff Code & Duty Rate Lookup](/tools/hts-tariff-lookup/)
 
 Where do these US HTS tariff codes and duty rates come from?
 
 Every code, description, unit of quantity, and base duty rate on this page is pulled directly from the official United States International Trade Commission (USITC) Harmonized Tariff Schedule public API at [hts.usitc.gov](https://hts.usitc.gov/) (Revision 24, 2026) and saved as a transparent, downloadable [JSON snapshot](/tools/hts-tariff-lookup/hts-data.json).
 
-Source: [Free US HTS Tariff & Duty Rate Lookup](/tools/hts-tariff-lookup/)
+Source: [Free US HTS Tariff Code & Duty Rate Lookup](/tools/hts-tariff-lookup/)
 
 What is the difference between Column 1 General, Column 1 Special, and Column 2 rates?
 
 **Column 1 General (MFN)** is the standard base duty rate for imports from countries with Normal Trade Relations with the United States. **Column 1 Special** shows preferential or duty-free rates under US free trade agreements and preference programs (such as USMCA, AU, KR, and SG) when rules of origin are met. **Column 2** applies to imports from countries without Normal Trade Relations.
 
-Source: [Free US HTS Tariff & Duty Rate Lookup](/tools/hts-tariff-lookup/)
+Source: [Free US HTS Tariff Code & Duty Rate Lookup](/tools/hts-tariff-lookup/)
 
 Does this free lookup include Chapter 99 Section 301 or Section 232 additional tariffs?
 
 No. The rates shown here are the base Chapter 1–97 schedule rates from USITC. Additional duties under Chapter 99 (such as Section 301, Section 232, or reciprocal tariffs), antidumping/countervailing duties (AD/CVD), quotas, and merchandise processing fees are not calculated. Always confirm final landed duties with CBP or a licensed customs broker.
 
-Source: [Free US HTS Tariff & Duty Rate Lookup](/tools/hts-tariff-lookup/)
+Source: [Free US HTS Tariff Code & Duty Rate Lookup](/tools/hts-tariff-lookup/)
 
 How can I search all 26,000+ USITC HTS lines or run bulk CSV/API lookups?
 
 This free browser tool indexes 324 high-demand tariff lines across 12 major import categories for instant zero-latency search. To search the entire live USITC schedule (~26,250 tariff lines) in bulk via CSV, REST API, or MCP for AI agents, use Panda Federation's [HTS Code & US Tariff Lookup Actor on Apify](https://apify.com/pandadad0214/hts-tariff-lookup) or our [open-source Python CLI on GitHub](https://github.com/pandadad0214/hts-tariff-lookup).
 
-Source: [Free US HTS Tariff & Duty Rate Lookup](/tools/hts-tariff-lookup/)
+Source: [Free US HTS Tariff Code & Duty Rate Lookup](/tools/hts-tariff-lookup/)
 
 ### [UK, Australia & Canada Public Tenders Explorer](/tools/intl-public-tenders/)
 
@@ -562,51 +580,57 @@ Searching and filtering happen in your browser. Saved notices are stored only in
 
 Source: [Free SAM.gov & EU Government Tenders Search](/tools/us-eu-public-tenders/)
 
-### [US Federal Grants & SBIR/STTR Tracker](/tools/us-federal-grants/)
+### [Free US Federal Grants & SBIR/STTR Tracker](/tools/us-federal-grants/)
 
 Where do these federal grant records come from?
 
-Every record is pulled from the official, public [Grants.gov](https://www.grants.gov/) search API (all opportunities with status "posted"). Snapshot generated 2026-12-22. Always confirm eligibility, deadlines, and submission instructions on the linked Grants.gov page.
+Every record is pulled from the official, public [Grants.gov](https://www.grants.gov/) search API (all opportunities with status "posted"). Snapshot generated 2027-01-01. Always confirm eligibility, deadlines, and submission instructions on the linked Grants.gov page.
 
-Source: [US Federal Grants & SBIR/STTR Tracker](/tools/us-federal-grants/)
+Source: [Free US Federal Grants & SBIR/STTR Tracker](/tools/us-federal-grants/)
+
+Are SBIR and STTR reauthorized for 2027?
+
+Yes. On April 13, 2026, the *Small Business Innovation and Economic Security Act* (P.L. 119-83) was signed into law, reauthorizing SBIR, STTR, and related pilot programs through September 30, 2031 after a six-month lapse in authority ([CRS Insight IN12705](https://www.congress.gov/crs-product/IN12705)).
+
+Source: [Free US Federal Grants & SBIR/STTR Tracker](/tools/us-federal-grants/)
 
 Why are there only a few SBIR/STTR opportunities here?
 
 This tracker flags Grants.gov opportunities whose title or number mentions SBIR or STTR, such as NIH parent SBIR/STTR funding announcements. Individual agency SBIR/STTR topics are published on SBIR.gov; use the [SBIR/STTR Topic Radar](https://apify.com/pandadad0214/sbir-sttr-topic-radar) Actor to track those topics.
 
-Source: [US Federal Grants & SBIR/STTR Tracker](/tools/us-federal-grants/)
+Source: [Free US Federal Grants & SBIR/STTR Tracker](/tools/us-federal-grants/)
 
 What does "No close date" mean?
 
 Some posted opportunities, such as rolling or continuously open programs, list no close date on Grants.gov. They appear last when sorted by soonest deadline and can be isolated with the "No close date" deadline filter.
 
-Source: [US Federal Grants & SBIR/STTR Tracker](/tools/us-federal-grants/)
+Source: [Free US Federal Grants & SBIR/STTR Tracker](/tools/us-federal-grants/)
 
 Can I apply for a grant on this page?
 
 No. Applications are submitted through Grants.gov or the agency's own system. Use the "View on Grants.gov" link on each row to open the official notice.
 
-Source: [US Federal Grants & SBIR/STTR Tracker](/tools/us-federal-grants/)
+Source: [Free US Federal Grants & SBIR/STTR Tracker](/tools/us-federal-grants/)
 
-### [US Product Recall Lookup (FDA & CPSC)](/tools/us-product-recalls/)
+### [Free FDA & CPSC Product Recall Search Tool](/tools/us-product-recalls/)
 
 Where do these US product recall records come from?
 
 Every record is pulled directly from official US federal public APIs: the [openFDA Enforcement API](https://open.fda.gov/) (food, drug, and medical device recalls) and the [US CPSC SaferProducts.gov API](https://www.saferproducts.gov/) (consumer products). Last refreshed 2026-12-21.
 
-Source: [US Product Recall Lookup (FDA & CPSC)](/tools/us-product-recalls/)
+Source: [Free FDA & CPSC Product Recall Search Tool](/tools/us-product-recalls/)
 
 What do FDA Class I, Class II, and Class III classifications mean?
 
 **Class I** is the most serious — a reasonable probability that use of or exposure to the product will cause serious adverse health consequences or death. **Class II** covers temporary or medically reversible health problems. **Class III** covers products unlikely to cause adverse health reactions but that violate FDA regulations.
 
-Source: [US Product Recall Lookup (FDA & CPSC)](/tools/us-product-recalls/)
+Source: [Free FDA & CPSC Product Recall Search Tool](/tools/us-product-recalls/)
 
 How can I monitor recalls for specific brands, states, or suppliers automatically?
 
 Use Panda Federation's [Product Recall Monitor Actor on Apify](https://apify.com/pandadad0214/product-recall-monitor) for scheduled runs, state filtering, and Excel/CSV reporting.
 
-Source: [US Product Recall Lookup (FDA & CPSC)](/tools/us-product-recalls/)
+Source: [Free FDA & CPSC Product Recall Search Tool](/tools/us-product-recalls/)
 
 ### [VIN Decoder & NHTSA Recall Lookup](/tools/vin-recall-lookup/)
 
@@ -688,9 +712,9 @@ Free browser tool · `/tools/federal-register/`
 
 - 
 
-### [H-1B LCA Visa Sponsor & Wage Explorer](/tools/h1b-visa-sponsors/)
+### [Free H-1B Sponsor Lookup & Salary Database](/tools/h1b-visa-sponsors/)
 
-Free H-1B sponsor explorer: top 1,500 employers by certified LCA cases in official DOL FY2026 Q4 data, with worksite states, occupations, and median wages.
+Free H-1B sponsor lookup & salary database: search 1,500 top employers in official DOL FY2026 Q4 LCA data by company, job title, state, and median wage.
 
 Free browser tool · `/tools/h1b-visa-sponsors/`
 
@@ -704,9 +728,9 @@ Free browser tool · `/tools/hidden-ai-scanner/`
 
 - 
 
-### [Free US HTS Tariff & Duty Rate Lookup](/tools/hts-tariff-lookup/)
+### [Free US HTS Tariff Code & Duty Rate Lookup](/tools/hts-tariff-lookup/)
 
-Free US HTS tariff & duty rate lookup built from official USITC data. Search 324 top HTS codes, Column 1 General/Special & Column 2 rates, no ads.
+Look up 324 top US HTS tariff codes & duty rates free from official USITC data. See Column 1 General (MFN), Special (FTA) & Column 2 rates—no ads or signup.
 
 Free browser tool · `/tools/hts-tariff-lookup/`
 
@@ -736,17 +760,17 @@ Free browser tool · `/tools/us-eu-public-tenders/`
 
 - 
 
-### [US Federal Grants & SBIR/STTR Tracker](/tools/us-federal-grants/)
+### [Free US Federal Grants & SBIR/STTR Tracker](/tools/us-federal-grants/)
 
-Search 805 open US federal grants and SBIR/STTR calls from official Grants.gov. Filter by agency and deadline, see countdowns, export CSV or JSON.
+Search 790 open US federal grants & SBIR/STTR funding opportunities from official Grants.gov. Filter by agency, deadline countdown, and export CSV or JSON.
 
 Free browser tool · `/tools/us-federal-grants/`
 
 - 
 
-### [US Product Recall Lookup (FDA & CPSC)](/tools/us-product-recalls/)
+### [Free FDA & CPSC Product Recall Search Tool](/tools/us-product-recalls/)
 
-Search 275 recent official US product recalls across FDA Food, Drugs, Medical Devices (openFDA) and CPSC consumer products. Instant filter, Class I-III & CSV.
+Free FDA & CPSC product recall search: check 275 recent food, drug, medical device, and consumer recalls by brand, hazard, or Class I–III. Export CSV.
 
 Free browser tool · `/tools/us-product-recalls/`
 
@@ -1578,7 +1602,7 @@ Free people-search opt-out links checked December 1, 2026, step-by-step removal 
 
 Free guide · `/data-broker-removal/`
 
-## Site pages (29)
+## Site pages (30)
 
 - 
 
@@ -1659,6 +1683,14 @@ Site page · `/apify/grants-finder/`
 14 free browser tools from Panda Federation: citations, Federal Register, grants, recalls, tariffs, H-1B sponsors, VIN lookup, email security, and more.
 
 Free tools · `/tools/`
+
+- 
+
+### [Free Public-Data & Verification Guides](/guides/)
+
+Free, factual reference guides from Panda Federation: US federal grant data sources, academic citation verification, and SPF/DKIM/DMARC email security audits.
+
+Site page · `/guides/`
 
 - 
 

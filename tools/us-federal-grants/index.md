@@ -1,4 +1,4 @@
-# US Federal Grants & SBIR/STTR Tracker · Panda Federation
+# Free US Federal Grants & SBIR/STTR Tracker · Panda Federation
 
 Source: https://pandafederation.com/tools/us-federal-grants/
 
@@ -29,6 +29,12 @@ curl -X POST "https://api.apify.com/v2/acts/pandadad0214~grants-finder/run-sync-
  -d '{"keywords": "SBIR", "sources": ["grants_gov"], "maxResultsPerSource": 25}'
 ```
 
+## What's new for Federal Grants & SBIR/STTR in 2027 (verified Jan 1, 2027)
+
+- **SBIR & STTR reauthorized through September 30, 2031:** On April 13, 2026, the *Small Business Innovation and Economic Security Act* (P.L. 119-83) was signed into law, reauthorizing the Small Business Innovation Research (SBIR) and Small Business Technology Transfer (STTR) programs and related pilots through September 30, 2031, ending a six-month lapse in statutory authority ([Congressional Research Service Insight IN12705](https://www.congress.gov/crs-product/IN12705)).
+- **11 federal agencies operate SBIR programs:** Agencies with $100 million or more in extramural R&D budgets set aside 3.2% for SBIR (USDA, DOC, DoD, ED, DOE, HHS, DHS, DOT, EPA, NASA, and NSF). Agency-specific FY 2027 solicitation topics are posted on [SBIR.gov](https://www.sbir.gov/) and tracked by our [SBIR/STTR Topic Radar](https://apify.com/pandadad0214/sbir-sttr-topic-radar) Actor.
+- **Refreshed Grants.gov snapshot:** This free tracker was refreshed January 1, 2027 from the official [Grants.gov](https://www.grants.gov/) Search API (`oppStatuses=posted`): **790 open federal grant opportunities across 98 agencies** (including 7 SBIR/STTR announcements). Also see our [US Federal Grant Data Sources guide](../../guides/us-federal-grant-data-sources/) and [Federal Funding Engine API page](../../apify/grants-finder/).
+
 ## Cite this dataset
 
 Journalists, blogs, and university research or sponsored-programs offices are welcome to cite or link this snapshot. Suggested citation:
@@ -44,7 +50,11 @@ Embed or link: `<a href="https://pandafederation.com/tools/us-federal-grants/">U
 
 ### Where do these federal grant records come from?
 
-Every record is pulled from the official, public [Grants.gov](https://www.grants.gov/) search API (all opportunities with status "posted"). Snapshot generated 2026-12-22. Always confirm eligibility, deadlines, and submission instructions on the linked Grants.gov page.
+Every record is pulled from the official, public [Grants.gov](https://www.grants.gov/) search API (all opportunities with status "posted"). Snapshot generated 2027-01-01. Always confirm eligibility, deadlines, and submission instructions on the linked Grants.gov page.
+
+### Are SBIR and STTR reauthorized for 2027?
+
+Yes. On April 13, 2026, the *Small Business Innovation and Economic Security Act* (P.L. 119-83) was signed into law, reauthorizing SBIR, STTR, and related pilot programs through September 30, 2031 after a six-month lapse in authority ([CRS Insight IN12705](https://www.congress.gov/crs-product/IN12705)).
 
 ### Why are there only a few SBIR/STTR opportunities here?
 
@@ -58,6 +68,6 @@ Some posted opportunities, such as rolling or continuously open programs, list n
 
 No. Applications are submitted through Grants.gov or the agency's own system. Use the "View on Grants.gov" link on each row to open the official notice.
 
-**More free Panda Federation tools:** [All free tools](../) · [US HTS Tariff Lookup](../hts-tariff-lookup/) · [CSV & JSON Merge/Dedupe](../dataset-merge-dedupe/) · [Hidden AI Injection Scanner](../hidden-ai-scanner/) · [International Public Tenders](../intl-public-tenders/) · [US Product Recall Lookup](../us-product-recalls/)
+**More free Panda Federation tools:** [All free tools](../) · [H-1B Visa Sponsor Lookup](../h1b-visa-sponsors/) · [All Guides](../../guides/) · [US HTS Tariff Lookup](../hts-tariff-lookup/) · [CSV & JSON Merge/Dedupe](../dataset-merge-dedupe/) · [Hidden AI Injection Scanner](../hidden-ai-scanner/) · [International Public Tenders](../intl-public-tenders/) · [US Product Recall Lookup](../us-product-recalls/)
 
-Built by Panda Federation · Official US federal data: Grants.gov Search API (api.grants.gov) · Updated December 22, 2026.
+Built by Panda Federation · Official US federal data: Grants.gov Search API (api.grants.gov) · Updated January 1, 2027.

@@ -325,7 +325,7 @@ H-1B LCA visa sponsor leads from official U.S. Department of Labor filings: empl
 List rate: 0.002 USD per lca case returned (down to 0.0014 on paid Apify plans). The Apify Store page is authoritative.
 
 Free demo: blank input runs a free demo of up to 5 rows, marked demo: true, with no per-result charge. The small Apify Actor-start fee can still apply.
-[Apify Store](https://apify.com/pandadad0214/h1b-lca-sponsor-leads) [Agensi (free)](https://www.agensi.io/skills/h-1b-lca-sponsor-leads-employers-jobs-wages)research
+[Free explorer](tools/h1b-visa-sponsors/) [Apify Store](https://apify.com/pandadad0214/h1b-lca-sponsor-leads) [Agensi (free)](https://www.agensi.io/skills/h-1b-lca-sponsor-leads-employers-jobs-wages)research
 
 ### Wayback Machine Snapshot Finder: Archive Dates & URLs
 

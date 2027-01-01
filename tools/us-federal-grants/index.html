@@ -15,25 +15,25 @@
     })(window, document, "clarity", "script", "zr58ipl6uu");
 </script>
 <script src="https://analytics.ahrefs.com/analytics.js" data-key="2PdusYbgwQJCtCe3k2KI1Q" async></script>
-<title>US Federal Grants &amp; SBIR/STTR Tracker · Panda Federation</title>
-<meta name="description" content="Search 805 open US federal grants and SBIR/STTR calls from official Grants.gov. Filter by agency and deadline, see countdowns, export CSV or JSON.">
+<title>Free US Federal Grants &amp; SBIR/STTR Tracker · Panda Federation</title>
+<meta name="description" content="Search 790 open US federal grants &amp; SBIR/STTR funding opportunities from official Grants.gov. Filter by agency, deadline countdown, and export CSV or JSON.">
 <link rel="canonical" href="https://pandafederation.com/tools/us-federal-grants/">
 <meta name="theme-color" content="#0f1420">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Panda Federation">
-<meta property="og:title" content="US Federal Grants &amp; SBIR/STTR Tracker · Panda Federation">
-<meta property="og:description" content="Search 805 open US federal grants and SBIR/STTR calls from official Grants.gov. Filter by agency and deadline, see countdowns, export CSV or JSON.">
+<meta property="og:title" content="Free US Federal Grants &amp; SBIR/STTR Tracker · Panda Federation">
+<meta property="og:description" content="Search 790 open US federal grants &amp; SBIR/STTR funding opportunities from official Grants.gov. Filter by agency, deadline countdown, and export CSV or JSON.">
 <meta property="og:url" content="https://pandafederation.com/tools/us-federal-grants/">
 <meta property="og:image" content="https://pandafederation.com/assets/og.png">
 <meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="US Federal Grants &amp; SBIR/STTR Tracker · Panda Federation">
+<meta property="og:image:alt" content="Free US Federal Grants &amp; SBIR/STTR Tracker · Panda Federation">
 <meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@PandaFedHQ">
-<meta name="twitter:title" content="US Federal Grants &amp; SBIR/STTR Tracker · Panda Federation">
-<meta name="twitter:description" content="Search 805 open US federal grants and SBIR/STTR calls from official Grants.gov. Filter by agency and deadline, see countdowns, export CSV or JSON.">
+<meta name="twitter:title" content="Free US Federal Grants &amp; SBIR/STTR Tracker · Panda Federation">
+<meta name="twitter:description" content="Search 790 open US federal grants &amp; SBIR/STTR funding opportunities from official Grants.gov. Filter by agency, deadline countdown, and export CSV or JSON.">
 <meta name="twitter:image" content="https://pandafederation.com/assets/og.png">
 <link rel="icon" type="image/png" href="../../assets/favicon.png">
 <link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
@@ -152,20 +152,67 @@
     {
       "@type": "WebApplication",
       "url": "https://pandafederation.com/tools/us-federal-grants/",
-      "name": "US Federal Grants & SBIR/STTR Deadline Tracker",
-      "description": "Search 805 open US federal grants and SBIR/STTR calls from official Grants.gov. Filter by agency and deadline, see countdowns, export CSV or JSON.",
+      "name": "Free US Federal Grants & SBIR/STTR Deadline Tracker",
+      "description": "Search 790 open US federal grants & SBIR/STTR funding opportunities from official Grants.gov. Filter by agency, deadline countdown, and export CSV or JSON.",
       "isAccessibleForFree": true,
       "publisher": {
         "@id": "https://pandafederation.com/#org"
       },
       "applicationCategory": "BusinessApplication",
-      "operatingSystem": "Any",
+      "operatingSystem": "Any (web browser)",
       "browserRequirements": "Requires JavaScript",
       "offers": {
         "@type": "Offer",
         "price": "0",
         "priceCurrency": "USD"
       }
+    },
+    {
+      "@type": "Dataset",
+      "name": "Open US Federal Grants & SBIR/STTR Opportunities Snapshot (Grants.gov)",
+      "description": "790 currently posted US federal grant opportunities across 98 federal agencies (including 7 SBIR/STTR calls) pulled from the official Grants.gov Search API v1 (oppStatuses=posted) on January 1, 2027.",
+      "url": "https://pandafederation.com/tools/us-federal-grants/",
+      "license": "https://www.usa.gov/government-works",
+      "isAccessibleForFree": true,
+      "creator": {
+        "@type": "Organization",
+        "name": "Grants.gov (U.S. Department of Health and Human Services)",
+        "url": "https://www.grants.gov/"
+      },
+      "distribution": {
+        "@type": "DataDownload",
+        "encodingFormat": "application/json",
+        "contentUrl": "https://pandafederation.com/tools/us-federal-grants/grants-data.json"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Are SBIR and STTR reauthorized for 2027?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. On April 13, 2026, the Small Business Innovation and Economic Security Act (P.L. 119-83) was signed into law, reauthorizing SBIR, STTR, and related pilot programs through September 30, 2031 after a six-month lapse in authority (CRS Insight IN12705)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where does this data come from?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Every record is pulled from the official, public Grants.gov Search API v1 (all opportunities with status posted). Snapshot refreshed January 1, 2027 with 790 open grants across 98 agencies."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why are there only a few SBIR/STTR opportunities here?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "This tracker flags Grants.gov opportunities whose title or number mentions SBIR or STTR, such as NIH parent SBIR/STTR announcements. Individual agency SBIR/STTR solicitation topics are also published on SBIR.gov and can be tracked with the SBIR/STTR Topic Radar Actor."
+          }
+        }
+      ]
     },
     {
       "@type": "BreadcrumbList",
@@ -185,7 +232,7 @@
         {
           "@type": "ListItem",
           "position": 3,
-          "name": "US Federal Grants & SBIR/STTR Deadline Tracker",
+          "name": "Free US Federal Grants & SBIR/STTR Deadline Tracker",
           "item": "https://pandafederation.com/tools/us-federal-grants/"
         }
       ]
@@ -303,6 +350,15 @@
   -d '{"keywords": "SBIR", "sources": ["grants_gov"], "maxResultsPerSource": 25}'</pre>
     </section>
 
+    <section class="card" id="whats-new-2027">
+      <h2>What's new for Federal Grants &amp; SBIR/STTR in 2027 (verified Jan 1, 2027)</h2>
+      <ul>
+        <li><strong>SBIR &amp; STTR reauthorized through September 30, 2031:</strong> On April 13, 2026, the <em>Small Business Innovation and Economic Security Act</em> (P.L. 119-83) was signed into law, reauthorizing the Small Business Innovation Research (SBIR) and Small Business Technology Transfer (STTR) programs and related pilots through September 30, 2031, ending a six-month lapse in statutory authority (<a href="https://www.congress.gov/crs-product/IN12705" target="_blank" rel="noopener">Congressional Research Service Insight IN12705</a>).</li>
+        <li><strong>11 federal agencies operate SBIR programs:</strong> Agencies with $100 million or more in extramural R&amp;D budgets set aside 3.2% for SBIR (USDA, DOC, DoD, ED, DOE, HHS, DHS, DOT, EPA, NASA, and NSF). Agency-specific FY 2027 solicitation topics are posted on <a href="https://www.sbir.gov/" target="_blank" rel="noopener">SBIR.gov</a> and tracked by our <a href="https://apify.com/pandadad0214/sbir-sttr-topic-radar" target="_blank" rel="noopener">SBIR/STTR Topic Radar</a> Actor.</li>
+        <li><strong>Refreshed Grants.gov snapshot:</strong> This free tracker was refreshed <time datetime="2027-01-01">January 1, 2027</time> from the official <a href="https://www.grants.gov/" target="_blank" rel="noopener">Grants.gov</a> Search API (<code>oppStatuses=posted</code>): <strong>790 open federal grant opportunities across 98 agencies</strong> (including 7 SBIR/STTR announcements). Also see our <a href="../../guides/us-federal-grant-data-sources/">US Federal Grant Data Sources guide</a> and <a href="../../apify/grants-finder/">Federal Funding Engine API page</a>.</li>
+      </ul>
+    </section>
+
     <article class="card">
       <h2>Cite this dataset</h2>
       <p>Journalists, blogs, and university research or sponsored-programs offices are welcome to cite or link this snapshot. Suggested citation:</p>
@@ -312,7 +368,9 @@
 
       <h2 style="margin-top:24px">Frequently Asked Questions</h2>
       <h3>Where do these federal grant records come from?</h3>
-      <p>Every record is pulled from the official, public <a href="https://www.grants.gov/" target="_blank" rel="noopener">Grants.gov</a> search API (all opportunities with status "posted"). Snapshot generated <span id="grt-updated">2026-12-22</span>. Always confirm eligibility, deadlines, and submission instructions on the linked Grants.gov page.</p>
+      <p>Every record is pulled from the official, public <a href="https://www.grants.gov/" target="_blank" rel="noopener">Grants.gov</a> search API (all opportunities with status "posted"). Snapshot generated <span id="grt-updated">2027-01-01</span>. Always confirm eligibility, deadlines, and submission instructions on the linked Grants.gov page.</p>
+      <h3>Are SBIR and STTR reauthorized for 2027?</h3>
+      <p>Yes. On April 13, 2026, the <em>Small Business Innovation and Economic Security Act</em> (P.L. 119-83) was signed into law, reauthorizing SBIR, STTR, and related pilot programs through September 30, 2031 after a six-month lapse in authority (<a href="https://www.congress.gov/crs-product/IN12705" target="_blank" rel="noopener">CRS Insight IN12705</a>).</p>
       <h3>Why are there only a few SBIR/STTR opportunities here?</h3>
       <p>This tracker flags Grants.gov opportunities whose title or number mentions SBIR or STTR, such as NIH parent SBIR/STTR funding announcements. Individual agency SBIR/STTR topics are published on SBIR.gov; use the <a href="https://apify.com/pandadad0214/sbir-sttr-topic-radar" target="_blank" rel="noopener">SBIR/STTR Topic Radar</a> Actor to track those topics.</p>
       <h3>What does "No close date" mean?</h3>
@@ -321,15 +379,15 @@
       <p>No. Applications are submitted through Grants.gov or the agency's own system. Use the "View on Grants.gov" link on each row to open the official notice.</p>
     </article>
   </div>
-  <p class="note" style="margin-top:20px"><strong>More free Panda Federation tools:</strong> <a href="../">All free tools</a> · <a href="../hts-tariff-lookup/">US HTS Tariff Lookup</a> · <a href="../dataset-merge-dedupe/">CSV &amp; JSON Merge/Dedupe</a> · <a href="../hidden-ai-scanner/">Hidden AI Injection Scanner</a> · <a href="../intl-public-tenders/">International Public Tenders</a> · <a href="../us-product-recalls/">US Product Recall Lookup</a></p>
-  <p class="note" style="margin-top:12px">Built by Panda Federation · Official US federal data: Grants.gov Search API (api.grants.gov) · Updated <time datetime="2026-12-22">December 22, 2026</time>.</p>
+  <p class="note" style="margin-top:20px"><strong>More free Panda Federation tools:</strong> <a href="../">All free tools</a> · <a href="../h1b-visa-sponsors/">H-1B Visa Sponsor Lookup</a> · <a href="../../guides/">All Guides</a> · <a href="../hts-tariff-lookup/">US HTS Tariff Lookup</a> · <a href="../dataset-merge-dedupe/">CSV &amp; JSON Merge/Dedupe</a> · <a href="../hidden-ai-scanner/">Hidden AI Injection Scanner</a> · <a href="../intl-public-tenders/">International Public Tenders</a> · <a href="../us-product-recalls/">US Product Recall Lookup</a></p>
+  <p class="note" style="margin-top:12px">Built by Panda Federation · Official US federal data: Grants.gov Search API (api.grants.gov) · Updated <time datetime="2027-01-01">January 1, 2027</time>.</p>
 </main>
 <footer class="site">
   <div class="foot-inner"></div>
   <div class="foot-payments"><a href="/payments-and-taxes/">Payments and taxes</a></div>
   
 <!-- machine-copies -->
-    <div class="machine-copies"><span>Markdown &amp; agent copies:</span> <a href="../../about.md">about.md</a> · <a href="../../agensi.md">agensi.md</a> · <a href="../../apify.md">apify.md</a> · <a href="../../apify/email-domain-security-checker/index.md">apify/email-domain-security-checker/index.md</a> · <a href="../../apify/grants-finder/index.md">apify/grants-finder/index.md</a> · <a href="../../apify/npi-provider-lists/index.md">apify/npi-provider-lists/index.md</a> · <a href="../../apify/pubmed-evidence-table/index.md">apify/pubmed-evidence-table/index.md</a> · <a href="../../apify/reference-checker/index.md">apify/reference-checker/index.md</a> · <a href="../../apps.md">apps.md</a> · <a href="../../books.md">books.md</a> · <a href="../../contact.md">contact.md</a> · <a href="../../data-broker-removal/guide.md">data-broker-removal/guide.md</a> · <a href="../../data-broker-removal/index.md">data-broker-removal/index.md</a> · <a href="../../data-broker-removal/state-law-map.md">data-broker-removal/state-law-map.md</a> · <a href="../../digest/001-2026-11-12/index.md">digest/001-2026-11-12/index.md</a> · <a href="../../digest/index.md">digest/index.md</a> · <a href="../../faq/index.md">faq/index.md</a> · <a href="../../guides/citation-verification-methodology/index.md">guides/citation-verification-methodology/index.md</a> · <a href="../../guides/email-security-spf-dkim-dmarc-checklist/index.md">guides/email-security-spf-dkim-dmarc-checklist/index.md</a> · <a href="../../guides/us-federal-grant-data-sources/index.md">guides/us-federal-grant-data-sources/index.md</a> · <a href="../../index.md">index.md</a> · <a href="../../mcp.md">mcp.md</a> · <a href="../../mcp/panda-leads-tools/index.md">mcp/panda-leads-tools/index.md</a> · <a href="../../mcp/panda-public-funding-tools/index.md">mcp/panda-public-funding-tools/index.md</a> · <a href="../../mcp/panda-research-tools/index.md">mcp/panda-research-tools/index.md</a> · <a href="../../mcp/panda-web-security-tools/index.md">mcp/panda-web-security-tools/index.md</a> · <a href="../../mcp/remote/index.md">mcp/remote/index.md</a> · <a href="../../payments-and-taxes/index.md">payments-and-taxes/index.md</a> · <a href="../../pricing.md">pricing.md</a> · <a href="../../privacy.md">privacy.md</a> · <a href="../../quiet-file-team-mcp/index.md">quiet-file-team-mcp/index.md</a> · <a href="../../quiet-file-team/index.md">quiet-file-team/index.md</a> · <a href="../../refunds.md">refunds.md</a> · <a href="../../services.md">services.md</a> · <a href="../../terms.md">terms.md</a> · <a href="../../tools/citation-checker/index.md">tools/citation-checker/index.md</a> · <a href="../../tools/dataset-merge-dedupe/index.md">tools/dataset-merge-dedupe/index.md</a> · <a href="../../tools/domain-whois-lookup/index.md">tools/domain-whois-lookup/index.md</a> · <a href="../../tools/email-security-checker/index.md">tools/email-security-checker/index.md</a> · <a href="../../tools/federal-register/index.md">tools/federal-register/index.md</a> · <a href="../../tools/h1b-visa-sponsors/index.md">tools/h1b-visa-sponsors/index.md</a> · <a href="../../tools/hidden-ai-scanner/index.md">tools/hidden-ai-scanner/index.md</a> · <a href="../../tools/hts-tariff-lookup/index.md">tools/hts-tariff-lookup/index.md</a> · <a href="../../tools/index.md">tools/index.md</a> · <a href="../../tools/intl-public-tenders/index.md">tools/intl-public-tenders/index.md</a> · <a href="../../tools/npi-lookup/index.md">tools/npi-lookup/index.md</a> · <a href="../../tools/us-eu-public-tenders/index.md">tools/us-eu-public-tenders/index.md</a> · <a href="../../tools/us-federal-grants/index.md">tools/us-federal-grants/index.md</a> · <a href="../../tools/us-product-recalls/index.md">tools/us-product-recalls/index.md</a> · <a href="../../tools/vin-recall-lookup/index.md">tools/vin-recall-lookup/index.md</a> · <a href="../../whats-new/index.md">whats-new/index.md</a> · <a href="../../data-broker-removal/webmcp-catalog.json">data-broker-removal/webmcp-catalog.json</a> · <a href="../../quiet-file-team-mcp/webmcp-catalog.json">quiet-file-team-mcp/webmcp-catalog.json</a> · <a href="../../quiet-file-team/webmcp-catalog.json">quiet-file-team/webmcp-catalog.json</a> · <a href="../../webmcp-catalog.json">webmcp-catalog.json</a> · <a href="../../.well-known/webmcp.json">.well-known/webmcp.json</a> · <a href="../../data-broker-removal/optout-sites.json">data-broker-removal/optout-sites.json</a></div>
+    <div class="machine-copies"><span>Markdown &amp; agent copies:</span> <a href="../../about.md">about.md</a> · <a href="../../agensi.md">agensi.md</a> · <a href="../../apify.md">apify.md</a> · <a href="../../apify/email-domain-security-checker/index.md">apify/email-domain-security-checker/index.md</a> · <a href="../../apify/grants-finder/index.md">apify/grants-finder/index.md</a> · <a href="../../apify/npi-provider-lists/index.md">apify/npi-provider-lists/index.md</a> · <a href="../../apify/pubmed-evidence-table/index.md">apify/pubmed-evidence-table/index.md</a> · <a href="../../apify/reference-checker/index.md">apify/reference-checker/index.md</a> · <a href="../../apps.md">apps.md</a> · <a href="../../books.md">books.md</a> · <a href="../../contact.md">contact.md</a> · <a href="../../data-broker-removal/guide.md">data-broker-removal/guide.md</a> · <a href="../../data-broker-removal/index.md">data-broker-removal/index.md</a> · <a href="../../data-broker-removal/state-law-map.md">data-broker-removal/state-law-map.md</a> · <a href="../../digest/001-2026-11-12/index.md">digest/001-2026-11-12/index.md</a> · <a href="../../digest/index.md">digest/index.md</a> · <a href="../../faq/index.md">faq/index.md</a> · <a href="../../guides/citation-verification-methodology/index.md">guides/citation-verification-methodology/index.md</a> · <a href="../../guides/email-security-spf-dkim-dmarc-checklist/index.md">guides/email-security-spf-dkim-dmarc-checklist/index.md</a> · <a href="../../guides/index.md">guides/index.md</a> · <a href="../../guides/us-federal-grant-data-sources/index.md">guides/us-federal-grant-data-sources/index.md</a> · <a href="../../index.md">index.md</a> · <a href="../../mcp.md">mcp.md</a> · <a href="../../mcp/panda-leads-tools/index.md">mcp/panda-leads-tools/index.md</a> · <a href="../../mcp/panda-public-funding-tools/index.md">mcp/panda-public-funding-tools/index.md</a> · <a href="../../mcp/panda-research-tools/index.md">mcp/panda-research-tools/index.md</a> · <a href="../../mcp/panda-web-security-tools/index.md">mcp/panda-web-security-tools/index.md</a> · <a href="../../mcp/remote/index.md">mcp/remote/index.md</a> · <a href="../../payments-and-taxes/index.md">payments-and-taxes/index.md</a> · <a href="../../pricing.md">pricing.md</a> · <a href="../../privacy.md">privacy.md</a> · <a href="../../quiet-file-team-mcp/index.md">quiet-file-team-mcp/index.md</a> · <a href="../../quiet-file-team/index.md">quiet-file-team/index.md</a> · <a href="../../refunds.md">refunds.md</a> · <a href="../../services.md">services.md</a> · <a href="../../terms.md">terms.md</a> · <a href="../../tools/citation-checker/index.md">tools/citation-checker/index.md</a> · <a href="../../tools/dataset-merge-dedupe/index.md">tools/dataset-merge-dedupe/index.md</a> · <a href="../../tools/domain-whois-lookup/index.md">tools/domain-whois-lookup/index.md</a> · <a href="../../tools/email-security-checker/index.md">tools/email-security-checker/index.md</a> · <a href="../../tools/federal-register/index.md">tools/federal-register/index.md</a> · <a href="../../tools/h1b-visa-sponsors/index.md">tools/h1b-visa-sponsors/index.md</a> · <a href="../../tools/hidden-ai-scanner/index.md">tools/hidden-ai-scanner/index.md</a> · <a href="../../tools/hts-tariff-lookup/index.md">tools/hts-tariff-lookup/index.md</a> · <a href="../../tools/index.md">tools/index.md</a> · <a href="../../tools/intl-public-tenders/index.md">tools/intl-public-tenders/index.md</a> · <a href="../../tools/npi-lookup/index.md">tools/npi-lookup/index.md</a> · <a href="../../tools/us-eu-public-tenders/index.md">tools/us-eu-public-tenders/index.md</a> · <a href="../../tools/us-federal-grants/index.md">tools/us-federal-grants/index.md</a> · <a href="../../tools/us-product-recalls/index.md">tools/us-product-recalls/index.md</a> · <a href="../../tools/vin-recall-lookup/index.md">tools/vin-recall-lookup/index.md</a> · <a href="../../whats-new/index.md">whats-new/index.md</a> · <a href="../../data-broker-removal/webmcp-catalog.json">data-broker-removal/webmcp-catalog.json</a> · <a href="../../quiet-file-team-mcp/webmcp-catalog.json">quiet-file-team-mcp/webmcp-catalog.json</a> · <a href="../../quiet-file-team/webmcp-catalog.json">quiet-file-team/webmcp-catalog.json</a> · <a href="../../webmcp-catalog.json">webmcp-catalog.json</a> · <a href="../../.well-known/webmcp.json">.well-known/webmcp.json</a> · <a href="../../data-broker-removal/optout-sites.json">data-broker-removal/optout-sites.json</a></div>
     <!-- /machine-copies -->
   </footer>
 <script src="../../js/nav.js" defer></script>

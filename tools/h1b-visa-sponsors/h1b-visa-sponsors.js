@@ -45,6 +45,9 @@
     var o = {};
     cols.forEach(function (c, i) { o[c] = r[i]; });
     o.rank = 0;
+    var lv = o.levels || [0, 0, 0, 0];
+    var lvTotal = (lv[0] || 0) + (lv[1] || 0) + (lv[2] || 0) + (lv[3] || 0);
+    o.l34_pct = lvTotal > 0 ? Math.round((((lv[2] || 0) + (lv[3] || 0)) / lvTotal) * 100) : null;
     o.search = [o.name, o.hq_city, o.hq_state].concat((o.titles || []).map(function (t) { return t[0]; })).join(" ").toLowerCase();
     return o;
   }
@@ -74,6 +77,7 @@
       if (sort === "name") return a.name.localeCompare(b.name);
       if (sort === "workers") return b.workers - a.workers || b.certified - a.certified;
       if (sort === "wage") return (b.median_wage || 0) - (a.median_wage || 0) || b.certified - a.certified;
+      if (sort === "l34") return (b.l34_pct == null ? -1 : b.l34_pct) - (a.l34_pct == null ? -1 : a.l34_pct) || b.certified - a.certified;
       if (st !== "ALL") return stateCount(b, st) - stateCount(a, st) || b.certified - a.certified;
       return b.certified - a.certified;
     });
@@ -124,7 +128,7 @@
         '<td class="h1b-num">' + fmt(o.certified) + (st !== "ALL" ? '<div class="h1b-sub">' + fmt(stateCount(o, st)) + " in " + esc(st) + "</div>" : "") + "</td>" +
         '<td class="h1b-num">' + fmt(o.workers) + "</td>" +
         '<td class="h1b-num">' + money(o.median_wage) + '<div class="h1b-sub">' + money(o.min_wage) + " – " + money(o.max_wage) + "</div></td>" +
-        '<td class="h1b-num">' + money(o.median_pw) + '<div class="h1b-sub">Levels I–IV: ' + (o.levels || []).map(fmt).join(" / ") + "</div></td>" +
+        '<td class="h1b-num">' + money(o.median_pw) + '<div class="h1b-sub">Levels I–IV: ' + (o.levels || []).map(fmt).join(" / ") + (o.l34_pct != null ? " · " + o.l34_pct + "% L3–L4" : "") + "</div></td>" +
         "<td>" + tags(states, "state", st) + "</td>" +
         "<td>" + tags(o.titles, "title") + "</td>" +
         "</tr>";
@@ -188,7 +192,8 @@
     "tx-software": { q: "software developers", state: "TX" },
     "ca-wage": { state: "CA", wage: "150000" },
     nurse: { q: "registered nurses" },
-    amazon: { q: "amazon" }
+    amazon: { q: "amazon" },
+    level34: { min: "50", sort: "l34" }
   };
 
   function applyPreset(name) {
@@ -197,6 +202,8 @@
     if (p.q) $("h1b-q").value = p.q;
     if (p.state) setSelect("h1b-state", p.state);
     if (p.wage) setSelect("h1b-wage", p.wage);
+    if (p.min) setSelect("h1b-min", p.min);
+    if (p.sort) setSelect("h1b-sort", p.sort);
     applyFilters();
     $("explorer").scrollIntoView({ behavior: "smooth", block: "start" });
   }
@@ -232,6 +239,7 @@
       wage_level_II: (o.levels || [])[1],
       wage_level_III: (o.levels || [])[2],
       wage_level_IV: (o.levels || [])[3],
+      level_3_4_pct: o.l34_pct,
       top_worksite_states: (o.states || []).map(function (s) { return s[0] + ":" + s[1]; }).join("; "),
       top_occupations: (o.titles || []).map(function (t) { return t[0] + ":" + t[1]; }).join("; ")
     };

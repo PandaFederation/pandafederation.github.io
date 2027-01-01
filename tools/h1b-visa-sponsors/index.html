@@ -15,25 +15,25 @@
     })(window, document, "clarity", "script", "zr58ipl6uu");
 </script>
 <script src="https://analytics.ahrefs.com/analytics.js" data-key="2PdusYbgwQJCtCe3k2KI1Q" async></script>
-<title>H-1B LCA Visa Sponsor &amp; Wage Explorer · Panda Federation</title>
-<meta name="description" content="Free H-1B sponsor explorer: top 1,500 employers by certified LCA cases in official DOL FY2026 Q4 data, with worksite states, occupations, and median wages.">
+<title>Free H-1B Sponsor Lookup &amp; Salary Database · Panda Federation</title>
+<meta name="description" content="Free H-1B sponsor lookup &amp; salary database: search 1,500 top employers in official DOL FY2026 Q4 LCA data by company, job title, state, and median wage.">
 <link rel="canonical" href="https://pandafederation.com/tools/h1b-visa-sponsors/">
 <meta name="theme-color" content="#0f1420">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Panda Federation">
-<meta property="og:title" content="H-1B LCA Visa Sponsor &amp; Wage Explorer · Panda Federation">
-<meta property="og:description" content="Free H-1B sponsor explorer: top 1,500 employers by certified LCA cases in official DOL FY2026 Q4 data, with worksite states, occupations, and median wages.">
+<meta property="og:title" content="Free H-1B Sponsor Lookup &amp; Salary Database · Panda Federation">
+<meta property="og:description" content="Free H-1B sponsor lookup &amp; salary database: search 1,500 top employers in official DOL FY2026 Q4 LCA data by company, job title, state, and median wage.">
 <meta property="og:url" content="https://pandafederation.com/tools/h1b-visa-sponsors/">
 <meta property="og:image" content="https://pandafederation.com/assets/og.png">
 <meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="H-1B LCA Visa Sponsor &amp; Wage Explorer · Panda Federation">
+<meta property="og:image:alt" content="Free H-1B Sponsor Lookup &amp; Salary Database · Panda Federation">
 <meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@PandaFedHQ">
-<meta name="twitter:title" content="H-1B LCA Visa Sponsor &amp; Wage Explorer · Panda Federation">
-<meta name="twitter:description" content="Free H-1B sponsor explorer: top 1,500 employers by certified LCA cases in official DOL FY2026 Q4 data, with worksite states, occupations, and median wages.">
+<meta name="twitter:title" content="Free H-1B Sponsor Lookup &amp; Salary Database · Panda Federation">
+<meta name="twitter:description" content="Free H-1B sponsor lookup &amp; salary database: search 1,500 top employers in official DOL FY2026 Q4 LCA data by company, job title, state, and median wage.">
 <meta name="twitter:image" content="https://pandafederation.com/assets/og.png">
 <link rel="icon" type="image/png" href="../../assets/favicon.png">
 <link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
@@ -191,8 +191,8 @@
     {
       "@type": "WebApplication",
       "url": "https://pandafederation.com/tools/h1b-visa-sponsors/",
-      "name": "Free H-1B LCA Visa Sponsor & Wage Explorer",
-      "description": "Free H-1B sponsor explorer: top 1,500 employers by certified LCA cases in official DOL FY2026 Q4 data, with worksite states, occupations, and median wages.",
+      "name": "Free H-1B Visa Sponsor Lookup & LCA Salary Database",
+      "description": "Free H-1B sponsor lookup & salary database: search 1,500 top employers in official DOL FY2026 Q4 LCA data by company, job title, state, and median wage.",
       "applicationCategory": "BusinessApplication",
       "operatingSystem": "Any (web browser)",
       "browserRequirements": "Requires JavaScript",
@@ -208,8 +208,8 @@
     },
     {
       "@type": "Dataset",
-      "name": "DOL OFLC LCA Programs Disclosure Snapshot: Top H-1B Sponsors (FY2026 Q4)",
-      "description": "The 1,500 employers with the most certified Labor Condition Application (LCA) cases decided July 1 to September 30, 2026, aggregated per employer from the official U.S. Department of Labor OFLC LCA Programs disclosure file LCA_Disclosure_Data_FY2026_Q4.xlsx (119,207 LCA cases, 106,746 certified).",
+      "name": "DOL OFLC LCA Programs Disclosure Snapshot: Top H-1B Sponsors & Salaries (FY2026 Q4)",
+      "description": "The 1,500 employers with the most certified Labor Condition Application (LCA) cases decided July 1 to September 30, 2026, aggregated per employer from the official U.S. Department of Labor OFLC LCA Programs disclosure file LCA_Disclosure_Data_FY2026_Q4.xlsx (119,207 LCA cases, 106,746 certified), including worksite states, SOC occupations, median offered and prevailing wages, and OEWS Wage Level I-IV counts.",
       "url": "https://pandafederation.com/tools/h1b-visa-sponsors/",
       "license": "https://www.usa.gov/government-works",
       "isAccessibleForFree": true,
@@ -224,6 +224,43 @@
         "encodingFormat": "application/json",
         "contentUrl": "https://pandafederation.com/tools/h1b-visa-sponsors/h1b-data.json"
       }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Where does this data come from?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Every figure comes from the official, public U.S. Department of Labor OFLC LCA Programs disclosure file LCA_Disclosure_Data_FY2026_Q4.xlsx (119,207 LCA cases decided July 1 to September 30, 2026, of which 106,746 were Certified)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does the 2027 H-1B weighted selection rule use wage levels?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Under DHS's final rule (90 FR 60864, published December 29, 2025, effective February 27, 2026), USCIS replaced the unweighted random H-1B cap lottery with a weighted selection process based on DOL OEWS prevailing wage levels (Levels I-IV). This explorer shows each employer's Level I-IV counts and Level III-IV share so you can see which sponsors file more higher-wage LCAs."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "When does FY 2028 H-1B cap registration open?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "As of January 1, 2027, USCIS has not yet announced FY 2028 H-1B initial registration dates. For FY 2027, initial registration opened March 4, 2026 ($215 non-refundable fee per beneficiary) and USCIS reached both the 65,000 regular cap and 20,000 master's cap on July 17, 2026."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the status of the $100,000 H-1B petition payment requirement?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "On June 8, 2026, the U.S. District Court for the District of Massachusetts vacated agency guidance implementing the September 2025 $100,000 payment requirement (State of California v. Mullin, 1:25-cv-13829). On July 24, 2026, the First Circuit denied DHS's motion to stay pending appeal; USCIS states it is complying with the court's order while DHS considers next steps."
+          }
+        }
+      ]
     },
     {
       "@type": "BreadcrumbList",
@@ -243,7 +280,7 @@
         {
           "@type": "ListItem",
           "position": 3,
-          "name": "Free H-1B LCA Visa Sponsor & Wage Explorer",
+          "name": "Free H-1B Visa Sponsor Lookup & LCA Salary Database",
           "item": "https://pandafederation.com/tools/h1b-visa-sponsors/"
         }
       ]
@@ -270,7 +307,7 @@
 </header>
 <main id="main" class="wrap">
   <p class="kicker">Free H-1B Sponsor Explorer · Official DOL OFLC LCA Data</p>
-  <h1>Free H-1B LCA Visa Sponsor &amp; Wage Explorer</h1>
+  <h1>Free H-1B Visa Sponsor Lookup &amp; LCA Salary Database</h1>
   <p class="lead">Search the <strong id="h1b-topn">1,500</strong> employers with the most certified Labor Condition Applications (LCAs) in the official U.S. Department of Labor <span id="h1b-period">FY2026 Q4</span> disclosure file, and compare certified case counts, worker positions, worksite states, top occupations, visa classes, prevailing wage levels, and median annualized offered and prevailing wages.</p>
   <p class="note"><strong>What it is:</strong> a free, searchable snapshot of official U.S. Department of Labor (DOL) Office of Foreign Labor Certification LCA Programs disclosure data (H-1B, H-1B1 Chile/Singapore, and E-3 Australian), aggregated per employer and filtered in your browser. <strong>What it is not:</strong> not immigration or legal advice, not USCIS H-1B petition approvals or lottery results, not a list of current job openings, and not a complete list of every sponsor — it covers the top <span id="h1b-topn2">1,500</span> of <span id="h1b-empall">23,195</span> employers with certified LCAs in this file. An LCA is the DOL step before a visa petition; a certified LCA does not mean a visa was issued. <strong>Try it fast:</strong> tap a preset below, such as “Software developers in Texas”. <strong>Pricing:</strong> $0 here, no account; full case-level bulk runs via <a href="https://apify.com/pandadad0214/h1b-lca-sponsor-leads" target="_blank" rel="noopener">H-1B LCA Visa Sponsor Leads</a> are $0.002 per LCA case returned on the Apify Store.</p>
 
@@ -284,6 +321,7 @@
         <button type="button" class="hts-pill" data-preset="ca-wage">California sponsors, median wage $150k+</button>
         <button type="button" class="hts-pill" data-preset="nurse">Registered nurses</button>
         <button type="button" class="hts-pill" data-preset="amazon">Amazon</button>
+        <button type="button" class="hts-pill" data-preset="level34">High Level III–IV wage share (50+ LCAs)</button>
       </div>
       <form id="h1b-form" class="hts-search-row" novalidate>
         <input id="h1b-q" type="search" class="hts-input" placeholder="Search employer, headquarters city, SOC occupation, or job title (e.g. Google, nurse, 15-1252, Seattle)..." aria-label="Search employers, occupations, or titles">
@@ -326,6 +364,7 @@
             <option value="cases">Most certified LCAs</option>
             <option value="workers">Most worker positions</option>
             <option value="wage">Highest median offered wage</option>
+            <option value="l34">Highest Level III–IV share (weighted cap)</option>
             <option value="name">Employer name (A–Z)</option>
           </select>
         </label>
@@ -395,16 +434,34 @@
       <pre class="grt-code">curl -X POST "https://api.apify.com/v2/acts/pandadad0214~h1b-lca-sponsor-leads/run-sync-get-dataset-items?token=YOUR_APIFY_TOKEN"   -H "Content-Type: application/json"   -d '{"states": ["TX"], "titleContains": "software", "maxResults": 5}'</pre>
     </section>
 
+    <section class="card" id="whats-new-2027">
+      <h2>What's new for H-1B in 2027 (verified Jan 1, 2027)</h2>
+      <p>Key official USCIS, DHS, and Department of Labor updates affecting H-1B sponsors, cap-season planning, and LCA wage data in 2027:</p>
+      <ul>
+        <li><strong>Wage-level weighted selection replaces the random lottery:</strong> DHS finalized the <em>Weighted Selection Process</em> rule (<a href="https://www.federalregister.gov/documents/2025/12/29/2025-23853/weighted-selection-process-for-registrants-and-petitioners-seeking-to-file-cap-subject-h-1b-petitions" target="_blank" rel="noopener">90 FR 60864</a>, published Dec 29, 2025, effective Feb 27, 2026; <a href="https://www.uscis.gov/newsroom/news-releases/dhs-changes-process-for-awarding-h-1b-work-visas-to-better-protect-american-workers" target="_blank" rel="noopener">USCIS release</a>), weighting cap-subject H-1B registrations by DOL OEWS prevailing wage level (Levels I–IV) instead of an unweighted random draw. Use the <strong>Highest Level III–IV share</strong> sort above to see which employers file more senior wage-level LCAs.</li>
+        <li><strong>FY 2027 cap reached; FY 2028 registration dates pending:</strong> FY 2027 initial electronic registration opened March 4, 2026 ($215 non-refundable fee per beneficiary), and USCIS announced on July 17, 2026 that it received enough petitions to reach both the 65,000 regular cap and 20,000 U.S. advanced degree exemption (<a href="https://www.uscis.gov/newsroom/alerts/uscis-reaches-fiscal-year-2027-h-1b-cap" target="_blank" rel="noopener">USCIS cap alert</a>; <a href="https://www.uscis.gov/working-in-the-united-states/temporary-workers/h-1b-specialty-occupations/h-1b-electronic-registration-process" target="_blank" rel="noopener">USCIS registration page</a>). As of January 1, 2027, USCIS has not yet announced FY 2028 registration dates (historically announced in late January or February for a March window).</li>
+        <li><strong>$100,000 H-1B petition payment requirement vacated in court:</strong> On June 8, 2026, the U.S. District Court for the District of Massachusetts vacated agency guidance implementing the September 19, 2025 Presidential Proclamation's $100,000 payment requirement (<em>State of California v. Mullin</em>, 1:25-cv-13829), and on July 24, 2026, the First Circuit denied DHS's motion to stay pending appeal. USCIS states it is complying with the court's order while DHS considers next steps (<a href="https://www.uscis.gov/newsroom/alerts/presidential-proclamation-on-restriction-on-entry-of-certain-nonimmigrant-workers" target="_blank" rel="noopener">USCIS alert</a>).</li>
+        <li><strong>DOL OFLC quarterly LCA disclosure timing:</strong> This database uses the latest published DOL OFLC file, <code>LCA_Disclosure_Data_FY2026_Q4.xlsx</code> (cases decided July 1–September 30, 2026). Federal FY 2027 Q1 (October 1–December 31, 2026) just closed on December 31, 2026; DOL OFLC typically publishes each quarterly Excel file 4–6 weeks after quarter close on the <a href="https://www.dol.gov/agencies/eta/foreign-labor/performance" target="_blank" rel="noopener">DOL OFLC Performance Data</a> page.</li>
+      </ul>
+      <p class="note">Informational summary of official federal notices as of <time datetime="2027-01-01">January 1, 2027</time>; not legal or immigration advice.</p>
+    </section>
+
     <article class="card">
       <h2>Cite this dataset</h2>
       <p>Journalists, researchers, recruiters, and compensation analysts are welcome to cite or link this snapshot. Suggested citation:</p>
-      <pre id="cite-box" class="hts-cite">Panda Federation, "Free H-1B LCA Visa Sponsor &amp; Wage Explorer," official DOL OFLC LCA Programs disclosure snapshot, FY2026 Q4 (updated 2026-12-24), https://pandafederation.com/tools/h1b-visa-sponsors/</pre>
+      <pre id="cite-box" class="hts-cite">Panda Federation, "Free H-1B LCA Visa Sponsor &amp; Wage Explorer," official DOL OFLC LCA Programs disclosure snapshot, FY2026 Q4 (updated 2027-01-01), https://pandafederation.com/tools/h1b-visa-sponsors/</pre>
       <button id="btn-copy-cite" type="button" class="hts-btn-sec" style="margin-top:10px">Copy citation</button>
       <p style="margin-top:10px">Embed or link: <code>&lt;a href="https://pandafederation.com/tools/h1b-visa-sponsors/"&gt;Free H-1B LCA Visa Sponsor &amp; Wage Explorer&lt;/a&gt;</code> · Data file: <a href="h1b-data.json">h1b-data.json</a></p>
 
       <h2 style="margin-top:24px">Frequently Asked Questions</h2>
       <h3>Where does this data come from?</h3>
       <p>Every figure comes from the official, public <a href="https://www.dol.gov/agencies/eta/foreign-labor/performance" target="_blank" rel="noopener">DOL OFLC disclosure data</a> published by the U.S. Department of Labor's Employment and Training Administration. This snapshot uses <a href="https://www.dol.gov/media/LCA_Disclosure_Data_FY2026_Q4.xlsx" target="_blank" rel="noopener" id="h1b-src-link">LCA_Disclosure_Data_FY2026_Q4.xlsx</a>, which holds <span id="h1b-filecases">119,207</span> LCA cases decided <span id="h1b-range">July 1, 2026 to September 30, 2026</span>: <span id="h1b-cert">106,746</span> Certified, plus Certified - Withdrawn, Withdrawn, and Denied cases that are not counted in sponsor totals. Snapshot generated <span id="h1b-updated">2026-12-24</span>.</p>
+      <h3>How does the 2027 H-1B weighted selection rule use wage levels?</h3>
+      <p>Under DHS's final rule (<a href="https://www.federalregister.gov/documents/2025/12/29/2025-23853/weighted-selection-process-for-registrants-and-petitioners-seeking-to-file-cap-subject-h-1b-petitions" target="_blank" rel="noopener">90 FR 60864</a>, effective February 27, 2026), USCIS replaced the unweighted random H-1B cap lottery with a weighted selection process based on DOL OEWS prevailing wage levels (Levels I–IV). Each employer row above shows its Level I–IV LCA counts and the percentage at Levels III–IV.</p>
+      <h3>When does FY 2028 H-1B cap registration open?</h3>
+      <p>As of January 1, 2027, USCIS has not yet announced FY 2028 initial registration dates. For FY 2027, registration opened March 4, 2026 ($215 per beneficiary) and both the 65,000 regular cap and 20,000 master's cap were reached on July 17, 2026.</p>
+      <h3>What is the status of the $100,000 H-1B petition payment requirement?</h3>
+      <p>On June 8, 2026, a federal district court in Massachusetts vacated agency guidance implementing the $100,000 payment requirement (<em>State of California v. Mullin</em>), and on July 24, 2026, the First Circuit denied DHS's stay motion. USCIS is complying with the court's order while DHS considers next steps.</p>
       <h3>What is a Labor Condition Application (LCA)?</h3>
       <p>Before an employer can file an H-1B, H-1B1, or E-3 petition with USCIS, it must have an LCA certified by the DOL. The LCA lists the job, worksite, offered wage, and prevailing wage. Certification means the employer attested to the labor conditions; it is not a visa approval, and one LCA can cover more than one worker position.</p>
       <h3>How are wages calculated?</h3>
@@ -416,7 +473,7 @@
     </article>
   </div>
   <p class="note" style="margin-top:20px"><strong>More free Panda Federation tools:</strong> <a href="../">All free tools</a> · <a href="../vin-recall-lookup/">VIN Decoder &amp; NHTSA Recall Lookup</a> · <a href="../us-federal-grants/">US Federal Grants Tracker</a> · <a href="../us-product-recalls/">US Product Recall Lookup</a> · <a href="../hts-tariff-lookup/">US HTS Tariff Lookup</a> · <a href="../intl-public-tenders/">International Public Tenders</a> · <a href="../dataset-merge-dedupe/">CSV &amp; JSON Merge/Dedupe</a> · <a href="../hidden-ai-scanner/">Hidden AI Injection Scanner</a></p>
-  <p class="note" style="margin-top:12px">Built by Panda Federation · Official US federal data: DOL OFLC LCA Programs disclosure data (dol.gov) · Updated <time datetime="2026-12-24">December 24, 2026</time>.</p>
+  <p class="note" style="margin-top:12px">Built by Panda Federation · Official US federal data: DOL OFLC LCA Programs disclosure data (dol.gov) · Updated <time datetime="2027-01-01">January 1, 2027</time>.</p>
 </main>
 <footer class="site">
   <div class="foot-inner">
@@ -452,7 +509,7 @@
   </div>
   
 <!-- machine-copies -->
-    <div class="machine-copies"><span>Markdown &amp; agent copies:</span> <a href="../../about.md">about.md</a> · <a href="../../agensi.md">agensi.md</a> · <a href="../../apify.md">apify.md</a> · <a href="../../apify/email-domain-security-checker/index.md">apify/email-domain-security-checker/index.md</a> · <a href="../../apify/grants-finder/index.md">apify/grants-finder/index.md</a> · <a href="../../apify/npi-provider-lists/index.md">apify/npi-provider-lists/index.md</a> · <a href="../../apify/pubmed-evidence-table/index.md">apify/pubmed-evidence-table/index.md</a> · <a href="../../apify/reference-checker/index.md">apify/reference-checker/index.md</a> · <a href="../../apps.md">apps.md</a> · <a href="../../books.md">books.md</a> · <a href="../../contact.md">contact.md</a> · <a href="../../data-broker-removal/guide.md">data-broker-removal/guide.md</a> · <a href="../../data-broker-removal/index.md">data-broker-removal/index.md</a> · <a href="../../data-broker-removal/state-law-map.md">data-broker-removal/state-law-map.md</a> · <a href="../../digest/001-2026-11-12/index.md">digest/001-2026-11-12/index.md</a> · <a href="../../digest/index.md">digest/index.md</a> · <a href="../../faq/index.md">faq/index.md</a> · <a href="../../guides/citation-verification-methodology/index.md">guides/citation-verification-methodology/index.md</a> · <a href="../../guides/email-security-spf-dkim-dmarc-checklist/index.md">guides/email-security-spf-dkim-dmarc-checklist/index.md</a> · <a href="../../guides/us-federal-grant-data-sources/index.md">guides/us-federal-grant-data-sources/index.md</a> · <a href="../../index.md">index.md</a> · <a href="../../mcp.md">mcp.md</a> · <a href="../../mcp/panda-leads-tools/index.md">mcp/panda-leads-tools/index.md</a> · <a href="../../mcp/panda-public-funding-tools/index.md">mcp/panda-public-funding-tools/index.md</a> · <a href="../../mcp/panda-research-tools/index.md">mcp/panda-research-tools/index.md</a> · <a href="../../mcp/panda-web-security-tools/index.md">mcp/panda-web-security-tools/index.md</a> · <a href="../../mcp/remote/index.md">mcp/remote/index.md</a> · <a href="../../payments-and-taxes/index.md">payments-and-taxes/index.md</a> · <a href="../../pricing.md">pricing.md</a> · <a href="../../privacy.md">privacy.md</a> · <a href="../../quiet-file-team-mcp/index.md">quiet-file-team-mcp/index.md</a> · <a href="../../quiet-file-team/index.md">quiet-file-team/index.md</a> · <a href="../../refunds.md">refunds.md</a> · <a href="../../services.md">services.md</a> · <a href="../../terms.md">terms.md</a> · <a href="../../tools/citation-checker/index.md">tools/citation-checker/index.md</a> · <a href="../../tools/dataset-merge-dedupe/index.md">tools/dataset-merge-dedupe/index.md</a> · <a href="../../tools/domain-whois-lookup/index.md">tools/domain-whois-lookup/index.md</a> · <a href="../../tools/email-security-checker/index.md">tools/email-security-checker/index.md</a> · <a href="../../tools/federal-register/index.md">tools/federal-register/index.md</a> · <a href="../../tools/h1b-visa-sponsors/index.md">tools/h1b-visa-sponsors/index.md</a> · <a href="../../tools/hidden-ai-scanner/index.md">tools/hidden-ai-scanner/index.md</a> · <a href="../../tools/hts-tariff-lookup/index.md">tools/hts-tariff-lookup/index.md</a> · <a href="../../tools/index.md">tools/index.md</a> · <a href="../../tools/intl-public-tenders/index.md">tools/intl-public-tenders/index.md</a> · <a href="../../tools/npi-lookup/index.md">tools/npi-lookup/index.md</a> · <a href="../../tools/us-eu-public-tenders/index.md">tools/us-eu-public-tenders/index.md</a> · <a href="../../tools/us-federal-grants/index.md">tools/us-federal-grants/index.md</a> · <a href="../../tools/us-product-recalls/index.md">tools/us-product-recalls/index.md</a> · <a href="../../tools/vin-recall-lookup/index.md">tools/vin-recall-lookup/index.md</a> · <a href="../../whats-new/index.md">whats-new/index.md</a> · <a href="../../data-broker-removal/webmcp-catalog.json">data-broker-removal/webmcp-catalog.json</a> · <a href="../../quiet-file-team-mcp/webmcp-catalog.json">quiet-file-team-mcp/webmcp-catalog.json</a> · <a href="../../quiet-file-team/webmcp-catalog.json">quiet-file-team/webmcp-catalog.json</a> · <a href="../../webmcp-catalog.json">webmcp-catalog.json</a> · <a href="../../.well-known/webmcp.json">.well-known/webmcp.json</a> · <a href="../../data-broker-removal/optout-sites.json">data-broker-removal/optout-sites.json</a></div>
+    <div class="machine-copies"><span>Markdown &amp; agent copies:</span> <a href="../../about.md">about.md</a> · <a href="../../agensi.md">agensi.md</a> · <a href="../../apify.md">apify.md</a> · <a href="../../apify/email-domain-security-checker/index.md">apify/email-domain-security-checker/index.md</a> · <a href="../../apify/grants-finder/index.md">apify/grants-finder/index.md</a> · <a href="../../apify/npi-provider-lists/index.md">apify/npi-provider-lists/index.md</a> · <a href="../../apify/pubmed-evidence-table/index.md">apify/pubmed-evidence-table/index.md</a> · <a href="../../apify/reference-checker/index.md">apify/reference-checker/index.md</a> · <a href="../../apps.md">apps.md</a> · <a href="../../books.md">books.md</a> · <a href="../../contact.md">contact.md</a> · <a href="../../data-broker-removal/guide.md">data-broker-removal/guide.md</a> · <a href="../../data-broker-removal/index.md">data-broker-removal/index.md</a> · <a href="../../data-broker-removal/state-law-map.md">data-broker-removal/state-law-map.md</a> · <a href="../../digest/001-2026-11-12/index.md">digest/001-2026-11-12/index.md</a> · <a href="../../digest/index.md">digest/index.md</a> · <a href="../../faq/index.md">faq/index.md</a> · <a href="../../guides/citation-verification-methodology/index.md">guides/citation-verification-methodology/index.md</a> · <a href="../../guides/email-security-spf-dkim-dmarc-checklist/index.md">guides/email-security-spf-dkim-dmarc-checklist/index.md</a> · <a href="../../guides/index.md">guides/index.md</a> · <a href="../../guides/us-federal-grant-data-sources/index.md">guides/us-federal-grant-data-sources/index.md</a> · <a href="../../index.md">index.md</a> · <a href="../../mcp.md">mcp.md</a> · <a href="../../mcp/panda-leads-tools/index.md">mcp/panda-leads-tools/index.md</a> · <a href="../../mcp/panda-public-funding-tools/index.md">mcp/panda-public-funding-tools/index.md</a> · <a href="../../mcp/panda-research-tools/index.md">mcp/panda-research-tools/index.md</a> · <a href="../../mcp/panda-web-security-tools/index.md">mcp/panda-web-security-tools/index.md</a> · <a href="../../mcp/remote/index.md">mcp/remote/index.md</a> · <a href="../../payments-and-taxes/index.md">payments-and-taxes/index.md</a> · <a href="../../pricing.md">pricing.md</a> · <a href="../../privacy.md">privacy.md</a> · <a href="../../quiet-file-team-mcp/index.md">quiet-file-team-mcp/index.md</a> · <a href="../../quiet-file-team/index.md">quiet-file-team/index.md</a> · <a href="../../refunds.md">refunds.md</a> · <a href="../../services.md">services.md</a> · <a href="../../terms.md">terms.md</a> · <a href="../../tools/citation-checker/index.md">tools/citation-checker/index.md</a> · <a href="../../tools/dataset-merge-dedupe/index.md">tools/dataset-merge-dedupe/index.md</a> · <a href="../../tools/domain-whois-lookup/index.md">tools/domain-whois-lookup/index.md</a> · <a href="../../tools/email-security-checker/index.md">tools/email-security-checker/index.md</a> · <a href="../../tools/federal-register/index.md">tools/federal-register/index.md</a> · <a href="../../tools/h1b-visa-sponsors/index.md">tools/h1b-visa-sponsors/index.md</a> · <a href="../../tools/hidden-ai-scanner/index.md">tools/hidden-ai-scanner/index.md</a> · <a href="../../tools/hts-tariff-lookup/index.md">tools/hts-tariff-lookup/index.md</a> · <a href="../../tools/index.md">tools/index.md</a> · <a href="../../tools/intl-public-tenders/index.md">tools/intl-public-tenders/index.md</a> · <a href="../../tools/npi-lookup/index.md">tools/npi-lookup/index.md</a> · <a href="../../tools/us-eu-public-tenders/index.md">tools/us-eu-public-tenders/index.md</a> · <a href="../../tools/us-federal-grants/index.md">tools/us-federal-grants/index.md</a> · <a href="../../tools/us-product-recalls/index.md">tools/us-product-recalls/index.md</a> · <a href="../../tools/vin-recall-lookup/index.md">tools/vin-recall-lookup/index.md</a> · <a href="../../whats-new/index.md">whats-new/index.md</a> · <a href="../../data-broker-removal/webmcp-catalog.json">data-broker-removal/webmcp-catalog.json</a> · <a href="../../quiet-file-team-mcp/webmcp-catalog.json">quiet-file-team-mcp/webmcp-catalog.json</a> · <a href="../../quiet-file-team/webmcp-catalog.json">quiet-file-team/webmcp-catalog.json</a> · <a href="../../webmcp-catalog.json">webmcp-catalog.json</a> · <a href="../../.well-known/webmcp.json">.well-known/webmcp.json</a> · <a href="../../data-broker-removal/optout-sites.json">data-broker-removal/optout-sites.json</a></div>
     <!-- /machine-copies -->
   </footer>
 <script src="../../js/nav.js" defer></script>

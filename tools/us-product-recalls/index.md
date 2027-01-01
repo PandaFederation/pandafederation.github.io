@@ -1,10 +1,10 @@
-# US Product Recall Lookup (FDA & CPSC) · Panda Federation
+# Free FDA & CPSC Product Recall Search Tool · Panda Federation
 
 Source: https://pandafederation.com/tools/us-product-recalls/
 
 Free Public-Data Lookup · Official openFDA & CPSC
 
-# Free US Product Recall Lookup (FDA & CPSC)
+# Free FDA & CPSC Product Recall Search Tool
 
 Search **275** recent official US product recalls across **FDA Food**, **FDA Drugs**, **FDA Medical Devices**, and **CPSC Consumer Products** — filter by agency, recall class, brand, or hazard, with direct federal notice links and CSV/JSON export.
 
@@ -43,5 +43,3 @@ Use Panda Federation's [Product Recall Monitor Actor on Apify](https://apify.com
 **More free Panda Federation tools:** [All free tools](../) · [US HTS Tariff Lookup](../hts-tariff-lookup/) · [CSV & JSON Merge/Dedupe](../dataset-merge-dedupe/) · [Hidden AI Injection Scanner](../hidden-ai-scanner/) · [International Public Tenders](../intl-public-tenders/) · [US Product Recall Lookup](../us-product-recalls/) · [US Federal Grants & SBIR/STTR Tracker](../us-federal-grants/)
 
 Built by Panda Federation · Official US federal data: openFDA Enforcement API (api.fda.gov) & CPSC SaferProducts.gov · Updated December 21, 2026.
-
-Looking for a doctor, dentist, hospital, or pharmacy? Use the free [NPI Lookup](../npi-lookup/).

@@ -1,10 +1,10 @@
-# Free US HTS Tariff & Duty Rate Lookup · Panda Federation
+# Free US HTS Tariff Code & Duty Rate Lookup · Panda Federation
 
 Source: https://pandafederation.com/tools/hts-tariff-lookup/
 
 Free public-data tool · Official USITC HTS · No ads, no sign-up
 
-# Free US HTS Tariff & Duty Rate Lookup
+# Free US HTS Tariff Code & Duty Rate Lookup
 
 Instant, ad-free browser lookup for official US Harmonized Tariff Schedule (HTS) codes, Column 1 General (MFN) duty rates, Column 1 Special (FTA) rates, Column 2 rates, and units of quantity — built directly from the official [USITC Harmonized Tariff Schedule](https://hts.usitc.gov/).
 

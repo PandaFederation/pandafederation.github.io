@@ -8,9 +8,23 @@ Free browser tools · No ads, no sign-up
 
 **What these tools are:** free, no-signup browser utilities and official public-data explorers. **What they are not:** paid SaaS dashboards, legal/customs advice, or bulk scraping pipelines (for automated API/MCP bulk runs, use our Apify Actors or MCP servers).
 
-Fourteen free tools that run right in your browser or read official public data: domain WHOIS and RDAP lookup, US and EU government tenders, Federal Register rules and comment deadlines, academic citation and retraction checks, US tariff and duty rates, CSV and JSON cleanup, hidden AI text checks, international public tenders, US product recalls, US federal grants & SBIR/STTR deadlines, VIN decoding with NHTSA vehicle safety recalls, H-1B LCA visa sponsors and wages, live SPF, DKIM & DMARC email security checks, and NPI lookups for US healthcare providers. Pick a tool below to open it.
+Fourteen free tools that run right in your browser or read official public data: domain WHOIS and RDAP lookup, US and EU government tenders, Federal Register rules and comment deadlines, academic citation and retraction checks, US tariff and duty rates, CSV and JSON cleanup, hidden AI text checks, international public tenders, US product recalls, US federal grants & SBIR/STTR deadlines, VIN decoding with NHTSA vehicle safety recalls, H-1B LCA visa sponsors and wages, live SPF, DKIM & DMARC email security checks, and NPI lookups for US healthcare providers. Pick a tool below to open it, or read our [free technical guides](../guides/).
 
 **What these are (and are not):** 100% free browser utilities and official public-data snapshots with no ads or signup. Client-side tools never upload your files; public-data explorers are not legal, customs, or medical advice. For bulk or scheduled API runs, each page links its pay-per-event Apify Actor with live rates.
+
+Free tool · Official DOL OFLC
+
+### H-1B LCA Visa Sponsor & Wage Explorer
+
+Search the 1,500 employers with the most certified H-1B, H-1B1, and E-3 Labor Condition Applications in the official DOL FY2026 Q4 disclosure file by employer, worksite state, occupation, visa class, or median offered wage.
+[Open H-1B explorer](h1b-visa-sponsors/) [H-1B JSON](h1b-visa-sponsors/h1b-data.json)
+
+Free tool · Official Grants.gov
+
+### US Federal Grants & SBIR/STTR Deadline Tracker
+
+Search 805 currently open US federal grant opportunities from official Grants.gov, including SBIR/STTR programs, by agency, deadline window, or keyword, with deadline countdowns and CSV/JSON export.
+[Open grants tracker](us-federal-grants/) [Grants JSON](us-federal-grants/grants-data.json)
 
 Free tool · Official USITC
 
@@ -47,26 +61,12 @@ Free tool · openFDA & CPSC
 Search 275 recent official US product recalls across FDA Food, Drugs, Medical Devices, and CPSC consumer products by agency, Class I–III severity, brand, or hazard.
 [Open recall lookup](us-product-recalls/) [Recalls JSON](us-product-recalls/recalls-data.json)
 
-Free tool · Official Grants.gov
-
-### US Federal Grants & SBIR/STTR Deadline Tracker
-
-Search 805 currently open US federal grant opportunities from official Grants.gov, including SBIR/STTR programs, by agency, deadline window, or keyword, with deadline countdowns and CSV/JSON export.
-[Open grants tracker](us-federal-grants/) [Grants JSON](us-federal-grants/grants-data.json)
-
 Free tool · Official NHTSA
 
 ### VIN Decoder & NHTSA Safety Recall Lookup
 
 Decode any 17-character VIN in your browser with the NHTSA check digit, country, manufacturer, model year, plant, and serial, then search 1,125 official NHTSA vehicle safety recall campaigns.
 [Open VIN decoder](vin-recall-lookup/) [Recalls JSON](vin-recall-lookup/recalls-data.json)
-
-Free tool · Official DOL OFLC
-
-### H-1B LCA Visa Sponsor & Wage Explorer
-
-Search the 1,500 employers with the most certified H-1B, H-1B1, and E-3 Labor Condition Applications in the official DOL FY2026 Q4 disclosure file by employer, worksite state, occupation, visa class, or median offered wage.
-[Open H-1B explorer](h1b-visa-sponsors/) [H-1B JSON](h1b-visa-sponsors/h1b-data.json)
 
 Free tool · Official CMS & NLM
 
