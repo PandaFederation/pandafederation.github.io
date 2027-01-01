@@ -14,13 +14,13 @@
 </script>
 <script src="https://analytics.ahrefs.com/analytics.js" data-key="2PdusYbgwQJCtCe3k2KI1Q" async></script>
 <title>Free Keyless Remote MCP Server · Panda Federation</title>
-<meta name="description" content="Free, keyless remote MCP server (v0.2.7, Streamable HTTP) with 9 public-data tools: citations, grants, Federal Register, DNS, recalls & USGS earthquakes.">
+<meta name="description" content="Free, keyless remote MCP server (v0.2.8, Streamable HTTP) with 9 public-data tools: citations, grants, Federal Register, DNS, recalls & USGS earthquakes.">
 <link rel="canonical" href="https://pandafederation.com/mcp/remote/">
 <meta name="theme-color" content="#0f1420">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Panda Federation">
 <meta property="og:title" content="Free Keyless Remote MCP Server · Panda Federation">
-<meta property="og:description" content="Free, keyless remote MCP server (v0.2.7, Streamable HTTP) with 9 public-data tools: citations, grants, Federal Register, DNS, recalls & USGS earthquakes.">
+<meta property="og:description" content="Free, keyless remote MCP server (v0.2.8, Streamable HTTP) with 9 public-data tools: citations, grants, Federal Register, DNS, recalls & USGS earthquakes.">
 <meta property="og:url" content="https://pandafederation.com/mcp/remote/">
 <meta property="og:image" content="https://pandafederation.com/assets/og.png">
 <meta property="og:image:type" content="image/png">
@@ -31,7 +31,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@PandaFedHQ">
 <meta name="twitter:title" content="Free Keyless Remote MCP Server · Panda Federation">
-<meta name="twitter:description" content="Free, keyless remote MCP server (v0.2.7, Streamable HTTP) with 9 public-data tools: citations, grants, Federal Register, DNS, recalls & USGS earthquakes.">
+<meta name="twitter:description" content="Free, keyless remote MCP server (v0.2.8, Streamable HTTP) with 9 public-data tools: citations, grants, Federal Register, DNS, recalls & USGS earthquakes.">
 <meta name="twitter:image" content="https://pandafederation.com/assets/og.png">
 <link rel="icon" type="image/png" href="../../assets/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -48,8 +48,8 @@
         "SoftwareSourceCode"
       ],
       "name": "Panda Federation Public Remote MCP Server",
-      "softwareVersion": "0.2.7",
-      "description": "Free, keyless remote MCP server (v0.2.7, Streamable HTTP) with 9 public-data tools: citations, grants, Federal Register, DNS, recalls & USGS earthquakes.",
+      "softwareVersion": "0.2.8",
+      "description": "Free, keyless remote MCP server (v0.2.8, Streamable HTTP) with 9 public-data tools: citations, grants, Federal Register, DNS, recalls & USGS earthquakes.",
       "url": "https://pandafederation.com/mcp/remote/",
       "applicationCategory": "DeveloperApplication",
       "operatingSystem": "Any (Cloudflare Workers Streamable HTTP)",
@@ -127,7 +127,7 @@
 <header class="nav"><div class="nav-inner"><a class="brand" href="/"><img src="../../assets/logo.png" width="36" height="36" alt="">Panda Federation</a></div></header>
 <main id="main" class="wrap">
   <header class="page-head">
-    <p class="kicker">Remote MCP Server · v0.2.7 · Streamable HTTP · $0 Free &amp; Keyless</p>
+    <p class="kicker">Remote MCP Server · v0.2.8 · Streamable HTTP · $0 Free &amp; Keyless</p>
     <h1>Panda Federation Public Remote MCP Server</h1>
     <p>Connect Claude, Cursor, VS Code, or any Streamable HTTP MCP client directly to <code>https://mcp.pandafederation.com/mcp</code> — 9 read-only public-data tools, zero signup, zero API key, zero Apify token, and $0 forever.</p>
   </header>
@@ -136,7 +136,7 @@
   <div class="stack">
     <article class="card">
       <h2>What it is — and what it is not</h2>
-      <p><strong>What it is:</strong> A free, public, read-only Streamable HTTP Model Context Protocol (MCP) endpoint (<code>v0.2.7</code>) hosted on Cloudflare Workers at <code>https://mcp.pandafederation.com/mcp</code>. It wraps 8 official, unauthenticated public-data APIs (Crossref polite pool, OpenAlex, Grants.gov, FederalRegister.gov, Cloudflare DNS-over-HTTPS, CPSC, NHTSA, USGS Earthquakes) plus a pure-JavaScript hidden AI instruction scanner — 9 tools total, with short-TTL Cloudflare edge caching and structured JSON error handling.</p>
+      <p><strong>What it is:</strong> A free, public, read-only Streamable HTTP Model Context Protocol (MCP) endpoint (<code>v0.2.8</code>) hosted on Cloudflare Workers at <code>https://mcp.pandafederation.com/mcp</code>. It wraps 8 official, unauthenticated public-data APIs (Crossref polite pool, OpenAlex, Grants.gov, FederalRegister.gov, Cloudflare DNS-over-HTTPS, CPSC, NHTSA, USGS Earthquakes) plus a pure-JavaScript hidden AI instruction scanner — 9 tools total, with short-TTL Cloudflare edge caching and structured JSON error handling.</p>
       <p><strong>What it is not:</strong> Not a paid SaaS, not an OAuth-gated proxy, and not a wrapper around private paid accounts. It does not require an Apify token or signup. For bulk Excel/CSV exports across all 48 tools, use our <a href="../../mcp.html">four focused local MCP servers</a> or <a href="../../apify.html">Apify Actors</a>.</p>
       <p><strong>Pricing:</strong> <strong>$0 free</strong> (MIT-licensed open source, no API key, no credit card; self-hostable on your own Cloudflare Workers account for dedicated upstream rate limits).</p>
       <div class="links">
@@ -244,7 +244,9 @@
     </article>
 
     <article class="card">
-      <h2 id="whats-new">What's new in v0.2.7</h2>
+      <h2 id="whats-new">What's new in v0.2.8</h2>
+      <p>When the best match is a published version of a paper with an earlier preprint, citation results now include a note naming that preprint. For example, “A Survey of Large Language Models” still returns the 2026 journal article and notes “Earlier preprint: arXiv:2303.18223 (2023).” The same note appears in the browser citation checker and the citation Actors.</p>
+      <h3>Previously in v0.2.7</h3>
       <p>Title-only searches now put the canonical original first when later works reuse its title. A later reprint by the same authors no longer ranks ahead of the original just because it has more citations, and a heavily cited preprint or arXiv record can be the canonical original. For example, “Auto-Encoding Variational Bayes” returns Kingma and Welling (2013, 10.48550/arxiv.1312.6114), and “Generative Adversarial Networks” returns the 2014 original (10.48550/arxiv.1406.2661) rather than the 2020 version. Both stay safe to cite, and later same-title works are still listed with a note. The same ranking applies to the browser citation checker.</p>
       <h3>Previously in v0.2.6</h3>
       <p>Title searches prefer the canonical original over later works that reuse its title, including when the original is indexed under a close title variant. For example, “Generative Adversarial Nets” returns Goodfellow et al. (2014). When different authors share a title, the result lists the other works and adds a note. The result remains safe to cite if it is the earliest journal article or conference paper, has at least 100 citations, and has at least ten times the combined citations of the later works; otherwise it is flagged as ambiguous. If the canonical record has no DOI, the checker returns a DOI-bearing version with the same title and authors and notes the original year.</p>

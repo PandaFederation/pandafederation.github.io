@@ -65,7 +65,7 @@ async function run(cross, open, input = T) {
   for (const [name, cross, open, expected] of cases) {
     const { result, oaSearches } = await run(cross, open);
     assert.equal(result.paper && result.paper.doi.toLowerCase(), expected, name + ': ' + JSON.stringify(result));
-    assert.equal(oaSearches, 1, name);
+    assert.equal(oaSearches, 2, name); // Relevance search plus the most-cited search.
     console.log('PASS', name);
   }
   const direct = await run([cr('10.65215/ysbyhc05', T, 2025, 2)], [], '10.65215/ysbyhc05');
