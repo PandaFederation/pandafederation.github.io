@@ -122,7 +122,7 @@ Audit pages for SEO and AI-search readiness: schema, crawler rules, scores and r
 List rate: 0.004 USD per page audited (down to 0.0028 on paid Apify plans). The Apify Store page is authoritative.
 
 Free demo: blank input runs a free demo of up to 5 rows, marked demo: true, with no per-result charge. The small Apify Actor-start fee can still apply.
-[Apify Store](https://apify.com/pandadad0214/ai-search-seo-audit) [Agensi (paid)](https://www.agensi.io/skills/geo-seo-site-audit-real-crawl-0-100-score-0-004-page)security
+[Apify Store](https://apify.com/pandadad0214/ai-search-seo-audit) [Agensi (paid)](https://www.agensi.io/skills/seo-audit-geo-site-audit-real-crawl-0-100-score)security
 
 ### Bulk Email Deliverability Checker: SPF, DKIM, DMARC & DNS
 
@@ -212,14 +212,14 @@ Standardized income statement, balance sheet and cash-flow lines for US-listed c
 List rate: 0.002 USD per company-year of financials (down to 0.0014 on paid Apify plans). The Apify Store page is authoritative.
 
 Free demo: blank input runs a free demo for one sample company (AAPL, latest fiscal year), marked demo: true, with no per-company-year charge. The small Apify Actor-start fee can still apply.
-[Apify Store](https://apify.com/pandadad0214/sec-financials-excel) [Agensi (paid)](https://www.agensi.io/skills/sec-financials-to-comps-dcf-excel-edgar-xbrl-cited)security
+[Apify Store](https://apify.com/pandadad0214/sec-financials-excel) [Agensi (paid)](https://www.agensi.io/skills/sec-edgar-financials-to-comps-dcf-excel-xbrl-cited)security
 
 ### Hidden AI Instructions Scanner: Prompt Injection Check
 
 Free scanner for web pages that hide text from people but address AI agents.
 
 Free on the Apify Store.
-[Apify Store](https://apify.com/pandadad0214/hidden-ai-instructions-scanner) [Agensi (free)](https://www.agensi.io/skills/hidden-ai-instructions-check-vet-pages-for-agents) [GitHub](https://github.com/pandadad0214/hidden-ai-instructions-watch)funding
+[Apify Store](https://apify.com/pandadad0214/hidden-ai-instructions-scanner) [Agensi (free)](https://www.agensi.io/skills/hidden-ai-instructions-scanner-vet-pages-for-agents) [GitHub](https://github.com/pandadad0214/hidden-ai-instructions-watch)funding
 
 ### Federal Register Monitor: New Rules & Comment Deadlines
 
@@ -264,7 +264,7 @@ Find clinical trials from the official ClinicalTrials.gov API by condition, drug
 List rate: 0.002 USD per trial returned (down to 0.0014 on paid Apify plans). The Apify Store page is authoritative.
 
 Free demo: blank input runs a free demo of up to 5 rows, marked demo: true, with no per-result charge. The small Apify Actor-start fee can still apply.
-[Apify Store](https://apify.com/pandadad0214/clinical-trial-leads) [Agensi (free)](https://www.agensi.io/skills/clinical-trial-leads-sponsors-contacts-sites)leads
+[Apify Store](https://apify.com/pandadad0214/clinical-trial-leads) [Agensi (free)](https://www.agensi.io/skills/clinicaltrials-gov-leads-sponsors-contacts-sites)leads
 
 ### Florida New Business Leads: New LLCs & Corporations Daily
 

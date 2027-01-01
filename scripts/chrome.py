@@ -122,7 +122,7 @@ def _article_dates(html_src):
     import json
     pub = mod = None
     newest = None
-    for b in re.findall(r'<script type="application/ld\+json">(.*?)<\/script>', html_src, re.S):
+    for b in re.findall(r'<script type="application/ld\+json">(.*?)</script>', html_src, re.S):
         try:
             d = json.loads(b)
         except ValueError:
@@ -238,6 +238,28 @@ def _ensure_card_ids(html: str) -> str:
         html,
         flags=re.S | re.I,
     )
+
+def ensure_webmcp(p, s):
+    """Give every public page the read-only WebMCP script and the site's
+    existing Chrome origin-trial tag (both copied from the same origin)."""
+    if "</body>" in s:
+        has = re.search(r'<script\b[^>]*\bsrc=["\'][^"\']*panda-webmcp\.js[^"\']*["\']', s)
+        if not has:
+            tag = ('<script src="/js/panda-webmcp.js" defer data-webmcp-catalog="/webmcp-catalog.json" '
+                   'data-webmcp-scope="site"></script>\n')
+            s = s.replace("</body>", tag + "</body>", 1)
+    if p != "index.html" and 'http-equiv="origin-trial"' not in s and "</head>" in s and os.path.exists("index.html"):
+        with open("index.html", encoding="utf-8") as f:
+            home = f.read()
+        m = re.search(r'(?:<!-- Chrome WebMCP origin-trial token[^\n]*-->\n)?<meta http-equiv="origin-trial" content="[^"]+">', home)
+        if m:
+            anchor = re.search(r'<meta name="viewport"[^>]*>\n', s)
+            if anchor and anchor.start() < s.index("</head>"):
+                s = s[:anchor.end()] + m.group(0) + "\n" + s[anchor.end():]
+            else:
+                s = s.replace("</head>", m.group(0) + "\n</head>", 1)
+    return s
+
 
 def run(get, read, write, warn, values, actors):
     changed = []
@@ -371,6 +393,7 @@ def run(get, read, write, warn, values, actors):
                     m_end = m.end()
             if m_end is not None:
                 s2 = s2[:m_end] + AHREFS + "\n" + s2[m_end:]
+        s2 = ensure_webmcp(p, s2)
         # Content-Security-Policy meta (hashes of this page's inline scripts).
         s2 = csp.apply(s2)
         if write(p, s2):

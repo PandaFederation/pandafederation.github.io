@@ -19,7 +19,7 @@ Editions:
 - Free Bash core (this page): https://pandafederation.com/quiet-file-team/ and https://github.com/pandadad0214/quiet-file-team
 - Free MCP companion: https://pandafederation.com/quiet-file-team-mcp/ — `uvx quiet-file-team-mcp`
 - Paid Apify setup-kit generator (live price on the Store page): https://apify.com/pandadad0214/quiet-file-team-setup
-- Paid Agensi setup kit (live price on the listing): https://agensi.io/skills/quiet-file-team-setup-kit
+- Paid Agensi setup kit (live price on the listing): https://www.agensi.io/skills/quiet-file-team-setup-kit
 
 Paid → free: keep scripts, drop optional kit rules, or clone a clean copy and re-enter active tasks deliberately; never merge .seen cursors blindly.
 

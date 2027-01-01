@@ -1,4 +1,5 @@
 {
+  "specVersion": "0.9",
   "host": {
     "displayName": "Panda Federation",
     "identifier": "pandafederation.com",
@@ -24,7 +25,9 @@
         "reference_checker",
         "researcher_expert_finder",
         "wayback_snapshot_finder",
-        "topic_trends_tracker"
+        "topic_trends_tracker",
+        "bulk_file_image_downloader",
+        "manual_remake"
       ],
       "representativeQueries": [
         "check whether these references and DOIs are real and not retracted",
@@ -60,7 +63,9 @@
         "sec_financials_excel",
         "vin_decoder_recalls",
         "sam_gov_opportunities",
-        "eu_ted_tenders"
+        "eu_ted_tenders",
+        "international_public_tenders",
+        "hts_tariff_lookup"
       ],
       "representativeQueries": [
         "find open federal grants for a small nonprofit",
@@ -101,7 +106,8 @@
         "npi_provider_lists",
         "podcast_leads_finder",
         "texas_new_business_leads",
-        "trucking_company_leads"
+        "trucking_company_leads",
+        "dataset_merge_dedupe"
       ],
       "representativeQueries": [
         "list new LLCs formed in Florida this week",
@@ -135,7 +141,9 @@
         "hacker_news_mention_monitor",
         "hidden_ai_instructions_scanner",
         "rss_feed_monitor",
-        "website_change_monitor"
+        "website_change_monitor",
+        "google_news_monitor",
+        "only_new_digest_alerts"
       ],
       "representativeQueries": [
         "check SPF, DKIM and DMARC for my domains",

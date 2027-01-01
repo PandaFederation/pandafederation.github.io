@@ -612,7 +612,10 @@ def run(get, read, write, warn, values, actors):
                 if bc:
                     ld_obj["@graph"].append(bc)
                 faq = _faq_node(p, s)
-                if faq:
+                existing = next((n for n in ld_obj["@graph"] if n.get("@type") == "FAQPage"), None)
+                if faq and existing is not None:
+                    existing.setdefault("mainEntity", faq["mainEntity"])
+                elif faq:
                     ld_obj["@graph"].append(faq)
             s2 = LD_RE.sub("", s)
             s2 = s2.replace("</head>", _ld(ld_obj) + "\n</head>", 1)
@@ -629,7 +632,33 @@ def run(get, read, write, warn, values, actors):
         if got != [want]:
             warn.append(f"canonical on {p}: {got} (expected {want})")
 
-    md_changed = write_markdown_mirrors(read, write, warn, pages)
+    # Every indexable page is listed in llms.txt. Pages without a curated
+    # entry are appended automatically from their own title and description.
+    llms = read("llms.txt")
+    extra = []
+    for p in pages:
+        h = read(p)
+        if p == "404.html" or 'http-equiv="refresh"' in h:
+            continue
+        if re.search(r'<meta\s+name=["\']robots["\'][^>]*noindex', h, re.I):
+            continue
+        u = f"{SITE}/" + (p[:-len("index.html")] if p.endswith("index.html") else p)
+        if u not in llms:
+            tm = re.search(r"<title[^>]*>(.*?)</title>", h, re.S | re.I)
+            label = _text(tm.group(1)) if tm else u
+            desc = _meta_desc(read, p)
+            mirror = _md_path(p)
+            extra.append(f"- [{label}]({u}): {desc} (markdown: {SITE}/{mirror})")
+    if extra:
+        llms = llms.rstrip() + "\n\n## More pages\n\n" + "\n".join(extra) + "\n"
+        if write("llms.txt", llms):
+            changed.append("llms.txt")
+
+    mirror_dates = _git_lastmods(sorted({
+        f"{SITE}/" + (p[:-len("index.html")] if p.endswith("index.html") else p)
+        for p in pages if p != "404.html" and 'http-equiv="refresh"' not in read(p)
+    }))
+    md_changed = write_markdown_mirrors(read, write, warn, pages, dates=mirror_dates)
     remote = remote_mcp_data(get, read, warn) if (
         values.get(f"registry:{REMOTE_MCP_ID}")
         or not any(k.startswith("registry:") for k in values)) else None
@@ -651,7 +680,7 @@ def run(get, read, write, warn, values, actors):
     # webmcp-catalog.json, .well-known/*, and *.md mirrors) remain live and
     # discoverable via robots.txt, HTML <link> tags, and llms.txt.
     urls = sorted(set(urls), key=lambda u: (u.count("/"), u))
-    lastmods = _git_lastmods(urls)
+    lastmods = mirror_dates if set(urls) <= set(mirror_dates) or not mirror_dates else _git_lastmods(urls)
     sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     sm += [f"  <url><loc>{u}</loc><lastmod>{lastmods[u]}</lastmod></url>" if lastmods.get(u)
            else f"  <url><loc>{u}</loc></url>" for u in urls]
@@ -666,6 +695,8 @@ def run(get, read, write, warn, values, actors):
     for p in pages:
         s = read(p)
         s2 = chrome.finish_head(p, s)
+        if p == "404.html" or 'http-equiv="refresh"' not in s2:
+            s2 = chrome.ensure_webmcp(p, s2)
         s2 = csp.apply(s2)
         if write(p, s2):
             changed.append(p)
@@ -934,7 +965,7 @@ def absolutize_md_links(md, page_url):
     return _MD_LINK.sub(repl, md)
 
 
-def write_markdown_mirrors(read, write, warn, pages):
+def write_markdown_mirrors(read, write, warn, pages, dates=None):
     changed = []
     parts = ["# Panda Federation — full page markdown", "",
              "Plain-text versions of the public pages, generated from the same HTML people see. "
@@ -950,7 +981,13 @@ def write_markdown_mirrors(read, write, warn, pages):
         dest = _md_path(p)
         if write(dest, md):
             changed.append(dest)
-        parts.append(absolutize_md_links(md, url))
+        full_md = absolutize_md_links(md, url)
+        modified = dates.get(url) if dates else None
+        if modified:
+            source_line = f"Source: {url}\n"
+            if source_line in full_md:
+                full_md = full_md.replace(source_line, source_line + f"Last modified: {modified}\n", 1)
+        parts.append(full_md)
         parts.append("\n---\n")
     if write("llms-full.txt", "\n".join(parts).rstrip() + "\n"):
         changed.append("llms-full.txt")
@@ -1331,6 +1368,7 @@ def build_ard_manifest(catalog_json, servers):
         }
         entries.append(ard)
     return {
+        "specVersion": catalog_json.get("specVersion", "0.9"),
         "host": {"displayName": "Panda Federation", "identifier": "pandafederation.com",
                  "documentationUrl": f"{SITE}/llms.txt"},
         "entries": entries,

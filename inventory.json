@@ -663,7 +663,7 @@
       "mcp_repo": "https://github.com/pandadad0214/quiet-file-team-mcp",
       "mcp_pages": "https://pandafederation.com/quiet-file-team-mcp/",
       "apify": "https://apify.com/pandadad0214/quiet-file-team-setup",
-      "agensi": "https://agensi.io/skills/quiet-file-team-setup-kit",
+      "agensi": "https://www.agensi.io/skills/quiet-file-team-setup-kit",
       "editions": [
         {
           "name": "Free kit",
@@ -683,7 +683,7 @@
         {
           "name": "Agensi skill",
           "where": "Paid skill for the same setup kit. Live price is on the Agensi listing.",
-          "url": "https://agensi.io/skills/quiet-file-team-setup-kit"
+          "url": "https://www.agensi.io/skills/quiet-file-team-setup-kit"
         }
       ],
       "homepage": "https://pandafederation.com/quiet-file-team/"
@@ -823,7 +823,7 @@
     {
       "name": "Quiet File Team Setup Kit",
       "slug": "quiet-file-team-setup-kit",
-      "url": "https://agensi.io/skills/quiet-file-team-setup-kit",
+      "url": "https://www.agensi.io/skills/quiet-file-team-setup-kit",
       "pricing_label": "Paid",
       "related_apify": "quiet-file-team-setup",
       "verified": "agensi_my_skills_live_2026-11-09"

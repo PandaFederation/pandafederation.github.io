@@ -55,5 +55,10 @@
         "list_editions"
       ]
     }
-  ]
+  ],
+  "toolManager_annotations": {
+    "effectHint": "none",
+    "outputTrustHint": "trusted",
+    "audienceHint": "user"
+  }
 }

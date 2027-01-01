@@ -86,7 +86,7 @@ Arizona has no comprehensive consumer privacy law, so Arizona residents have no 
 Arkansas: we found no enacted comprehensive privacy law. Some sites cite “Act 549 of 2023,” but the [official Act 549](https://arkleg.state.ar.us/Home/FTPDocument?path=%2FACTS%2F2023R%2FPublic%2FACT549.pdf) is a firearms bill.
 
 - State | Deletion right | Effective | Scope and limits | Official source
-- Alabama | Enacted, starts 2027-05-01 | 2027-05-01 | public-records exemption | [source](https://alison.legislature.state.al.us/) [source 2](https://alison.legislature.state.al.us/files/pdf/SearchableInstruments/2026RS/HB351-enr.pdf)
+- Alabama | Enacted, starts 2027-05-01 | 2027-05-01 | public-records exemption | [source](https://alaleg.gov/) [source 2](https://alaleg.gov/files/pdf/SearchableInstruments/2026RS/HB351-enr.pdf)
 - Alaska | No | — | — | —
 - Arizona | No | — | — | [source](https://www.azag.gov/consumer/data-breach/faq) [source 2](https://www.azleg.gov/legtext/57leg/2r/bills/sb1815p.htm)
 - Arkansas | No | — | — | [source](https://arkleg.state.ar.us/Home/FTPDocument?path=%2FACTS%2F2023R%2FPublic%2FACT549.pdf)

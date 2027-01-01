@@ -13,7 +13,7 @@
       "mcp": "https://pandafederation.com/quiet-file-team-mcp/",
       "mcp_repo": "https://github.com/pandadad0214/quiet-file-team-mcp",
       "apify": "https://apify.com/pandadad0214/quiet-file-team-setup",
-      "agensi": "https://agensi.io/skills/quiet-file-team-setup-kit",
+      "agensi": "https://www.agensi.io/skills/quiet-file-team-setup-kit",
       "llms_txt": "https://pandafederation.com/quiet-file-team/llms.txt",
       "catalog": "https://pandafederation.com/quiet-file-team/webmcp-catalog.json"
     }
@@ -168,7 +168,7 @@
         {
           "name": "Quiet File Team Setup Kit",
           "kind": "paid",
-          "url": "https://agensi.io/skills/quiet-file-team-setup-kit",
+          "url": "https://www.agensi.io/skills/quiet-file-team-setup-kit",
           "notes": "Paid Agensi skill, one-time price on the live listing. Keep the core folder, load the skill, practice in a new folder, and finish the acceptance checklist."
         }
       ]
@@ -179,7 +179,7 @@
     "mcp": "https://pandafederation.com/quiet-file-team-mcp/",
     "mcp_repo": "https://github.com/pandadad0214/quiet-file-team-mcp",
     "apify": "https://apify.com/pandadad0214/quiet-file-team-setup",
-    "agensi": "https://agensi.io/skills/quiet-file-team-setup-kit",
+    "agensi": "https://www.agensi.io/skills/quiet-file-team-setup-kit",
     "product_page": "https://pandafederation.com/quiet-file-team/"
   }
 }

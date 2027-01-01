@@ -114,6 +114,20 @@
           "description": "Measure public interest in topics over time from Wikipedia pageviews, with trend, peaks and an interest index.",
           "apify": "https://apify.com/pandadad0214/topic-trends-tracker",
           "url": "https://apify.com/pandadad0214/topic-trends-tracker"
+        },
+        {
+          "name": "bulk_file_image_downloader",
+          "title": "Bulk file image downloader",
+          "description": "Download batches of public documents, PDFs, or images cleanly into structured outputs.",
+          "apify": null,
+          "url": "https://github.com/pandadad0214/bulk-file-image-downloader"
+        },
+        {
+          "name": "manual_remake",
+          "title": "Manual Remake: Confusing Manual to Clear Printable PDF",
+          "description": "Rebuild messy or scanned product manuals into clean, searchable PDFs.",
+          "apify": "https://apify.com/pandadad0214/manual-remake",
+          "url": "https://apify.com/pandadad0214/manual-remake"
         }
       ]
     },
@@ -213,6 +227,20 @@
           "description": "Search official EU TED public procurement notices by keyword, CPV, buyer country and date.",
           "apify": "https://apify.com/pandadad0214/eu-ted-tenders",
           "url": "https://apify.com/pandadad0214/eu-ted-tenders"
+        },
+        {
+          "name": "international_public_tenders",
+          "title": "International public tenders",
+          "description": "Search public procurement tenders across the UK, Australia, and Canada.",
+          "apify": null,
+          "url": "https://pandafederation.com/tools/intl-public-tenders/"
+        },
+        {
+          "name": "hts_tariff_lookup",
+          "title": "HTS Code & US Tariff Lookup: Duty Rates by Code or Product",
+          "description": "Look up USITC Harmonized Tariff Schedule (HTS) duty rates and trade classifications.",
+          "apify": "https://apify.com/pandadad0214/hts-tariff-lookup",
+          "url": "https://apify.com/pandadad0214/hts-tariff-lookup"
         }
       ]
     },
@@ -346,6 +374,13 @@
           "description": "Find US trucking companies, brokers or forwarders from official FMCSA open data.",
           "apify": "https://apify.com/pandadad0214/trucking-company-leads",
           "url": "https://apify.com/pandadad0214/trucking-company-leads"
+        },
+        {
+          "name": "dataset_merge_dedupe",
+          "title": "Dataset Merge, Dedupe & Clean — Apify, JSON, JSONL & CSV",
+          "description": "Merge, normalize, and deduplicate CSV and JSON lead lists cleanly.",
+          "apify": "https://apify.com/pandadad0214/dataset-merge-dedupe",
+          "url": "https://apify.com/pandadad0214/dataset-merge-dedupe"
         }
       ]
     },
@@ -430,6 +465,20 @@
           "description": "See whether public web pages changed since the last check and what changed.",
           "apify": "https://apify.com/pandadad0214/website-change-monitor",
           "url": "https://apify.com/pandadad0214/website-change-monitor"
+        },
+        {
+          "name": "google_news_monitor",
+          "title": "Google News Scraper & Keyword Alerts",
+          "description": "Track Google News articles matching your keywords or company names.",
+          "apify": "https://apify.com/pandadad0214/google-news-monitor",
+          "url": "https://apify.com/pandadad0214/google-news-monitor"
+        },
+        {
+          "name": "only_new_digest_alerts",
+          "title": "Only-New Digest & Webhook Alerts — Delta Tracker for Datasets",
+          "description": "Deduplicate recurring monitor outputs so you only see genuinely new items.",
+          "apify": "https://apify.com/pandadad0214/only-new-digest-alerts",
+          "url": "https://apify.com/pandadad0214/only-new-digest-alerts"
         }
       ]
     },
@@ -960,7 +1009,7 @@
         {
           "name": "Quiet File Team Setup Kit",
           "kind": "paid",
-          "url": "https://agensi.io/skills/quiet-file-team-setup-kit",
+          "url": "https://www.agensi.io/skills/quiet-file-team-setup-kit",
           "notes": "Paid Agensi skill. Guided local install and practice files. Live price is on the listing."
         },
         {

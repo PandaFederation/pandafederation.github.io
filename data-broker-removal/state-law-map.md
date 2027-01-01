@@ -25,7 +25,7 @@ Arizona has no comprehensive consumer privacy law, so Arizona residents have no 
 
 | State | Deletion right | Effective | Scope and limits | Official source |
 |---|---|---|---|---|
-| Alabama | Enacted, starts 2027-05-01 | 2027-05-01 | public-records exemption | https://alison.legislature.state.al.us/ |
+| Alabama | Enacted, starts 2027-05-01 | 2027-05-01 | public-records exemption | https://alaleg.gov/ |
 | Alaska | No | — | — | — |
 | Arizona | No | — | — | https://www.azag.gov/consumer/data-breach/faq |
 | Arkansas | No | — | — | https://arkleg.state.ar.us/Acts/FTPDocument?ddBienniumSession=2023/2023R&file=549.pdf&path=%2FACTS%2F2023R%2FPublic%2F |

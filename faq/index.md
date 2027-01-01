@@ -1402,7 +1402,7 @@ Free skill
 
 - 
 
-### [Hidden AI Instructions Check: Vet Pages for Agents](https://www.agensi.io/skills/hidden-ai-instructions-check-vet-pages-for-agents)
+### [Hidden AI Instructions Check: Vet Pages for Agents](https://www.agensi.io/skills/hidden-ai-instructions-scanner-vet-pages-for-agents)
 
 security
 
@@ -1410,7 +1410,7 @@ Free skill
 
 - 
 
-### [Clinical Trial Leads: Sponsors, Contacts & Sites](https://www.agensi.io/skills/clinical-trial-leads-sponsors-contacts-sites)
+### [Clinical Trial Leads: Sponsors, Contacts & Sites](https://www.agensi.io/skills/clinicaltrials-gov-leads-sponsors-contacts-sites)
 
 Find clinical trials from the official ClinicalTrials.gov API by condition, drug, sponsor and place.
 
@@ -1426,7 +1426,7 @@ Free skill
 
 - 
 
-### [SEC Financials to Comps & DCF Excel: EDGAR XBRL, Cited](https://www.agensi.io/skills/sec-financials-to-comps-dcf-excel-edgar-xbrl-cited)
+### [SEC Financials to Comps & DCF Excel: EDGAR XBRL, Cited](https://www.agensi.io/skills/sec-edgar-financials-to-comps-dcf-excel-xbrl-cited)
 
 Paid skill
 
@@ -1490,7 +1490,7 @@ Free skill
 
 - 
 
-### [GEO & SEO Site Audit: Real Crawl, 0-100 Score](https://www.agensi.io/skills/geo-seo-site-audit-real-crawl-0-100-score-0-004-page)
+### [GEO & SEO Site Audit: Real Crawl, 0-100 Score](https://www.agensi.io/skills/seo-audit-geo-site-audit-real-crawl-0-100-score)
 
 Paid skill
 

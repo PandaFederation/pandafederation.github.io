@@ -19,6 +19,9 @@
  *   has it, so agents wait for the async catalog fetch instead of reading an
  *   empty tool list. All calls are feature-detected.
  *
+ *   Draft of 29 Dec 2026: toolManager annotations are effectHint, outputTrustHint
+ *   and audienceHint (PR #407). Read-only tools send effectHint "none".
+ *
  * navigator.modelContext / provideContext / unregisterTool were removed or
  * deprecated and are not used.
  *
@@ -84,7 +87,16 @@
       inputSchema: tool.inputSchema || { type: "object", properties: {}, additionalProperties: false },
       outputSchema: tool.outputSchema || ANY_OUTPUT
     };
-    if (tool.annotations) nl.annotations = tool.annotations;
+    if (tool.annotations) {
+      // WebMCP draft (PR #407, Dec 23, 2026): enum hints replace the booleans.
+      // document.modelContext (Chrome) keeps the original boolean annotations.
+      var a = tool.annotations;
+      nl.annotations = {
+        effectHint: a.consequentialHint ? "consequential" : (a.readOnlyHint ? "none" : "unknown"),
+        outputTrustHint: a.untrustedContentHint ? "untrusted" : "trusted",
+        audienceHint: a.debugging ? "developer" : "user"
+      };
+    }
     return { name: tool.name, naturalLanguageProperties: nl, execute: tool.execute };
   }
 

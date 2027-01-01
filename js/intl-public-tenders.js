@@ -88,7 +88,7 @@
       .map(
         (it) =>
           "<tr>" +
-          '<td><span class="tnd-cc tnd-cc-' + esc(it.countryCode).toLowerCase() + '">' + esc(it.countryCode) + "</span><div class="tnd-sub">" + esc(it.source) + "</div></td>" +
+          '<td><span class="tnd-cc tnd-cc-' + esc(it.countryCode).toLowerCase() + '">' + esc(it.countryCode) + '</span><div class="tnd-sub">' + esc(it.source) + "</div></td>" +
           '<td><a class="tnd-link" href="' + esc(it.url) + '" target="_blank" rel="noopener noreferrer">' + esc(it.title) + '</a><div class="tnd-sub">' + esc(it.id) + "</div></td>" +
           "<td>" + esc(it.buyer) + "</td>" +
           '<td><span class="tnd-tag">' + esc(it.category || "general") + '</span><div class="tnd-sub">' + esc(it.status || "active") + "</div></td>" +

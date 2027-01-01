@@ -8,6 +8,9 @@ Fails non-zero if any regression reintroduces Ahrefs Site Audit errors or warnin
   - Missing BreadcrumbList on any non-home page
   - Missing <time datetime="..."> on article/guide/digest pages
   - HTML <title> missing or longer than 65 characters (SERP truncation; standards doc section 6)
+  - robots.txt differs from the search/answer allow and AI-training opt-out policy
+  - Indexable page missing from llms.txt or missing the WebMCP script
+  - Duplicate FAQPage JSON-LD
   - Known redirecting URLs (agensi.io/skills/, tinylaunch.com/, launchnest badge redirect,
     privacy.microsoft.com/privacystatement, alternativeto.net/static/badges/)
 """
@@ -196,6 +199,39 @@ def main() -> int:
         n = len(inbound.get(u, set()) - {u})
         if n < 2:
             errors.append(f"{u}: only {n} internal page(s) link to it (need >= 2)")
+
+    # Robots policy: search and answer crawlers stay allowed; training crawlers opt out.
+    import urllib.robotparser
+    robots_text = open("robots.txt", encoding="utf-8").read()
+    rp = urllib.robotparser.RobotFileParser()
+    rp.parse(robots_text.splitlines())
+    for bot in ("Googlebot", "Bingbot", "OAI-SearchBot", "ChatGPT-User", "PerplexityBot",
+                "Claude-SearchBot", "Claude-User", "Applebot"):
+        if not rp.can_fetch(bot, site):
+            errors.append(f"robots.txt: {bot} must be allowed")
+    for bot in ("GPTBot", "ClaudeBot", "Google-Extended", "Applebot-Extended", "CCBot", "meta-externalagent"):
+        if rp.can_fetch(bot, site):
+            errors.append(f"robots.txt: training crawler {bot} must be disallowed")
+    if not re.search(r"(?im)^User-agent:\s*__usage_ai-training\s*$\s*^Disallow:\s*/\s*$", robots_text):
+        errors.append("robots.txt: __usage_ai-training must be disallowed")
+
+    llms_text = open("llms.txt", encoding="utf-8").read()
+    for p in pages:
+        s = open(p, encoding="utf-8").read()
+        u = site + (p[:-len("index.html")] if p.endswith("index.html") else p)
+        if u not in llms_text:
+            errors.append(f"{p}: indexable page missing from llms.txt")
+        if not re.search(r'<script\b[^>]*\bsrc=["\'][^"\']*panda-webmcp\.js[^"\']*["\']', s):
+            errors.append(f"{p}: missing read-only WebMCP script")
+        seen_pages = {}
+        for b in re.findall(r'<script[^>]*type="application/ld\+json"[^>]*>(.*?)<\/script>', s, re.S):
+            data = json.loads(b)
+            top = data.get("@graph", [data]) if isinstance(data, dict) else data
+            for node in top:
+                if isinstance(node, dict) and node.get("@type") == "FAQPage":
+                    seen_pages["FAQPage"] = seen_pages.get("FAQPage", 0) + 1
+        if seen_pages.get("FAQPage", 0) > 1:
+            errors.append(f"{p}: duplicate FAQPage JSON-LD")
 
     if errors:
         for e in errors:

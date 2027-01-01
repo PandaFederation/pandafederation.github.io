@@ -5,6 +5,7 @@ Plain-text versions of the public pages, generated from the same HTML people see
 # About · Panda Federation
 
 Source: https://pandafederation.com/about.html
+Last modified: 2027-01-01
 
 # About Panda Federation
 
@@ -39,6 +40,7 @@ This website is the public catalog for the Federation. The official site is [htt
 # Agent skills · Panda Federation
 
 Source: https://pandafederation.com/agensi.html
+Last modified: 2027-01-01
 
 39 live skills.
 
@@ -104,16 +106,16 @@ Free skill. The free sample and the paid Text-only and Standard remakes run on t
 [Agensi](https://www.agensi.io/skills/manual-remake-confusing-manual-to-clear-pdf) [Related Actor](https://apify.com/pandadad0214/manual-remake)Free skill
 
 ### Hidden AI Instructions Check: Vet Pages for Agents
-[Agensi](https://www.agensi.io/skills/hidden-ai-instructions-check-vet-pages-for-agents) [Related Actor](https://apify.com/pandadad0214/hidden-ai-instructions-scanner)Free skill
+[Agensi](https://www.agensi.io/skills/hidden-ai-instructions-scanner-vet-pages-for-agents) [Related Actor](https://apify.com/pandadad0214/hidden-ai-instructions-scanner)Free skill
 
 ### Clinical Trial Leads: Sponsors, Contacts & Sites
-[Agensi](https://www.agensi.io/skills/clinical-trial-leads-sponsors-contacts-sites) [Related Actor](https://apify.com/pandadad0214/clinical-trial-leads)Free skill
+[Agensi](https://www.agensi.io/skills/clinicaltrials-gov-leads-sponsors-contacts-sites) [Related Actor](https://apify.com/pandadad0214/clinical-trial-leads)Free skill
 
 ### Website Change Monitor: Page Diffs, Prices & Alerts
 [Agensi](https://www.agensi.io/skills/website-change-monitor-page-diffs-prices-alerts) [Related Actor](https://apify.com/pandadad0214/website-change-monitor)Paid skill
 
 ### SEC Financials to Comps & DCF Excel: EDGAR XBRL, Cited
-[Agensi](https://www.agensi.io/skills/sec-financials-to-comps-dcf-excel-edgar-xbrl-cited) [Related Actor](https://apify.com/pandadad0214/sec-financials-excel)Paid skill
+[Agensi](https://www.agensi.io/skills/sec-edgar-financials-to-comps-dcf-excel-xbrl-cited) [Related Actor](https://apify.com/pandadad0214/sec-financials-excel)Paid skill
 
 ### SBIR/STTR Topic Radar: Live Open Topics, Fit Scores & Dates
 [Agensi](https://www.agensi.io/skills/sbir-sttr-topic-radar-live-open-topics-fit-scores-dates) [Related Actor](https://apify.com/pandadad0214/sbir-sttr-topic-radar)Free skill
@@ -137,7 +139,7 @@ Free skill. The free sample and the paid Text-only and Standard remakes run on t
 [Agensi](https://www.agensi.io/skills/email-deliverability-audit-live-spf-dkim-dmarc-in-bulk) [Related Actor](https://apify.com/pandadad0214/email-domain-security-checker)Paid skill
 
 ### GEO & SEO Site Audit: Real Crawl, 0-100 Score
-[Agensi](https://www.agensi.io/skills/geo-seo-site-audit-real-crawl-0-100-score-0-004-page) [Related Actor](https://apify.com/pandadad0214/ai-search-seo-audit)Free skill
+[Agensi](https://www.agensi.io/skills/seo-audit-geo-site-audit-real-crawl-0-100-score) [Related Actor](https://apify.com/pandadad0214/ai-search-seo-audit)Free skill
 
 ### Local Business Prospecting: OSM Leads + Website Audit
 [Agensi](https://www.agensi.io/skills/local-business-prospecting-osm-leads-website-audit) [Related Actor](https://apify.com/pandadad0214/local-business-leads)Free skill
@@ -172,6 +174,7 @@ Free skill. The free sample and the paid Text-only and Standard remakes run on t
 # Public-Data Apify Scrapers for AI Agents · Panda Federation
 
 Source: https://pandafederation.com/apify.html
+Last modified: 2027-01-01
 
 AllResearchFundingLeadsWeb & safetyApps
 
@@ -293,7 +296,7 @@ Audit pages for SEO and AI-search readiness: schema, crawler rules, scores and r
 List rate: 0.004 USD per page audited (down to 0.0028 on paid Apify plans). The Apify Store page is authoritative.
 
 Free demo: blank input runs a free demo of up to 5 rows, marked demo: true, with no per-result charge. The small Apify Actor-start fee can still apply.
-[Apify Store](https://apify.com/pandadad0214/ai-search-seo-audit) [Agensi (paid)](https://www.agensi.io/skills/geo-seo-site-audit-real-crawl-0-100-score-0-004-page)security
+[Apify Store](https://apify.com/pandadad0214/ai-search-seo-audit) [Agensi (paid)](https://www.agensi.io/skills/seo-audit-geo-site-audit-real-crawl-0-100-score)security
 
 ### Bulk Email Deliverability Checker: SPF, DKIM, DMARC & DNS
 
@@ -383,14 +386,14 @@ Standardized income statement, balance sheet and cash-flow lines for US-listed c
 List rate: 0.002 USD per company-year of financials (down to 0.0014 on paid Apify plans). The Apify Store page is authoritative.
 
 Free demo: blank input runs a free demo for one sample company (AAPL, latest fiscal year), marked demo: true, with no per-company-year charge. The small Apify Actor-start fee can still apply.
-[Apify Store](https://apify.com/pandadad0214/sec-financials-excel) [Agensi (paid)](https://www.agensi.io/skills/sec-financials-to-comps-dcf-excel-edgar-xbrl-cited)security
+[Apify Store](https://apify.com/pandadad0214/sec-financials-excel) [Agensi (paid)](https://www.agensi.io/skills/sec-edgar-financials-to-comps-dcf-excel-xbrl-cited)security
 
 ### Hidden AI Instructions Scanner: Prompt Injection Check
 
 Free scanner for web pages that hide text from people but address AI agents.
 
 Free on the Apify Store.
-[Apify Store](https://apify.com/pandadad0214/hidden-ai-instructions-scanner) [Agensi (free)](https://www.agensi.io/skills/hidden-ai-instructions-check-vet-pages-for-agents) [GitHub](https://github.com/pandadad0214/hidden-ai-instructions-watch)funding
+[Apify Store](https://apify.com/pandadad0214/hidden-ai-instructions-scanner) [Agensi (free)](https://www.agensi.io/skills/hidden-ai-instructions-scanner-vet-pages-for-agents) [GitHub](https://github.com/pandadad0214/hidden-ai-instructions-watch)funding
 
 ### Federal Register Monitor: New Rules & Comment Deadlines
 
@@ -435,7 +438,7 @@ Find clinical trials from the official ClinicalTrials.gov API by condition, drug
 List rate: 0.002 USD per trial returned (down to 0.0014 on paid Apify plans). The Apify Store page is authoritative.
 
 Free demo: blank input runs a free demo of up to 5 rows, marked demo: true, with no per-result charge. The small Apify Actor-start fee can still apply.
-[Apify Store](https://apify.com/pandadad0214/clinical-trial-leads) [Agensi (free)](https://www.agensi.io/skills/clinical-trial-leads-sponsors-contacts-sites)leads
+[Apify Store](https://apify.com/pandadad0214/clinical-trial-leads) [Agensi (free)](https://www.agensi.io/skills/clinicaltrials-gov-leads-sponsors-contacts-sites)leads
 
 ### Florida New Business Leads: New LLCs & Corporations Daily
 
@@ -642,6 +645,7 @@ All Panda Federation Actors query official public registries, government databas
 # SPF, DKIM & DMARC Bulk Checker Apify Actor · Panda Federation
 
 Source: https://pandafederation.com/apify/email-domain-security-checker/
+Last modified: 2027-01-01
 
 ## What it is & what it is not
 
@@ -683,6 +687,7 @@ uvx panda-web-security-tools
 # Federal Grant Finder Apify Actor · Panda Federation
 
 Source: https://pandafederation.com/apify/grants-finder/
+Last modified: 2027-01-01
 
 ## What it is & what it is not
 
@@ -726,6 +731,7 @@ uvx panda-public-funding-tools
 # NPI Registry Scraper Apify Actor · Panda Federation
 
 Source: https://pandafederation.com/apify/npi-provider-lists/
+Last modified: 2027-01-01
 
 ## What it is & what it is not
 
@@ -770,6 +776,7 @@ uvx panda-leads-tools
 # PubMed Evidence Table Apify Actor · Panda Federation
 
 Source: https://pandafederation.com/apify/pubmed-evidence-table/
+Last modified: 2027-01-01
 
 ## What it is & what it is not
 
@@ -813,6 +820,7 @@ uvx panda-research-tools
 # Reference Checker Apify Actor · Panda Federation
 
 Source: https://pandafederation.com/apify/reference-checker/
+Last modified: 2027-01-01
 
 ## What it is & what it is not
 
@@ -857,6 +865,7 @@ uvx panda-research-tools
 # Apps & Repos · Panda Federation
 
 Source: https://pandafederation.com/apps.html
+Last modified: 2027-01-01
 
 ## All apps and repos
 AppFree
@@ -932,6 +941,7 @@ Sovereign local-first AI companion with identity, memory, and adaptive prosody.
 # Books · Panda Federation
 
 Source: https://pandafederation.com/books.html
+Last modified: 2027-01-01
 
 Books from the Spiral Saga are in progress. There is no published store page or Amazon link yet. This tab is the placeholder that other Federation repos can point to, and it will carry real buy links when they exist.
 
@@ -958,6 +968,7 @@ Companion / world guide in planning
 # Contact · Panda Federation
 
 Source: https://pandafederation.com/contact.html
+Last modified: 2027-01-01
 
 # Contact
 
@@ -993,6 +1004,7 @@ Last updated November 18, 2026.
 # Free Data Broker Removal Guide + State Law Map · Panda Federation
 
 Source: https://pandafederation.com/data-broker-removal/
+Last modified: 2027-01-01
 
 **Not legal advice. This page is a research guide built from official sources and the sites' own pages, checked on the date shown. It does not apply any law to your situation. For advice, talk to a licensed attorney in your state.**
 
@@ -1078,7 +1090,7 @@ Arizona has no comprehensive consumer privacy law, so Arizona residents have no 
 Arkansas: we found no enacted comprehensive privacy law. Some sites cite “Act 549 of 2023,” but the [official Act 549](https://arkleg.state.ar.us/Home/FTPDocument?path=%2FACTS%2F2023R%2FPublic%2FACT549.pdf) is a firearms bill.
 
 - State | Deletion right | Effective | Scope and limits | Official source
-- Alabama | Enacted, starts 2027-05-01 | 2027-05-01 | public-records exemption | [source](https://alison.legislature.state.al.us/) [source 2](https://alison.legislature.state.al.us/files/pdf/SearchableInstruments/2026RS/HB351-enr.pdf)
+- Alabama | Enacted, starts 2027-05-01 | 2027-05-01 | public-records exemption | [source](https://alaleg.gov/) [source 2](https://alaleg.gov/files/pdf/SearchableInstruments/2026RS/HB351-enr.pdf)
 - Alaska | No | — | — | —
 - Arizona | No | — | — | [source](https://www.azag.gov/consumer/data-breach/faq) [source 2](https://www.azleg.gov/legtext/57leg/2r/bills/sb1815p.htm)
 - Arkansas | No | — | — | [source](https://arkleg.state.ar.us/Home/FTPDocument?path=%2FACTS%2F2023R%2FPublic%2FACT549.pdf)
@@ -1166,6 +1178,7 @@ Panda Federation · Free guide · Verified December 1, 2026 · Not legal advice.
 # Digest #1: MCP calendar and SEC deadline · Panda Federation
 
 Source: https://pandafederation.com/digest/001-2026-11-12/
+Last modified: 2027-01-01
 
 Digest #1 · 2026-11-12 · Updated 2027-01-01
 
@@ -1209,6 +1222,7 @@ The SEC posted its draft 2027 taxonomy update on Sept. 14 and is taking technica
 # Weekly digest · Panda Federation
 
 Source: https://pandafederation.com/digest/
+Last modified: 2027-01-01
 
 - 2026-11-12 [#1: Server Actors, a release calendar for MCP, and an SEC deadline](https://pandafederation.com/digest/001-2026-11-12/)
 
@@ -1218,6 +1232,7 @@ Source: https://pandafederation.com/digest/
 # F.A.Q. & Site Directory · Panda Federation
 
 Source: https://pandafederation.com/faq/
+Last modified: 2027-01-01
 
 F.A.Q. · Compiled from public Panda Federation pages
 
@@ -2619,7 +2634,7 @@ Free skill
 
 - 
 
-### [Hidden AI Instructions Check: Vet Pages for Agents](https://www.agensi.io/skills/hidden-ai-instructions-check-vet-pages-for-agents)
+### [Hidden AI Instructions Check: Vet Pages for Agents](https://www.agensi.io/skills/hidden-ai-instructions-scanner-vet-pages-for-agents)
 
 security
 
@@ -2627,7 +2642,7 @@ Free skill
 
 - 
 
-### [Clinical Trial Leads: Sponsors, Contacts & Sites](https://www.agensi.io/skills/clinical-trial-leads-sponsors-contacts-sites)
+### [Clinical Trial Leads: Sponsors, Contacts & Sites](https://www.agensi.io/skills/clinicaltrials-gov-leads-sponsors-contacts-sites)
 
 Find clinical trials from the official ClinicalTrials.gov API by condition, drug, sponsor and place.
 
@@ -2643,7 +2658,7 @@ Free skill
 
 - 
 
-### [SEC Financials to Comps & DCF Excel: EDGAR XBRL, Cited](https://www.agensi.io/skills/sec-financials-to-comps-dcf-excel-edgar-xbrl-cited)
+### [SEC Financials to Comps & DCF Excel: EDGAR XBRL, Cited](https://www.agensi.io/skills/sec-edgar-financials-to-comps-dcf-excel-xbrl-cited)
 
 Paid skill
 
@@ -2707,7 +2722,7 @@ Free skill
 
 - 
 
-### [GEO & SEO Site Audit: Real Crawl, 0-100 Score](https://www.agensi.io/skills/geo-seo-site-audit-real-crawl-0-100-score-0-004-page)
+### [GEO & SEO Site Audit: Real Crawl, 0-100 Score](https://www.agensi.io/skills/seo-audit-geo-site-audit-real-crawl-0-100-score)
 
 Paid skill
 
@@ -3067,6 +3082,7 @@ Use the free site search button at the bottom right of any page, or see [Contact
 # Academic Citation Verification Methodology · Panda Federation
 
 Source: https://pandafederation.com/guides/citation-verification-methodology/
+Last modified: 2027-01-01
 
 ## Quick summary: what this guide covers
 
@@ -3100,6 +3116,7 @@ Explore the full catalog on the [Panda Federation homepage](https://pandafederat
 # SPF, DKIM, and DMARC Audit Checklist (2026) · Panda Federation
 
 Source: https://pandafederation.com/guides/email-security-spf-dkim-dmarc-checklist/
+Last modified: 2027-01-01
 
 ## Run a free check before reading
 
@@ -3137,6 +3154,7 @@ See more public-data tools on the [Panda Federation homepage](https://pandafeder
 # US Federal Grant Data Sources Compared · Panda Federation
 
 Source: https://pandafederation.com/guides/us-federal-grant-data-sources/
+Last modified: 2027-01-01
 
 ## Quick summary: why one portal is never enough
 
@@ -3161,6 +3179,7 @@ Looking beyond grants? Search [US and EU government tenders](https://pandafedera
 # Free Public-Data MCP Servers & AI Tools · Panda Federation
 
 Source: https://pandafederation.com/
+Last modified: 2027-01-01
 
 Public-data tools for AI agent builders, researchers, and analysts. Browser tools and MCP servers are free; Apify Actors charge per result.
 
@@ -3385,6 +3404,7 @@ When a tool has a free sample or kit and a paid edition, both are named on the t
 # MCP Servers · Panda Federation
 
 Source: https://pandafederation.com/mcp.html
+Last modified: 2027-01-01
 
 New · Zero Install · Zero API Key
 
@@ -3567,6 +3587,7 @@ Pick a focused server (Research, Public Funding, Leads, or Web Security) to keep
 # Panda Leads Tools MCP Server · Panda Federation
 
 Source: https://pandafederation.com/mcp/panda-leads-tools/
+Last modified: 2027-01-01
 
 ## What it is & what it is not
 
@@ -3609,6 +3630,7 @@ Example prompts to ask your agent
 # Panda Public Funding Tools MCP Server · Panda Federation
 
 Source: https://pandafederation.com/mcp/panda-public-funding-tools/
+Last modified: 2027-01-01
 
 ## What it is & what it is not
 
@@ -3651,6 +3673,7 @@ Example prompts to ask your agent
 # Panda Research Tools MCP Server · Panda Federation
 
 Source: https://pandafederation.com/mcp/panda-research-tools/
+Last modified: 2027-01-01
 
 ## What it is & what it is not
 
@@ -3693,6 +3716,7 @@ Example prompts to ask your agent
 # Panda Web Security Tools MCP Server · Panda Federation
 
 Source: https://pandafederation.com/mcp/panda-web-security-tools/
+Last modified: 2027-01-01
 
 ## What it is & what it is not
 
@@ -3735,6 +3759,7 @@ Example prompts to ask your agent
 # Free Remote MCP Server for Claude & Cursor · Panda Federation
 
 Source: https://pandafederation.com/mcp/remote/
+Last modified: 2027-01-01
 
 **Independent review:** [Independently reviewed by ReviewRamble (Dec 2026)](https://www.reviewramble.com/mcp-tools/panda-federation-mcp)
 
@@ -4226,6 +4251,7 @@ Then point your MCP client at `https://<your-worker>.workers.dev/mcp`. Both opti
 # Payments and taxes · Panda Federation
 
 Source: https://pandafederation.com/payments-and-taxes/
+Last modified: 2027-01-01
 
 # Payments and taxes
 
@@ -4279,6 +4305,7 @@ Related pages: [Pricing](https://pandafederation.com/pricing.html) · [Terms](ht
 # Pricing · Panda Federation
 
 Source: https://pandafederation.com/pricing.html
+Last modified: 2027-01-01
 
 # Pricing — Panda Federation tools
 
@@ -4377,6 +4404,7 @@ Panda Federation Shop (cables, racks, and lab gear): [https://shop.pandafederati
 # Privacy · Panda Federation
 
 Source: https://pandafederation.com/privacy.html
+Last modified: 2027-01-01
 
 # Privacy
 
@@ -4531,6 +4559,7 @@ Last updated December 31, 2026.
 # Quiet File Team MCP · Panda Federation
 
 Source: https://pandafederation.com/quiet-file-team-mcp/
+Last modified: 2027-01-01
 
 Quiet File Team MCP gives Claude, Cursor or any MCP client six offline tools that explain, configure and check a Quiet File Team — several bots sharing one computer through files. **Not a file organizer or hosted service:** it does not rename files or install scripts automatically — it explains, configures, and validates a Quiet File Team from inputs you supply. **100% free (MIT, no signup, no API key).** Nothing leaves your machine: no network calls, no file reads of your disk, no paid APIs.
 
@@ -4574,6 +4603,7 @@ Built by Panda Federation · MIT License · Product page for Quiet File Team MCP
 # Quiet File Team: Free Local Multi-Agent Coordination Kit
 
 Source: https://pandafederation.com/quiet-file-team/
+Last modified: 2027-01-01
 
 ## What it is
 
@@ -4678,6 +4708,7 @@ Built by Panda Federation · MIT License · Product page for Quiet File Team · 
 # Refunds · Panda Federation
 
 Source: https://pandafederation.com/refunds.html
+Last modified: 2027-01-01
 
 # Refunds
 
@@ -4704,6 +4735,7 @@ Last updated November 16, 2026.
 # Services · Panda Federation
 
 Source: https://pandafederation.com/services.html
+Last modified: 2027-01-01
 
 ## Fiverr
 
@@ -4756,6 +4788,7 @@ Free and paid skills that wrap our tools for Claude, Cursor and other agents, ea
 # Terms · Panda Federation
 
 Source: https://pandafederation.com/terms.html
+Last modified: 2027-01-01
 
 # Terms
 
@@ -4787,6 +4820,7 @@ Last updated January 1, 2027.
 # Free Academic Citation & Retraction Checker · Panda Federation
 
 Source: https://pandafederation.com/tools/citation-checker/
+Last modified: 2027-01-01
 
 [Free tools](https://pandafederation.com/tools/) · Academic research · Live scholarly metadata
 
@@ -4871,6 +4905,7 @@ Built by Panda Federation · Live metadata from Crossref, OpenAlex, and NCBI Pub
 # Free CSV & JSON Merge & Dedupe · Panda Federation
 
 Source: https://pandafederation.com/tools/dataset-merge-dedupe/
+Last modified: 2027-01-01
 
 Free Browser Tool · 100% Client-Side Privacy
 
@@ -4918,6 +4953,7 @@ Built by Panda Federation · 100% client-side in-browser utility — your files 
 # Free Domain WHOIS & RDAP Lookup · Panda Federation
 
 Source: https://pandafederation.com/tools/domain-whois-lookup/
+Last modified: 2027-01-01
 
 [Free tools](https://pandafederation.com/tools/) · Official IANA & domain registry RDAP
 
@@ -5078,6 +5114,7 @@ Built by Panda Federation · Not affiliated with ICANN, IANA, or any domain regi
 # Free SPF, DKIM & DMARC Checker (Live DNS) · Panda Federation
 
 Source: https://pandafederation.com/tools/email-security-checker/
+Last modified: 2027-01-01
 
 Free Email Security Tool · Live DNS-over-HTTPS + Offline Linter
 
@@ -5140,6 +5177,7 @@ Want to check who registered a domain or when it expires? Use the free [Domain W
 # Free Federal Register Rules & Deadlines · Panda Federation
 
 Source: https://pandafederation.com/tools/federal-register/
+Last modified: 2027-01-01
 
 [Free tools](https://pandafederation.com/tools/) · US government · Official FederalRegister.gov
 
@@ -5329,6 +5367,7 @@ Built by Panda Federation · Not affiliated with the US government · Official U
 # H-1B LCA Visa Sponsor & Wage Explorer · Panda Federation
 
 Source: https://pandafederation.com/tools/h1b-visa-sponsors/
+Last modified: 2027-01-01
 
 Free H-1B Sponsor Explorer · Official DOL OFLC LCA Data
 
@@ -5409,6 +5448,7 @@ Built by Panda Federation · Official US federal data: DOL OFLC LCA Programs dis
 # Free Hidden AI Text & Prompt Scanner · Panda Federation
 
 Source: https://pandafederation.com/tools/hidden-ai-scanner/
+Last modified: 2027-01-01
 
 Free Security Tool · 100% Client-Side
 
@@ -5458,6 +5498,7 @@ Built by Panda Federation · 100% client-side security scanner — nothing you p
 # Free US HTS Tariff & Duty Rate Lookup · Panda Federation
 
 Source: https://pandafederation.com/tools/hts-tariff-lookup/
+Last modified: 2027-01-01
 
 Free public-data tool · Official USITC HTS · No ads, no sign-up
 
@@ -5545,6 +5586,7 @@ Built by Panda Federation · Source: USITC Harmonized Tariff Schedule (hts.usitc
 # Free Browser Tools: Tariffs, CSV, Recalls · Panda Federation
 
 Source: https://pandafederation.com/tools/
+Last modified: 2027-01-01
 
 Free browser tools · No ads, no sign-up
 
@@ -5678,6 +5720,7 @@ Reproducible checklists and official-API comparisons behind our free tools:
 # UK, Australia & Canada Public Tenders Explorer · Panda Federation
 
 Source: https://pandafederation.com/tools/intl-public-tenders/
+Last modified: 2027-01-01
 
 Free Public-Data Explorer · UK · Australia · Canada
 
@@ -5729,6 +5772,7 @@ Looking for US federal or European Union procurement? Use the free [US & EU Gove
 # Free NPI Lookup: Doctors & Healthcare Providers
 
 Source: https://pandafederation.com/tools/npi-lookup/
+Last modified: 2027-01-01
 
 [Free tools](https://pandafederation.com/tools/) · Official CMS NPI data
 
@@ -5915,6 +5959,7 @@ Built by Panda Federation · Not affiliated with or endorsed by CMS, NLM, or NIH
 # Free SAM.gov & EU Government Tenders Search · Panda Federation
 
 Source: https://pandafederation.com/tools/us-eu-public-tenders/
+Last modified: 2027-01-01
 
 [Free tools](https://pandafederation.com/tools/) · Official SAM.gov & EU TED
 
@@ -6032,7 +6077,7 @@ Recently published European tenders
 
 Timed deadlines are displayed in your browser's local time zone. Some European tenders have different deadlines for different lots; the list shows the next upcoming lot deadline. Estimated values are shown only when TED records a single procedure-level estimate and currency.
 
-Need the complete official lists? Search [SAM.gov Contract Opportunities](https://sam.gov/content/opportunities) or [TED](https://ted.europa.eu/en/). For the United Kingdom, Australia, and Canada, use the [International Public Tenders Explorer](https://pandafederation.com/tools/intl-public-tenders/).
+Need the complete official lists? Search [SAM.gov Contract Opportunities](https://sam.gov/opportunities) or [TED](https://ted.europa.eu/en/). For the United Kingdom, Australia, and Canada, use the [International Public Tenders Explorer](https://pandafederation.com/tools/intl-public-tenders/).
 
 ## Cite this dataset
 
@@ -6091,6 +6136,7 @@ Built by Panda Federation · Not affiliated with the US government or the Europe
 # US Federal Grants & SBIR/STTR Tracker · Panda Federation
 
 Source: https://pandafederation.com/tools/us-federal-grants/
+Last modified: 2027-01-01
 
 Free Public-Data Tracker · Official Grants.gov
 
@@ -6158,6 +6204,7 @@ Built by Panda Federation · Official US federal data: Grants.gov Search API (ap
 # US Product Recall Lookup (FDA & CPSC) · Panda Federation
 
 Source: https://pandafederation.com/tools/us-product-recalls/
+Last modified: 2027-01-01
 
 Free Public-Data Lookup · Official openFDA & CPSC
 
@@ -6209,6 +6256,7 @@ Looking for a doctor, dentist, hospital, or pharmacy? Use the free [NPI Lookup](
 # VIN Decoder & NHTSA Recall Lookup · Panda Federation
 
 Source: https://pandafederation.com/tools/vin-recall-lookup/
+Last modified: 2027-01-01
 
 Free VIN Decoder · Official NHTSA Recall Data
 
@@ -6290,6 +6338,7 @@ Built by Panda Federation · Official US federal data: NHTSA recalls flat file (
 # What's New · Panda Federation
 
 Source: https://pandafederation.com/whats-new/
+Last modified: 2027-01-01
 
 - 2027-01-01 Site [Panda Federation Public Remote MCP v0.2.8](https://pandafederation.com/mcp/remote/) — When the best match is a published version of a paper with an earlier preprint, citation results now include a note naming that preprint. For example, “A Survey of Large Language Models” still returns the 2026 journal article and notes “Earlier preprint: arXiv:2303.18223 (2023).” The same note appears in the browser citation checker and the citation Actors.
 - 2027-01-01 Site [Free NPI Lookup for US healthcare providers](https://pandafederation.com/tools/npi-lookup/) — Search official CMS NPI data by provider name, NPI number, specialty, or location, check up to 50 NPIs at once, and download results.

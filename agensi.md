@@ -66,16 +66,16 @@ Free skill. The free sample and the paid Text-only and Standard remakes run on t
 [Agensi](https://www.agensi.io/skills/manual-remake-confusing-manual-to-clear-pdf) [Related Actor](https://apify.com/pandadad0214/manual-remake)Free skill
 
 ### Hidden AI Instructions Check: Vet Pages for Agents
-[Agensi](https://www.agensi.io/skills/hidden-ai-instructions-check-vet-pages-for-agents) [Related Actor](https://apify.com/pandadad0214/hidden-ai-instructions-scanner)Free skill
+[Agensi](https://www.agensi.io/skills/hidden-ai-instructions-scanner-vet-pages-for-agents) [Related Actor](https://apify.com/pandadad0214/hidden-ai-instructions-scanner)Free skill
 
 ### Clinical Trial Leads: Sponsors, Contacts & Sites
-[Agensi](https://www.agensi.io/skills/clinical-trial-leads-sponsors-contacts-sites) [Related Actor](https://apify.com/pandadad0214/clinical-trial-leads)Free skill
+[Agensi](https://www.agensi.io/skills/clinicaltrials-gov-leads-sponsors-contacts-sites) [Related Actor](https://apify.com/pandadad0214/clinical-trial-leads)Free skill
 
 ### Website Change Monitor: Page Diffs, Prices & Alerts
 [Agensi](https://www.agensi.io/skills/website-change-monitor-page-diffs-prices-alerts) [Related Actor](https://apify.com/pandadad0214/website-change-monitor)Paid skill
 
 ### SEC Financials to Comps & DCF Excel: EDGAR XBRL, Cited
-[Agensi](https://www.agensi.io/skills/sec-financials-to-comps-dcf-excel-edgar-xbrl-cited) [Related Actor](https://apify.com/pandadad0214/sec-financials-excel)Paid skill
+[Agensi](https://www.agensi.io/skills/sec-edgar-financials-to-comps-dcf-excel-xbrl-cited) [Related Actor](https://apify.com/pandadad0214/sec-financials-excel)Paid skill
 
 ### SBIR/STTR Topic Radar: Live Open Topics, Fit Scores & Dates
 [Agensi](https://www.agensi.io/skills/sbir-sttr-topic-radar-live-open-topics-fit-scores-dates) [Related Actor](https://apify.com/pandadad0214/sbir-sttr-topic-radar)Free skill
@@ -99,7 +99,7 @@ Free skill. The free sample and the paid Text-only and Standard remakes run on t
 [Agensi](https://www.agensi.io/skills/email-deliverability-audit-live-spf-dkim-dmarc-in-bulk) [Related Actor](https://apify.com/pandadad0214/email-domain-security-checker)Paid skill
 
 ### GEO & SEO Site Audit: Real Crawl, 0-100 Score
-[Agensi](https://www.agensi.io/skills/geo-seo-site-audit-real-crawl-0-100-score-0-004-page) [Related Actor](https://apify.com/pandadad0214/ai-search-seo-audit)Free skill
+[Agensi](https://www.agensi.io/skills/seo-audit-geo-site-audit-real-crawl-0-100-score) [Related Actor](https://apify.com/pandadad0214/ai-search-seo-audit)Free skill
 
 ### Local Business Prospecting: OSM Leads + Website Audit
 [Agensi](https://www.agensi.io/skills/local-business-prospecting-osm-leads-website-audit) [Related Actor](https://apify.com/pandadad0214/local-business-leads)Free skill

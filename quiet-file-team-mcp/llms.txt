@@ -14,7 +14,7 @@ Editions:
 
 - Free MCP companion (this page): https://pandadad0214.github.io/quiet-file-team-mcp/ and https://pandafederation.com/quiet-file-team-mcp/
 - Free Bash core: https://pandafederation.com/quiet-file-team/ and https://github.com/pandadad0214/quiet-file-team
-- Paid Agensi setup kit (live price on the listing): https://agensi.io/skills/quiet-file-team-setup-kit
+- Paid Agensi setup kit (live price on the listing): https://www.agensi.io/skills/quiet-file-team-setup-kit
 - Paid Apify setup-kit generator (live price on the Store): https://apify.com/pandadad0214/quiet-file-team-setup
 
 This page exposes read-only WebMCP tools: list_servers, list_tools, get_install_command, get_links, list_editions. Catalog: webmcp-catalog.json

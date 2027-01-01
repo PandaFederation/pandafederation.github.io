@@ -118,7 +118,7 @@ Recently published European tenders
 
 Timed deadlines are displayed in your browser's local time zone. Some European tenders have different deadlines for different lots; the list shows the next upcoming lot deadline. Estimated values are shown only when TED records a single procedure-level estimate and currency.
 
-Need the complete official lists? Search [SAM.gov Contract Opportunities](https://sam.gov/content/opportunities) or [TED](https://ted.europa.eu/en/). For the United Kingdom, Australia, and Canada, use the [International Public Tenders Explorer](../intl-public-tenders/).
+Need the complete official lists? Search [SAM.gov Contract Opportunities](https://sam.gov/opportunities) or [TED](https://ted.europa.eu/en/). For the United Kingdom, Australia, and Canada, use the [International Public Tenders Explorer](../intl-public-tenders/).
 
 ## Cite this dataset
 
