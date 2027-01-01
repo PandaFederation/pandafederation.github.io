@@ -8,6 +8,13 @@
   <updated>2027-01-01T19:00:00Z</updated>
   <author><name>Panda Federation</name><uri>https://pandafederation.com/</uri></author>
   <entry>
+    <title>Panda Federation Public Remote MCP v0.2.8</title>
+    <link href="https://pandafederation.com/mcp/remote/"/>
+    <id>tag:pandafederation.com,2026:10bc5e320de4b040e44337db333445cef342feba</id>
+    <updated>2027-01-01T19:00:00Z</updated>
+    <summary>When the best match is a published version of a paper with an earlier preprint, citation results now include a note naming that preprint. For example, “A Survey of Large Language Models” still returns the 2026 journal article and notes “Earlier preprint: arXiv:2303.18223 (2023).” The same note appears in the browser citation checker and the citation Actors.</summary>
+  </entry>
+  <entry>
     <title>Free NPI Lookup for US healthcare providers</title>
     <link href="https://pandafederation.com/tools/npi-lookup/"/>
     <id>tag:pandafederation.com,2026:7a1b0ae6bcb21fd3f6b7064c8c9cb8d9880db02a</id>
@@ -349,12 +356,5 @@
     <id>tag:pandafederation.com,2026:54ec2c00adbe55c43c16605ec00a126f400c01a4</id>
     <updated>2026-11-11T21:27:12Z</updated>
     <summary>Six free offline MCP tools that explain, configure and check a Quiet File Team (bots sharing files).</summary>
-  </entry>
-  <entry>
-    <title>Quiet File Team product page</title>
-    <link href="https://pandafederation.com/quiet-file-team/"/>
-    <id>tag:pandafederation.com,2026:2311b07640e4f8c553f2ee4df4e56f95e568c1fa</id>
-    <updated>2026-11-11T19:00:00Z</updated>
-    <summary>Free Bash kit for several bots sharing one computer through files.</summary>
   </entry>
 </feed>
