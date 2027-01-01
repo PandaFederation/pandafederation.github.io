@@ -29,7 +29,7 @@ Source: [About](/about.html)
 
 Which tools are free?
 
-Thirteen free tools that run right in your browser or read official public data: domain WHOIS and RDAP lookup, US and EU government tenders, Federal Register rules and comment deadlines, academic citation and retraction checks, US tariff and duty rates, CSV and JSON cleanup, hidden AI text checks, international public tenders, US product recalls, US federal grants & SBIR/STTR deadlines, VIN decoding with NHTSA vehicle safety recalls, H-1B LCA visa sponsors and wages, and live SPF, DKIM & DMARC email security checks. Pick a tool below to open it.
+Fourteen free tools that run right in your browser or read official public data: domain WHOIS and RDAP lookup, US and EU government tenders, Federal Register rules and comment deadlines, academic citation and retraction checks, US tariff and duty rates, CSV and JSON cleanup, hidden AI text checks, international public tenders, US product recalls, US federal grants & SBIR/STTR deadlines, VIN decoding with NHTSA vehicle safety recalls, H-1B LCA visa sponsors and wages, live SPF, DKIM & DMARC email security checks, and NPI lookups for US healthcare providers. Pick a tool below to open it.
 
 **What these are (and are not):** 100% free browser utilities and official public-data snapshots with no ads or signup. Client-side tools never upload your files; public-data explorers are not legal, customs, or medical advice. For bulk or scheduled API runs, each page links its pay-per-event Apify Actor with live rates.
 
@@ -466,6 +466,50 @@ Clone or install our open-source [international-public-tenders](https://github.c
 
 Source: [UK, Australia & Canada Public Tenders Explorer](/tools/intl-public-tenders/)
 
+### [Free NPI Lookup: Doctors & Healthcare Providers](/tools/npi-lookup/)
+
+How do I find a doctor's NPI number?
+
+Enter the doctor's last name, or first and last name, and optionally choose the state where the doctor practices. You can also search by hospital or clinic name, specialty, city, or practice ZIP code.
+
+Source: [Free NPI Lookup: Doctors & Healthcare Providers](/tools/npi-lookup/)
+
+What is the difference between Type 1 and Type 2 NPIs?
+
+Type 1 NPIs identify individual health care providers, such as physicians, dentists, and nurses. Type 2 NPIs identify health care organizations, such as hospitals, clinics, and pharmacies. An individual keeps the same NPI when changing jobs or locations.
+
+Source: [Free NPI Lookup: Doctors & Healthcare Providers](/tools/npi-lookup/)
+
+Why does a correctly formatted NPI return no active record?
+
+A valid check digit only shows that the number passes a mathematical check. The NLM service excludes deactivated records. A newly issued NPI may also take time to appear, or the number may never have been issued. Check the official CMS NPPES registry if the result is unexpected.
+
+Source: [Free NPI Lookup: Doctors & Healthcare Providers](/tools/npi-lookup/)
+
+Does an active NPI mean a provider is licensed or takes my insurance?
+
+No. CMS states that issuing an NPI does not ensure or validate that a provider is licensed or credentialed. Contact the state licensing board to verify a license, and contact the provider or insurer to check insurance acceptance and whether the provider is accepting patients.
+
+Source: [Free NPI Lookup: Doctors & Healthcare Providers](/tools/npi-lookup/)
+
+How do I get, correct, or replace my own NPI?
+
+Apply for an NPI or update your provider information through the official CMS NPPES system. This tool is read-only and cannot create, edit, or deactivate an NPI.
+
+Source: [Free NPI Lookup: Doctors & Healthcare Providers](/tools/npi-lookup/)
+
+How current are these results?
+
+Live searches query the National Library of Medicine's copy of CMS NPI data. This page keeps successful exact NPI checks in memory for 6 hours, search results for 30 minutes, and empty results for 15 minutes. Use Recheck to request fresh data. The separate saved snapshot is scheduled to refresh weekly from CMS NPPES.
+
+Source: [Free NPI Lookup: Doctors & Healthcare Providers](/tools/npi-lookup/)
+
+Are my searches private?
+
+Live search terms, including valid NPI numbers in a batch list, are sent from your browser to the National Library of Medicine. Searches within the saved snapshot stay in your browser. Uploaded files are read locally. Panda Federation does not save your searches to a database. Do not enter patient information.
+
+Source: [Free NPI Lookup: Doctors & Healthcare Providers](/tools/npi-lookup/)
+
 ### [Free US & EU Government Tenders Search](/tools/us-eu-public-tenders/)
 
 How do I find open US government contracts for small businesses?
@@ -598,7 +642,7 @@ Source: [VIN Decoder & NHTSA Recall Lookup](/tools/vin-recall-lookup/)
 
 Every public page and catalog listing the site search knows about, rebuilt with the site. Pages marked private, draft, or noindex are left out.
 
-## Free browser tools (13)
+## Free browser tools (14)
 
 - 
 
@@ -671,6 +715,14 @@ Free browser tool · `/tools/hts-tariff-lookup/`
 Search 305 live official government tenders & contract notices from UK Find a Tender, UK Contracts Finder, Australia AusTender, and CanadaBuys. Free JSON/CSV.
 
 Free browser tool · `/tools/intl-public-tenders/`
+
+- 
+
+### [Free NPI Lookup: Doctors & Healthcare Providers](/tools/npi-lookup/)
+
+Find a US doctor, dentist, clinic, or hospital NPI by name, number, specialty, or ZIP code. Check up to 50 NPIs and download results. Free, no signup.
+
+Free browser tool · `/tools/npi-lookup/`
 
 - 
 
@@ -1610,7 +1662,7 @@ Site page · `/apify/grants-finder/`
 
 ### [Free Browser Tools: Tariffs, CSV, Recalls](/tools/)
 
-13 free browser tools from Panda Federation: citations, Federal Register, grants, recalls, tariffs, H-1B sponsors, VIN lookup, email security, and more.
+14 free browser tools from Panda Federation: citations, Federal Register, grants, recalls, tariffs, H-1B sponsors, VIN lookup, email security, and more.
 
 Free tools · `/tools/`
 

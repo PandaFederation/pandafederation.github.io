@@ -1,18 +1,18 @@
 {
   "version": 2,
   "site": "https://pandafederation.com",
-  "generated": "2027-01-01T16:23:58Z",
-  "docCount": 147,
-  "pageCount": 48,
-  "contentSha256": "a4557fdca4051435862f9a27a880c77070a066a5d15dbaade56145ff683d00a0",
+  "generated": "2027-01-01T16:42:27Z",
+  "docCount": 148,
+  "pageCount": 49,
+  "contentSha256": "b454bd749b02dd821bd68cdd51eb9967fa45d2a57680aaf667a6139b924f5022",
   "files": {
     "knowledge.json": {
-      "sha256": "439064d1c85a36a059d2764172c4e6dc28aca41b6a099d51214f7535e4329efb",
-      "bytes": 322570
+      "sha256": "779e9009b05886a786e2163685390e9bea0bec43dc51552dc347d6c061b8f01c",
+      "bytes": 333437
     },
     "knowledge.backup.json": {
-      "sha256": "439064d1c85a36a059d2764172c4e6dc28aca41b6a099d51214f7535e4329efb",
-      "bytes": 322570
+      "sha256": "779e9009b05886a786e2163685390e9bea0bec43dc51552dc347d6c061b8f01c",
+      "bytes": 333437
     },
     "site-guide.js": {
       "sha256": "d20d13b3901474908db8c9da66265df01e1f90cb3e78b0a4e5b4623b7f1dabde",

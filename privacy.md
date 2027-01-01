@@ -34,6 +34,7 @@ You can browse pandafederation.com and use its free tools without creating an ac
 - Email security checker: Cloudflare DNS and Google Public DNS (the domain name; if you enter an email address, only the part after @ is used).
 - Federal Register: the Federal Register (your search terms).
 - Domain WHOIS lookup: IANA and public domain-registry RDAP servers (the domain name).
+- NPI lookup: National Library of Medicine Clinical Tables (NPI numbers, provider or organization names, specialties, and practice locations). Searches of the saved NPI snapshot run in your browser.
 
 - The US HTS tariff lookup on this website searches tariff data from the US International Trade Commission (USITC) that we download to this site in advance, so your search on that page is not sent to USITC.
 - Please don't enter personal or confidential information into these tools.

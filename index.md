@@ -71,6 +71,13 @@ Free tool · Official DOL OFLC
 Search the 1,500 employers with the most certified H-1B, H-1B1, and E-3 Labor Condition Applications in the official DOL FY2026 Q4 disclosure file by employer, worksite state, occupation, visa class, or median offered wage.
 [Open H-1B explorer](tools/h1b-visa-sponsors/) [H-1B JSON](tools/h1b-visa-sponsors/h1b-data.json)
 
+Free tool · Official CMS & NLM
+
+### NPI Lookup for Doctors & Healthcare Providers
+
+Find US doctors, dentists, clinics, and hospitals by NPI number, name, specialty, state, or ZIP code. Check up to 50 NPIs and export results. No ads, no sign-up.
+[Open NPI lookup](tools/npi-lookup/) [NPI Apify Actor](https://apify.com/pandadad0214/npi-provider-lists)
+
 Free tool · Official IANA & domain registries
 
 ### Domain WHOIS & RDAP Lookup

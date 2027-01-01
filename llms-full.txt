@@ -762,6 +762,8 @@ uvx panda-leads-tools
 ```
 [Open Apify Store listing](https://apify.com/pandadad0214/npi-provider-lists)[Panda Leads Tools MCP](https://pandafederation.com/mcp/panda-leads-tools/)[Free CSV/JSON Dataset Merge & Dedupe](https://pandafederation.com/tools/dataset-merge-dedupe/)[Free H-1B Visa Sponsor Explorer](https://pandafederation.com/tools/h1b-visa-sponsors/)[All Apify Tools](https://pandafederation.com/apify.html)[Pricing](https://pandafederation.com/pricing.html)[F.A.Q.](https://pandafederation.com/faq/)
 
+[Try the free NPI Lookup](https://pandafederation.com/tools/npi-lookup/) to find a provider or check up to 50 NPI numbers in your browser.
+
 
 ---
 
@@ -1244,7 +1246,7 @@ Source: [About](https://pandafederation.com/about.html)
 
 Which tools are free?
 
-Thirteen free tools that run right in your browser or read official public data: domain WHOIS and RDAP lookup, US and EU government tenders, Federal Register rules and comment deadlines, academic citation and retraction checks, US tariff and duty rates, CSV and JSON cleanup, hidden AI text checks, international public tenders, US product recalls, US federal grants & SBIR/STTR deadlines, VIN decoding with NHTSA vehicle safety recalls, H-1B LCA visa sponsors and wages, and live SPF, DKIM & DMARC email security checks. Pick a tool below to open it.
+Fourteen free tools that run right in your browser or read official public data: domain WHOIS and RDAP lookup, US and EU government tenders, Federal Register rules and comment deadlines, academic citation and retraction checks, US tariff and duty rates, CSV and JSON cleanup, hidden AI text checks, international public tenders, US product recalls, US federal grants & SBIR/STTR deadlines, VIN decoding with NHTSA vehicle safety recalls, H-1B LCA visa sponsors and wages, live SPF, DKIM & DMARC email security checks, and NPI lookups for US healthcare providers. Pick a tool below to open it.
 
 **What these are (and are not):** 100% free browser utilities and official public-data snapshots with no ads or signup. Client-side tools never upload your files; public-data explorers are not legal, customs, or medical advice. For bulk or scheduled API runs, each page links its pay-per-event Apify Actor with live rates.
 
@@ -1681,6 +1683,50 @@ Clone or install our open-source [international-public-tenders](https://github.c
 
 Source: [UK, Australia & Canada Public Tenders Explorer](https://pandafederation.com/tools/intl-public-tenders/)
 
+### [Free NPI Lookup: Doctors & Healthcare Providers](https://pandafederation.com/tools/npi-lookup/)
+
+How do I find a doctor's NPI number?
+
+Enter the doctor's last name, or first and last name, and optionally choose the state where the doctor practices. You can also search by hospital or clinic name, specialty, city, or practice ZIP code.
+
+Source: [Free NPI Lookup: Doctors & Healthcare Providers](https://pandafederation.com/tools/npi-lookup/)
+
+What is the difference between Type 1 and Type 2 NPIs?
+
+Type 1 NPIs identify individual health care providers, such as physicians, dentists, and nurses. Type 2 NPIs identify health care organizations, such as hospitals, clinics, and pharmacies. An individual keeps the same NPI when changing jobs or locations.
+
+Source: [Free NPI Lookup: Doctors & Healthcare Providers](https://pandafederation.com/tools/npi-lookup/)
+
+Why does a correctly formatted NPI return no active record?
+
+A valid check digit only shows that the number passes a mathematical check. The NLM service excludes deactivated records. A newly issued NPI may also take time to appear, or the number may never have been issued. Check the official CMS NPPES registry if the result is unexpected.
+
+Source: [Free NPI Lookup: Doctors & Healthcare Providers](https://pandafederation.com/tools/npi-lookup/)
+
+Does an active NPI mean a provider is licensed or takes my insurance?
+
+No. CMS states that issuing an NPI does not ensure or validate that a provider is licensed or credentialed. Contact the state licensing board to verify a license, and contact the provider or insurer to check insurance acceptance and whether the provider is accepting patients.
+
+Source: [Free NPI Lookup: Doctors & Healthcare Providers](https://pandafederation.com/tools/npi-lookup/)
+
+How do I get, correct, or replace my own NPI?
+
+Apply for an NPI or update your provider information through the official CMS NPPES system. This tool is read-only and cannot create, edit, or deactivate an NPI.
+
+Source: [Free NPI Lookup: Doctors & Healthcare Providers](https://pandafederation.com/tools/npi-lookup/)
+
+How current are these results?
+
+Live searches query the National Library of Medicine's copy of CMS NPI data. This page keeps successful exact NPI checks in memory for 6 hours, search results for 30 minutes, and empty results for 15 minutes. Use Recheck to request fresh data. The separate saved snapshot is scheduled to refresh weekly from CMS NPPES.
+
+Source: [Free NPI Lookup: Doctors & Healthcare Providers](https://pandafederation.com/tools/npi-lookup/)
+
+Are my searches private?
+
+Live search terms, including valid NPI numbers in a batch list, are sent from your browser to the National Library of Medicine. Searches within the saved snapshot stay in your browser. Uploaded files are read locally. Panda Federation does not save your searches to a database. Do not enter patient information.
+
+Source: [Free NPI Lookup: Doctors & Healthcare Providers](https://pandafederation.com/tools/npi-lookup/)
+
 ### [Free US & EU Government Tenders Search](https://pandafederation.com/tools/us-eu-public-tenders/)
 
 How do I find open US government contracts for small businesses?
@@ -1813,7 +1859,7 @@ Source: [VIN Decoder & NHTSA Recall Lookup](https://pandafederation.com/tools/vi
 
 Every public page and catalog listing the site search knows about, rebuilt with the site. Pages marked private, draft, or noindex are left out.
 
-## Free browser tools (13)
+## Free browser tools (14)
 
 - 
 
@@ -1886,6 +1932,14 @@ Free browser tool · `/tools/hts-tariff-lookup/`
 Search 305 live official government tenders & contract notices from UK Find a Tender, UK Contracts Finder, Australia AusTender, and CanadaBuys. Free JSON/CSV.
 
 Free browser tool · `/tools/intl-public-tenders/`
+
+- 
+
+### [Free NPI Lookup: Doctors & Healthcare Providers](https://pandafederation.com/tools/npi-lookup/)
+
+Find a US doctor, dentist, clinic, or hospital NPI by name, number, specialty, or ZIP code. Check up to 50 NPIs and download results. Free, no signup.
+
+Free browser tool · `/tools/npi-lookup/`
 
 - 
 
@@ -2825,7 +2879,7 @@ Site page · `/apify/grants-finder/`
 
 ### [Free Browser Tools: Tariffs, CSV, Recalls](https://pandafederation.com/tools/)
 
-13 free browser tools from Panda Federation: citations, Federal Register, grants, recalls, tariffs, H-1B sponsors, VIN lookup, email security, and more.
+14 free browser tools from Panda Federation: citations, Federal Register, grants, recalls, tariffs, H-1B sponsors, VIN lookup, email security, and more.
 
 Free tools · `/tools/`
 
@@ -3168,6 +3222,13 @@ Free tool · Official DOL OFLC
 
 Search the 1,500 employers with the most certified H-1B, H-1B1, and E-3 Labor Condition Applications in the official DOL FY2026 Q4 disclosure file by employer, worksite state, occupation, visa class, or median offered wage.
 [Open H-1B explorer](https://pandafederation.com/tools/h1b-visa-sponsors/) [H-1B JSON](https://pandafederation.com/tools/h1b-visa-sponsors/h1b-data.json)
+
+Free tool · Official CMS & NLM
+
+### NPI Lookup for Doctors & Healthcare Providers
+
+Find US doctors, dentists, clinics, and hospitals by NPI number, name, specialty, state, or ZIP code. Check up to 50 NPIs and export results. No ads, no sign-up.
+[Open NPI lookup](https://pandafederation.com/tools/npi-lookup/) [NPI Apify Actor](https://apify.com/pandadad0214/npi-provider-lists)
 
 Free tool · Official IANA & domain registries
 
@@ -3672,7 +3733,7 @@ Source: https://pandafederation.com/mcp/remote/
 **What it is not:** Not a paid SaaS, not an OAuth-gated proxy, and not a wrapper around private paid accounts. It does not require an Apify token or signup. For bulk Excel/CSV exports across all 48 tools, use our [four focused local MCP servers](https://pandafederation.com/mcp.html) or [Apify Actors](https://pandafederation.com/apify.html).
 
 **Pricing:** **$0 free** (MIT-licensed open source, no API key, no credit card; self-hostable on your own Cloudflare Workers account for dedicated upstream rate limits).
-[Machine-readable metadata (/metadata.json)](https://mcp.pandafederation.com/metadata.json)[Live endpoint health check](https://mcp.pandafederation.com/health)[Try the 13 free browser tools](https://pandafederation.com/tools/)[GitHub source (MIT)](https://github.com/pandadad0214/panda-public-mcp)
+[Machine-readable metadata (/metadata.json)](https://mcp.pandafederation.com/metadata.json)[Live endpoint health check](https://mcp.pandafederation.com/health)[Try the 14 free browser tools](https://pandafederation.com/tools/)[GitHub source (MIT)](https://github.com/pandadad0214/panda-public-mcp)
 
 Directory listing: [Panda Federation Public MCP on Glama ](https://glama.ai/mcp/connectors/com.pandafederation.mcp/panda-federation-public-mcp)
 
@@ -4333,6 +4394,7 @@ You can browse pandafederation.com and use its free tools without creating an ac
 - Email security checker: Cloudflare DNS and Google Public DNS (the domain name; if you enter an email address, only the part after @ is used).
 - Federal Register: the Federal Register (your search terms).
 - Domain WHOIS lookup: IANA and public domain-registry RDAP servers (the domain name).
+- NPI lookup: National Library of Medicine Clinical Tables (NPI numbers, provider or organization names, specialties, and practice locations). Searches of the saved NPI snapshot run in your browser.
 
 - The US HTS tariff lookup on this website searches tariff data from the US International Trade Commission (USITC) that we download to this site in advance, so your search on that page is not sent to USITC.
 - Please don't enter personal or confidential information into these tools.
@@ -5474,7 +5536,7 @@ Free browser tools · No ads, no sign-up
 
 **What these tools are:** free, no-signup browser utilities and official public-data explorers. **What they are not:** paid SaaS dashboards, legal/customs advice, or bulk scraping pipelines (for automated API/MCP bulk runs, use our Apify Actors or MCP servers).
 
-Thirteen free tools that run right in your browser or read official public data: domain WHOIS and RDAP lookup, US and EU government tenders, Federal Register rules and comment deadlines, academic citation and retraction checks, US tariff and duty rates, CSV and JSON cleanup, hidden AI text checks, international public tenders, US product recalls, US federal grants & SBIR/STTR deadlines, VIN decoding with NHTSA vehicle safety recalls, H-1B LCA visa sponsors and wages, and live SPF, DKIM & DMARC email security checks. Pick a tool below to open it.
+Fourteen free tools that run right in your browser or read official public data: domain WHOIS and RDAP lookup, US and EU government tenders, Federal Register rules and comment deadlines, academic citation and retraction checks, US tariff and duty rates, CSV and JSON cleanup, hidden AI text checks, international public tenders, US product recalls, US federal grants & SBIR/STTR deadlines, VIN decoding with NHTSA vehicle safety recalls, H-1B LCA visa sponsors and wages, live SPF, DKIM & DMARC email security checks, and NPI lookups for US healthcare providers. Pick a tool below to open it.
 
 **What these are (and are not):** 100% free browser utilities and official public-data snapshots with no ads or signup. Client-side tools never upload your files; public-data explorers are not legal, customs, or medical advice. For bulk or scheduled API runs, each page links its pay-per-event Apify Actor with live rates.
 
@@ -5533,6 +5595,13 @@ Free tool · Official DOL OFLC
 
 Search the 1,500 employers with the most certified H-1B, H-1B1, and E-3 Labor Condition Applications in the official DOL FY2026 Q4 disclosure file by employer, worksite state, occupation, visa class, or median offered wage.
 [Open H-1B explorer](https://pandafederation.com/tools/h1b-visa-sponsors/) [H-1B JSON](https://pandafederation.com/tools/h1b-visa-sponsors/h1b-data.json)
+
+Free tool · Official CMS & NLM
+
+### NPI Lookup for Doctors & Healthcare Providers
+
+Find US doctors, dentists, clinics, and hospitals by NPI number, name, specialty, state, or ZIP code. Check up to 50 NPIs and export results. No ads, no sign-up.
+[Open NPI lookup](https://pandafederation.com/tools/npi-lookup/) [NPI Apify Actor](https://apify.com/pandadad0214/npi-provider-lists)
 
 Free tool · Official IANA & domain registries
 
@@ -5633,6 +5702,192 @@ Clone or install our open-source [international-public-tenders](https://github.c
 Built by Panda Federation · Official public procurement data: UK Find a Tender, UK Contracts Finder, Australia AusTender & CanadaBuys · Updated December 21, 2026.
 
 Looking for US federal or European Union procurement? Use the free [US & EU Government Tenders Search](https://pandafederation.com/tools/us-eu-public-tenders/) for SAM.gov and TED notices.
+
+
+---
+
+# Free NPI Lookup: Doctors & Healthcare Providers
+
+Source: https://pandafederation.com/tools/npi-lookup/
+
+[Free tools](https://pandafederation.com/tools/) · Official CMS NPI data
+
+# Free NPI Lookup for Doctors & Healthcare Providers
+
+Find a US healthcare provider's National Provider Identifier (NPI), specialty, and practice address, or check whether an NPI you already have matches an active record.
+**What this is**
+
+A free, no-signup search of official CMS NPI data for individual providers and health care organizations across the United States. Look up one provider, check a list of up to 50 NPIs, or browse a downloadable saved sample.
+**What this is not**
+
+It is not CMS, a license verification service, or a medical directory with reviews. It does not show insurance acceptance, and it cannot register a new NPI or change an existing one.
+
+**Pricing:** $0 here, with no account and no ads. Optional bulk runs on Apify cost $0.0015 per provider on the free Apify plan, plus Actor start fees. [See all pricing](#automation).
+
+[Try the NPI lookup](#tracker)
+
+## Search healthcare providers
+Live searchBatch NPI checkSaved snapshot
+
+Search the nationwide NPI data published by the National Library of Medicine.
+Try an example:Dentists in PhoenixMayo ClinicCheck a list of NPIsBrowse saved providers
+
+## Lookup results
+Download CSVDownload JSONCopy search linkRecheckFilter loaded resultsSort loaded resultsOriginal orderName A–ZMost recently updated Show only entries without a live active record
+
+ 
+Show more providers
+
+## Need larger provider lists or scheduled exports?
+
+Panda Federation's NPI Provider Lists Actor uses the same official CMS NPPES data. It builds larger lists by specialty, state, city, or ZIP code, removes duplicates, and exports Excel or CSV files. Schedule recurring runs to find newly registered providers.
+
+Pricing
+- Option | Price
+- This web lookup | $0 — provider searches, checks of up to 50 NPIs, and CSV, JSON, and contact exports included
+- NPI Provider Lists on Apify | $0.0015 per provider on the Apify Free plan; $0.00135 on Bronze, $0.0012 on Silver, and $0.00105 on Gold and higher. Searches that find nothing have no per-provider charge.
+- Apify Actor start | $0.00005 per start event (one event per GB of memory, minimum one). The Apify Store page is authoritative for current rates.
+- Worked example | 1,000 providers on the Apify Free plan cost $1.50, plus $0.00005 per Actor start event.
+- Apify blank-input demo | A blank input runs a free demo of up to 5 rows, marked as demo data, with no per-provider charge. The Actor start fee can still apply.
+- Leads MCP on GitHub | Free and open source to install; calls that run paid Apify Actors are billed to your own Apify account
+[NPI Provider Lists on Apify](https://apify.com/pandadad0214/npi-provider-lists)[Leads MCP on GitHub](https://github.com/pandadad0214/panda-leads-tools)[Actor details](https://pandafederation.com/apify/npi-provider-lists/)
+
+## Where the NPI data comes from
+
+The Centers for Medicare & Medicaid Services (CMS) assigns NPIs through the National Plan and Provider Enumeration System (NPPES). Live search and batch checks on this page query the US National Library of Medicine (NLM), part of NIH, which republishes CMS NPI records and excludes deactivated ones. The live service is used because it allows direct requests from web browsers; the CMS API does not.
+
+The downloadable saved snapshot was fetched directly from the CMS NPPES API on January 1, 2027. It contains **2,999** provider records: 1,470 individuals and 1,529 organizations, across 51 jurisdictions (the 50 states and the District of Columbia). For each jurisdiction, the refresh script collects up to 15 providers in each of four searches: individual Family Medicine providers, individual dentists, organizations listed as general acute care hospitals, and organizations listed as pharmacies. Only providers with a practice location in that jurisdiction are kept.
+
+The saved snapshot is a limited sample, not a count of all providers and not a statistical sample. Some providers list more than one specialty, and each saved record is counted once under the first search that returned it. Use Live search for every specialty and for US territories. If the live service fails, this page looks in the saved snapshot and labels any matching saved records.
+
+Saved snapshot counts by state
+
+Provider records in the saved snapshot
+- State | Family Medicine | Dentist | Hospital | Pharmacy | Total
+- AL | 15 | 15 | 15 | 15 | 60
+- AK | 15 | 15 | 15 | 15 | 60
+- AZ | 15 | 15 | 15 | 15 | 60
+- AR | 14 | 15 | 15 | 15 | 59
+- CA | 15 | 15 | 15 | 15 | 60
+- CO | 14 | 15 | 15 | 15 | 59
+- CT | 15 | 15 | 15 | 15 | 60
+- DE | 15 | 15 | 15 | 15 | 60
+- DC | 15 | 15 | 15 | 15 | 60
+- FL | 14 | 15 | 15 | 15 | 59
+- GA | 15 | 15 | 15 | 15 | 60
+- HI | 14 | 15 | 15 | 15 | 59
+- ID | 15 | 15 | 15 | 15 | 60
+- IL | 15 | 14 | 15 | 15 | 59
+- IN | 15 | 15 | 15 | 14 | 59
+- IA | 15 | 15 | 15 | 15 | 60
+- KS | 15 | 15 | 15 | 15 | 60
+- KY | 14 | 15 | 15 | 15 | 59
+- LA | 15 | 13 | 15 | 15 | 58
+- ME | 13 | 15 | 15 | 15 | 58
+- MD | 15 | 15 | 15 | 15 | 60
+- MA | 14 | 15 | 15 | 15 | 59
+- MI | 15 | 14 | 15 | 15 | 59
+- MN | 15 | 15 | 15 | 15 | 60
+- MS | 15 | 15 | 15 | 15 | 60
+- MO | 14 | 15 | 15 | 15 | 59
+- MT | 14 | 15 | 15 | 15 | 59
+- NE | 14 | 14 | 15 | 15 | 58
+- NV | 14 | 14 | 15 | 15 | 58
+- NH | 14 | 14 | 15 | 15 | 58
+- NJ | 14 | 14 | 15 | 15 | 58
+- NM | 15 | 15 | 15 | 15 | 60
+- NY | 12 | 15 | 15 | 15 | 57
+- NC | 13 | 15 | 15 | 15 | 58
+- ND | 14 | 15 | 15 | 15 | 59
+- OH | 13 | 13 | 15 | 15 | 56
+- OK | 15 | 15 | 15 | 15 | 60
+- OR | 15 | 12 | 15 | 15 | 57
+- PA | 12 | 14 | 15 | 15 | 56
+- RI | 14 | 15 | 15 | 15 | 59
+- SC | 13 | 13 | 15 | 15 | 56
+- SD | 15 | 15 | 15 | 15 | 60
+- TN | 13 | 14 | 15 | 15 | 57
+- TX | 13 | 15 | 15 | 15 | 58
+- UT | 15 | 15 | 15 | 15 | 60
+- VT | 14 | 15 | 15 | 15 | 59
+- VA | 14 | 14 | 15 | 15 | 58
+- WA | 14 | 15 | 15 | 15 | 59
+- WV | 14 | 14 | 15 | 15 | 58
+- WI | 13 | 14 | 15 | 15 | 57
+- WY | 13 | 15 | 15 | 15 | 58
+
+[Download the saved snapshot (JSON)](https://pandafederation.com/tools/npi-lookup/npi-data.json)
+
+## How to read an NPI record
+
+- **NPI check digit:** an NPI has 10 digits. The last digit is a check digit calculated with the Luhn algorithm, using the health care prefix 80840 defined by CMS. A typo usually makes this check fail, but a valid check digit does not prove that CMS issued the number.
+- **Specialty and taxonomy code:** providers report one or more Health Care Provider Taxonomy codes maintained by the National Uniform Claim Committee. The primary taxonomy is the provider's main classification. Search accepts common terms such as "cardiologist" as well as taxonomy names and taxonomy codes. A specialty search also matches secondary taxonomies.
+- **Practice location:** location filters use the main practice address in live searches. A provider may also work at additional locations, which you can review on the official CMS record.
+- **Reported licenses:** license numbers are the ones the provider reported to NPPES. Verify them with the relevant state licensing board.
+- **Last updated:** this is the date of the provider's record in the source data. An older date does not by itself mean the provider is inactive.
+
+Official sources: [CMS NPI Registry](https://npiregistry.cms.hhs.gov/) · [CMS NPPES API documentation](https://npiregistry.cms.hhs.gov/api-page) · [NLM individual NPI data](https://clinicaltables.nlm.nih.gov/apidoc/npi_idv/v3/doc.html) · [NLM organization NPI data](https://clinicaltables.nlm.nih.gov/apidoc/npi_org/v3/doc.html)
+
+## Limits
+
+- Coverage is limited to providers registered for US NPIs. Confirm important details in the official CMS registry.
+- Live searches load up to 20 individuals and 20 organizations per page. The service can return up to 7,500 results for each provider type in one search and may report broad result counts as 10,000. Add filters to narrow the search.
+- Batch checks accept up to 50 unique entries. The page limits itself to 60 requests per minute to the NLM service.
+- Downloads include the loaded results that match your filter. Load more results first if you need to export them.
+- A service outage or rate limit produces an incomplete or could-not-check result, never a definite not-found result.
+
+## Privacy
+
+When you run a live search, your browser sends the search terms and filters to `clinicaltables.nlm.nih.gov`. A batch check sends the NPI numbers that pass the format check. NLM receives your IP address and the request URL and states that it logs web requests. Do not send patient information or protected health information. Searching the saved snapshot downloads the same public file for everyone and filters it in your browser. Searches are kept in memory and are not saved to browser storage. A link includes search terms only if you choose Copy search link. Exports are created in your browser. See the [Panda Federation privacy policy](https://pandafederation.com/privacy.html) for site analytics.
+
+## Version and What's New
+
+**Version 1.0.0** — January 1, 2027: First release with live provider search, batch NPI checks, a searchable nationwide snapshot, and CSV, JSON, and contact exports.
+
+## Cite this tool
+
+Journalists, researchers, educators, and developers are welcome to cite or link this lookup.
+
+```
+Panda Federation, "Free NPI Lookup," CMS NPPES data and National Library of Medicine Clinical Tables, https://pandafederation.com/tools/npi-lookup/
+```
+Copy citation
+
+Link to this page: `<a href="https://pandafederation.com/tools/npi-lookup/">Free NPI Lookup</a>`
+
+## Frequently Asked Questions
+
+How do I find a doctor's NPI number?
+
+Enter the doctor's last name, or first and last name, and optionally choose the state where the doctor practices. You can also search by hospital or clinic name, specialty, city, or practice ZIP code.
+
+What is the difference between Type 1 and Type 2 NPIs?
+
+Type 1 NPIs identify individual health care providers, such as physicians, dentists, and nurses. Type 2 NPIs identify health care organizations, such as hospitals, clinics, and pharmacies. An individual keeps the same NPI when changing jobs or locations.
+
+Why does a correctly formatted NPI return no active record?
+
+A valid check digit only shows that the number passes a mathematical check. The NLM service excludes deactivated records. A newly issued NPI may also take time to appear, or the number may never have been issued. Check the official CMS NPPES registry if the result is unexpected.
+
+Does an active NPI mean a provider is licensed or takes my insurance?
+
+No. CMS states that issuing an NPI does not ensure or validate that a provider is licensed or credentialed. Contact the state licensing board to verify a license, and contact the provider or insurer to check insurance acceptance and whether the provider is accepting patients.
+
+How do I get, correct, or replace my own NPI?
+
+Apply for an NPI or update your provider information through the official CMS NPPES system. This tool is read-only and cannot create, edit, or deactivate an NPI.
+
+How current are these results?
+
+Live searches query the National Library of Medicine's copy of CMS NPI data. This page keeps successful exact NPI checks in memory for 6 hours, search results for 30 minutes, and empty results for 15 minutes. Use Recheck to request fresh data. The separate saved snapshot is scheduled to refresh weekly from CMS NPPES.
+
+Are my searches private?
+
+Live search terms, including valid NPI numbers in a batch list, are sent from your browser to the National Library of Medicine. Searches within the saved snapshot stay in your browser. Uploaded files are read locally. Panda Federation does not save your searches to a database. Do not enter patient information.
+
+**More free Panda Federation tools:** [All free tools](https://pandafederation.com/tools/) · [US Product Recall Lookup](https://pandafederation.com/tools/us-product-recalls/) · [US Federal Grants Tracker](https://pandafederation.com/tools/us-federal-grants/) · [CSV & JSON Merge/Dedupe](https://pandafederation.com/tools/dataset-merge-dedupe/) · [Domain WHOIS & RDAP Lookup](https://pandafederation.com/tools/domain-whois-lookup/)
+
+Built by Panda Federation · Not affiliated with or endorsed by CMS, NLM, or NIH · Official data: CMS and NLM · Snapshot updated January 1, 2027.
 
 
 ---
@@ -5926,6 +6181,8 @@ Use Panda Federation's [Product Recall Monitor Actor on Apify](https://apify.com
 
 Built by Panda Federation · Official US federal data: openFDA Enforcement API (api.fda.gov) & CPSC SaferProducts.gov · Updated December 21, 2026.
 
+Looking for a doctor, dentist, hospital, or pharmacy? Use the free [NPI Lookup](https://pandafederation.com/tools/npi-lookup/).
+
 
 ---
 
@@ -6014,6 +6271,7 @@ Built by Panda Federation · Official US federal data: NHTSA recalls flat file (
 
 Source: https://pandafederation.com/whats-new/
 
+- 2027-01-01 Site [Free NPI Lookup for US healthcare providers](https://pandafederation.com/tools/npi-lookup/) — Search official CMS NPI data by provider name, NPI number, specialty, or location, check up to 50 NPIs at once, and download results.
 - 2026-12-31 Site [Panda Federation Public Remote MCP v0.2.7](https://pandafederation.com/mcp/remote/) — Title-only searches now put the canonical original first when later works reuse its title. A later reprint by the same authors no longer ranks ahead of the original just because it has more citations, and a heavily cited preprint or arXiv record can be the canonical original. For example, “Auto-Encoding Variational Bayes” returns Kingma and Welling (2013, 10.48550/arxiv.1312.6114), and “Generative Adversarial Networks” returns the 2014 original (10.48550/arxiv.1406.2661) rather than the 2020 version. Both stay safe to cite, and later same-title works are still listed with a note. The same ranking applies to the browser citation checker.
 - 2026-12-31 Site [Panda Federation Public Remote MCP v0.2.6](https://pandafederation.com/mcp/remote/) — Title searches prefer the canonical original over later works that reuse its title, including when the original is indexed under a close title variant. For example, “Generative Adversarial Nets” returns Goodfellow et al. (2014). When different authors share a title, the result lists the other works and adds a note. The result remains safe to cite if it is the earliest journal article or conference paper, has at least 100 citations, and has at least ten times the combined citations of the later works; otherwise it is flagged as ambiguous. If the canonical record has no DOI, the checker returns a DOI-bearing version with the same title and authors and notes the original year.
 - 2026-12-31 Site [10 Actors upgraded: only-new alert digests, bulk BibTeX/RIS checking, OSM website audit, TLD presets, keyless Manual Remake, Google News RSS preset](https://pandafederation.com/apify.html) — Added persistent onlyNew + stateKey DIGEST.md alerts across 6 monitors, BibTeX/RIS/URL input on Reference Checker, optional website audit & Photon/4-mirror OSM hardening on Local Business Leads, single-name TLD presets on Bulk Domain WHOIS, and a keyless try/preview path on Manual Remake.
@@ -6146,7 +6404,7 @@ Source: https://pandafederation.com/whats-new/
 - 2026-10-29 Apify [New Apify Actor: Citation Generator API: DOI to APA, MLA, Chicago & BibTeX](https://apify.com/pandadad0214/citation-formatter) — Turn DOIs, ISBNs, PMIDs, arXiv IDs, titles or messy references into APA 7, MLA 9, Chicago, Harvard, IEEE, Vancouver, BibTeX and RIS. Still live for…
 - 2026-10-28 Apify [New Apify Actor: Fake Citation Checker: AI-Hallucinated Refs + APA, MLA, BibTeX](https://apify.com/pandadad0214/reference-checker) — Check a bibliography, DOIs, or titles from ChatGPT or any draft for AI-hallucinated, miscited, and retracted citations, then format real ones…
 
-131 entries. Rebuilt 2027-01-01 (Arizona time).
+132 entries. Rebuilt 2027-01-01 (Arizona time).
 
 
 ---

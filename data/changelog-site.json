@@ -1,5 +1,12 @@
 [
   {
+    "date": "2027-01-01",
+    "kind": "site",
+    "title": "Free NPI Lookup for US healthcare providers",
+    "url": "https://pandafederation.com/tools/npi-lookup/",
+    "note": "Search official CMS NPI data by provider name, NPI number, specialty, or location, check up to 50 NPIs at once, and download results."
+  },
+  {
     "date": "2026-12-31",
     "kind": "site",
     "title": "Panda Federation Public Remote MCP v0.2.7",

@@ -36,3 +36,5 @@ This Actor is exposed as a native tool inside [Panda Leads Tools MCP Server](../
 uvx panda-leads-tools
 ```
 [Open Apify Store listing](https://apify.com/pandadad0214/npi-provider-lists)[Panda Leads Tools MCP](../../mcp/panda-leads-tools/)[Free CSV/JSON Dataset Merge & Dedupe](../../tools/dataset-merge-dedupe/)[Free H-1B Visa Sponsor Explorer](../../tools/h1b-visa-sponsors/)[All Apify Tools](../../apify.html)[Pricing](../../pricing.html)[F.A.Q.](../../faq/)
+
+[Try the free NPI Lookup](../../tools/npi-lookup/) to find a provider or check up to 50 NPI numbers in your browser.

@@ -5,8 +5,15 @@
   <link href="https://pandafederation.com/feed.xml" rel="self"/>
   <link href="https://pandafederation.com/whats-new/"/>
   <id>https://pandafederation.com/whats-new/</id>
-  <updated>2026-12-31T19:00:00Z</updated>
+  <updated>2027-01-01T19:00:00Z</updated>
   <author><name>Panda Federation</name><uri>https://pandafederation.com/</uri></author>
+  <entry>
+    <title>Free NPI Lookup for US healthcare providers</title>
+    <link href="https://pandafederation.com/tools/npi-lookup/"/>
+    <id>tag:pandafederation.com,2026:7a1b0ae6bcb21fd3f6b7064c8c9cb8d9880db02a</id>
+    <updated>2027-01-01T19:00:00Z</updated>
+    <summary>Search official CMS NPI data by provider name, NPI number, specialty, or location, check up to 50 NPIs at once, and download results.</summary>
+  </entry>
   <entry>
     <title>Panda Federation Public Remote MCP v0.2.7</title>
     <link href="https://pandafederation.com/mcp/remote/"/>
@@ -349,12 +356,5 @@
     <id>tag:pandafederation.com,2026:2311b07640e4f8c553f2ee4df4e56f95e568c1fa</id>
     <updated>2026-11-11T19:00:00Z</updated>
     <summary>Free Bash kit for several bots sharing one computer through files.</summary>
-  </entry>
-  <entry>
-    <title>New homepage, real sample output and MCP install blocks</title>
-    <link href="https://pandafederation.com/"/>
-    <id>tag:pandafederation.com,2026:5b1131045756593fe3561f70ef6555a39460eba0</id>
-    <updated>2026-11-11T19:00:00Z</updated>
-    <summary>Counts now rebuild automatically from the Apify Store, PyPI and GitHub.</summary>
   </entry>
 </feed>

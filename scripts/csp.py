@@ -86,6 +86,10 @@ def policy(page: str) -> str:
             val += " https://data.iana.org " + " ".join("https://" + h for h in RDAP_HOSTS)
         val = re.sub(r"\s+", " ", val.replace("{hashes}", hashes)).strip()
         parts.append(f"{name} {val}".strip())
+    # NPI lookup queries the National Library of Medicine only from its own page.
+    npi_canonical = '<link rel="canonical" href="https://pandafederation.com/tools/npi-lookup/">'
+    if npi_canonical in page:
+        parts = [part + " https://clinicaltables.nlm.nih.gov" if part.startswith("connect-src ") else part for part in parts]
     return "; ".join(parts)
 
 

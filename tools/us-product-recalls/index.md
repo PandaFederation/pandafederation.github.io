@@ -43,3 +43,5 @@ Use Panda Federation's [Product Recall Monitor Actor on Apify](https://apify.com
 **More free Panda Federation tools:** [All free tools](../) · [US HTS Tariff Lookup](../hts-tariff-lookup/) · [CSV & JSON Merge/Dedupe](../dataset-merge-dedupe/) · [Hidden AI Injection Scanner](../hidden-ai-scanner/) · [International Public Tenders](../intl-public-tenders/) · [US Product Recall Lookup](../us-product-recalls/) · [US Federal Grants & SBIR/STTR Tracker](../us-federal-grants/)
 
 Built by Panda Federation · Official US federal data: openFDA Enforcement API (api.fda.gov) & CPSC SaferProducts.gov · Updated December 21, 2026.
+
+Looking for a doctor, dentist, hospital, or pharmacy? Use the free [NPI Lookup](../npi-lookup/).

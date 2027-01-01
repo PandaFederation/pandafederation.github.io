@@ -106,6 +106,7 @@ More: https://pandafederation.com/apps.html. Quiet File Team plain-text notes: h
 - Free Federal Register Tracker (official US final rules, proposed rules, upcoming effective dates, executive orders and public comment deadlines, with live archive search and CSV, JSON & calendar exports, no ads): https://pandafederation.com/tools/federal-register/
 - Free US & EU Government Tenders Search (official SAM.gov federal contract opportunities and EU TED public tenders, with set-aside, NAICS, CPV and deadline filters and CSV, JSON & calendar exports, no ads): https://pandafederation.com/tools/us-eu-public-tenders/ — open JSON snapshot: https://pandafederation.com/tools/us-eu-public-tenders/us-eu-tenders-data.json
 - Free Domain WHOIS & RDAP Lookup (live official RDAP lookup of registrar, registration and expiration dates, transfer locks and nameservers, with CSV, JSON & calendar exports, no ads): https://pandafederation.com/tools/domain-whois-lookup/ — IANA directory: https://pandafederation.com/tools/domain-whois-lookup/domain-whois-data.json
+- Free NPI Lookup (search US doctors, dentists, clinics, and hospitals by NPI number, name, specialty, or location, check up to 50 NPIs, and export CSV or JSON, no ads): https://pandafederation.com/tools/npi-lookup/ — CMS provider sample: https://pandafederation.com/tools/npi-lookup/npi-data.json
 - Free data broker removal guide + US state law map (not legal advice): https://pandafederation.com/data-broker-removal/ — plain-text notes and JSON: https://pandafederation.com/data-broker-removal/llms.txt
 
 ## Updates
