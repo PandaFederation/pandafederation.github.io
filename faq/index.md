@@ -1174,9 +1174,9 @@ Check a site migration redirect map or any URL list in bulk: every redirect hop,
 
 - 
 
-### [Google News Monitor: Only-New Brand & Keyword Alerts](https://apify.com/pandadad0214/google-news-monitor)
+### [Google News Scraper & Keyword Alerts](https://apify.com/pandadad0214/google-news-monitor)
 
-Get only the new Google News articles about your brand, competitors or topics, with syndicated copies folded into one row and real publisher URLs.
+Scrape recent Google News articles by keyword, or get only-new alerts about your brand, competitors or topics, with syndicated copies folded into one row and real publisher URLs.
 
 0.002 USD per new article returned (down to 0.0014 on paid Apify plans). The Apify Store page is authoritative.
 

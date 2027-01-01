@@ -838,8 +838,8 @@
     },
     {
       "id": "google-news-monitor",
-      "title": "Google News Monitor: Only-New Brand & Keyword Alerts",
-      "description": "Get only the new Google News articles about your brand, competitors or topics, with syndicated copies folded into one row and real publisher URLs.",
+      "title": "Google News Scraper & Keyword Alerts",
+      "description": "Scrape recent Google News articles by keyword, or get only-new alerts about your brand, competitors or topics, with syndicated copies folded into one row and real publisher URLs.",
       "family": "security",
       "url": "https://apify.com/pandadad0214/google-news-monitor"
     },

@@ -406,9 +406,9 @@ List rate: 0.001 USD per link checked (down to 0.0007 on paid Apify plans). The 
 Free demo: blank input runs a free demo of up to 5 rows, marked demo: true, with no per-result charge. The small Apify Actor-start fee can still apply.
 [Apify Store](https://apify.com/pandadad0214/broken-link-checker) [Agensi (free)](https://www.agensi.io/skills/broken-link-checker-404s-redirects-to-excel)security
 
-### Google News Monitor: Only-New Brand & Keyword Alerts
+### Google News Scraper & Keyword Alerts
 
-Get only the new Google News articles about your brand, competitors or topics, with syndicated copies folded into one row and real publisher URLs.
+Scrape recent Google News articles by keyword, or get only-new alerts about your brand, competitors or topics, with syndicated copies folded into one row and real publisher URLs.
 
 List rate: 0.002 USD per new article returned (down to 0.0014 on paid Apify plans). The Apify Store page is authoritative.
 

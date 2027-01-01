@@ -281,11 +281,11 @@
     <summary>Hosted research subset: check citations, catch fake/retracted papers, search OpenAlex &amp; PubMed.</summary>
   </entry>
   <entry>
-    <title>New Apify Actor: Google News Monitor: Only-New Brand &amp; Keyword Alerts</title>
+    <title>New Apify Actor: Google News Scraper &amp; Keyword Alerts</title>
     <link href="https://apify.com/pandadad0214/google-news-monitor"/>
-    <id>tag:pandafederation.com,2026:7b2161b251f7fdf492931d78b9b1b33360053d84</id>
+    <id>tag:pandafederation.com,2026:7f7ecce16830a29772d9d41437bf3fc8588a1c45</id>
     <updated>2026-12-10T15:36:18Z</updated>
-    <summary>Use this to get only the new Google News articles about your brand, competitors or topics, with syndicated copies folded into one row, real publisher URLs…</summary>
+    <summary>Scrape recent Google News articles by keyword, brand, competitor or topic, or schedule only-new keyword alerts. Get real publisher URLs, syndicated copies…</summary>
   </entry>
   <entry>
     <title>panda-federation-tools v1.9.0</title>
