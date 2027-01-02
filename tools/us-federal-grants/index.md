@@ -20,7 +20,7 @@ This tracker is a free snapshot of open Grants.gov opportunities. For keyword an
 
 Tell us your organization type and focus, and we return a sorted Excel report of open federal grants and SBIR/STTR topics that fit, with deadlines, award ranges, and eligibility notes. Research only: no proposal writing and no funding guarantee. **$29**, one-time. Delivered within 2 business days.
 
-[Done-for-you Grant Match Report: $29](https://pandafederation.com/go/federal-grants-report) Opens a Stripe checkout page. Sales tax is added where it applies. Questions: [support@pandafederation.com](mailto:support@pandafederation.com). Checkout for the done-for-you reports and monthly plans is currently processed through the Superdad's Store Stripe account, and the card statement descriptor is AGENSI.IO. It will move to Panda Federation LLC's own Stripe account soon. Refund and support requests go to [support@pandafederation.com](mailto:support@pandafederation.com).
+[Done-for-you Grant Match Report: $29](https://pandafederation.com/go/federal-grants-report) Opens a Stripe checkout page. Sales tax is added where it applies. Questions: [support@pandafederation.com](mailto:support@pandafederation.com). Checkout for the done-for-you reports and monthly plans is currently processed through the Superdad's Store Stripe account. Your card statement will show AGENSI.IO. Checkout will move to Panda Federation LLC's own Stripe account soon. Refund and support requests go to [support@pandafederation.com](mailto:support@pandafederation.com).
 All OpenSBIR / STTR OnlyClosing ≤ 30 DaysClosing ≤ 60 DaysNIHNSFDOEDODAgency
  All agenciesDeadline
  All open≤ 14 days≤ 30 days≤ 60 days≤ 90 daysNo close dateSort

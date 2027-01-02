@@ -26,7 +26,7 @@ This tracker is free. For custom searches of the full Federal Register by keywor
 
 We follow the Federal Register for you. Each week you get new rules, proposed rules, and comment deadlines for your chosen agencies or keywords, plus a monthly Excel file. **$9 per month**, cancel anytime. At checkout, enter the agencies or keywords to follow. The first digest arrives within 7 days. Not legal advice.
 
-[Monthly Federal Register Digest: $9 per month](https://pandafederation.com/go/federal-register-monthly) Opens a Stripe checkout page. Sales tax is added where it applies. Questions: [support@pandafederation.com](mailto:support@pandafederation.com). Checkout for the done-for-you reports and monthly plans is currently processed through the Superdad's Store Stripe account, and the card statement descriptor is AGENSI.IO. It will move to Panda Federation LLC's own Stripe account soon. Refund and support requests go to [support@pandafederation.com](mailto:support@pandafederation.com).
+[Monthly Federal Register Digest: $9 per month](https://pandafederation.com/go/federal-register-monthly) Opens a Stripe checkout page. Sales tax is added where it applies. Questions: [support@pandafederation.com](mailto:support@pandafederation.com). Checkout for the done-for-you reports and monthly plans is currently processed through the Superdad's Store Stripe account. Your card statement will show AGENSI.IO. Checkout will move to Panda Federation LLC's own Stripe account soon. Refund and support requests go to [support@pandafederation.com](mailto:support@pandafederation.com).
 
 ## Search the current snapshot
 

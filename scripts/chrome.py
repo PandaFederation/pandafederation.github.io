@@ -82,8 +82,20 @@ HUB_FOOTER = (
     '    <!-- /hub-footer -->'
 )
 
+BUSINESS_FOOTER = (
+    '\n<!-- business-footer -->\n'
+    '    <div class="foot-business">\n'
+    '    <p class="foot-copy">© 2026–2027 Sean Hornick · Operated by Panda Federation LLC since January 1, 2027 · '
+    '<a href="mailto:support@pandafederation.com">support@pandafederation.com</a></p>\n'
+    '    <address>Panda Federation LLC, 4539 N 22nd St, Ste N, Phoenix, AZ 85016 · '
+    'Phone: <a href="tel:+16028987459">(602) 898-7459</a> · '
+    '<a href="https://www.pandafedhq.com/contact/">Business contact</a></address>\n'
+    '    </div>\n'
+    '    <!-- /business-footer -->'
+)
+
 BEACON_TOKEN = "4c08ba2f90764497865713996270e0e5"  # Cloudflare Web Analytics site token (public, cookie-free); empty = off
-OATH = ("Email <a href=\"mailto:support@pandafederation.com\">support@pandafederation.com</a>. We do not publish a phone number or a street address.")
+OATH = ("Email <a href=\"mailto:support@pandafederation.com\">support@pandafederation.com</a>.")
 SKIP = ("node_modules/", ".git/")
 
 CLARITY_ID = "zr58ipl6uu"  # Microsoft Clarity project (anonymous usage analytics)
@@ -329,6 +341,9 @@ def run(get, read, write, warn, values, actors):
             )
         s2 = re.sub(r"(?:[ \t]*\n)*[ \t]*<!-- machine-copies -->.*?<!-- /machine-copies -->", "", s2, flags=re.S)
         s2 = re.sub(r'(</footer>)', lambda m: copies_html + "\n  " + m.group(1), s2, count=1, flags=re.S)
+        s2 = re.sub(r"(?:[ \t]*\n)*[ \t]*<!-- business-footer -->.*?<!-- /business-footer -->", "", s2, flags=re.S)
+        s2 = re.sub(r"[ \t]*<p class=\"foot-copy\">.*?</p>[ \t]*\n?", "", s2, flags=re.S)
+        s2 = re.sub(r'(</footer>)', lambda m: BUSINESS_FOOTER + "\n  " + m.group(1), s2, count=1, flags=re.S)
         # Small parent-company link, last thing in every footer. Rebuilt from
         # HUB_URL each time so one edit changes it on every page.
         s2 = re.sub(r"(?:[ \t]*\n)*[ \t]*<!-- hub-footer -->.*?<!-- /hub-footer -->", "", s2, flags=re.S)

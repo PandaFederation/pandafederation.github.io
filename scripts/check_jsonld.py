@@ -224,11 +224,56 @@ def check(root: str) -> list[str]:
     return errors
 
 
+def check_business_identity(root):
+    """Every footer and Panda Federation Organization node must match the hub."""
+    import glob as _glob
+    import json as _json
+    import re as _re
+    errors = []
+    copyright_line = "© 2026–2027 Sean Hornick · Operated by Panda Federation LLC since January 1, 2027"
+    for path in sorted(_glob.glob(os.path.join(root, "**", "*.html"), recursive=True)):
+        rel = os.path.relpath(path, root)
+        if rel.startswith((".", "node_modules", ".catalog-source")) or "/node_modules/" in rel:
+            continue
+        with open(path, encoding="utf-8") as fh:
+            t = fh.read()
+        footers = _re.findall(r"<footer\b.*?</footer>", t, _re.S)
+        if footers:
+            footer = "".join(footers)
+            if footer.count(copyright_line) != 1 or "4539 N 22nd St, Ste N, Phoenix, AZ 85016" not in footer or "(602) 898-7459" not in footer:
+                errors.append(f"{rel}: footer copyright or business contact differs from the hub")
+        if "We do not publish a phone number or a street address." in t:
+            errors.append(f"{rel}: outdated statement about public business contact details")
+
+        def visit(node):
+            if isinstance(node, dict):
+                if node.get("@type") == "Organization" and node.get("name") == "Panda Federation" and node.get("url") == "https://pandafederation.com/":
+                    address = node.get("address") or {}
+                    if (node.get("foundingDate") != "2027-01-01" or node.get("legalName") != "Panda Federation LLC"
+                            or node.get("telephone") != "+1-602-898-7459"
+                            or address.get("streetAddress") != "4539 N 22nd St, Ste N"
+                            or address.get("postalCode") != "85016"):
+                        errors.append(f"{rel}: Organization date or business contact differs from the hub")
+                for value in node.values():
+                    visit(value)
+            elif isinstance(node, list):
+                for value in node:
+                    visit(value)
+
+        for block in _re.findall(r'<script[^>]*application/ld\+json[^>]*>(.*?)<\/script>', t, _re.S):
+            try:
+                visit(_json.loads(block))
+            except ValueError:
+                continue
+    return errors
+
+
 def main() -> int:
     root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
     if len(sys.argv) > 1:
         root = os.path.abspath(sys.argv[1])
     errors = check(root)
+    errors.extend(check_business_identity(root))
     if errors:
         for e in errors:
             print("JSON-LD ERROR:", e)

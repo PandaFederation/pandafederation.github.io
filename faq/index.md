@@ -65,7 +65,7 @@ Source: [MCP Servers](/mcp.html)
 
 How do I contact support?
 
-Panda Federation is a small workshop in Arizona that publishes public-data tools for AI agents. Email is the fastest way to reach us. We do not publish a phone number or a street address.
+Panda Federation is a small workshop in Arizona that publishes public-data tools for AI agents. Email is the fastest way to reach us. Panda Federation LLC's public business address is 4539 N 22nd St, Ste N, Phoenix, AZ 85016, and its phone number is (602) 898-7459.
 
 Email: [support@pandafederation.com](mailto:support@pandafederation.com)
 

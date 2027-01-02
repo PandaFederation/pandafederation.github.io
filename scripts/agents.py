@@ -271,7 +271,7 @@ def run(get, read, write, warn, values, actors):
     L += ["## Contact and how to buy", "",
           "Email is the fastest way to reach us: support@pandafederation.com. "
           f"There is also a contact form at {SITE}/contact.html#form that emails the same address. "
-          "We reply within 1 business day. We do not publish a phone number or a street address. "
+          "We reply within 1 business day. Panda Federation LLC's public business address is 4539 N 22nd St, Ste N, Phoenix, AZ 85016, and its phone number is (602) 898-7459. "
           f"Contact: {SITE}/contact.html. Refunds: {SITE}/refunds.html. "
           f"Privacy: {SITE}/privacy.html. Terms: {SITE}/terms.html. "
           "GitHub, X, and LinkedIn are public channels.",
@@ -335,6 +335,11 @@ def run(get, read, write, warn, values, actors):
     # ---------- JSON-LD
     org = {"@type": "Organization", "@id": f"{SITE}/#org", "name": "Panda Federation", "url": f"{SITE}/",
            "logo": f"{SITE}/assets/logo.png", "description": site_desc, "sameAs": SAME_AS,
+           "legalName": "Panda Federation LLC", "foundingDate": "2027-01-01",
+           "telephone": "+1-602-898-7459",
+           "address": {"@type": "PostalAddress", "streetAddress": "4539 N 22nd St, Ste N",
+                       "addressLocality": "Phoenix", "addressRegion": "AZ",
+                       "postalCode": "85016", "addressCountry": "US"},
            "email": "support@pandafederation.com",
            "contactPoint": {"@type": "ContactPoint", "contactType": "customer support",
                             "email": "support@pandafederation.com",
@@ -594,6 +599,19 @@ def run(get, read, write, warn, values, actors):
 
             def fix(m):
                 d = json.loads(m.group(1))
+
+                def _business_details(node):
+                    if isinstance(node, dict):
+                        if node.get("@type") == "Organization" and node.get("name") == "Panda Federation" and node.get("url") == f"{SITE}/":
+                            for key in ("legalName", "foundingDate", "telephone", "address"):
+                                node[key] = json.loads(json.dumps(org[key]))
+                        for value in list(node.values()):
+                            _business_details(value)
+                    elif isinstance(node, list):
+                        for value in node:
+                            _business_details(value)
+
+                _business_details(d)
                 nodes = d.get("@graph", [d])
                 for node in nodes:
                     _link_org(node)

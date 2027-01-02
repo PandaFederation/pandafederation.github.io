@@ -791,6 +791,24 @@
   }
 
   function trimPassage(text, needles, max) {
+    var full = String(text || "").replace(/\s+/g, " ").trim();
+    var out = trimPassageBase(full, needles, max);
+    if (full.indexOf("AGENSI.IO") < 0 || full.length <= max) return out;
+    // Keep the whole Stripe disclosure rather than cutting off the statement name.
+    var begin = full.indexOf("Checkout for the done-for-you");
+    var end = full.indexOf("AGENSI.IO");
+    if (begin < 0 || begin > end) {
+      begin = full.lastIndexOf(". ", end);
+      begin = begin < 0 ? 0 : begin + 2;
+    }
+    var close = full.indexOf(". ", end);
+    end = close < 0 ? full.length : close + 1;
+    var disclosure = full.slice(begin, end).trim();
+    if (out.indexOf(disclosure) >= 0) return out;
+    return disclosure;
+  }
+
+  function trimPassageBase(text, needles, max) {
     text = String(text || "").replace(/\s+/g, " ").trim();
     if (text.length <= max) return text;
     var lower = text.toLowerCase();
@@ -834,9 +852,19 @@
   }
 
   function appendHighlighted(el, text, set) {
-    var re = /[A-Za-z0-9][A-Za-z0-9'-]*/g, last = 0, m;
+    var re = /AGENSI\.IO|[A-Za-z0-9][A-Za-z0-9'-]*/g, last = 0, m;
     while ((m = re.exec(text))) {
       var w = m[0];
+      if (w === "AGENSI.IO") {
+        if (m.index > last) el.appendChild(document.createTextNode(text.slice(last, m.index)));
+        var keep = document.createElement("span");
+        keep.className = "statement-descriptor";
+        keep.setAttribute("translate", "no");
+        keep.textContent = w;
+        el.appendChild(keep);
+        last = m.index + w.length;
+        continue;
+      }
       var key = stem(normalize(w).replace(/'s$/, ""));
       if (set[key] || set[normalize(w)]) {
         if (m.index > last) el.appendChild(document.createTextNode(text.slice(last, m.index)));
