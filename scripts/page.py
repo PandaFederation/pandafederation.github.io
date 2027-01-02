@@ -28,6 +28,13 @@ def shell(read, *, title, description, canonical, prefix, body, current=None, ex
     # public page ships WebMCP). Its catalog path is page-relative, so prefix it.
     tail = tail.replace('data-webmcp-catalog="webmcp-catalog.json"',
                         f'data-webmcp-catalog="{prefix}webmcp-catalog.json"')
+    import hashlib
+    import os
+    css_path = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "css", "site.css")
+    css_query = ""
+    if os.path.isfile(css_path):
+        with open(css_path, "rb") as fh:
+            css_query = "?v=" + hashlib.sha256(fh.read()).hexdigest()[:8]
     t = html.escape(title)
     d = html.escape(description)
     return f"""<!DOCTYPE html>
@@ -63,7 +70,7 @@ def shell(read, *, title, description, canonical, prefix, body, current=None, ex
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="{prefix}css/site.css">
+<link rel="stylesheet" href="{prefix}css/site.css{css_query}">
 <link rel="alternate" type="application/atom+xml" title="Panda Federation: What's New" href="https://pandafederation.com/feed.xml">
 {extra_head}</head>
 <body>

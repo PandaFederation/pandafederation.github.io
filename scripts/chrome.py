@@ -351,6 +351,13 @@ def run(get, read, write, warn, values, actors):
             s2 = re.sub(r'(</footer>)', lambda m: HUB_FOOTER + "\n  " + m.group(1), s2, count=1, flags=re.S)
         s2 = re.sub(r'(<div class="oath">)(.*?)(</div>)',
                     lambda m: m.group(1) + OATH + m.group(3), s2, count=1, flags=re.S)
+        # Version the shared stylesheet so a CSS change is not hidden by the cache.
+        css_path = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "css", "site.css")
+        if os.path.isfile(css_path):
+            with open(css_path, "rb") as fh:
+                css_version = hashlib.sha256(fh.read()).hexdigest()[:8]
+            s2 = re.sub(r'(<link rel="stylesheet" href="(?:\.\./)*/?(?:css/site\.css))(?:\?v=[0-9a-f]+)?(">)',
+                        lambda m: m.group(1) + "?v=" + css_version + m.group(2), s2)
         s2 = re.sub(r'(<a class="brand" href=")[^"]*(")', r"\1/\2", s2, count=1)
         s2 = re.sub(r'(<a class="btn" href=")(?:\.\./)*index\.html(")>Back home</a>', r"\1/\2>Back home</a>", s2)
         s2 = re.sub(r"\n?<!-- cf-beacon -->.*?<!-- /cf-beacon -->", "", s2, flags=re.S)
