@@ -74,9 +74,8 @@ FOOT_LINKS = [
     ("data-broker-removal/guide.md", "Data broker guide (Markdown)"),
 ]
 # Parent-company hub (PandaFedHQ). This is the only place the hub URL is set.
-# It points at the Cloudflare Pages preview until pandafedhq.com is connected;
-# then change HUB_URL here and rebuild, and every footer follows.
-HUB_URL = "https://pandafedhq.pages.dev/"
+# It points at pandafedhq.com; change HUB_URL here and rebuild, and every footer follows.
+HUB_URL = "https://pandafedhq.com/"
 HUB_FOOTER = (
     '\n<!-- hub-footer -->\n'
     f'    <p class="foot-hub"><a href="{HUB_URL}">Part of Panda Federation</a></p>\n'
