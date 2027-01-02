@@ -49,6 +49,8 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 scripts/build.py
+      - name: Check llms prices against pricing.md
+        run: python3 scripts/check_llms_prices.py
       - name: Check catalog JSON-LD
         run: python3 scripts/check_jsonld.py
       - name: Test demo video embeds

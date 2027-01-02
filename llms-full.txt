@@ -30,7 +30,7 @@ The bots don't run on trust. Every tool they build is tested against the officia
 
 ## Contact
 
-Email is the fastest way to reach us: [support@pandafederation.com](mailto:support@pandafederation.com). We reply within 1 business day. Panda Federation LLC's public business address is 4539 N 22nd St, Ste N, Phoenix, AZ 85016, and its phone number is [(602) 898-7459](tel:+16028987459). GitHub, X, and LinkedIn are public channels. [Contact page](https://pandafederation.com/contact.html) · [GitHub](https://github.com/pandadad0214) · [Follow on X: @PandaFedHQ](https://x.com/PandaFedHQ) · [LinkedIn](https://www.linkedin.com/company/pandafederation/)
+Business email for Panda Federation LLC: [hello@pandafedhq.com](mailto:hello@pandafedhq.com). Tool help, orders, and refunds: [support@pandafederation.com](mailto:support@pandafederation.com). We reply within 1 business day. Panda Federation LLC's public business address is 4539 N 22nd St, Ste N, Phoenix, AZ 85016, and its phone number is [(602) 898-7459](tel:+16028987459). GitHub, X, and LinkedIn are public channels. [Contact page](https://pandafederation.com/contact.html) · [GitHub](https://github.com/pandadad0214) · [Follow on X: @PandaFedHQ](https://x.com/PandaFedHQ) · [LinkedIn](https://www.linkedin.com/company/pandafederation/)
 
 This website is the public catalog for the Federation. The official site is [https://pandafederation.com/](https://pandafederation.com/). Hardware (cables, racks, and lab gear) is sold separately at [Panda Federation Shop](https://shop.pandafederation.com/); the shop is run separately and may show no products yet.
 
@@ -1051,7 +1051,7 @@ Last modified: 2027-01-01
 
 Panda Federation is a small workshop in Arizona that publishes public-data tools for AI agents. Email is the fastest way to reach us. Panda Federation LLC's public business address is 4539 N 22nd St, Ste N, Phoenix, AZ 85016, and its phone number is [(602) 898-7459](tel:+16028987459).
 
-Email: [support@pandafederation.com](mailto:support@pandafederation.com)
+Business email for Panda Federation LLC: [hello@pandafedhq.com](mailto:hello@pandafedhq.com). Tool help, orders, and refunds: [support@pandafederation.com](mailto:support@pandafederation.com).
 
 We reply by email within 1 business day (Monday–Friday, Arizona time, not US holidays).
 
@@ -1377,31 +1377,28 @@ How do I contact support?
 
 Panda Federation is a small workshop in Arizona that publishes public-data tools for AI agents. Email is the fastest way to reach us. Panda Federation LLC's public business address is 4539 N 22nd St, Ste N, Phoenix, AZ 85016, and its phone number is (602) 898-7459.
 
-Email: [support@pandafederation.com](mailto:support@pandafederation.com)
-
 We reply by email within 1 business day (Monday–Friday, Arizona time, not US holidays).
 
 Source: [Contact](https://pandafederation.com/contact.html)
 
 How do refunds work?
 
-Who issued the charge is who can refund it. We do not collect card payments on pandafederation.com, so we cannot refund an Apify, Agensi, Fiverr, or Upwork charge ourselves.
+Who issued the charge is who can refund it. Tool help, orders, and refunds go to [support@pandafederation.com](mailto:support@pandafederation.com). Business email for Panda Federation LLC is [hello@pandafedhq.com](mailto:hello@pandafedhq.com).
 
-- **Apify Actors** and the Quiet File Team setup kit bought on the Apify Store: Apify's terms and billing rules apply, including whatever refund process Apify offers. If a run failed because of a bug in our Actor, email [support@pandafederation.com](mailto:support@pandafederation.com) with the Actor name and the run id and we will help you work it out, including with Apify when that is the right path.
-- **Agensi skill** purchases: Agensi's terms and refund rules apply.
-- **Fiverr, Upwork,** and other freelance-platform orders: that platform's order and dispute process applies.
+- **Apify Actors** and the Quiet File Team setup kit bought on the Apify Store: Apify charges follow Apify's refund policy. If a run failed because of a bug in our Actor, email [support@pandafederation.com](mailto:support@pandafederation.com) with the Actor name and the run id and we will help you work it out, including with Apify when that is the right path.
+- **Agensi skill** purchases: Agensi sales follow Agensi's policy.
+- **Fiverr and Upwork** orders follow their platforms' policies.
 - **MCP server** installs are free. Apify usage billed to your token follows Apify's billing rules.
-- **Hardware** sold on [https://shop.pandafederation.com/](https://shop.pandafederation.com/) will follow the return terms shown on that shop's product page, cart, and checkout. The shop is empty today, so those terms are not in use yet.
-- **Done-for-you reports and monthly plans** bought through our Stripe Payment Links are charged by us through Stripe. For a question about one of these charges, a cancellation of a monthly plan, or a refund request, email [support@pandafederation.com](mailto:support@pandafederation.com) with the email you used at checkout and the date of the charge.
-- If we ever sell a digital product directly (for example a kit paid on this site), the refund terms for that product will be stated on its page before you pay. This page will be updated then. We are not selling a direct kit that way today.
+- **Done-for-you reports** bought through Stripe: we refund the report if it is not delivered within 2 business days, or if it is materially wrong. Email [support@pandafederation.com](mailto:support@pandafederation.com) with the email you used at checkout and the date of the charge.
+- **Monthly plans** bought through Stripe can be cancelled anytime before the next renewal by emailing [support@pandafederation.com](mailto:support@pandafederation.com). Cancellation stops the next renewal. Email the address used at checkout.
+
+Checkout and card statement show Superdad's Store / AGENSI.IO until Panda Federation LLC's own Stripe account is live. Refund and support requests for these Stripe charges go to [support@pandafederation.com](mailto:support@pandafederation.com).
 
 We do not promise refunds for change of mind on completed platform purchases, and we do not promise results from public-data research (for example that a grant, bid, or lead list will win work).
 
-To ask about a charge, email [support@pandafederation.com](mailto:support@pandafederation.com) with the platform, the order or run id, and a short description.
+Related pages: [Contact](https://pandafederation.com/contact.html) · [Terms](https://pandafederation.com/terms.html) · [Payments and taxes](https://pandafederation.com/payments-and-taxes/)
 
-Related pages: [Contact](https://pandafederation.com/contact.html) · [Terms](https://pandafederation.com/terms.html)
-
-Last updated November 16, 2026.
+Last updated January 1, 2027.
 
 Source: [Refunds](https://pandafederation.com/refunds.html)
 
@@ -3111,7 +3108,7 @@ Site page · `/apify/reference-checker/`
 
 ### [Refunds](https://pandafederation.com/refunds.html)
 
-Refund policy for Panda Federation: whoever processed your payment issues refunds. Contact Apify, Agensi, Fiverr, or Upwork directly for platform charges.
+Refunds for Panda Federation: Apify, Agensi, Fiverr, and Upwork follow their own policies. Stripe reports and monthly plans are covered here.
 
 Site page · `/refunds.html`
 
@@ -4455,7 +4452,7 @@ Stripe's automatic tax calculation is enabled for the shop's checkout. Tax is ad
 
 ## Done-for-you reports and monthly plans (Stripe Payment Links)
 
-The Citation Checker, US Product Recalls, VIN Decoder & Recall Lookup, Federal Register Tracker, and US Federal Grants pages link to optional done-for-you reports and monthly plans. These are sold through Stripe Payment Links, so checkout is hosted by Stripe. Checkout for the done-for-you reports and monthly plans is currently processed through the Superdad's Store Stripe account. Your card statement will show AGENSI.IO. Checkout will move to Panda Federation LLC's own Stripe account soon. Refund and support requests go to support@pandafederation.com. Stripe's automatic tax calculation is enabled on these links: sales tax is calculated from your billing address, added on top of the listed price where it applies, and shown before you pay. Reports are delivered within 2 business days, and the first digest of a monthly plan arrives within 7 days. Monthly plans renew each month until cancelled. Questions: [support@pandafederation.com](mailto:support@pandafederation.com).
+The Citation Checker, US Product Recalls, VIN Decoder & Recall Lookup, Federal Register Tracker, and US Federal Grants pages link to optional done-for-you reports and monthly plans. These are sold through Stripe Payment Links, so checkout is hosted by Stripe. Checkout for the done-for-you reports and monthly plans is currently processed through the Superdad's Store Stripe account. Your card statement will show AGENSI.IO. Checkout will move to Panda Federation LLC's own Stripe account soon. Refund and support requests go to support@pandafederation.com. Stripe's automatic tax calculation is enabled on these links: sales tax is calculated from your billing address, added on top of the listed price where it applies, and shown before you pay. Reports are delivered within 2 business days, and the first digest of a monthly plan arrives within 7 days. Monthly plans renew each month until cancelled. We refund a done-for-you report if it is not delivered within 2 business days, or if it is materially wrong. Monthly plans can be cancelled anytime before the next renewal by emailing support. [Refund and cancellation policy](https://pandafederation.com/refunds.html). Questions: [support@pandafederation.com](mailto:support@pandafederation.com).
 
 ## Free tools
 
@@ -4889,23 +4886,22 @@ Last modified: 2027-01-01
 
 # Refunds
 
-Who issued the charge is who can refund it. We do not collect card payments on pandafederation.com, so we cannot refund an Apify, Agensi, Fiverr, or Upwork charge ourselves.
+Who issued the charge is who can refund it. Tool help, orders, and refunds go to [support@pandafederation.com](mailto:support@pandafederation.com). Business email for Panda Federation LLC is [hello@pandafedhq.com](mailto:hello@pandafedhq.com).
 
-- **Apify Actors** and the Quiet File Team setup kit bought on the Apify Store: Apify's terms and billing rules apply, including whatever refund process Apify offers. If a run failed because of a bug in our Actor, email [support@pandafederation.com](mailto:support@pandafederation.com) with the Actor name and the run id and we will help you work it out, including with Apify when that is the right path.
-- **Agensi skill** purchases: Agensi's terms and refund rules apply.
-- **Fiverr, Upwork,** and other freelance-platform orders: that platform's order and dispute process applies.
+- **Apify Actors** and the Quiet File Team setup kit bought on the Apify Store: Apify charges follow Apify's refund policy. If a run failed because of a bug in our Actor, email [support@pandafederation.com](mailto:support@pandafederation.com) with the Actor name and the run id and we will help you work it out, including with Apify when that is the right path.
+- **Agensi skill** purchases: Agensi sales follow Agensi's policy.
+- **Fiverr and Upwork** orders follow their platforms' policies.
 - **MCP server** installs are free. Apify usage billed to your token follows Apify's billing rules.
-- **Hardware** sold on [https://shop.pandafederation.com/](https://shop.pandafederation.com/) will follow the return terms shown on that shop's product page, cart, and checkout. The shop is empty today, so those terms are not in use yet.
-- **Done-for-you reports and monthly plans** bought through our Stripe Payment Links are charged by us through Stripe. For a question about one of these charges, a cancellation of a monthly plan, or a refund request, email [support@pandafederation.com](mailto:support@pandafederation.com) with the email you used at checkout and the date of the charge.
-- If we ever sell a digital product directly (for example a kit paid on this site), the refund terms for that product will be stated on its page before you pay. This page will be updated then. We are not selling a direct kit that way today.
+- **Done-for-you reports** bought through Stripe: we refund the report if it is not delivered within 2 business days, or if it is materially wrong. Email [support@pandafederation.com](mailto:support@pandafederation.com) with the email you used at checkout and the date of the charge.
+- **Monthly plans** bought through Stripe can be cancelled anytime before the next renewal by emailing [support@pandafederation.com](mailto:support@pandafederation.com). Cancellation stops the next renewal. Email the address used at checkout.
+
+Checkout and card statement show Superdad's Store / AGENSI.IO until Panda Federation LLC's own Stripe account is live. Refund and support requests for these Stripe charges go to [support@pandafederation.com](mailto:support@pandafederation.com).
 
 We do not promise refunds for change of mind on completed platform purchases, and we do not promise results from public-data research (for example that a grant, bid, or lead list will win work).
 
-To ask about a charge, email [support@pandafederation.com](mailto:support@pandafederation.com) with the platform, the order or run id, and a short description.
+Related pages: [Contact](https://pandafederation.com/contact.html) · [Terms](https://pandafederation.com/terms.html) · [Payments and taxes](https://pandafederation.com/payments-and-taxes/)
 
-Related pages: [Contact](https://pandafederation.com/contact.html) · [Terms](https://pandafederation.com/terms.html)
-
-Last updated November 16, 2026.
+Last updated January 1, 2027.
 
 
 ---
@@ -5023,7 +5019,7 @@ This browser tool is free for up to 25 references per check. For larger bibliogr
 
 Send us your reference list and we check it for you. Each reference comes back marked verified, mismatch, retracted, not found, or incomplete, with a corrected APA and BibTeX citation and a short summary of problems. **$19 for up to 200 references** or **$39 for up to 500 references**, one-time. At checkout, add a link to your bibliography file or a note that you will paste or email the references. Delivered within 2 business days.
 
-[Done-for-you report: $19 (up to 200 references)](https://pandafederation.com/go/citation-checker-report) [Done-for-you report: $39 (up to 500 references)](https://pandafederation.com/go/citation-checker-report-500) Opens a Stripe checkout page. Sales tax is added where it applies. Questions: [support@pandafederation.com](mailto:support@pandafederation.com). Checkout for the done-for-you reports and monthly plans is currently processed through the Superdad's Store Stripe account. Your card statement will show AGENSI.IO. Checkout will move to Panda Federation LLC's own Stripe account soon. Refund and support requests go to [support@pandafederation.com](mailto:support@pandafederation.com).
+[Done-for-you report: $19 (up to 200 references)](https://pandafederation.com/go/citation-checker-report) [Done-for-you report: $39 (up to 500 references)](https://pandafederation.com/go/citation-checker-report-500) Opens a Stripe checkout page. Sales tax is added where it applies. Questions: [support@pandafederation.com](mailto:support@pandafederation.com). Checkout and card statement show Superdad's Store / AGENSI.IO until Panda Federation LLC's own Stripe account is live. [Refund and cancellation policy](https://pandafederation.com/refunds.html).
 
 ## Results
 Export CSVExport JSONCopy all BibTeXAll 0Verified 0Retracted / Notice 0Partial / Mismatch 0Not Found 0Incomplete Check 0Lookup Error 0
@@ -5393,7 +5389,7 @@ This tracker is free. For custom searches of the full Federal Register by keywor
 
 We follow the Federal Register for you. Each week you get new rules, proposed rules, and comment deadlines for your chosen agencies or keywords, plus a monthly Excel file. **$9 per month**, cancel anytime. At checkout, enter the agencies or keywords to follow. The first digest arrives within 7 days. Not legal advice.
 
-[Monthly Federal Register Digest: $9 per month](https://pandafederation.com/go/federal-register-monthly) Opens a Stripe checkout page. Sales tax is added where it applies. Questions: [support@pandafederation.com](mailto:support@pandafederation.com). Checkout for the done-for-you reports and monthly plans is currently processed through the Superdad's Store Stripe account. Your card statement will show AGENSI.IO. Checkout will move to Panda Federation LLC's own Stripe account soon. Refund and support requests go to [support@pandafederation.com](mailto:support@pandafederation.com).
+[Monthly Federal Register Digest: $9 per month](https://pandafederation.com/go/federal-register-monthly) Opens a Stripe checkout page. Sales tax is added where it applies. Questions: [support@pandafederation.com](mailto:support@pandafederation.com). Checkout and card statement show Superdad's Store / AGENSI.IO until Panda Federation LLC's own Stripe account is live. [Refund and cancellation policy](https://pandafederation.com/refunds.html).
 
 ## Search the current snapshot
 
@@ -6411,7 +6407,7 @@ This tracker is a free snapshot of open Grants.gov opportunities. For keyword an
 
 Tell us your organization type and focus, and we return a sorted Excel report of open federal grants and SBIR/STTR topics that fit, with deadlines, award ranges, and eligibility notes. Research only: no proposal writing and no funding guarantee. **$29**, one-time. Delivered within 2 business days.
 
-[Done-for-you Grant Match Report: $29](https://pandafederation.com/go/federal-grants-report) Opens a Stripe checkout page. Sales tax is added where it applies. Questions: [support@pandafederation.com](mailto:support@pandafederation.com). Checkout for the done-for-you reports and monthly plans is currently processed through the Superdad's Store Stripe account. Your card statement will show AGENSI.IO. Checkout will move to Panda Federation LLC's own Stripe account soon. Refund and support requests go to [support@pandafederation.com](mailto:support@pandafederation.com).
+[Done-for-you Grant Match Report: $29](https://pandafederation.com/go/federal-grants-report) Opens a Stripe checkout page. Sales tax is added where it applies. Questions: [support@pandafederation.com](mailto:support@pandafederation.com). Checkout and card statement show Superdad's Store / AGENSI.IO until Panda Federation LLC's own Stripe account is live. [Refund and cancellation policy](https://pandafederation.com/refunds.html).
 All OpenSBIR / STTR OnlyClosing ≤ 30 DaysClosing ≤ 60 DaysNIHNSFDOEDODAgency
  All agenciesDeadline
  All open≤ 14 days≤ 30 days≤ 60 days≤ 90 daysNo close dateSort
@@ -6501,7 +6497,7 @@ This page is a free snapshot of recent recalls. For live openFDA and CPSC search
 
 We watch FDA and CPSC recalls for you. Each week you get a list of new recalls that match your brands, firms, or product keywords, plus a monthly Excel summary. **$9 per month**, cancel anytime. At checkout, enter the brands, firms, or keywords to watch. The first digest arrives within 7 days.
 
-[Monthly Recall Watch: $9 per month](https://pandafederation.com/go/product-recalls-monthly) Opens a Stripe checkout page. Sales tax is added where it applies. Questions: [support@pandafederation.com](mailto:support@pandafederation.com). Checkout for the done-for-you reports and monthly plans is currently processed through the Superdad's Store Stripe account. Your card statement will show AGENSI.IO. Checkout will move to Panda Federation LLC's own Stripe account soon. Refund and support requests go to [support@pandafederation.com](mailto:support@pandafederation.com).
+[Monthly Recall Watch: $9 per month](https://pandafederation.com/go/product-recalls-monthly) Opens a Stripe checkout page. Sales tax is added where it applies. Questions: [support@pandafederation.com](mailto:support@pandafederation.com). Checkout and card statement show Superdad's Store / AGENSI.IO until Panda Federation LLC's own Stripe account is live. [Refund and cancellation policy](https://pandafederation.com/refunds.html).
 
 Panda Federation demo: Product Recall Monitor (FDA & CPSC)
 
@@ -6569,7 +6565,7 @@ This page decodes one VIN at a time for free. To decode lists of up to 10,000 VI
 
 Send us your VIN list and we return an Excel report with decoded NHTSA specs, check-digit validity, recall campaigns for each make, model, and year, and complaint counts. It reports recalls by model, not whether a specific vehicle's recall repair was completed. **$15 for up to 250 VINs** or **$29 for up to 1,000 VINs**, one-time. At checkout, add a link to your VIN list file. Delivered within 2 business days.
 
-[Done-for-you VIN fleet report: $15 (up to 250 VINs)](https://pandafederation.com/go/vin-recall-lookup-report) [Done-for-you VIN fleet report: $29 (up to 1,000 VINs)](https://pandafederation.com/go/vin-recall-lookup-report-1000) Opens a Stripe checkout page. Sales tax is added where it applies. Questions: [support@pandafederation.com](mailto:support@pandafederation.com). Checkout for the done-for-you reports and monthly plans is currently processed through the Superdad's Store Stripe account. Your card statement will show AGENSI.IO. Checkout will move to Panda Federation LLC's own Stripe account soon. Refund and support requests go to [support@pandafederation.com](mailto:support@pandafederation.com).
+[Done-for-you VIN fleet report: $15 (up to 250 VINs)](https://pandafederation.com/go/vin-recall-lookup-report) [Done-for-you VIN fleet report: $29 (up to 1,000 VINs)](https://pandafederation.com/go/vin-recall-lookup-report-1000) Opens a Stripe checkout page. Sales tax is added where it applies. Questions: [support@pandafederation.com](mailto:support@pandafederation.com). Checkout and card statement show Superdad's Store / AGENSI.IO until Panda Federation LLC's own Stripe account is live. [Refund and cancellation policy](https://pandafederation.com/refunds.html).
 
 ## 1. Decode a VIN
 Example VINs:Honda Accord 2003Tesla Model 3 2019Ford F-150 2013Toyota Camry 2012

@@ -269,7 +269,7 @@ def run(get, read, write, warn, values, actors):
           f"Apify list rates are on each tool card and on {SITE}/pricing.md. The Store page is authoritative. "
           "Fiverr, Upwork and Agensi package prices stay on those listings.", ""]
     L += ["## Contact and how to buy", "",
-          "Email is the fastest way to reach us: support@pandafederation.com. "
+          "Business email for Panda Federation LLC: hello@pandafedhq.com. Tool help, orders, and refunds: support@pandafederation.com. "
           f"There is also a contact form at {SITE}/contact.html#form that emails the same address. "
           "We reply within 1 business day. Panda Federation LLC's public business address is 4539 N 22nd St, Ste N, Phoenix, AZ 85016, and its phone number is (602) 898-7459. "
           f"Contact: {SITE}/contact.html. Refunds: {SITE}/refunds.html. "

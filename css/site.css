@@ -422,3 +422,5 @@ main [id], .faq-item { scroll-margin-top: 96px; }
   .hts-controls { padding: 14px; }
   .hts-search-row .hts-input, .hts-search-row .hts-select { width: 100%; flex: 1 1 100%; }
 }
+
+.checkout-identity { display: block; font-weight: 650; margin-top: 0.45rem; }

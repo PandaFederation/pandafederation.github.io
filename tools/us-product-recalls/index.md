@@ -20,7 +20,7 @@ This page is a free snapshot of recent recalls. For live openFDA and CPSC search
 
 We watch FDA and CPSC recalls for you. Each week you get a list of new recalls that match your brands, firms, or product keywords, plus a monthly Excel summary. **$9 per month**, cancel anytime. At checkout, enter the brands, firms, or keywords to watch. The first digest arrives within 7 days.
 
-[Monthly Recall Watch: $9 per month](https://pandafederation.com/go/product-recalls-monthly) Opens a Stripe checkout page. Sales tax is added where it applies. Questions: [support@pandafederation.com](mailto:support@pandafederation.com). Checkout for the done-for-you reports and monthly plans is currently processed through the Superdad's Store Stripe account. Your card statement will show AGENSI.IO. Checkout will move to Panda Federation LLC's own Stripe account soon. Refund and support requests go to [support@pandafederation.com](mailto:support@pandafederation.com).
+[Monthly Recall Watch: $9 per month](https://pandafederation.com/go/product-recalls-monthly) Opens a Stripe checkout page. Sales tax is added where it applies. Questions: [support@pandafederation.com](mailto:support@pandafederation.com). Checkout and card statement show Superdad's Store / AGENSI.IO until Panda Federation LLC's own Stripe account is live. [Refund and cancellation policy](/refunds.html).
 
 Panda Federation demo: Product Recall Monitor (FDA & CPSC)
 

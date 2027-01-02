@@ -6,7 +6,7 @@ Source: https://pandafederation.com/contact.html
 
 Panda Federation is a small workshop in Arizona that publishes public-data tools for AI agents. Email is the fastest way to reach us. Panda Federation LLC's public business address is 4539 N 22nd St, Ste N, Phoenix, AZ 85016, and its phone number is [(602) 898-7459](tel:+16028987459).
 
-Email: [support@pandafederation.com](mailto:support@pandafederation.com)
+Business email for Panda Federation LLC: [hello@pandafedhq.com](mailto:hello@pandafedhq.com). Tool help, orders, and refunds: [support@pandafederation.com](mailto:support@pandafederation.com).
 
 We reply by email within 1 business day (Monday–Friday, Arizona time, not US holidays).
 
