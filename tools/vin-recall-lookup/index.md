@@ -20,7 +20,7 @@ This page decodes one VIN at a time for free. To decode lists of up to 10,000 VI
 
 Send us your VIN list and we return an Excel report with decoded NHTSA specs, check-digit validity, recall campaigns for each make, model, and year, and complaint counts. It reports recalls by model, not whether a specific vehicle's recall repair was completed. **$15 for up to 250 VINs** or **$29 for up to 1,000 VINs**, one-time. At checkout, add a link to your VIN list file. Delivered within 2 business days.
 
-[Done-for-you VIN fleet report: $15 (up to 250 VINs)](https://pandafederation.com/go/vin-recall-lookup-report) [Done-for-you VIN fleet report: $29 (up to 1,000 VINs)](https://pandafederation.com/go/vin-recall-lookup-report-1000) Opens a Stripe checkout page. Sales tax is added where it applies. Questions: [support@pandafederation.com](mailto:support@pandafederation.com).
+[Done-for-you VIN fleet report: $15 (up to 250 VINs)](https://pandafederation.com/go/vin-recall-lookup-report) [Done-for-you VIN fleet report: $29 (up to 1,000 VINs)](https://pandafederation.com/go/vin-recall-lookup-report-1000) Opens a Stripe checkout page. Sales tax is added where it applies. Questions: [support@pandafederation.com](mailto:support@pandafederation.com). Checkout for the done-for-you reports and monthly plans is currently processed through the Superdad's Store Stripe account, and the card statement descriptor is AGENSI.IO. It will move to Panda Federation LLC's own Stripe account soon. Refund and support requests go to [support@pandafederation.com](mailto:support@pandafederation.com).
 
 ## 1. Decode a VIN
 Example VINs:Honda Accord 2003Tesla Model 3 2019Ford F-150 2013Toyota Camry 2012
