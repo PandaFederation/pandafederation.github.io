@@ -3219,6 +3219,8 @@ RFC-grounded checklist for auditing domain email authentication: SPF 10-lookup l
 
 **Popular free browser tools:** [H-1B Visa Sponsor Lookup](https://pandafederation.com/tools/h1b-visa-sponsors/) · [US Federal Grants & SBIR/STTR Tracker](https://pandafederation.com/tools/us-federal-grants/) · [US HTS Tariff Lookup](https://pandafederation.com/tools/hts-tariff-lookup/) · [FDA & CPSC Recall Search](https://pandafederation.com/tools/us-product-recalls/) · [Data Broker Removal Guide](https://pandafederation.com/data-broker-removal/) · [All free tools](https://pandafederation.com/tools/)
 
+Follow on X: [@PandaFedHQ](https://x.com/PandaFedHQ)
+
 
 ---
 
@@ -3841,7 +3843,7 @@ Last modified: 2027-01-01
 **What it is not:** Not a paid SaaS, not an OAuth-gated proxy, and not a wrapper around private paid accounts. It does not require an Apify token or signup. For bulk Excel/CSV exports across all 48 tools, use our [four focused local MCP servers](https://pandafederation.com/mcp.html) or [Apify Actors](https://pandafederation.com/apify.html).
 
 **Pricing:** **$0 free** (MIT-licensed open source, no API key, no credit card; self-hostable on your own Cloudflare Workers account for dedicated upstream rate limits).
-[Machine-readable metadata (/metadata.json)](https://mcp.pandafederation.com/metadata.json)[Live endpoint health check](https://mcp.pandafederation.com/health)[Try the 14 free browser tools](https://pandafederation.com/tools/)[GitHub source (MIT)](https://github.com/pandadad0214/panda-public-mcp)
+[Machine-readable metadata (/metadata.json)](https://mcp.pandafederation.com/metadata.json)[Live endpoint health check](https://mcp.pandafederation.com/health)[Try the 14 free browser tools](https://pandafederation.com/tools/)[GitHub source (MIT)](https://github.com/pandadad0214/panda-public-mcp)[Follow on X: @PandaFedHQ](https://x.com/PandaFedHQ)
 
 Directory listing: [Panda Federation Public MCP on Glama ](https://glama.ai/mcp/connectors/com.pandafederation.mcp/panda-federation-public-mcp)
 
