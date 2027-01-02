@@ -15,6 +15,12 @@ A free, no-signup browser tool that checks up to 25 references against Crossref,
 It is not proof that a paper is accurate, peer-reviewed, or safe to rely on, and it cannot prove that a missing reference was fabricated. It does not read the full text or replace a manual check with the publisher.
 Single lookupBatch bibliography (up to 25)Try a live example:Landmark paper DOIRetracted paper DOIPMID lookupMixed bibliography (3 lines)
 
+**Paid option: bulk reference checks with the Reference Checker on Apify**
+
+This browser tool is free for up to 25 references per check. For larger bibliographies, API workflows, or scheduled checks, the Reference Checker Actor on Apify charges **$0.01 per reference checked** on the free Apify plan (down to $0.007 on paid Apify plans). Each start also costs $0.00005 (the Apify Actor-start fee, one per GB of memory, minimum one). A blank demo run on Apify returns up to 5 sample rows with no per-result charge; the start fee still applies.
+
+[Open the paid Reference Checker on Apify](https://pandafederation.com/go/citation-checker-paid) Opens the Apify Store listing, where Apify shows the current price and bills usage. This page stays free.
+
 ## Results
 Export CSVExport JSONCopy all BibTeXAll 0Verified 0Retracted / Notice 0Partial / Mismatch 0Not Found 0Incomplete Check 0Lookup Error 0
 

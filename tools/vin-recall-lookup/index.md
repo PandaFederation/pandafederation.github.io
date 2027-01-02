@@ -10,6 +10,12 @@ Decode any 17-character vehicle identification number (VIN) in your browser — 
 
 **What it is:** a free, client-side ISO 3779 17-character VIN decoder and check-digit validator, paired with a searchable snapshot of official NHTSA vehicle safety recall campaigns from the NHTSA recalls flat file. **What it is not:** not a VIN-specific check of whether *your* car's recall repair was completed, not a Carfax or title history, and not legal or mechanic advice — for open-recall and repair-completion status on one specific VIN, check [nhtsa.gov/recalls](https://www.nhtsa.gov/recalls). **Try it fast:** paste a VIN below or tap an example VIN. **Pricing:** $0 here, no account, and your VIN never leaves your browser; bulk VIN decoding via [VIN Decoder + Recalls](https://apify.com/pandadad0214/vin-decoder-recalls) is $0.001 per VIN decoded on the Apify Store.
 
+**Paid option: bulk VIN decoding with VIN Decoder + Recalls on Apify**
+
+This page decodes one VIN at a time for free. To decode lists of up to 10,000 VINs per run with official NHTSA vPIC specs, recall campaigns, and complaint counts, and export Excel/CSV, the VIN Decoder + Recalls Actor on Apify charges **$0.001 per VIN decoded** on the free Apify plan. Each start also costs $0.00005 (the Apify Actor-start fee, one per GB of memory, minimum one). A blank demo run on Apify returns up to 5 sample rows with no per-result charge; the start fee still applies.
+
+[Open the paid VIN Decoder + Recalls on Apify](https://pandafederation.com/go/vin-recall-lookup-paid) Opens the Apify Store listing, where Apify shows the current price and bills usage. This page stays free.
+
 ## 1. Decode a VIN
 Example VINs:Honda Accord 2003Tesla Model 3 2019Ford F-150 2013Toyota Camry 2012
 

@@ -9,6 +9,12 @@ Free Public-Data Tracker · Official Grants.gov
 Search **805** currently open US federal grant opportunities from official [Grants.gov](https://www.grants.gov/), including SBIR/STTR programs — filter by agency, deadline window, or keyword, watch deadline countdowns, and export CSV/JSON.
 
 **What it is:** a free, read-only browser search and deadline tracker over the latest official Grants.gov snapshot of open (posted) opportunities. **What it is not:** not a grant-writing service, not an application portal, and not a substitute for checking Grants.gov before you submit. **Try it fast:** type `SBIR` or `rural health` below, or tap a quick filter. **Pricing:** $0 here, no account; bulk, API, and scheduled monitoring via [Grants Finder](https://apify.com/pandadad0214/grants-finder) ($0.003 per grant found) and [SBIR/STTR Topic Radar](https://apify.com/pandadad0214/sbir-sttr-topic-radar) ($0.003 per topic found) are pay-per-event on the Apify Store.
+
+**Paid option: bulk grant searches and deadline monitoring with Grants Finder on Apify**
+
+This tracker is a free snapshot of open Grants.gov opportunities. For keyword and agency searches on demand, past awards, Excel/CSV exports, and scheduled deadline monitoring, the Grants Finder Actor on Apify charges **$0.003 per grant found** on the free Apify plan; searches with no results cost nothing. Each start also costs $0.00005 (the Apify Actor-start fee, one per GB of memory, minimum one). A blank demo run on Apify returns up to 5 sample rows with no per-result charge; the start fee still applies.
+
+[Open the paid Grants Finder on Apify](https://pandafederation.com/go/federal-grants-paid) Opens the Apify Store listing, where Apify shows the current price and bills usage. This page stays free.
 All OpenSBIR / STTR OnlyClosing ≤ 30 DaysClosing ≤ 60 DaysNIHNSFDOEDODAgency
  All agenciesDeadline
  All open≤ 14 days≤ 30 days≤ 60 days≤ 90 daysNo close dateSort

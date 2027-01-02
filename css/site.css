@@ -400,3 +400,10 @@ main [id], .faq-item { scroll-margin-top: 96px; }
 .notfound-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 8px; }
 .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
 .foot-hub { max-width: 1100px; margin: 10px auto 0; padding: 0 16px; font-size: .85rem; }
+
+/* Paid-option block on the top tool pages (conversion test, Jan 2027) */
+.paid-option { border: 1px solid var(--line, #263042); border-left: 4px solid var(--accent, #7cc4ff); border-radius: 12px; padding: 12px 16px; margin: 14px 0 18px; background: var(--surface, rgba(255,255,255,0.02)); }
+.paid-option p { margin: 6px 0; line-height: 1.55; }
+.paid-option-title { font-size: 1.02rem; }
+.paid-option-cta { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+.paid-option-note { font-size: 0.88rem; opacity: 0.85; }

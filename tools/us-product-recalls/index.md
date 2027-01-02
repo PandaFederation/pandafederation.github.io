@@ -9,6 +9,12 @@ Free Public-Data Lookup · Official openFDA & CPSC
 Search **275** recent official US product recalls across **FDA Food**, **FDA Drugs**, **FDA Medical Devices**, and **CPSC Consumer Products** — filter by agency, recall class, brand, or hazard, with direct federal notice links and CSV/JSON export.
 
 **What it is not:** not medical or legal advice and not an official federal alert service — this is a free searchable snapshot of 275 recent openFDA & CPSC notices. **Try it fast:** type `Listeria` or `battery` below. **Pricing:** 100% free here (no signup); live scheduled monitoring via the [Apify Actor](https://apify.com/pandadad0214/product-recall-monitor) is $0.0015/recall (+ $0.00005 start).
+
+**Paid option: live recall monitoring with the Product Recall Monitor on Apify**
+
+This page is a free snapshot of recent recalls. For live openFDA and CPSC searches by keyword, firm, state, class, or date range, scheduled daily or weekly runs, and Excel/CSV exports, the Product Recall Monitor Actor on Apify charges **$0.0015 per recall returned** on the free Apify plan. Each start also costs $0.00005 (the Apify Actor-start fee, one per GB of memory, minimum one). A blank demo run on Apify returns up to 5 sample rows with no per-result charge; the start fee still applies.
+
+[Open the paid Product Recall Monitor on Apify](https://pandafederation.com/go/product-recalls-paid) Opens the Apify Store listing, where Apify shows the current price and bills usage. This page stays free.
 All classificationsFDA Class I (Highest Risk)FDA Class IIFDA Class IIICPSC Consumer RecallAll SourcesFDA FoodFDA DrugFDA Medical DeviceCPSC ConsumerLoading recalls...Copy shareable linkExport CSV[Raw JSON](recalls-data.json)
 
 - Source & Recall # | Class & Date | Product (Official Notice) | Reason / Hazard | Recalling Firm | Distribution & Qty

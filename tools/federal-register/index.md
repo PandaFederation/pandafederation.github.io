@@ -16,6 +16,12 @@ It is not legal advice, not a tracker of state laws or bills in Congress, and no
 
 **Pricing:** $0 here, with no account and no ads. Optional bulk and scheduled runs with the Federal Register Monitor on Apify cost $0.001 per document returned on the free Apify plan, plus $0.00005 per Actor start. [See all pricing](#automation).
 
+**Paid option: bulk exports and alerts with the Federal Register Monitor on Apify**
+
+This tracker is free. For custom searches of the full Federal Register by keyword, agency, CFR title, or date, scheduled daily or weekly monitoring, and Excel/CSV downloads, the Federal Register Monitor Actor on Apify charges **$0.001 per document returned** on the free Apify plan. Each start also costs $0.00005 (the Apify Actor-start fee, one per GB of memory, minimum one). A blank demo run on Apify returns up to 5 sample rows with no per-result charge; the start fee still applies.
+
+[Open the paid Federal Register Monitor on Apify](https://pandafederation.com/go/federal-register-paid) Opens the Apify Store listing, where Apify shows the current price and bills usage. This page stays free.
+
 ## Search the current snapshot
 
 Documents in snapshot
