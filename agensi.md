@@ -23,22 +23,50 @@ Free skill
 [Agensi](https://www.agensi.io/skills/eu-ted-tenders-public-procurement-notices) [Related Actor](https://apify.com/pandadad0214/eu-ted-tenders)Free skill
 
 ### New York New Business Leads: New LLCs & Corps
-[Agensi](https://www.agensi.io/skills/new-york-new-business-leads-new-llcs-corps) [Related Actor](https://apify.com/pandadad0214/new-york-new-business-leads)Free skill
+[Agensi](https://www.agensi.io/skills/new-york-new-business-leads-new-llcs-corps) [Related Actor](https://apify.com/pandadad0214/new-york-new-business-leads)
+
+Panda Federation demo: New Business Leads: New York, Florida and Texas
+
+Real runs of Panda Federation tools, no audio. More at pandafederation.com
+
+Uploaded January 2, 2027 · [Watch on YouTube](https://www.youtube.com/watch?v=fINtlAm93ws)
+Free skill
 
 ### H-1B LCA Sponsor Leads: Employers, Jobs & Wages
 [Agensi](https://www.agensi.io/skills/h-1b-lca-sponsor-leads-employers-jobs-wages) [Related Actor](https://apify.com/pandadad0214/h1b-lca-sponsor-leads)Free skill
 
 ### Wayback Machine Snapshot Finder: Archive Dates & URLs
-[Agensi](https://www.agensi.io/skills/wayback-machine-snapshot-finder-archive-dates-urls) [Related Actor](https://apify.com/pandadad0214/wayback-snapshot-finder)Free skill
+[Agensi](https://www.agensi.io/skills/wayback-machine-snapshot-finder-archive-dates-urls) [Related Actor](https://apify.com/pandadad0214/wayback-snapshot-finder)
+
+Panda Federation demo: Wayback Machine Snapshot Finder
+
+Real runs of Panda Federation tools, no audio. More at pandafederation.com
+
+Uploaded January 2, 2027 · [Watch on YouTube](https://www.youtube.com/watch?v=yImq0ke11Xo)
+Free skill
 
 ### Bulk Domain WHOIS & Expiry Check (RDAP) to Excel
 [Agensi](https://www.agensi.io/skills/bulk-domain-whois-expiry-check-rdap-to-excel) [Related Actor](https://apify.com/pandadad0214/bulk-domain-whois-expiry)Free skill
 
 ### Texas New Business Leads: New Franchise Taxpayers
-[Agensi](https://www.agensi.io/skills/texas-new-business-leads-new-franchise-taxpayers) [Related Actor](https://apify.com/pandadad0214/texas-new-business-leads)Free skill
+[Agensi](https://www.agensi.io/skills/texas-new-business-leads-new-franchise-taxpayers) [Related Actor](https://apify.com/pandadad0214/texas-new-business-leads)
+
+Panda Federation demo: New Business Leads: New York, Florida and Texas
+
+Real runs of Panda Federation tools, no audio. More at pandafederation.com
+
+Uploaded January 2, 2027 · [Watch on YouTube](https://www.youtube.com/watch?v=fINtlAm93ws)
+Free skill
 
 ### Florida New Business Leads: New LLCs & Corps Daily
-[Agensi](https://www.agensi.io/skills/florida-new-business-leads-new-llcs-corps-daily) [Related Actor](https://apify.com/pandadad0214/florida-new-business-leads)Free skill
+[Agensi](https://www.agensi.io/skills/florida-new-business-leads-new-llcs-corps-daily) [Related Actor](https://apify.com/pandadad0214/florida-new-business-leads)
+
+Panda Federation demo: New Business Leads: New York, Florida and Texas
+
+Real runs of Panda Federation tools, no audio. More at pandafederation.com
+
+Uploaded January 2, 2027 · [Watch on YouTube](https://www.youtube.com/watch?v=fINtlAm93ws)
+Free skill
 
 ### Building Permit Leads: New Permits, Contractors & Job Values
 [Agensi](https://www.agensi.io/skills/building-permit-leads-new-permits-contractors-job-values) [Related Actor](https://apify.com/pandadad0214/building-permit-leads)
@@ -100,13 +128,34 @@ Uploaded December 31, 2026 · [Watch on YouTube](https://www.youtube.com/watch?v
 Free skill
 
 ### Website Change Monitor: Page Diffs, Prices & Alerts
-[Agensi](https://www.agensi.io/skills/website-change-monitor-page-diffs-prices-alerts) [Related Actor](https://apify.com/pandadad0214/website-change-monitor)Paid skill
+[Agensi](https://www.agensi.io/skills/website-change-monitor-page-diffs-prices-alerts) [Related Actor](https://apify.com/pandadad0214/website-change-monitor)
+
+Panda Federation demo: Website Change Monitor
+
+Real runs of Panda Federation tools, no audio. More at pandafederation.com
+
+Uploaded January 2, 2027 · [Watch on YouTube](https://www.youtube.com/watch?v=bF_j8RchHpI)
+Paid skill
 
 ### SEC Financials to Comps & DCF Excel: EDGAR XBRL, Cited
-[Agensi](https://www.agensi.io/skills/sec-edgar-financials-to-comps-dcf-excel-xbrl-cited) [Related Actor](https://apify.com/pandadad0214/sec-financials-excel)Paid skill
+[Agensi](https://www.agensi.io/skills/sec-edgar-financials-to-comps-dcf-excel-xbrl-cited) [Related Actor](https://apify.com/pandadad0214/sec-financials-excel)
+
+Panda Federation demo: SEC Financials to Comps & DCF Excel
+
+Real runs of Panda Federation tools, no audio. More at pandafederation.com
+
+Uploaded January 2, 2027 · [Watch on YouTube](https://www.youtube.com/watch?v=jBbCy8J2yiQ)
+Paid skill
 
 ### SBIR/STTR Topic Radar: Live Open Topics, Fit Scores & Dates
-[Agensi](https://www.agensi.io/skills/sbir-sttr-topic-radar-live-open-topics-fit-scores-dates) [Related Actor](https://apify.com/pandadad0214/sbir-sttr-topic-radar)Free skill
+[Agensi](https://www.agensi.io/skills/sbir-sttr-topic-radar-live-open-topics-fit-scores-dates) [Related Actor](https://apify.com/pandadad0214/sbir-sttr-topic-radar)
+
+Panda Federation demo: SBIR/STTR Topic Radar
+
+Real runs of Panda Federation tools, no audio. More at pandafederation.com
+
+Uploaded January 2, 2027 · [Watch on YouTube](https://www.youtube.com/watch?v=HSzPKT1pkyI)
+Free skill
 
 ### RFP Compliance Matrix + Incumbent Intel (Federal Proposals)
 [Agensi](https://www.agensi.io/skills/rfp-compliance-matrix-incumbent-intel-federal-proposals)
@@ -129,7 +178,14 @@ Uploaded January 1, 2027 · [Watch on YouTube](https://www.youtube.com/watch?v=1
 Free skill
 
 ### Topic Trends: Google Trends Alternative with Real Numbers
-[Agensi](https://www.agensi.io/skills/topic-trends-google-trends-alternative-with-real-numbers) [Related Actor](https://apify.com/pandadad0214/topic-trends-tracker)Free skill
+[Agensi](https://www.agensi.io/skills/topic-trends-google-trends-alternative-with-real-numbers) [Related Actor](https://apify.com/pandadad0214/topic-trends-tracker)
+
+Panda Federation demo: Topic Trends
+
+Real runs of Panda Federation tools, no audio. More at pandafederation.com
+
+Uploaded January 2, 2027 · [Watch on YouTube](https://www.youtube.com/watch?v=50zFYMGBsdw)
+Free skill
 
 ### Podcast Guest Booking: Active Shows, Host Contacts & Pitches
 [Agensi](https://www.agensi.io/skills/podcast-guest-booking-active-shows-host-contacts-pitches) [Related Actor](https://apify.com/pandadad0214/podcast-leads-finder)
@@ -184,7 +240,14 @@ Free skill
 [Agensi](https://www.agensi.io/skills/healthcare-provider-lists-npi-by-specialty-territory) [Related Actor](https://apify.com/pandadad0214/npi-provider-lists)Free skill
 
 ### Trucking & Logistics Leads: New FMCSA Carriers & Brokers
-[Agensi](https://www.agensi.io/skills/trucking-logistics-leads-new-fmcsa-carriers-brokers) [Related Actor](https://apify.com/pandadad0214/trucking-company-leads)Free skill
+[Agensi](https://www.agensi.io/skills/trucking-logistics-leads-new-fmcsa-carriers-brokers) [Related Actor](https://apify.com/pandadad0214/trucking-company-leads)
+
+Panda Federation demo: Trucking & Logistics Leads
+
+Real runs of Panda Federation tools, no audio. More at pandafederation.com
+
+Uploaded January 2, 2027 · [Watch on YouTube](https://www.youtube.com/watch?v=ThE6VQFP50o)
+Free skill
 
 ### Panda Federation MCP: 4 Focused Public-Data Servers
 [Agensi](https://www.agensi.io/skills/panda-federation-mcp-4-focused-public-data-servers)Free skill

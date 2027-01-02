@@ -40,7 +40,7 @@ This website is the public catalog for the Federation. The official site is [htt
 # Agent skills · Panda Federation
 
 Source: https://pandafederation.com/agensi.html
-Last modified: 2027-01-01
+Last modified: 2027-01-02
 
 39 live skills.
 
@@ -63,22 +63,50 @@ Free skill
 [Agensi](https://www.agensi.io/skills/eu-ted-tenders-public-procurement-notices) [Related Actor](https://apify.com/pandadad0214/eu-ted-tenders)Free skill
 
 ### New York New Business Leads: New LLCs & Corps
-[Agensi](https://www.agensi.io/skills/new-york-new-business-leads-new-llcs-corps) [Related Actor](https://apify.com/pandadad0214/new-york-new-business-leads)Free skill
+[Agensi](https://www.agensi.io/skills/new-york-new-business-leads-new-llcs-corps) [Related Actor](https://apify.com/pandadad0214/new-york-new-business-leads)
+
+Panda Federation demo: New Business Leads: New York, Florida and Texas
+
+Real runs of Panda Federation tools, no audio. More at pandafederation.com
+
+Uploaded January 2, 2027 · [Watch on YouTube](https://www.youtube.com/watch?v=fINtlAm93ws)
+Free skill
 
 ### H-1B LCA Sponsor Leads: Employers, Jobs & Wages
 [Agensi](https://www.agensi.io/skills/h-1b-lca-sponsor-leads-employers-jobs-wages) [Related Actor](https://apify.com/pandadad0214/h1b-lca-sponsor-leads)Free skill
 
 ### Wayback Machine Snapshot Finder: Archive Dates & URLs
-[Agensi](https://www.agensi.io/skills/wayback-machine-snapshot-finder-archive-dates-urls) [Related Actor](https://apify.com/pandadad0214/wayback-snapshot-finder)Free skill
+[Agensi](https://www.agensi.io/skills/wayback-machine-snapshot-finder-archive-dates-urls) [Related Actor](https://apify.com/pandadad0214/wayback-snapshot-finder)
+
+Panda Federation demo: Wayback Machine Snapshot Finder
+
+Real runs of Panda Federation tools, no audio. More at pandafederation.com
+
+Uploaded January 2, 2027 · [Watch on YouTube](https://www.youtube.com/watch?v=yImq0ke11Xo)
+Free skill
 
 ### Bulk Domain WHOIS & Expiry Check (RDAP) to Excel
 [Agensi](https://www.agensi.io/skills/bulk-domain-whois-expiry-check-rdap-to-excel) [Related Actor](https://apify.com/pandadad0214/bulk-domain-whois-expiry)Free skill
 
 ### Texas New Business Leads: New Franchise Taxpayers
-[Agensi](https://www.agensi.io/skills/texas-new-business-leads-new-franchise-taxpayers) [Related Actor](https://apify.com/pandadad0214/texas-new-business-leads)Free skill
+[Agensi](https://www.agensi.io/skills/texas-new-business-leads-new-franchise-taxpayers) [Related Actor](https://apify.com/pandadad0214/texas-new-business-leads)
+
+Panda Federation demo: New Business Leads: New York, Florida and Texas
+
+Real runs of Panda Federation tools, no audio. More at pandafederation.com
+
+Uploaded January 2, 2027 · [Watch on YouTube](https://www.youtube.com/watch?v=fINtlAm93ws)
+Free skill
 
 ### Florida New Business Leads: New LLCs & Corps Daily
-[Agensi](https://www.agensi.io/skills/florida-new-business-leads-new-llcs-corps-daily) [Related Actor](https://apify.com/pandadad0214/florida-new-business-leads)Free skill
+[Agensi](https://www.agensi.io/skills/florida-new-business-leads-new-llcs-corps-daily) [Related Actor](https://apify.com/pandadad0214/florida-new-business-leads)
+
+Panda Federation demo: New Business Leads: New York, Florida and Texas
+
+Real runs of Panda Federation tools, no audio. More at pandafederation.com
+
+Uploaded January 2, 2027 · [Watch on YouTube](https://www.youtube.com/watch?v=fINtlAm93ws)
+Free skill
 
 ### Building Permit Leads: New Permits, Contractors & Job Values
 [Agensi](https://www.agensi.io/skills/building-permit-leads-new-permits-contractors-job-values) [Related Actor](https://apify.com/pandadad0214/building-permit-leads)
@@ -140,13 +168,34 @@ Uploaded December 31, 2026 · [Watch on YouTube](https://www.youtube.com/watch?v
 Free skill
 
 ### Website Change Monitor: Page Diffs, Prices & Alerts
-[Agensi](https://www.agensi.io/skills/website-change-monitor-page-diffs-prices-alerts) [Related Actor](https://apify.com/pandadad0214/website-change-monitor)Paid skill
+[Agensi](https://www.agensi.io/skills/website-change-monitor-page-diffs-prices-alerts) [Related Actor](https://apify.com/pandadad0214/website-change-monitor)
+
+Panda Federation demo: Website Change Monitor
+
+Real runs of Panda Federation tools, no audio. More at pandafederation.com
+
+Uploaded January 2, 2027 · [Watch on YouTube](https://www.youtube.com/watch?v=bF_j8RchHpI)
+Paid skill
 
 ### SEC Financials to Comps & DCF Excel: EDGAR XBRL, Cited
-[Agensi](https://www.agensi.io/skills/sec-edgar-financials-to-comps-dcf-excel-xbrl-cited) [Related Actor](https://apify.com/pandadad0214/sec-financials-excel)Paid skill
+[Agensi](https://www.agensi.io/skills/sec-edgar-financials-to-comps-dcf-excel-xbrl-cited) [Related Actor](https://apify.com/pandadad0214/sec-financials-excel)
+
+Panda Federation demo: SEC Financials to Comps & DCF Excel
+
+Real runs of Panda Federation tools, no audio. More at pandafederation.com
+
+Uploaded January 2, 2027 · [Watch on YouTube](https://www.youtube.com/watch?v=jBbCy8J2yiQ)
+Paid skill
 
 ### SBIR/STTR Topic Radar: Live Open Topics, Fit Scores & Dates
-[Agensi](https://www.agensi.io/skills/sbir-sttr-topic-radar-live-open-topics-fit-scores-dates) [Related Actor](https://apify.com/pandadad0214/sbir-sttr-topic-radar)Free skill
+[Agensi](https://www.agensi.io/skills/sbir-sttr-topic-radar-live-open-topics-fit-scores-dates) [Related Actor](https://apify.com/pandadad0214/sbir-sttr-topic-radar)
+
+Panda Federation demo: SBIR/STTR Topic Radar
+
+Real runs of Panda Federation tools, no audio. More at pandafederation.com
+
+Uploaded January 2, 2027 · [Watch on YouTube](https://www.youtube.com/watch?v=HSzPKT1pkyI)
+Free skill
 
 ### RFP Compliance Matrix + Incumbent Intel (Federal Proposals)
 [Agensi](https://www.agensi.io/skills/rfp-compliance-matrix-incumbent-intel-federal-proposals)
@@ -169,7 +218,14 @@ Uploaded January 1, 2027 · [Watch on YouTube](https://www.youtube.com/watch?v=1
 Free skill
 
 ### Topic Trends: Google Trends Alternative with Real Numbers
-[Agensi](https://www.agensi.io/skills/topic-trends-google-trends-alternative-with-real-numbers) [Related Actor](https://apify.com/pandadad0214/topic-trends-tracker)Free skill
+[Agensi](https://www.agensi.io/skills/topic-trends-google-trends-alternative-with-real-numbers) [Related Actor](https://apify.com/pandadad0214/topic-trends-tracker)
+
+Panda Federation demo: Topic Trends
+
+Real runs of Panda Federation tools, no audio. More at pandafederation.com
+
+Uploaded January 2, 2027 · [Watch on YouTube](https://www.youtube.com/watch?v=50zFYMGBsdw)
+Free skill
 
 ### Podcast Guest Booking: Active Shows, Host Contacts & Pitches
 [Agensi](https://www.agensi.io/skills/podcast-guest-booking-active-shows-host-contacts-pitches) [Related Actor](https://apify.com/pandadad0214/podcast-leads-finder)
@@ -224,7 +280,14 @@ Free skill
 [Agensi](https://www.agensi.io/skills/healthcare-provider-lists-npi-by-specialty-territory) [Related Actor](https://apify.com/pandadad0214/npi-provider-lists)Free skill
 
 ### Trucking & Logistics Leads: New FMCSA Carriers & Brokers
-[Agensi](https://www.agensi.io/skills/trucking-logistics-leads-new-fmcsa-carriers-brokers) [Related Actor](https://apify.com/pandadad0214/trucking-company-leads)Free skill
+[Agensi](https://www.agensi.io/skills/trucking-logistics-leads-new-fmcsa-carriers-brokers) [Related Actor](https://apify.com/pandadad0214/trucking-company-leads)
+
+Panda Federation demo: Trucking & Logistics Leads
+
+Real runs of Panda Federation tools, no audio. More at pandafederation.com
+
+Uploaded January 2, 2027 · [Watch on YouTube](https://www.youtube.com/watch?v=ThE6VQFP50o)
+Free skill
 
 ### Panda Federation MCP: 4 Focused Public-Data Servers
 [Agensi](https://www.agensi.io/skills/panda-federation-mcp-4-focused-public-data-servers)Free skill
@@ -1256,7 +1319,7 @@ Panda Federation · Free guide · Verified December 1, 2026 · Not legal advice.
 # Digest #1: MCP calendar and SEC deadline · Panda Federation
 
 Source: https://pandafederation.com/digest/001-2026-11-12/
-Last modified: 2027-01-01
+Last modified: 2027-01-02
 
 Digest #1 · 2026-11-12 · Updated 2027-01-01
 
@@ -1300,7 +1363,7 @@ The SEC posted its draft 2027 taxonomy update on Sept. 14 and is taking technica
 # Weekly digest · Panda Federation
 
 Source: https://pandafederation.com/digest/
-Last modified: 2027-01-01
+Last modified: 2027-01-02
 
 - 2026-11-12 [#1: Server Actors, a release calendar for MCP, and an SEC deadline](https://pandafederation.com/digest/001-2026-11-12/)
 
@@ -3553,7 +3616,7 @@ When a tool has a free sample or kit and a paid edition, both are named on the t
 # MCP Servers · Panda Federation
 
 Source: https://pandafederation.com/mcp.html
-Last modified: 2027-01-01
+Last modified: 2027-01-02
 
 New · Zero Install · Zero API Key
 
@@ -3914,7 +3977,7 @@ Example prompts to ask your agent
 # Free Remote MCP Server for Claude & Cursor · Panda Federation
 
 Source: https://pandafederation.com/mcp/remote/
-Last modified: 2027-01-01
+Last modified: 2027-01-02
 
 **Independent review:** [Independently reviewed by ReviewRamble (Dec 2026)](https://www.reviewramble.com/mcp-tools/panda-federation-mcp)
 
@@ -4470,11 +4533,11 @@ Related pages: [Pricing](https://pandafederation.com/pricing.html) · [Terms](ht
 # Pricing · Panda Federation
 
 Source: https://pandafederation.com/pricing.html
-Last modified: 2027-01-01
+Last modified: 2027-01-02
 
 # Pricing — Panda Federation tools
 
-Apify list rates rebuilt from the Apify Store API when this site builds (2027-01-01). The same sentences appear on the Apify tool cards at [https://pandafederation.com/apify.html](https://pandafederation.com/apify.html). The Store page is authoritative. For tiered events, the list rate is the Apify free-plan tier; paid Apify plans pay less. Every run also has Apify's small Actor-start event.
+Apify list rates rebuilt from the Apify Store API when this site builds (2027-01-02). The same sentences appear on the Apify tool cards at [https://pandafederation.com/apify.html](https://pandafederation.com/apify.html). The Store page is authoritative. For tiered events, the list rate is the Apify free-plan tier; paid Apify plans pay less. Every run also has Apify's small Actor-start event.
 
 ## Apify Actors
 
@@ -4771,7 +4834,7 @@ Built by Panda Federation · MIT License · Product page for Quiet File Team MCP
 # Quiet File Team: Free Local Multi-Agent Coordination Kit
 
 Source: https://pandafederation.com/quiet-file-team/
-Last modified: 2027-01-01
+Last modified: 2027-01-02
 
 ## What it is
 
@@ -5363,7 +5426,7 @@ Want to check who registered a domain or when it expires? Use the free [Domain W
 # Free Federal Register Rules & Deadlines · Panda Federation
 
 Source: https://pandafederation.com/tools/federal-register/
-Last modified: 2027-01-01
+Last modified: 2027-01-02
 
 [Free tools](https://pandafederation.com/tools/) · US government · Official FederalRegister.gov
 
@@ -5813,7 +5876,7 @@ Built by Panda Federation · Source: USITC Harmonized Tariff Schedule (hts.usitc
 # Free Browser Tools: Tariffs, CSV, Recalls · Panda Federation
 
 Source: https://pandafederation.com/tools/
-Last modified: 2027-01-01
+Last modified: 2027-01-02
 
 Free browser tools · No ads, no sign-up
 
@@ -5965,7 +6028,7 @@ Reproducible checklists and official-API comparisons behind our free tools:
 # UK, Australia & Canada Public Tenders Explorer · Panda Federation
 
 Source: https://pandafederation.com/tools/intl-public-tenders/
-Last modified: 2027-01-01
+Last modified: 2027-01-02
 
 Free Public-Data Explorer · UK · Australia · Canada
 
@@ -6477,7 +6540,7 @@ Built by Panda Federation · Official US federal data: Grants.gov Search API (ap
 # Free FDA & CPSC Product Recall Search Tool · Panda Federation
 
 Source: https://pandafederation.com/tools/us-product-recalls/
-Last modified: 2027-01-01
+Last modified: 2027-01-02
 
 Free Public-Data Lookup · Official openFDA & CPSC
 
@@ -6639,7 +6702,7 @@ Built by Panda Federation · Official US federal data: NHTSA recalls flat file (
 # What's New · Panda Federation
 
 Source: https://pandafederation.com/whats-new/
-Last modified: 2027-01-01
+Last modified: 2027-01-02
 
 - 2027-01-01 Site [Panda Federation Public Remote MCP v0.2.8](https://pandafederation.com/mcp/remote/) — When the best match is a published version of a paper with an earlier preprint, citation results now include a note naming that preprint. For example, “A Survey of Large Language Models” still returns the 2026 journal article and notes “Earlier preprint: arXiv:2303.18223 (2023).” The same note appears in the browser citation checker and the citation Actors.
 - 2027-01-01 Site [Free NPI Lookup for US healthcare providers](https://pandafederation.com/tools/npi-lookup/) — Search official CMS NPI data by provider name, NPI number, specialty, or location, check up to 50 NPIs at once, and download results.
@@ -6776,7 +6839,7 @@ Last modified: 2027-01-01
 - 2026-10-29 Apify [New Apify Actor: Citation Generator API: DOI to APA, MLA, Chicago & BibTeX](https://apify.com/pandadad0214/citation-formatter) — Turn DOIs, ISBNs, PMIDs, arXiv IDs, titles or messy references into APA 7, MLA 9, Chicago, Harvard, IEEE, Vancouver, BibTeX and RIS. Still live for…
 - 2026-10-28 Apify [New Apify Actor: Fake Citation Checker: AI-Hallucinated Refs + APA, MLA, BibTeX](https://apify.com/pandadad0214/reference-checker) — Check a bibliography, DOIs, or titles from ChatGPT or any draft for AI-hallucinated, miscited, and retracted citations, then format real ones…
 
-134 entries. Rebuilt 2027-01-01 (Arizona time).
+134 entries. Rebuilt 2027-01-02 (Arizona time).
 
 
 ---
