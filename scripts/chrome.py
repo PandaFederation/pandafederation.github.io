@@ -73,6 +73,16 @@ FOOT_LINKS = [
     ("data-broker-removal/llms.txt", "Data broker removal llms.txt"),
     ("data-broker-removal/guide.md", "Data broker guide (Markdown)"),
 ]
+# Parent-company hub (PandaFedHQ). This is the only place the hub URL is set.
+# It points at the Cloudflare Pages preview until pandafedhq.com is connected;
+# then change HUB_URL here and rebuild, and every footer follows.
+HUB_URL = "https://pandafedhq.pages.dev/"
+HUB_FOOTER = (
+    '\n<!-- hub-footer -->\n'
+    f'    <p class="foot-hub"><a href="{HUB_URL}">Part of Panda Federation</a></p>\n'
+    '    <!-- /hub-footer -->'
+)
+
 BEACON_TOKEN = "4c08ba2f90764497865713996270e0e5"  # Cloudflare Web Analytics site token (public, cookie-free); empty = off
 OATH = ("Email <a href=\"mailto:support@pandafederation.com\">support@pandafederation.com</a>. We do not publish a phone number or a street address.")
 SKIP = ("node_modules/", ".git/")
@@ -320,6 +330,11 @@ def run(get, read, write, warn, values, actors):
             )
         s2 = re.sub(r"(?:[ \t]*\n)*[ \t]*<!-- machine-copies -->.*?<!-- /machine-copies -->", "", s2, flags=re.S)
         s2 = re.sub(r'(</footer>)', lambda m: copies_html + "\n  " + m.group(1), s2, count=1, flags=re.S)
+        # Small parent-company link, last thing in every footer. Rebuilt from
+        # HUB_URL each time so one edit changes it on every page.
+        s2 = re.sub(r"(?:[ \t]*\n)*[ \t]*<!-- hub-footer -->.*?<!-- /hub-footer -->", "", s2, flags=re.S)
+        if HUB_URL:
+            s2 = re.sub(r'(</footer>)', lambda m: HUB_FOOTER + "\n  " + m.group(1), s2, count=1, flags=re.S)
         s2 = re.sub(r'(<div class="oath">)(.*?)(</div>)',
                     lambda m: m.group(1) + OATH + m.group(3), s2, count=1, flags=re.S)
         s2 = re.sub(r'(<a class="brand" href=")[^"]*(")', r"\1/\2", s2, count=1)
