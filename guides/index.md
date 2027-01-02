@@ -32,3 +32,5 @@ RFC-grounded checklist for auditing domain email authentication: SPF 10-lookup l
 [Read guide](email-security-spf-dkim-dmarc-checklist/)[Open Email Security Checker](../tools/email-security-checker/)
 
 **Popular free browser tools:** [H-1B Visa Sponsor Lookup](../tools/h1b-visa-sponsors/) · [US Federal Grants & SBIR/STTR Tracker](../tools/us-federal-grants/) · [US HTS Tariff Lookup](../tools/hts-tariff-lookup/) · [FDA & CPSC Recall Search](../tools/us-product-recalls/) · [Data Broker Removal Guide](../data-broker-removal/) · [All free tools](../tools/)
+
+Follow on X: [@PandaFedHQ](https://x.com/PandaFedHQ)

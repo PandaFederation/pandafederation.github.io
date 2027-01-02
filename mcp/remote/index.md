@@ -485,3 +485,5 @@ Then point your MCP client at `https://<your-worker>.workers.dev/mcp`. Both opti
 
 ## Related Panda Federation pages
 [All MCP Servers (48 local + 9 remote + QFT)](../../mcp.html)[Panda Research Tools MCP](../panda-research-tools/)[Panda Public Funding Tools MCP](../panda-public-funding-tools/)[Panda Web Security Tools MCP](../panda-web-security-tools/)[Transparent Pricing](../../pricing.html)[F.A.Q.](../../faq/)
+
+Follow on X: [@PandaFedHQ](https://x.com/PandaFedHQ)
