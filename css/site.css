@@ -407,3 +407,5 @@ main [id], .faq-item { scroll-margin-top: 96px; }
 .paid-option-title { font-size: 1.02rem; }
 .paid-option-cta { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
 .paid-option-note { font-size: 0.88rem; opacity: 0.85; }
+.paid-option-extra { border-top: 1px dashed var(--line, #263042); margin-top: 10px; padding-top: 8px; }
+.paid-option-extra .btn-paid-extra { background: transparent; color: var(--head, #e6ecf5); box-shadow: inset 0 0 0 1px var(--accent, #7cc4ff); }

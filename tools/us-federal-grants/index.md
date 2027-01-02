@@ -15,6 +15,12 @@ Search **805** currently open US federal grant opportunities from official [Gran
 This tracker is a free snapshot of open Grants.gov opportunities. For keyword and agency searches on demand, past awards, Excel/CSV exports, and scheduled deadline monitoring, the Grants Finder Actor on Apify charges **$0.003 per grant found** on the free Apify plan; searches with no results cost nothing. Each start also costs $0.00005 (the Apify Actor-start fee, one per GB of memory, minimum one). A blank demo run on Apify returns up to 5 sample rows with no per-result charge; the start fee still applies.
 
 [Open the paid Grants Finder on Apify](https://pandafederation.com/go/federal-grants-paid) Opens the Apify Store listing, where Apify shows the current price and bills usage. This page stays free.
+
+**Done-for-you: Grant Match Report**
+
+Tell us your organization type and focus, and we return a sorted Excel report of open federal grants and SBIR/STTR topics that fit, with deadlines, award ranges, and eligibility notes. Research only: no proposal writing and no funding guarantee. **$29**, one-time. Delivered within 2 business days.
+
+[Done-for-you Grant Match Report: $29](https://pandafederation.com/go/federal-grants-report) Opens a Stripe checkout page. Sales tax is added where it applies. Questions: [support@pandafederation.com](mailto:support@pandafederation.com).
 All OpenSBIR / STTR OnlyClosing ≤ 30 DaysClosing ≤ 60 DaysNIHNSFDOEDODAgency
  All agenciesDeadline
  All open≤ 14 days≤ 30 days≤ 60 days≤ 90 daysNo close dateSort

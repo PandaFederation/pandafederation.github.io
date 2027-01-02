@@ -21,6 +21,12 @@ This browser tool is free for up to 25 references per check. For larger bibliogr
 
 [Open the paid Reference Checker on Apify](https://pandafederation.com/go/citation-checker-paid) Opens the Apify Store listing, where Apify shows the current price and bills usage. This page stays free.
 
+**Done-for-you: Citation Check Report**
+
+Send us your reference list and we check it for you. Each reference comes back marked verified, mismatch, retracted, not found, or incomplete, with a corrected APA and BibTeX citation and a short summary of problems. **$19 for up to 200 references** or **$39 for up to 500 references**, one-time. At checkout, add a link to your bibliography file or a note that you will paste or email the references. Delivered within 2 business days.
+
+[Done-for-you report: $19 (up to 200 references)](https://pandafederation.com/go/citation-checker-report) [Done-for-you report: $39 (up to 500 references)](https://pandafederation.com/go/citation-checker-report-500) Opens a Stripe checkout page. Sales tax is added where it applies. Questions: [support@pandafederation.com](mailto:support@pandafederation.com).
+
 ## Results
 Export CSVExport JSONCopy all BibTeXAll 0Verified 0Retracted / Notice 0Partial / Mismatch 0Not Found 0Incomplete Check 0Lookup Error 0
 

@@ -22,6 +22,7 @@ This site does not take card payments. How you buy, and who handles billing, dep
 - **MCP server** installs from PyPI are free. When a server calls our Apify Actors, usage is billed to your own Apify account at the list rates on the Store page (also summarized on [the pricing page](pricing.html)). The Store page is authoritative.
 - **Quiet File Team Setup Kit** is also sold as a paid skill on Agensi; Agensi's listing and terms apply to that purchase.
 - **Fiverr, Upwork, and Agensi** services are billed on those platforms, under those platforms' terms. Use that platform's order messages for work already in progress there.
+- **Done-for-you reports and monthly plans** linked from the Citation Checker, US Product Recalls, VIN Decoder & Recall Lookup, Federal Register Tracker, and US Federal Grants pages are sold through Stripe Payment Links. Checkout is hosted by Stripe, and sales tax is added where it applies. Reports are delivered within 2 business days; the first digest of a monthly plan arrives within 7 days.
 - **Hardware**, when it is in stock, is sold separately at [https://shop.pandafederation.com/](https://shop.pandafederation.com/). Use this same support address for shop questions once that catalog has items.
 
 GitHub, X, and LinkedIn are public channels, but email is the right path for support. [GitHub](https://github.com/pandadad0214) · [Follow on X: @PandaFedHQ](https://x.com/PandaFedHQ) · [LinkedIn](https://www.linkedin.com/company/pandafederation/)

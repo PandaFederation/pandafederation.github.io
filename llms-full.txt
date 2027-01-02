@@ -1067,6 +1067,7 @@ This site does not take card payments. How you buy, and who handles billing, dep
 - **MCP server** installs from PyPI are free. When a server calls our Apify Actors, usage is billed to your own Apify account at the list rates on the Store page (also summarized on [the pricing page](https://pandafederation.com/pricing.html)). The Store page is authoritative.
 - **Quiet File Team Setup Kit** is also sold as a paid skill on Agensi; Agensi's listing and terms apply to that purchase.
 - **Fiverr, Upwork, and Agensi** services are billed on those platforms, under those platforms' terms. Use that platform's order messages for work already in progress there.
+- **Done-for-you reports and monthly plans** linked from the Citation Checker, US Product Recalls, VIN Decoder & Recall Lookup, Federal Register Tracker, and US Federal Grants pages are sold through Stripe Payment Links. Checkout is hosted by Stripe, and sales tax is added where it applies. Reports are delivered within 2 business days; the first digest of a monthly plan arrives within 7 days.
 - **Hardware**, when it is in stock, is sold separately at [https://shop.pandafederation.com/](https://shop.pandafederation.com/). Use this same support address for shop questions once that catalog has items.
 
 GitHub, X, and LinkedIn are public channels, but email is the right path for support. [GitHub](https://github.com/pandadad0214) · [Follow on X: @PandaFedHQ](https://x.com/PandaFedHQ) · [LinkedIn](https://www.linkedin.com/company/pandafederation/)
@@ -1391,6 +1392,7 @@ Who issued the charge is who can refund it. We do not collect card payments on p
 - **Fiverr, Upwork,** and other freelance-platform orders: that platform's order and dispute process applies.
 - **MCP server** installs are free. Apify usage billed to your token follows Apify's billing rules.
 - **Hardware** sold on [https://shop.pandafederation.com/](https://shop.pandafederation.com/) will follow the return terms shown on that shop's product page, cart, and checkout. The shop is empty today, so those terms are not in use yet.
+- **Done-for-you reports and monthly plans** bought through our Stripe Payment Links are charged by us through Stripe. For a question about one of these charges, a cancellation of a monthly plan, or a refund request, email [support@pandafederation.com](mailto:support@pandafederation.com) with the email you used at checkout and the date of the charge.
 - If we ever sell a digital product directly (for example a kit paid on this site), the refund terms for that product will be stated on its page before you pay. This page will be updated then. We are not selling a direct kit that way today.
 
 We do not promise refunds for change of mind on completed platform purchases, and we do not promise results from public-data research (for example that a grant, bid, or lead list will win work).
@@ -4419,7 +4421,7 @@ Last modified: 2027-01-01
 
 This page explains where payments for Panda Federation tools and services are taken and how sales tax, value-added tax (VAT), and goods and services tax (GST) are handled. It describes each checkout; it is not legal or tax advice.
 
-pandafederation.com is a catalog and does not take payments. Most purchases are billed by the platform where you buy. Only the separate [Panda Federation Shop](https://shop.pandafederation.com/) takes payments through our own Stripe checkout. For current prices, see [Pricing](https://pandafederation.com/pricing.html).
+pandafederation.com is a catalog and does not take payments. Most purchases are billed by the platform where you buy. The separate [Panda Federation Shop](https://shop.pandafederation.com/) takes payments through our own Stripe checkout, and the done-for-you reports and monthly plans linked from some tool pages are sold through Stripe Payment Links. For current prices, see [Pricing](https://pandafederation.com/pricing.html).
 
 ## Apify Store
 
@@ -4450,6 +4452,10 @@ Services purchased through our [Upwork profile](https://www.upwork.com/freelance
 The [Panda Federation Shop](https://shop.pandafederation.com/) is our own storefront for hardware. When you buy there, you are buying from us, and checkout is handled by Stripe. As of January 1, 2027, the shop lists no products.
 
 Stripe's automatic tax calculation is enabled for the shop's checkout. Tax is added on top of the item and shipping prices where we collect it, including Arizona transaction privilege tax on Arizona deliveries, and it is calculated from the delivery address and shown before you pay. See the [shop's terms of sale](https://shop.pandafederation.com/terms) and [Stripe's documentation on automatic tax in Checkout](https://docs.stripe.com/tax/checkout/page). International import duties, taxes, or customs fees charged by the destination country are not included and are the buyer's responsibility.
+
+## Done-for-you reports and monthly plans (Stripe Payment Links)
+
+The Citation Checker, US Product Recalls, VIN Decoder & Recall Lookup, Federal Register Tracker, and US Federal Grants pages link to optional done-for-you reports and monthly plans. These are sold through Stripe Payment Links, so checkout is hosted by Stripe and we are the seller. Stripe's automatic tax calculation is enabled on these links: sales tax is calculated from your billing address, added on top of the listed price where it applies, and shown before you pay. Reports are delivered within 2 business days, and the first digest of a monthly plan arrives within 7 days. Monthly plans renew each month until cancelled. Questions: [support@pandafederation.com](mailto:support@pandafederation.com).
 
 ## Free tools
 
@@ -4890,6 +4896,7 @@ Who issued the charge is who can refund it. We do not collect card payments on p
 - **Fiverr, Upwork,** and other freelance-platform orders: that platform's order and dispute process applies.
 - **MCP server** installs are free. Apify usage billed to your token follows Apify's billing rules.
 - **Hardware** sold on [https://shop.pandafederation.com/](https://shop.pandafederation.com/) will follow the return terms shown on that shop's product page, cart, and checkout. The shop is empty today, so those terms are not in use yet.
+- **Done-for-you reports and monthly plans** bought through our Stripe Payment Links are charged by us through Stripe. For a question about one of these charges, a cancellation of a monthly plan, or a refund request, email [support@pandafederation.com](mailto:support@pandafederation.com) with the email you used at checkout and the date of the charge.
 - If we ever sell a digital product directly (for example a kit paid on this site), the refund terms for that product will be stated on its page before you pay. This page will be updated then. We are not selling a direct kit that way today.
 
 We do not promise refunds for change of mind on completed platform purchases, and we do not promise results from public-data research (for example that a grant, bid, or lead list will win work).
@@ -5011,6 +5018,12 @@ Single lookupBatch bibliography (up to 25)Try a live example:Landmark paper DOIR
 This browser tool is free for up to 25 references per check. For larger bibliographies, API workflows, or scheduled checks, the Reference Checker Actor on Apify charges **$0.01 per reference checked** on the free Apify plan (down to $0.007 on paid Apify plans). Each start also costs $0.00005 (the Apify Actor-start fee, one per GB of memory, minimum one). A blank demo run on Apify returns up to 5 sample rows with no per-result charge; the start fee still applies.
 
 [Open the paid Reference Checker on Apify](https://pandafederation.com/go/citation-checker-paid) Opens the Apify Store listing, where Apify shows the current price and bills usage. This page stays free.
+
+**Done-for-you: Citation Check Report**
+
+Send us your reference list and we check it for you. Each reference comes back marked verified, mismatch, retracted, not found, or incomplete, with a corrected APA and BibTeX citation and a short summary of problems. **$19 for up to 200 references** or **$39 for up to 500 references**, one-time. At checkout, add a link to your bibliography file or a note that you will paste or email the references. Delivered within 2 business days.
+
+[Done-for-you report: $19 (up to 200 references)](https://pandafederation.com/go/citation-checker-report) [Done-for-you report: $39 (up to 500 references)](https://pandafederation.com/go/citation-checker-report-500) Opens a Stripe checkout page. Sales tax is added where it applies. Questions: [support@pandafederation.com](mailto:support@pandafederation.com).
 
 ## Results
 Export CSVExport JSONCopy all BibTeXAll 0Verified 0Retracted / Notice 0Partial / Mismatch 0Not Found 0Incomplete Check 0Lookup Error 0
@@ -5375,6 +5388,12 @@ It is not legal advice, not a tracker of state laws or bills in Congress, and no
 This tracker is free. For custom searches of the full Federal Register by keyword, agency, CFR title, or date, scheduled daily or weekly monitoring, and Excel/CSV downloads, the Federal Register Monitor Actor on Apify charges **$0.001 per document returned** on the free Apify plan. Each start also costs $0.00005 (the Apify Actor-start fee, one per GB of memory, minimum one). A blank demo run on Apify returns up to 5 sample rows with no per-result charge; the start fee still applies.
 
 [Open the paid Federal Register Monitor on Apify](https://pandafederation.com/go/federal-register-paid) Opens the Apify Store listing, where Apify shows the current price and bills usage. This page stays free.
+
+**Monthly: Federal Register Digest**
+
+We follow the Federal Register for you. Each week you get new rules, proposed rules, and comment deadlines for your chosen agencies or keywords, plus a monthly Excel file. **$9 per month**, cancel anytime. At checkout, enter the agencies or keywords to follow. The first digest arrives within 7 days. Not legal advice.
+
+[Monthly Federal Register Digest: $9 per month](https://pandafederation.com/go/federal-register-monthly) Opens a Stripe checkout page. Sales tax is added where it applies. Questions: [support@pandafederation.com](mailto:support@pandafederation.com).
 
 ## Search the current snapshot
 
@@ -6387,6 +6406,12 @@ Search **805** currently open US federal grant opportunities from official [Gran
 This tracker is a free snapshot of open Grants.gov opportunities. For keyword and agency searches on demand, past awards, Excel/CSV exports, and scheduled deadline monitoring, the Grants Finder Actor on Apify charges **$0.003 per grant found** on the free Apify plan; searches with no results cost nothing. Each start also costs $0.00005 (the Apify Actor-start fee, one per GB of memory, minimum one). A blank demo run on Apify returns up to 5 sample rows with no per-result charge; the start fee still applies.
 
 [Open the paid Grants Finder on Apify](https://pandafederation.com/go/federal-grants-paid) Opens the Apify Store listing, where Apify shows the current price and bills usage. This page stays free.
+
+**Done-for-you: Grant Match Report**
+
+Tell us your organization type and focus, and we return a sorted Excel report of open federal grants and SBIR/STTR topics that fit, with deadlines, award ranges, and eligibility notes. Research only: no proposal writing and no funding guarantee. **$29**, one-time. Delivered within 2 business days.
+
+[Done-for-you Grant Match Report: $29](https://pandafederation.com/go/federal-grants-report) Opens a Stripe checkout page. Sales tax is added where it applies. Questions: [support@pandafederation.com](mailto:support@pandafederation.com).
 All OpenSBIR / STTR OnlyClosing ≤ 30 DaysClosing ≤ 60 DaysNIHNSFDOEDODAgency
  All agenciesDeadline
  All open≤ 14 days≤ 30 days≤ 60 days≤ 90 daysNo close dateSort
@@ -6472,6 +6497,12 @@ This page is a free snapshot of recent recalls. For live openFDA and CPSC search
 
 [Open the paid Product Recall Monitor on Apify](https://pandafederation.com/go/product-recalls-paid) Opens the Apify Store listing, where Apify shows the current price and bills usage. This page stays free.
 
+**Monthly: Recall Watch**
+
+We watch FDA and CPSC recalls for you. Each week you get a list of new recalls that match your brands, firms, or product keywords, plus a monthly Excel summary. **$9 per month**, cancel anytime. At checkout, enter the brands, firms, or keywords to watch. The first digest arrives within 7 days.
+
+[Monthly Recall Watch: $9 per month](https://pandafederation.com/go/product-recalls-monthly) Opens a Stripe checkout page. Sales tax is added where it applies. Questions: [support@pandafederation.com](mailto:support@pandafederation.com).
+
 Panda Federation demo: Product Recall Monitor (FDA & CPSC)
 
 Real runs of Panda Federation tools, no audio. More at pandafederation.com
@@ -6533,6 +6564,12 @@ Decode any 17-character vehicle identification number (VIN) in your browser — 
 This page decodes one VIN at a time for free. To decode lists of up to 10,000 VINs per run with official NHTSA vPIC specs, recall campaigns, and complaint counts, and export Excel/CSV, the VIN Decoder + Recalls Actor on Apify charges **$0.001 per VIN decoded** on the free Apify plan. Each start also costs $0.00005 (the Apify Actor-start fee, one per GB of memory, minimum one). A blank demo run on Apify returns up to 5 sample rows with no per-result charge; the start fee still applies.
 
 [Open the paid VIN Decoder + Recalls on Apify](https://pandafederation.com/go/vin-recall-lookup-paid) Opens the Apify Store listing, where Apify shows the current price and bills usage. This page stays free.
+
+**Done-for-you: VIN Fleet Report**
+
+Send us your VIN list and we return an Excel report with decoded NHTSA specs, check-digit validity, recall campaigns for each make, model, and year, and complaint counts. It reports recalls by model, not whether a specific vehicle's recall repair was completed. **$15 for up to 250 VINs** or **$29 for up to 1,000 VINs**, one-time. At checkout, add a link to your VIN list file. Delivered within 2 business days.
+
+[Done-for-you VIN fleet report: $15 (up to 250 VINs)](https://pandafederation.com/go/vin-recall-lookup-report) [Done-for-you VIN fleet report: $29 (up to 1,000 VINs)](https://pandafederation.com/go/vin-recall-lookup-report-1000) Opens a Stripe checkout page. Sales tax is added where it applies. Questions: [support@pandafederation.com](mailto:support@pandafederation.com).
 
 ## 1. Decode a VIN
 Example VINs:Honda Accord 2003Tesla Model 3 2019Ford F-150 2013Toyota Camry 2012

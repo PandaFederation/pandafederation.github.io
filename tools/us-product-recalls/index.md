@@ -16,6 +16,12 @@ This page is a free snapshot of recent recalls. For live openFDA and CPSC search
 
 [Open the paid Product Recall Monitor on Apify](https://pandafederation.com/go/product-recalls-paid) Opens the Apify Store listing, where Apify shows the current price and bills usage. This page stays free.
 
+**Monthly: Recall Watch**
+
+We watch FDA and CPSC recalls for you. Each week you get a list of new recalls that match your brands, firms, or product keywords, plus a monthly Excel summary. **$9 per month**, cancel anytime. At checkout, enter the brands, firms, or keywords to watch. The first digest arrives within 7 days.
+
+[Monthly Recall Watch: $9 per month](https://pandafederation.com/go/product-recalls-monthly) Opens a Stripe checkout page. Sales tax is added where it applies. Questions: [support@pandafederation.com](mailto:support@pandafederation.com).
+
 Panda Federation demo: Product Recall Monitor (FDA & CPSC)
 
 Real runs of Panda Federation tools, no audio. More at pandafederation.com

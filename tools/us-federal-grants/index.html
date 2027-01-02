@@ -240,6 +240,26 @@
   ]
 }
 </script>
+<!-- paid-service-ld --><script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "@id": "https://pandafederation.com/tools/us-federal-grants/#paid-service",
+  "name": "Grant Match Report",
+  "description": "Tell us your organization type and focus, and we return a sorted Excel report of open federal grants and SBIR/STTR topics that fit, with deadlines, award ranges, and eligibility notes. Research only: no proposal writing and no funding guarantee. $29, one-time. Delivered within 2 business days.",
+  "provider": {
+    "@id": "https://pandafederation.com/#org"
+  },
+  "offers": {
+    "@type": "Offer",
+    "name": "Panda Federation Grant Match Report (done for you)",
+    "price": "29",
+    "priceCurrency": "USD",
+    "url": "https://pandafederation.com/go/federal-grants-report",
+    "availability": "https://schema.org/InStock"
+  }
+}
+</script><!-- /paid-service-ld -->
 <!-- agent-discovery -->
 <link rel="alternate" type="text/plain" href="../../llms.txt" title="llms.txt">
 <link rel="describedby" href="../../llms.txt">
@@ -268,6 +288,11 @@
     <p class="paid-option-title" id="paid-option-title"><strong>Paid option: bulk grant searches and deadline monitoring with Grants Finder on Apify</strong></p>
     <p>This tracker is a free snapshot of open Grants.gov opportunities. For keyword and agency searches on demand, past awards, Excel/CSV exports, and scheduled deadline monitoring, the Grants Finder Actor on Apify charges <strong>$0.003 per grant found</strong> on the free Apify plan; searches with no results cost nothing. Each start also costs $0.00005 (the Apify Actor-start fee, one per GB of memory, minimum one). A blank demo run on Apify returns up to 5 sample rows with no per-result charge; the start fee still applies.</p>
     <p class="paid-option-cta"><a class="btn" href="https://pandafederation.com/go/federal-grants-paid">Open the paid Grants Finder on Apify</a> <span class="paid-option-note">Opens the Apify Store listing, where Apify shows the current price and bills usage. This page stays free.</span></p>
+  <div class="paid-option-extra">
+    <p class="paid-option-title"><strong>Done-for-you: Grant Match Report</strong></p>
+    <p>Tell us your organization type and focus, and we return a sorted Excel report of open federal grants and SBIR/STTR topics that fit, with deadlines, award ranges, and eligibility notes. Research only: no proposal writing and no funding guarantee. <strong>$29</strong>, one-time. Delivered within 2 business days.</p>
+    <p class="paid-option-cta"><a class="btn btn-paid-extra" href="https://pandafederation.com/go/federal-grants-report">Done-for-you Grant Match Report: $29</a> <span class="paid-option-note">Opens a Stripe checkout page. Sales tax is added where it applies. Questions: <a href="mailto:support@pandafederation.com">support@pandafederation.com</a>.</span></p>
+  </div>
   </aside>
   <!-- /paid-option -->
 

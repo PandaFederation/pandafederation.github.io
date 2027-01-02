@@ -278,12 +278,21 @@ def run(get, read, write, warn, values, actors):
           "",
           f"- Payments and taxes (how sales tax, VAT, and GST are handled at each checkout): {SITE}/payments-and-taxes/ (markdown: {SITE}/payments-and-taxes/index.md)",
           "",
-          "This site does not take card payments. Apify Actors and the Quiet File Team setup kit "
+          "This site does not take card payments itself. Done-for-you reports and monthly plans ""linked from some tool pages are sold through Stripe Payment Links. Apify Actors and the Quiet File Team setup kit "
           "on the Apify Store are billed by Apify; Apify's terms apply. MCP server installs from "
           "PyPI are free; when a server calls our Actors, usage bills to your own Apify account. "
           "The Quiet File Team Setup Kit is also sold as a paid Agensi skill. Fiverr, Upwork and "
           "Agensi services are billed on those platforms. Hardware, when in stock, is sold at "
           f"{SHOP} (the catalog may be empty).", ""]
+    L += ["## Done-for-you reports and monthly plans", "",
+          "Optional paid services sold through Stripe Payment Links linked from the tool pages. Prices are in USD; sales tax is added at checkout where it applies. Reports are delivered within 2 business days; the first digest of a monthly plan arrives within 7 days. Support: support@pandafederation.com.",
+          "",
+          f"- Citation Check Report (done for you): each reference marked verified, mismatch, retracted, not found, or incomplete, with corrected APA and BibTeX citations and a short summary. $19 for up to 200 references: {SITE}/go/citation-checker-report ; $39 for up to 500 references: {SITE}/go/citation-checker-report-500 . Tool page: {SITE}/tools/citation-checker/",
+          f"- Recall Watch (monthly): weekly list of new FDA and CPSC recalls matching your brands, firms, or product keywords, plus a monthly Excel summary. $9 per month, cancel anytime: {SITE}/go/product-recalls-monthly . Tool page: {SITE}/tools/us-product-recalls/",
+          f"- VIN Fleet Report (done for you): Excel report with decoded NHTSA specs, check-digit validity, recall campaigns by make, model, and year, and complaint counts. $15 for up to 250 VINs: {SITE}/go/vin-recall-lookup-report ; $29 for up to 1,000 VINs: {SITE}/go/vin-recall-lookup-report-1000 . Tool page: {SITE}/tools/vin-recall-lookup/",
+          f"- Federal Register Digest (monthly): weekly new rules, proposed rules, and comment deadlines for your agencies or keywords, plus a monthly Excel file. $9 per month, cancel anytime: {SITE}/go/federal-register-monthly . Tool page: {SITE}/tools/federal-register/",
+          f"- Grant Match Report (done for you): sorted Excel report of open federal grants and SBIR/STTR topics that fit your organization, with deadlines, award ranges, and eligibility notes. Research only. $29: {SITE}/go/federal-grants-report . Tool page: {SITE}/tools/us-federal-grants/",
+          ""]
     L += ["## Services and skills", "",
           f"- Services: {SITE}/services.html",
           f"- {values['agensi_skills']} Agensi skills, each linked to its related Apify Actor: {SITE}/agensi.html", ""]

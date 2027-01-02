@@ -6,7 +6,7 @@ Source: https://pandafederation.com/payments-and-taxes/
 
 This page explains where payments for Panda Federation tools and services are taken and how sales tax, value-added tax (VAT), and goods and services tax (GST) are handled. It describes each checkout; it is not legal or tax advice.
 
-pandafederation.com is a catalog and does not take payments. Most purchases are billed by the platform where you buy. Only the separate [Panda Federation Shop](https://shop.pandafederation.com/) takes payments through our own Stripe checkout. For current prices, see [Pricing](/pricing.html).
+pandafederation.com is a catalog and does not take payments. Most purchases are billed by the platform where you buy. The separate [Panda Federation Shop](https://shop.pandafederation.com/) takes payments through our own Stripe checkout, and the done-for-you reports and monthly plans linked from some tool pages are sold through Stripe Payment Links. For current prices, see [Pricing](/pricing.html).
 
 ## Apify Store
 
@@ -37,6 +37,10 @@ Services purchased through our [Upwork profile](https://www.upwork.com/freelance
 The [Panda Federation Shop](https://shop.pandafederation.com/) is our own storefront for hardware. When you buy there, you are buying from us, and checkout is handled by Stripe. As of January 1, 2027, the shop lists no products.
 
 Stripe's automatic tax calculation is enabled for the shop's checkout. Tax is added on top of the item and shipping prices where we collect it, including Arizona transaction privilege tax on Arizona deliveries, and it is calculated from the delivery address and shown before you pay. See the [shop's terms of sale](https://shop.pandafederation.com/terms) and [Stripe's documentation on automatic tax in Checkout](https://docs.stripe.com/tax/checkout/page). International import duties, taxes, or customs fees charged by the destination country are not included and are the buyer's responsibility.
+
+## Done-for-you reports and monthly plans (Stripe Payment Links)
+
+The Citation Checker, US Product Recalls, VIN Decoder & Recall Lookup, Federal Register Tracker, and US Federal Grants pages link to optional done-for-you reports and monthly plans. These are sold through Stripe Payment Links, so checkout is hosted by Stripe and we are the seller. Stripe's automatic tax calculation is enabled on these links: sales tax is calculated from your billing address, added on top of the listed price where it applies, and shown before you pay. Reports are delivered within 2 business days, and the first digest of a monthly plan arrives within 7 days. Monthly plans renew each month until cancelled. Questions: [support@pandafederation.com](mailto:support@pandafederation.com).
 
 ## Free tools
 

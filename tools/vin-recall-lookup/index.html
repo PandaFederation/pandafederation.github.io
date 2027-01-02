@@ -242,6 +242,36 @@
   ]
 }
 </script>
+<!-- paid-service-ld --><script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "@id": "https://pandafederation.com/tools/vin-recall-lookup/#paid-service",
+  "name": "VIN Fleet Report",
+  "description": "Send us your VIN list and we return an Excel report with decoded NHTSA specs, check-digit validity, recall campaigns for each make, model, and year, and complaint counts. It reports recalls by model, not whether a specific vehicle's recall repair was completed. $15 for up to 250 VINs or $29 for up to 1,000 VINs, one-time. At checkout, add a link to your VIN list file. Delivered within 2 business days.",
+  "provider": {
+    "@id": "https://pandafederation.com/#org"
+  },
+  "offers": [
+    {
+      "@type": "Offer",
+      "name": "Panda Federation VIN Fleet Report (done for you), up to 250 VINs",
+      "price": "15",
+      "priceCurrency": "USD",
+      "url": "https://pandafederation.com/go/vin-recall-lookup-report",
+      "availability": "https://schema.org/InStock"
+    },
+    {
+      "@type": "Offer",
+      "name": "Panda Federation VIN Fleet Report (done for you), up to 1,000 VINs",
+      "price": "29",
+      "priceCurrency": "USD",
+      "url": "https://pandafederation.com/go/vin-recall-lookup-report-1000",
+      "availability": "https://schema.org/InStock"
+    }
+  ]
+}
+</script><!-- /paid-service-ld -->
 <!-- agent-discovery -->
 <link rel="alternate" type="text/plain" href="../../llms.txt" title="llms.txt">
 <link rel="describedby" href="../../llms.txt">
@@ -270,6 +300,11 @@
     <p class="paid-option-title" id="paid-option-title"><strong>Paid option: bulk VIN decoding with VIN Decoder + Recalls on Apify</strong></p>
     <p>This page decodes one VIN at a time for free. To decode lists of up to 10,000 VINs per run with official NHTSA vPIC specs, recall campaigns, and complaint counts, and export Excel/CSV, the VIN Decoder + Recalls Actor on Apify charges <strong>$0.001 per VIN decoded</strong> on the free Apify plan. Each start also costs $0.00005 (the Apify Actor-start fee, one per GB of memory, minimum one). A blank demo run on Apify returns up to 5 sample rows with no per-result charge; the start fee still applies.</p>
     <p class="paid-option-cta"><a class="btn" href="https://pandafederation.com/go/vin-recall-lookup-paid">Open the paid VIN Decoder + Recalls on Apify</a> <span class="paid-option-note">Opens the Apify Store listing, where Apify shows the current price and bills usage. This page stays free.</span></p>
+  <div class="paid-option-extra">
+    <p class="paid-option-title"><strong>Done-for-you: VIN Fleet Report</strong></p>
+    <p>Send us your VIN list and we return an Excel report with decoded NHTSA specs, check-digit validity, recall campaigns for each make, model, and year, and complaint counts. It reports recalls by model, not whether a specific vehicle's recall repair was completed. <strong>$15 for up to 250 VINs</strong> or <strong>$29 for up to 1,000 VINs</strong>, one-time. At checkout, add a link to your VIN list file. Delivered within 2 business days.</p>
+    <p class="paid-option-cta"><a class="btn btn-paid-extra" href="https://pandafederation.com/go/vin-recall-lookup-report">Done-for-you VIN fleet report: $15 (up to 250 VINs)</a> <a class="btn btn-paid-extra" href="https://pandafederation.com/go/vin-recall-lookup-report-1000">Done-for-you VIN fleet report: $29 (up to 1,000 VINs)</a> <span class="paid-option-note">Opens a Stripe checkout page. Sales tax is added where it applies. Questions: <a href="mailto:support@pandafederation.com">support@pandafederation.com</a>.</span></p>
+  </div>
   </aside>
   <!-- /paid-option -->
 

@@ -219,6 +219,33 @@
   ]
 }
 </script>
+<!-- paid-service-ld --><script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "@id": "https://pandafederation.com/tools/us-product-recalls/#paid-service",
+  "name": "Recall Watch",
+  "description": "We watch FDA and CPSC recalls for you. Each week you get a list of new recalls that match your brands, firms, or product keywords, plus a monthly Excel summary. $9 per month, cancel anytime. At checkout, enter the brands, firms, or keywords to watch. The first digest arrives within 7 days.",
+  "provider": {
+    "@id": "https://pandafederation.com/#org"
+  },
+  "offers": {
+    "@type": "Offer",
+    "name": "Panda Federation Recall Watch (monthly)",
+    "price": "9",
+    "priceCurrency": "USD",
+    "url": "https://pandafederation.com/go/product-recalls-monthly",
+    "availability": "https://schema.org/InStock",
+    "priceSpecification": {
+      "@type": "UnitPriceSpecification",
+      "price": "9",
+      "priceCurrency": "USD",
+      "billingDuration": 1,
+      "unitCode": "MON"
+    }
+  }
+}
+</script><!-- /paid-service-ld -->
 <!-- agent-discovery -->
 <link rel="alternate" type="text/plain" href="../../llms.txt" title="llms.txt">
 <link rel="describedby" href="../../llms.txt">
@@ -265,6 +292,11 @@
     <p class="paid-option-title" id="paid-option-title"><strong>Paid option: live recall monitoring with the Product Recall Monitor on Apify</strong></p>
     <p>This page is a free snapshot of recent recalls. For live openFDA and CPSC searches by keyword, firm, state, class, or date range, scheduled daily or weekly runs, and Excel/CSV exports, the Product Recall Monitor Actor on Apify charges <strong>$0.0015 per recall returned</strong> on the free Apify plan. Each start also costs $0.00005 (the Apify Actor-start fee, one per GB of memory, minimum one). A blank demo run on Apify returns up to 5 sample rows with no per-result charge; the start fee still applies.</p>
     <p class="paid-option-cta"><a class="btn" href="https://pandafederation.com/go/product-recalls-paid">Open the paid Product Recall Monitor on Apify</a> <span class="paid-option-note">Opens the Apify Store listing, where Apify shows the current price and bills usage. This page stays free.</span></p>
+  <div class="paid-option-extra">
+    <p class="paid-option-title"><strong>Monthly: Recall Watch</strong></p>
+    <p>We watch FDA and CPSC recalls for you. Each week you get a list of new recalls that match your brands, firms, or product keywords, plus a monthly Excel summary. <strong>$9 per month</strong>, cancel anytime. At checkout, enter the brands, firms, or keywords to watch. The first digest arrives within 7 days.</p>
+    <p class="paid-option-cta"><a class="btn btn-paid-extra" href="https://pandafederation.com/go/product-recalls-monthly">Monthly Recall Watch: $9 per month</a> <span class="paid-option-note">Opens a Stripe checkout page. Sales tax is added where it applies. Questions: <a href="mailto:support@pandafederation.com">support@pandafederation.com</a>.</span></p>
+  </div>
   </aside>
   <!-- /paid-option -->
 

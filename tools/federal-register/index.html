@@ -189,6 +189,33 @@
 <link rel="ai-catalog" href="../../.well-known/ai-catalog.json" type="application/ai-catalog+json">
 <link rel="ard" href="../../.well-known/ard.json" type="application/json">
 <!-- /agent-discovery -->
+<!-- paid-service-ld --><script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "@id": "https://pandafederation.com/tools/federal-register/#paid-service",
+  "name": "Federal Register Digest",
+  "description": "We follow the Federal Register for you. Each week you get new rules, proposed rules, and comment deadlines for your chosen agencies or keywords, plus a monthly Excel file. $9 per month, cancel anytime. At checkout, enter the agencies or keywords to follow. The first digest arrives within 7 days. Not legal advice.",
+  "provider": {
+    "@id": "https://pandafederation.com/#org"
+  },
+  "offers": {
+    "@type": "Offer",
+    "name": "Panda Federation Federal Register Digest (monthly)",
+    "price": "9",
+    "priceCurrency": "USD",
+    "url": "https://pandafederation.com/go/federal-register-monthly",
+    "availability": "https://schema.org/InStock",
+    "priceSpecification": {
+      "@type": "UnitPriceSpecification",
+      "price": "9",
+      "priceCurrency": "USD",
+      "billingDuration": 1,
+      "unitCode": "MON"
+    }
+  }
+}
+</script><!-- /paid-service-ld -->
 <!-- agent-discovery -->
 <link rel="alternate" type="text/plain" href="../../llms.txt" title="llms.txt">
 <link rel="describedby" href="../../llms.txt">
@@ -240,6 +267,11 @@
     <p class="paid-option-title" id="paid-option-title"><strong>Paid option: bulk exports and alerts with the Federal Register Monitor on Apify</strong></p>
     <p>This tracker is free. For custom searches of the full Federal Register by keyword, agency, CFR title, or date, scheduled daily or weekly monitoring, and Excel/CSV downloads, the Federal Register Monitor Actor on Apify charges <strong>$0.001 per document returned</strong> on the free Apify plan. Each start also costs $0.00005 (the Apify Actor-start fee, one per GB of memory, minimum one). A blank demo run on Apify returns up to 5 sample rows with no per-result charge; the start fee still applies.</p>
     <p class="paid-option-cta"><a class="btn" href="https://pandafederation.com/go/federal-register-paid">Open the paid Federal Register Monitor on Apify</a> <span class="paid-option-note">Opens the Apify Store listing, where Apify shows the current price and bills usage. This page stays free.</span></p>
+  <div class="paid-option-extra">
+    <p class="paid-option-title"><strong>Monthly: Federal Register Digest</strong></p>
+    <p>We follow the Federal Register for you. Each week you get new rules, proposed rules, and comment deadlines for your chosen agencies or keywords, plus a monthly Excel file. <strong>$9 per month</strong>, cancel anytime. At checkout, enter the agencies or keywords to follow. The first digest arrives within 7 days. Not legal advice.</p>
+    <p class="paid-option-cta"><a class="btn btn-paid-extra" href="https://pandafederation.com/go/federal-register-monthly">Monthly Federal Register Digest: $9 per month</a> <span class="paid-option-note">Opens a Stripe checkout page. Sales tax is added where it applies. Questions: <a href="mailto:support@pandafederation.com">support@pandafederation.com</a>.</span></p>
+  </div>
   </aside>
   <!-- /paid-option -->
 

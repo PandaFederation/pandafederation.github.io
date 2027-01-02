@@ -22,6 +22,12 @@ This tracker is free. For custom searches of the full Federal Register by keywor
 
 [Open the paid Federal Register Monitor on Apify](https://pandafederation.com/go/federal-register-paid) Opens the Apify Store listing, where Apify shows the current price and bills usage. This page stays free.
 
+**Monthly: Federal Register Digest**
+
+We follow the Federal Register for you. Each week you get new rules, proposed rules, and comment deadlines for your chosen agencies or keywords, plus a monthly Excel file. **$9 per month**, cancel anytime. At checkout, enter the agencies or keywords to follow. The first digest arrives within 7 days. Not legal advice.
+
+[Monthly Federal Register Digest: $9 per month](https://pandafederation.com/go/federal-register-monthly) Opens a Stripe checkout page. Sales tax is added where it applies. Questions: [support@pandafederation.com](mailto:support@pandafederation.com).
+
 ## Search the current snapshot
 
 Documents in snapshot
