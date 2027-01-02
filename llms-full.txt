@@ -5030,7 +5030,7 @@ Exports and “Copy all BibTeX” include only the results shown by the current 
 
 This browser tool is free for up to 25 references per check. For larger batches, API workflows, or AI agents, use Panda Federation's separate research tools. Apify Actors are paid pay-per-event services; the prices below are for the free Apify plan, with lower per-item rates on paid plans.
 
-- [Reference Checker on Apify](https://apify.com/pandadad0214/reference-checker) — checks existence, mismatches, retractions, and open access. **$0.01 per reference checked** (down to $0.007 on paid plans).
+- Reference Checker on Apify — checks existence, mismatches, retractions, and open access. **$0.01 per reference checked** (down to $0.007 on paid plans).
 - [Citation Formatter on Apify](https://apify.com/pandadad0214/citation-formatter) — formats references as APA, MLA, Chicago, BibTeX, RIS, and more. **$0.003 per reference formatted** (down to $0.0021); unresolved references and duplicates are free.
 - [Academic Research MCP on Apify](https://apify.com/pandadad0214/panda-research-mcp) — **$0.01 per successful reference-check or formatting call** (up to 10 references) and **$0.02 per successful literature search call** (up to 20 papers).
 - [PubMed Evidence Table on Apify](https://apify.com/pandadad0214/pubmed-evidence-table) — builds systematic-review tables with retraction screening. **$0.004 per article returned** (down to $0.0028).
