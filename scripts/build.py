@@ -258,7 +258,9 @@ def main() -> int:
     # extra build steps (changelog, digest, chrome) live in sibling modules
     # chrome runs after changelog/digest so generated pages also get the shared
     # nav, footer, beacon and agent-discovery links; agents (JSON-LD, sitemap) runs last.
-    for mod in ("samples", "changelog", "digest", "faq", "chrome", "agents", "site_guide"):
+    # Videos render before chrome so Markdown mirrors include their visible text,
+    # and again after agents (which rewrites JSON-LD) to restore VideoObject schema.
+    for mod in ("samples", "changelog", "digest", "faq", "videos", "chrome", "agents", "videos", "site_guide"):
         path = os.path.join(ROOT, "scripts", f"{mod}.py")
         if os.path.exists(path):
             ns: dict = {"__file__": path, "__name__": f"build_{mod}"}

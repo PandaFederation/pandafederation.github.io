@@ -13,6 +13,12 @@ It runs on one shared Linux machine. It is not a hosted service, not a replaceme
 **Pricing:** the core Bash kit and [MCP companion](../quiet-file-team-mcp/) are 100% free (MIT, no signup). Optional pre-configured setup kits are **$29 one-time** on [Apify](https://apify.com/pandadad0214/quiet-file-team-setup) (+ $0.00005 Actor start) or [Agensi](https://www.agensi.io/skills/quiet-file-team-setup-kit).
 [GitHub repo](https://github.com/pandadad0214/quiet-file-team)[Free MCP companion](../quiet-file-team-mcp/)[Latest release (v0.1.0)](https://github.com/pandadad0214/quiet-file-team/releases/tag/v0.1.0)
 
+Quiet File Team demo: file-based task board for AI agent teams
+
+Real runs of Panda Federation tools, no audio. More at pandafederation.com
+
+Uploaded December 30, 2026 · [Watch on YouTube](https://www.youtube.com/watch?v=SD1A6oT1pZY)
+
 ## Who it is for
 
 Use it when two or more bots or scheduled routines share one machine and you want idle runs to exit early and handoffs to live in files.

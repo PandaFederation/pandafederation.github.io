@@ -51,6 +51,8 @@ jobs:
         run: python3 scripts/build.py
       - name: Check catalog JSON-LD
         run: python3 scripts/check_jsonld.py
+      - name: Test demo video embeds
+        run: python3 scripts/test_videos.py
       - name: Check SEO gate (incl. <title> <= 65 chars)
         run: python3 scripts/check_seo.py
       - name: Verify site-guide index & integrity

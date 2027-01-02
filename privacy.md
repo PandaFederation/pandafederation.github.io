@@ -6,7 +6,7 @@ Source: https://pandafederation.com/privacy.html
 
 Panda Federation is a small workshop. This page explains what personal data we handle on our website, in our tools and skills, and for paid products. We do not sell your personal data.
 
-Effective and last updated: December 31, 2026.
+Effective and last updated: January 1, 2027.
 
 ## Website
 
@@ -25,6 +25,7 @@ You can browse pandafederation.com and use its free tools without creating an ac
 - We also use Microsoft Clarity for usage analytics, including heatmaps and session replay, to understand how visitors use the site. Clarity records pages visited, clicks, scrolling and mouse movement, along with device and browser details. It sets first-party cookies and may set Microsoft third-party cookies; Microsoft documents that one of those, MUID, is also used for advertising, site analytics and other operations. Microsoft processes this data under the [Microsoft Privacy Statement](https://www.microsoft.com/en-us/privacy/privacystatement). The contact form and the site search box are masked in Clarity, so what you type there is not recorded.
 - The website uses your browser's local storage for two features: the site search caches its search index, and the US and EU public tenders page saves the notices you choose to save. This saved information stays in your browser, and you can remove it by clearing your browser's site data.
 - The pages load the Inter font from Google Fonts, and on wide screens the home page loads the three.js library from jsDelivr for the 3D emblem. Some pages also load directory badge images from other websites. Those services receive your IP address and browser details when your browser fetches the files.
+- Pages with a demo video load a thumbnail image from YouTube's image server when the thumbnail comes into view. The video player itself loads from YouTube's privacy-enhanced domain (youtube-nocookie.com) only if you choose to play the video. YouTube (Google) receives your IP address and browser details when either loads, and may store or read cookies when the player loads. See the [Google Privacy Policy](https://policies.google.com/privacy).
 
 ### Browser tools and site search
 
@@ -114,6 +115,7 @@ These services help us operate, or receive data when you use a particular featur
 - **Cloudflare:** DNS, website delivery and security, the contact form and its database, support email forwarding, the remote MCP server and its cache, and web analytics.
 - **Resend and Google Gmail,** together with our support assistant's email service: delivery and storage of support email.
 - **Microsoft Clarity, Cloudflare Web Analytics and Ahrefs:** website analytics.
+- **YouTube (Google):** demo video thumbnails and, after you click play, embedded video players.
 - **Google Fonts, jsDelivr and directory badge hosts:** fonts, a script library and badge images loaded by your browser.
 - **Apify and Agensi:** distribution and running of Actors and skills, and billing.
 - **Stripe:** card payments for Agensi purchases, through Agensi.
@@ -148,4 +150,4 @@ If this policy changes in a meaningful way, we will update this page and the dat
 
 Related pages: [Contact](contact.html) · [Terms](terms.html)
 
-Last updated December 31, 2026.
+Last updated January 1, 2027.

@@ -9,6 +9,12 @@ Free Public-Data Explorer · UK · Australia · Canada
 Search **305** real official government tenders and contract notices from **UK Find a Tender**, **UK Contracts Finder**, **Australia AusTender**, and **CanadaBuys** — no login, direct official links, and open JSON/CSV export.
 
 **What it is not:** not a bid-writing service or official bidding portal — this is a free searchable snapshot of 305 official OCDS notices (always verify deadlines on the linked government notice). **Try it fast:** type `cyber` or `cloud` below. **Pricing:** 100% free here (no signup); live scheduled OCDS API runs via the Apify Actor are $0.001/tender (+ $0.00005 start).
+
+Panda Federation demo: International Public Tenders Explorer (UK, AU, CA)
+
+Real runs of Panda Federation tools, no audio. More at pandafederation.com
+
+Uploaded January 1, 2027 · [Watch on YouTube](https://www.youtube.com/watch?v=Xnwl5RmBAwc)
 All statusesOpenActiveComplete / AwardedSort: Newest publishedSort: Highest valueSort: Nearest deadlineAll CountriesUnited Kingdom (UK)Australia (AU)Canada (CA) Only show notices with disclosed valueLoading notices...Copy shareable linkExport CSV[Raw JSON](tenders-data.json)
 
 - Country / Feed | Notice Title & ID | Procuring Buyer | Category / Status | Value | Published / Deadline

@@ -62,6 +62,23 @@ Then open `http://localhost:8080/`. The 3D hero needs a web server (not a `file:
 
 **Listed on:** [![Approved on SaaSHub](https://cdn-b.saashub.com/img/badges/approved-color.png?v=1)](https://www.saashub.com/panda-federation-tools?utm_source=badge&utm_campaign=badge&utm_content=panda-federation-tools&badge_variant=color&badge_kind=approved) [![Listed on Submit AI Tools](https://submitaitools.org/static_submitaitools/images/submitaitools.png)](https://submitaitools.org/pandadad0214-github-io-panda-federation-tools/)
 
+## Demo videos
+
+Demo videos are listed one per line in `data/demo-videos.jsonl`.
+`scripts/videos.py` renders the click-to-load player and VideoObject JSON-LD.
+To add another video after confirming it is public:
+
+```bash
+python3 scripts/videos.py add VIDEO_ID apify.html card-existing-id
+python3 scripts/build.py
+```
+
+The command fetches the title, description and upload date from YouTube and
+rejects videos that are not confirmed public. For a dedicated page, omit the
+card ID; use `--before` or `--after` to choose an exact insertion point.
+For a video that covers several listing cards, repeat --also-card CARD_ID.
+The page gets one VideoObject for that video.
+
 ## License
 
 MIT. Logo, crest, and headquarters stills are Panda Federation brand assets.

@@ -35,6 +35,12 @@ Marked significant
 
 Snapshot: December 28, 2026 · Official FederalRegister.gov data
 
+Panda Federation demo: Federal Register Monitor
+
+Real runs of Panda Federation tools, no audio. More at pandafederation.com
+
+Uploaded December 31, 2026 · [Watch on YouTube](https://www.youtube.com/watch?v=Z0XR1R4ubgM)
+
 ## Matching documents
 Copy shareable linkExport CSVExport JSONExport calendar (.ics)
 

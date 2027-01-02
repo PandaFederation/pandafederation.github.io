@@ -218,6 +218,9 @@ def check(root: str) -> list[str]:
                                 errors.append(
                                     f"{path}: JSON-LD price {price} for {node.get('name')!r} is not in the visible card"
                                 )
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import videos
+    errors.extend(videos.check_videos(root))
     return errors
 
 

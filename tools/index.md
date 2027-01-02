@@ -110,6 +110,24 @@ Free tool · Live DNS-over-HTTPS
 Audit any domain's live SPF (recursive RFC 7208 lookup count), DMARC, DKIM selectors, MX mail provider, MTA-STS, and TLS-RPT records in your browser, with A+–F grading, copy-paste DNS fixes, and an offline linter.
 [Open email checker](email-security-checker/) [Bulk Apify Actor](https://apify.com/pandadad0214/email-domain-security-checker)
 
+Panda Federation demo: grants, tenders, HTS tariff and VIN lookups
+
+Real runs of Panda Federation tools, no audio. More at pandafederation.com
+
+Uploaded December 30, 2026 · [Watch on YouTube](https://www.youtube.com/watch?v=-Wfrf8mxO7I)
+
+Panda Federation demo: WHOIS, email security, AI instructions scanner and SEO audit
+
+Real runs of Panda Federation tools, no audio. More at pandafederation.com
+
+Uploaded December 30, 2026 · [Watch on YouTube](https://www.youtube.com/watch?v=Sn-syvutPpA)
+
+Panda Federation demo: H-1B sponsors, CSV merge, local business and NPI leads
+
+Real runs of Panda Federation tools, no audio. More at pandafederation.com
+
+Uploaded December 30, 2026 · [Watch on YouTube](https://www.youtube.com/watch?v=k1u8HStryQ4)
+
 Need bulk lookups, scheduled runs, or API access? See our [Apify tools](../apify.html) and [MCP servers](../mcp.html). Built by Panda Federation · Updated December 21, 2026.
 
 ## Need bulk runs or AI-agent access?

@@ -9,6 +9,12 @@ New · Zero Install · Zero API Key
 Connect Claude, Cursor, or VS Code directly to `https://mcp.pandafederation.com/mcp` for 9 free official-API public-data tools — zero signup, zero Apify token, $0 forever.
 [Remote MCP setup & tool list](mcp/remote/)[Source on GitHub (MIT)](https://github.com/pandadad0214/panda-public-mcp)
 
+Panda Federation demo: 4 Focused Public-Data MCP Servers
+
+Real runs of Panda Federation tools, no audio. More at pandafederation.com
+
+Uploaded January 1, 2027 · [Watch on YouTube](https://www.youtube.com/watch?v=Ik0bE-4P_5w)
+
 ## All servers
 MCPFreePyPI 0.2.3Official Registry
 

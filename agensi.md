@@ -41,7 +41,14 @@ Free skill
 [Agensi](https://www.agensi.io/skills/florida-new-business-leads-new-llcs-corps-daily) [Related Actor](https://apify.com/pandadad0214/florida-new-business-leads)Free skill
 
 ### Building Permit Leads: New Permits, Contractors & Job Values
-[Agensi](https://www.agensi.io/skills/building-permit-leads-new-permits-contractors-job-values) [Related Actor](https://apify.com/pandadad0214/building-permit-leads)Paid skill
+[Agensi](https://www.agensi.io/skills/building-permit-leads-new-permits-contractors-job-values) [Related Actor](https://apify.com/pandadad0214/building-permit-leads)
+
+Panda Federation demo: Building Permit Leads
+
+Real runs of Panda Federation tools, no audio. More at pandafederation.com
+
+Uploaded December 31, 2026 · [Watch on YouTube](https://www.youtube.com/watch?v=3-KEgoRbQfQ)
+Paid skill
 
 ### Quiet File Team Setup Kit
 
@@ -58,18 +65,39 @@ Paid guided install for the free Quiet File Team core. Free editions: the [free 
 [Agensi](https://www.agensi.io/skills/federal-register-monitor-rules-deadlines) [Related Actor](https://apify.com/pandadad0214/federal-register-monitor)Free skill
 
 ### Nonprofit Leads: IRS Charities by State
-[Agensi](https://www.agensi.io/skills/nonprofit-leads-irs-charities-by-state) [Related Actor](https://apify.com/pandadad0214/nonprofit-leads-irs)Free skill
+[Agensi](https://www.agensi.io/skills/nonprofit-leads-irs-charities-by-state) [Related Actor](https://apify.com/pandadad0214/nonprofit-leads-irs)
+
+Panda Federation demo: Nonprofit Leads: IRS Charities by State
+
+Real runs of Panda Federation tools, no audio. More at pandafederation.com
+
+Uploaded January 1, 2027 · [Watch on YouTube](https://www.youtube.com/watch?v=FstqBQdoDGM)
+Free skill
 
 ### Manual Remake: Confusing Manual to Clear PDF
 
 Free skill. The free sample and the paid Text-only and Standard remakes run on the related Apify Actor; steps to switch are under Switch editions on the [Apps page](/apps.html).
-[Agensi](https://www.agensi.io/skills/manual-remake-confusing-manual-to-clear-pdf) [Related Actor](https://apify.com/pandadad0214/manual-remake)Free skill
+[Agensi](https://www.agensi.io/skills/manual-remake-confusing-manual-to-clear-pdf) [Related Actor](https://apify.com/pandadad0214/manual-remake)
+
+Panda Federation demo: Manual Remake
+
+Real runs of Panda Federation tools, no audio. More at pandafederation.com
+
+Uploaded January 1, 2027 · [Watch on YouTube](https://www.youtube.com/watch?v=Henqzm1sFG4)
+Free skill
 
 ### Hidden AI Instructions Check: Vet Pages for Agents
 [Agensi](https://www.agensi.io/skills/hidden-ai-instructions-scanner-vet-pages-for-agents) [Related Actor](https://apify.com/pandadad0214/hidden-ai-instructions-scanner)Free skill
 
 ### Clinical Trial Leads: Sponsors, Contacts & Sites
-[Agensi](https://www.agensi.io/skills/clinicaltrials-gov-leads-sponsors-contacts-sites) [Related Actor](https://apify.com/pandadad0214/clinical-trial-leads)Free skill
+[Agensi](https://www.agensi.io/skills/clinicaltrials-gov-leads-sponsors-contacts-sites) [Related Actor](https://apify.com/pandadad0214/clinical-trial-leads)
+
+Panda Federation demo: Clinical Trial Leads
+
+Real runs of Panda Federation tools, no audio. More at pandafederation.com
+
+Uploaded December 31, 2026 · [Watch on YouTube](https://www.youtube.com/watch?v=2oJ-xUdejqg)
+Free skill
 
 ### Website Change Monitor: Page Diffs, Prices & Alerts
 [Agensi](https://www.agensi.io/skills/website-change-monitor-page-diffs-prices-alerts) [Related Actor](https://apify.com/pandadad0214/website-change-monitor)Paid skill
@@ -81,19 +109,47 @@ Free skill. The free sample and the paid Text-only and Standard remakes run on t
 [Agensi](https://www.agensi.io/skills/sbir-sttr-topic-radar-live-open-topics-fit-scores-dates) [Related Actor](https://apify.com/pandadad0214/sbir-sttr-topic-radar)Free skill
 
 ### RFP Compliance Matrix + Incumbent Intel (Federal Proposals)
-[Agensi](https://www.agensi.io/skills/rfp-compliance-matrix-incumbent-intel-federal-proposals)Paid skill
+[Agensi](https://www.agensi.io/skills/rfp-compliance-matrix-incumbent-intel-federal-proposals)
+
+Panda Federation demo: RFP Compliance Matrix + Incumbent Intel
+
+Real runs of Panda Federation tools, no audio. More at pandafederation.com
+
+Uploaded January 1, 2027 · [Watch on YouTube](https://www.youtube.com/watch?v=SzX74g3vgnY)
+Paid skill
 
 ### Medical Writing Pack: Evidence Tables, Ref Checks & KOLs
-[Agensi](https://www.agensi.io/skills/medical-writing-pack-evidence-tables-ref-checks-kols)Free skill
+[Agensi](https://www.agensi.io/skills/medical-writing-pack-evidence-tables-ref-checks-kols)
+
+Panda Federation demo: Medical Writing Pack
+
+Real runs of Panda Federation tools, no audio. More at pandafederation.com
+
+Uploaded January 1, 2027 · [Watch on YouTube](https://www.youtube.com/watch?v=1HsHYjbItGI)
+Free skill
 
 ### Topic Trends: Google Trends Alternative with Real Numbers
 [Agensi](https://www.agensi.io/skills/topic-trends-google-trends-alternative-with-real-numbers) [Related Actor](https://apify.com/pandadad0214/topic-trends-tracker)Free skill
 
 ### Podcast Guest Booking: Active Shows, Host Contacts & Pitches
-[Agensi](https://www.agensi.io/skills/podcast-guest-booking-active-shows-host-contacts-pitches) [Related Actor](https://apify.com/pandadad0214/podcast-leads-finder)Free skill
+[Agensi](https://www.agensi.io/skills/podcast-guest-booking-active-shows-host-contacts-pitches) [Related Actor](https://apify.com/pandadad0214/podcast-leads-finder)
+
+Panda Federation demo: Podcast Guest Booking
+
+Real runs of Panda Federation tools, no audio. More at pandafederation.com
+
+Uploaded January 1, 2027 · [Watch on YouTube](https://www.youtube.com/watch?v=eaTkW0BiZnA)
+Free skill
 
 ### PDF Tables to Excel & CSV: Reports, Statements, Filings
-[Agensi](https://www.agensi.io/skills/pdf-tables-to-excel-csv-reports-statements-filings) [Related Actor](https://apify.com/pandadad0214/pdf-table-extractor)Free skill
+[Agensi](https://www.agensi.io/skills/pdf-tables-to-excel-csv-reports-statements-filings) [Related Actor](https://apify.com/pandadad0214/pdf-table-extractor)
+
+Panda Federation demo: PDF Tables to Excel & CSV
+
+Real runs of Panda Federation tools, no audio. More at pandafederation.com
+
+Uploaded January 1, 2027 · [Watch on YouTube](https://www.youtube.com/watch?v=AvUplnaEdLY)
+Free skill
 
 ### Email Deliverability Audit: Live SPF/DKIM/DMARC in Bulk
 [Agensi](https://www.agensi.io/skills/email-deliverability-audit-live-spf-dkim-dmarc-in-bulk) [Related Actor](https://apify.com/pandadad0214/email-domain-security-checker)Paid skill
@@ -105,10 +161,24 @@ Free skill. The free sample and the paid Text-only and Standard remakes run on t
 [Agensi](https://www.agensi.io/skills/local-business-prospecting-osm-leads-website-audit) [Related Actor](https://apify.com/pandadad0214/local-business-leads)Free skill
 
 ### Expert & KOL Finder: Ranked Academic Experts by Topic
-[Agensi](https://www.agensi.io/skills/expert-kol-finder-ranked-academic-experts-by-topic) [Related Actor](https://apify.com/pandadad0214/researcher-expert-finder)Free skill
+[Agensi](https://www.agensi.io/skills/expert-kol-finder-ranked-academic-experts-by-topic) [Related Actor](https://apify.com/pandadad0214/researcher-expert-finder)
+
+Panda Federation demo: Expert & KOL Finder
+
+Real runs of Panda Federation tools, no audio. More at pandafederation.com
+
+Uploaded December 31, 2026 · [Watch on YouTube](https://www.youtube.com/watch?v=ltgNUp1B4ZI)
+Free skill
 
 ### Literature Review Starter: Papers, PubMed Table & Citations
-[Agensi](https://www.agensi.io/skills/literature-review-starter-papers-pubmed-table-citations) [Related Actor](https://apify.com/pandadad0214/literature-search)Free skill
+[Agensi](https://www.agensi.io/skills/literature-review-starter-papers-pubmed-table-citations) [Related Actor](https://apify.com/pandadad0214/literature-search)
+
+Panda Federation demo: Literature Review Starter
+
+Real runs of Panda Federation tools, no audio. More at pandafederation.com
+
+Uploaded January 1, 2027 · [Watch on YouTube](https://www.youtube.com/watch?v=ZxyHsE2UyZM)
+Free skill
 
 ### Healthcare Provider Lists: NPI by Specialty & Territory
 [Agensi](https://www.agensi.io/skills/healthcare-provider-lists-npi-by-specialty-territory) [Related Actor](https://apify.com/pandadad0214/npi-provider-lists)Free skill
@@ -120,7 +190,14 @@ Free skill. The free sample and the paid Text-only and Standard remakes run on t
 [Agensi](https://www.agensi.io/skills/panda-federation-mcp-4-focused-public-data-servers)Free skill
 
 ### B2B Lead Generation & Enrichment
-[Agensi](https://www.agensi.io/skills/b2b-lead-generation-enrichment) [Related Actor](https://apify.com/pandadad0214/company-website-enricher)Free skill
+[Agensi](https://www.agensi.io/skills/b2b-lead-generation-enrichment) [Related Actor](https://apify.com/pandadad0214/company-website-enricher)
+
+Panda Federation demo: B2B Lead Generation & Enrichment
+
+Real runs of Panda Federation tools, no audio. More at pandafederation.com
+
+Uploaded December 31, 2026 · [Watch on YouTube](https://www.youtube.com/watch?v=LP0dLSwwO20)
+Free skill
 
 ### Federal Funding Radar: Grants & Contract Recompetes
 [Agensi](https://www.agensi.io/skills/federal-funding-radar-grants-contract-recompetes) [Related Actor](https://apify.com/pandadad0214/grants-finder)Free skill

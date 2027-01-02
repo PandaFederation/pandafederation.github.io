@@ -523,7 +523,10 @@ def read_cards(path: str) -> list[dict]:
     if not os.path.exists(path):
         return []
     p = _Cards()
-    p.feed(open(path, encoding="utf-8").read())
+    raw = open(path, encoding="utf-8").read()
+    # Keep the listing's own description and links as the directory entry.
+    raw = re.sub(r'<!-- demo-video:[A-Za-z0-9_-]{11} -->.*?<!-- /demo-video -->', "", raw, flags=re.S)
+    p.feed(raw)
     p.close()
     for c in p.cards:
         for k in ("title", "pill", "desc", "price"):

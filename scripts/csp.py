@@ -82,6 +82,9 @@ def policy(page: str) -> str:
                               for b in bodies if b.strip()}))
     parts = []
     for name, val in SOURCES:
+        # Only pages with a demo video may load the privacy-enhanced YouTube player.
+        if name == "frame-src" and '<!-- demo-video:' in page:
+            val = "https://www.youtube-nocookie.com"
         if name == "connect-src" and RDAP_CANONICAL in page:
             val += " https://data.iana.org " + " ".join("https://" + h for h in RDAP_HOSTS)
         val = re.sub(r"\s+", " ", val.replace("{hashes}", hashes)).strip()

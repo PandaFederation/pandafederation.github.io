@@ -294,6 +294,12 @@ class _PageParser(HTMLParser):
                 self._drop_depth += 1
             return
 
+        # Directory and search summaries should describe the tool itself,
+        # not the embedded video's title or caption.
+        if tag == "figure" and _has_class(attrs, "demo-video"):
+            self._drop_depth = 1
+            return
+
         if tag in DROP_TAGS or _is_hidden_or_private(attrs):
             if not is_void:
                 self._drop_depth = 1
